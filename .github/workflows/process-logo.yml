@@ -26,52 +26,38 @@ jobs:
           import numpy as np
           from pathlib import Path
 
-          im = Image.open("ТЕХНОДОМ сайт лого.png").convert("RGB")
-          a = np.asarray(im).astype(np.float32)
-          # Separate bright metallic lettering/emblem from the dark navy backdrop.
-          # Smooth alpha transition preserves anti-aliased silver edges.
-          lum = 0.2126*a[:,:,0] + 0.7152*a[:,:,1] + 0.0722*a[:,:,2]
-          lo, hi = 43.0, 94.0
-          alpha = np.clip((lum-lo)/(hi-lo), 0.0, 1.0)
-          alpha = alpha*alpha*(3.0-2.0*alpha)
-          matte = Image.fromarray(np.uint8(alpha*255), "L")
-          matte = matte.filter(ImageFilter.GaussianBlur(0.35))
-          rgba = im.convert("RGBA")
-          rgba.putalpha(matte)
+          def transparent_metallic(source_path):
+              src = Image.open(source_path).convert("RGB")
+              arr = np.asarray(src).astype(np.float32)/255.0
+              mx = arr.max(axis=2)
+              mn = arr.min(axis=2)
+              sat = (mx-mn)/np.maximum(mx,1e-5)
+              # Silver metal is nearly neutral; navy/blue backdrop is strongly saturated.
+              neutral = np.clip((0.42-sat)/0.22,0,1)
+              bright = np.clip((mx-0.12)/0.20,0,1)
+              alpha = neutral*bright
+              alpha = alpha*alpha*(3-2*alpha)
+              matte = Image.fromarray(np.uint8(alpha*255),"L").filter(ImageFilter.GaussianBlur(0.45))
+              rgba = src.convert("RGBA")
+              rgba.putalpha(matte)
+              bounds = matte.point(lambda p:255 if p>24 else 0).getbbox()
+              if not bounds:
+                  raise RuntimeError(f"No metallic foreground detected in {source_path}")
+              return rgba.crop(bounds)
 
-          bbox = matte.point(lambda p: 255 if p > 20 else 0).getbbox()
-          if not bbox:
-              raise RuntimeError("Logo foreground was not detected")
-          l,t,r,b = bbox
-          pad = 12
-          crop = (max(0,l-pad), max(0,t-pad), min(im.width,r+pad), min(im.height,b+pad))
-          logo = rgba.crop(crop)
-
-          out = Path("assets/brand")
-          out.mkdir(parents=True, exist_ok=True)
+          # Horizontal wordmark: retain the original metallic finish, remove navy backdrop.
+          logo = transparent_metallic("ТЕХНОДОМ сайт лого.png")
           logo.save(out/"technodom-logo.png", optimize=True)
 
-          # Use the separately supplied brand sign artwork for the favicon.
-          sign = Image.open("ТЕХНОДОМ сайт лого ЗНАК.png").convert("RGB")
-          sa = np.asarray(sign).astype(np.float32)
-          slum = 0.2126*sa[:,:,0] + 0.7152*sa[:,:,1] + 0.0722*sa[:,:,2]
-          # The metallic sign is bright against the navy field.
-          salpha = np.clip((slum-42.0)/(96.0-42.0),0.0,1.0)
-          salpha = salpha*salpha*(3.0-2.0*salpha)
-          smatte = Image.fromarray(np.uint8(salpha*255),"L").filter(ImageFilter.GaussianBlur(0.35))
-          sign_rgba = sign.convert("RGBA")
-          sign_rgba.putalpha(smatte)
-          sb = smatte.point(lambda p:255 if p>20 else 0).getbbox()
-          if not sb:
-              raise RuntimeError("Separate sign image contains no detectable emblem")
-          emblem = sign_rgba.crop(sb)
+          # Dedicated sign artwork is the sole source for the favicon and compact mark.
+          emblem = transparent_metallic("ТЕХНОДОМ сайт лого ЗНАК.png")
           side = max(emblem.size)+36
           square = Image.new("RGBA",(side,side),(0,0,0,0))
           square.alpha_composite(emblem,((side-emblem.width)//2,(side-emblem.height)//2))
           square.thumbnail((512,512),Image.Resampling.LANCZOS)
           square.save(out/"technodom-icon.png",optimize=True)
           square.save("favicon.ico",sizes=[(16,16),(32,32),(48,48),(64,64),(128,128),(256,256)])
-          print("Original:",im.size,"crop:",crop,"logo:",logo.size,"favicon source:",sign.size,"emblem:",emblem.size)
+          print("Transparent wordmark:",logo.size,"dedicated emblem:",emblem.size)
           PY
           python /tmp/process_logo.py
       - name: Commit generated assets
