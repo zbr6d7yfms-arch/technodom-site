@@ -51,19 +51,27 @@ jobs:
           out.mkdir(parents=True, exist_ok=True)
           logo.save(out/"technodom-logo.png", optimize=True)
 
-          # Emblem is the left quarter of the original lockup.
-          emblem = rgba.crop((max(0,l-8), max(0,t-8), min(im.width,l+int((r-l)*0.245)), min(im.height,b+8)))
-          eb = emblem.getchannel("A").point(lambda p: 255 if p > 20 else 0).getbbox()
-          if not eb:
-              raise RuntimeError("Emblem foreground was not detected")
-          emblem = emblem.crop(eb)
-          side = max(emblem.size)+28
+          # Use the separately supplied brand sign artwork for the favicon.
+          sign = Image.open("ТЕХНОДОМ сайт лого ЗНАК.png").convert("RGB")
+          sa = np.asarray(sign).astype(np.float32)
+          slum = 0.2126*sa[:,:,0] + 0.7152*sa[:,:,1] + 0.0722*sa[:,:,2]
+          # The metallic sign is bright against the navy field.
+          salpha = np.clip((slum-42.0)/(96.0-42.0),0.0,1.0)
+          salpha = salpha*salpha*(3.0-2.0*salpha)
+          smatte = Image.fromarray(np.uint8(salpha*255),"L").filter(ImageFilter.GaussianBlur(0.35))
+          sign_rgba = sign.convert("RGBA")
+          sign_rgba.putalpha(smatte)
+          sb = smatte.point(lambda p:255 if p>20 else 0).getbbox()
+          if not sb:
+              raise RuntimeError("Separate sign image contains no detectable emblem")
+          emblem = sign_rgba.crop(sb)
+          side = max(emblem.size)+36
           square = Image.new("RGBA",(side,side),(0,0,0,0))
           square.alpha_composite(emblem,((side-emblem.width)//2,(side-emblem.height)//2))
           square.thumbnail((512,512),Image.Resampling.LANCZOS)
           square.save(out/"technodom-icon.png",optimize=True)
           square.save("favicon.ico",sizes=[(16,16),(32,32),(48,48),(64,64),(128,128),(256,256)])
-          print("Original:",im.size,"crop:",crop,"logo:",logo.size,"emblem:",emblem.size)
+          print("Original:",im.size,"crop:",crop,"logo:",logo.size,"favicon source:",sign.size,"emblem:",emblem.size)
           PY
           python /tmp/process_logo.py
       - name: Commit generated assets
