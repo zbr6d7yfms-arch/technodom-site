@@ -21,7 +21,58 @@ footer{background:#0b1427;color:#dbe4ed;padding:38px 0 20px}.footgrid{display:gr
 @media(max-width:980px){.navlinks{gap:13px}.phone{display:none}.hero .wrap{grid-template-columns:1fr .55fr}.product-grid{grid-template-columns:repeat(2,1fr)}.brandrow{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:720px){.topline .wrap{justify-content:center}.topline .wrap span:first-child{display:none}.nav{min-height:70px;gap:10px}.brand{min-width:0}.brandname{font-size:18px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:var(--navy2);padding:20px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-toggle{display:block}.navright{margin-left:auto}.hero .wrap{display:block;padding:58px 0}.hero-note{margin-top:35px;max-width:100%;justify-self:auto}.statsgrid{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}.sectionhead{display:block}.sectionlink{display:inline-block;margin-top:13px}.projectgrid{grid-template-columns:1fr;gap:25px}.stepsgrid{grid-template-columns:repeat(2,1fr)}.contactrow{display:block}.contactactions{margin-top:20px}.footgrid{grid-template-columns:1fr 1fr}.footgrid>div:first-child{grid-column:1/-1}}
 @media(max-width:480px){.wrap{width:min(100% - 28px,1200px)}.brandname small{font-size:8px}.mark{width:38px;height:38px}.cartbtn{padding:8px}.hero-actions .btn{width:100%}.product-grid{grid-template-columns:1fr}.brandrow{grid-template-columns:repeat(2,1fr)}.stepsgrid{grid-template-columns:1fr}.catalog-tools{display:grid}.filters{overflow:auto;flex-wrap:nowrap;padding-bottom:5px}.filter{white-space:nowrap}.footgrid{grid-template-columns:1fr}.footgrid>div:first-child{grid-column:auto}}
- .catalog-layout{display:grid;grid-template-columns:265px minmax(0,1fr);gap:22px;align-items:start}.catalog-sidebar{background:#fff;border:1px solid var(--line);border-radius:6px;padding:15px;position:sticky;top:105px;max-height:calc(100vh - 125px);overflow:auto}.sidebar-title{font-size:10px;font-weight:800;letter-spacing:1.6px;color:#8391a1;padding:2px 8px 12px}.category-tree{display:grid;gap:3px}.category-folder{border-top:1px solid #edf1f5;padding-top:5px;margin-top:4px}.category-node{width:100%;display:block;text-align:left;border:0;background:transparent;color:#40546a;padding:8px 9px;border-radius:4px;font-size:12px;line-height:1.35;cursor:pointer}.category-node:hover{background:#f1f5f8;color:var(--navy)}.category-node.selected{background:#e8f2f8;color:#126a9e;font-weight:700}.category-parent{font-weight:700;color:var(--navy);font-size:12px}.category-child{padding-left:22px;font-size:11px;color:#66788c}.category-subfolder{border-left:1px solid #e8edf2;margin-left:10px;padding-left:4px}.category-brand{padding-left:36px;font-size:10px;color:#718197}.category-brand.selected{background:#e8f2f8;color:#126a9e;font-weight:700}.catalog-current{font-size:13px;font-weight:700;color:var(--navy);margin:0 0 13px}.catalog-main{min-width:0}.filters{display:none!important}.catalog-tools{margin-bottom:17px}.catalog-sidebar::-webkit-scrollbar{width:6px}.catalog-sidebar::-webkit-scrollbar-thumb{background:#d6e0e8;border-radius:8px}@media(max-width:850px){.catalog-layout{grid-template-columns:1fr}.catalog-sidebar{position:static;max-height:none}.category-tree{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.category-folder{border:0;margin:0;padding:0}.category-parent{background:#f4f7fa}.category-child{padding-left:12px}}@media(max-width:480px){.category-tree{grid-template-columns:1fr 1fr}.category-node{font-size:11px;padding:7px}}</style>
+ .catalog-layout{display:grid;grid-template-columns:265px minmax(0,1fr);gap:22px;align-items:start}.catalog-sidebar{background:#fff;border:1px solid var(--line);border-radius:6px;padding:15px;position:sticky;top:105px;max-height:calc(100vh - 125px);overflow:auto}.sidebar-title{font-size:10px;font-weight:800;letter-spacing:1.6px;color:#8391a1;padding:2px 8px 12px}.category-tree{display:grid;gap:3px}.category-folder{border-top:1px solid #edf1f5;padding-top:5px;margin-top:4px}.category-node{width:100%;display:block;text-align:left;border:0;background:transparent;color:#40546a;padding:8px 9px;border-radius:4px;font-size:12px;line-height:1.35;cursor:pointer}.category-node:hover{background:#f1f5f8;color:var(--navy)}.category-node.selected{background:#e8f2f8;color:#126a9e;font-weight:700}.category-parent{font-weight:700;color:var(--navy);font-size:12px}.category-child{padding-left:22px;font-size:11px;color:#66788c}.category-subfolder{border-left:1px solid #e8edf2;margin-left:10px;padding-left:4px}.category-brand{padding-left:36px;font-size:10px;color:#718197}.category-brand.selected{background:#e8f2f8;color:#126a9e;font-weight:700}.catalog-current{font-size:13px;font-weight:700;color:var(--navy);margin:0 0 13px}.catalog-main{min-width:0}.filters{display:none!important}.catalog-tools{margin-bottom:17px}.catalog-sidebar::-webkit-scrollbar{width:6px}.catalog-sidebar::-webkit-scrollbar-thumb{background:#d6e0e8;border-radius:8px}@media(max-width:850px){.catalog-layout{grid-template-columns:1fr}.catalog-sidebar{position:static;max-height:none}.category-tree{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.category-folder{border:0;margin:0;padding:0}.category-parent{background:#f4f7fa}.category-child{padding-left:12px}}@media(max-width:480px){.category-tree{grid-template-columns:1fr 1fr}.category-node{font-size:11px;padding:7px}}
+/* TECHNODOM catalog refresh */
+.catalog-section{background:#f3f6f9;padding:64px 0}
+.catalog-section .sectionhead{margin-bottom:30px}
+.catalog-layout{grid-template-columns:290px minmax(0,1fr);gap:24px}
+.catalog-sidebar{background:#fff;border:1px solid #e3e9ef;border-radius:10px;padding:18px;top:104px;box-shadow:0 8px 26px #152b4308}
+.sidebar-title{font-size:10px;letter-spacing:1.8px;color:#8997a6;padding:2px 8px 15px}
+.category-tree{display:grid;gap:7px}
+.category-folder{border:1px solid #edf1f5;border-radius:7px;margin:0;padding:0;overflow:hidden}
+.category-node{font-family:inherit;transition:background .15s,color .15s}
+.category-parent{display:flex;align-items:center;gap:8px;padding:11px 12px;font-size:12px;background:#fff;color:#233c56}
+.category-parent:before{content:"+";display:grid;place-items:center;width:20px;height:20px;border-radius:5px;background:#eef3f7;color:#55718a;font-size:15px;font-weight:400}
+.category-folder.expanded .category-parent{background:#f1f6fa;color:#126a9e}
+.category-folder.expanded .category-parent:before{content:"−";background:#dcecf6;color:#126a9e}
+.category-subfolder{display:none;margin:0 10px 9px 16px;padding:4px 0 0 10px;border-left:1px solid #dfe8ef}
+.category-folder.expanded .category-subfolder{display:block}
+.category-child{font-size:11px;color:#435970;padding:8px 9px;border-radius:5px}
+.category-child:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#a7bac9;margin:0 8px 1px 0}
+.category-child.selected{background:#eaf3f8;color:#126a9e}
+.category-brands{display:none;flex-wrap:wrap;gap:5px;padding:4px 5px 8px 20px}
+.category-subfolder.active-category .category-brands{display:flex}
+.category-brand{display:inline-flex;width:auto;padding:5px 8px;border:1px solid #e2e9ef;border-radius:20px;background:#fff;font-size:10px;color:#627488}
+.category-brand:hover,.category-brand.selected{background:#e6f2f8;border-color:#a9cddd;color:#126a9e}
+.catalog-main{background:transparent;min-width:0}
+.catalog-current{font-size:18px;letter-spacing:-.2px;margin:0 0 15px;color:#142c46}
+.catalog-tools{margin:0 0 15px}
+.searchbox input{height:48px;border-radius:7px;border-color:#dbe3eb;padding-left:44px;font-size:13px;box-shadow:0 3px 12px #172b4207}
+.searchbox:before{content:"⌕";top:8px}
+.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.product{min-height:0;border:1px solid #e4eaf0;border-radius:8px;box-shadow:none;display:grid;grid-template-columns:64px minmax(0,1fr);transition:border-color .15s,box-shadow .15s}
+.product:hover{transform:none;box-shadow:0 8px 22px #172b4210;border-color:#bfd2e0}
+.product-art{height:auto;min-height:100%;background:#f0f4f7}
+.product-art:before,.product-art:after{width:44px;height:44px}
+.product-art:after{width:29px;height:29px}
+.product-icon{font-size:23px}
+.product-tag{display:none}
+.product-body{padding:13px 15px;min-width:0}
+.product-brand{font-size:9px;letter-spacing:1.2px}
+.product h3{font-size:13px;line-height:1.35;margin:5px 0}
+.product-meta{font-size:10px;margin:2px 0 4px}
+.product-body>p{font-size:10px;margin:0 0 9px}
+.product-bottom{gap:8px;align-items:center}
+.product .price{font-size:14px;white-space:nowrap}
+.product .price small{font-size:9px}
+.product .btn{padding:7px 10px;font-size:10px;white-space:nowrap}
+.catalog-status{font-size:11px;margin:0 0 12px}
+#loadMoreProducts{border-radius:6px}
+@media(max-width:900px){.catalog-layout{grid-template-columns:245px minmax(0,1fr);gap:16px}.product-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.catalog-layout{grid-template-columns:1fr}.catalog-sidebar{position:static;max-height:none}.category-tree{grid-template-columns:repeat(2,minmax(0,1fr))}.category-folder{align-self:start}.product-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.catalog-section{padding:45px 0}.category-tree{grid-template-columns:1fr}.product{grid-template-columns:48px minmax(0,1fr)}.product-body{padding:11px}.product-art:before,.product-art:after{width:34px;height:34px}.product-art:after{width:22px;height:22px}}
+
+</style>
 </head>
 <body>
 <div class="topline"><div class="wrap"><span>Комплексные поставки инженерной сантехники</span><span>Работаем со строительными и монтажными организациями</span><a href="mailto:sale@technodom.pro">sale@technodom.pro</a></div></div>
@@ -98,9 +149,31 @@ if(/^(05|06|08|09|10|22|25)\./.test(x))return 'Арматура и соедин�
 return 'Прочее';}
 function categoryKey(c){if(/^14\.4\s/.test(c)||/^15\./.test(c))return 'merged:consumables';return c;}
 function categoryLabel(c){return categoryKey(c)==='merged:consumables'?'Расходные материалы':c;}
-function buildTree(){const tree=document.getElementById('categoryTree');tree.innerHTML='';const all=document.createElement('button');all.className='category-node selected';all.textContent='Все товары';all.dataset.category='';all.onclick=()=>chooseCategory('','Все товары',all);tree.append(all);const groups=new Map();products.forEach(p=>{const c=p.category||'Без категории',g=folderFor(c);if(!groups.has(g))groups.set(g,new Map());const cats=groups.get(g);if(!cats.has(categoryKey(c)))cats.set(categoryKey(c),{label:categoryLabel(c),source:c,brands:new Set()});cats.get(categoryKey(c)).brands.add(brandFor(p));});for(const [g,cats] of groups){const wrap=document.createElement('div');wrap.className='category-folder';const parent=document.createElement('button');parent.className='category-node category-parent';parent.textContent='▾ '+g;parent.dataset.category='group:'+g;parent.onclick=()=>chooseCategory('group:'+g,g,parent);wrap.append(parent);const sortedCats=[...cats.entries()].sort((a,b)=>a[1].label.localeCompare(b[1].label,'ru'));for(const [key,data] of sortedCats){const catWrap=document.createElement('div');catWrap.className='category-subfolder';const child=document.createElement('button');child.className='category-node category-child';child.textContent=data.label.replace(/^\d+(?:\.\d+)*\.?\s*/,'');child.title=data.label;child.dataset.category=key;child.onclick=()=>chooseCategory(key,data.label,child);catWrap.append(child);[...data.brands].sort((a,b)=>a.localeCompare(b,'ru')).forEach(brand=>{const b=document.createElement('button');b.className='category-node category-brand';b.textContent='— '+brand;b.title='Показать товары бренда '+brand;b.dataset.category=key;b.dataset.brand=brand;b.onclick=()=>chooseBrand(key,brand,data.label+' · '+brand,b);catWrap.append(b);});wrap.append(catWrap);}tree.append(wrap);}}
-function chooseCategory(cat,label,button){selectedCategory=cat;selectedBrand='';document.querySelectorAll('.category-node').forEach(x=>x.classList.remove('selected'));button.classList.add('selected');document.getElementById('catalogCurrent').textContent=label;apply();}
-function chooseBrand(cat,brand,label,button){selectedCategory=cat;selectedBrand=brand;document.querySelectorAll('.category-node').forEach(x=>x.classList.remove('selected'));button.classList.add('selected');document.getElementById('catalogCurrent').textContent=label;apply();}
+function buildTree(){
+ const tree=document.getElementById('categoryTree');tree.innerHTML='';
+ const all=document.createElement('button');all.className='category-node category-parent selected';all.textContent='Все товары';all.dataset.category='';all.onclick=()=>chooseCategory('','Все товары',all);tree.append(all);
+ const groups=new Map();
+ products.forEach(p=>{const c=p.category||'Без категории',g=folderFor(c);if(!groups.has(g))groups.set(g,new Map());const cats=groups.get(g);if(!cats.has(categoryKey(c)))cats.set(categoryKey(c),{label:categoryLabel(c),source:c,brands:new Set()});cats.get(categoryKey(c)).brands.add(brandFor(p));});
+ for(const [g,cats] of [...groups].sort((a,b)=>a[0].localeCompare(b[0],'ru'))){
+  const wrap=document.createElement('div');wrap.className='category-folder';
+  const parent=document.createElement('button');parent.className='category-node category-parent';parent.textContent=g;parent.dataset.category='group:'+g;
+  parent.onclick=()=>{const was=wrap.classList.contains('expanded');document.querySelectorAll('.category-folder').forEach(x=>x.classList.remove('expanded'));if(!was)wrap.classList.add('expanded');chooseCategory('group:'+g,g,parent);};
+  wrap.append(parent);
+  const sortedCats=[...cats.entries()].sort((a,b)=>a[1].label.localeCompare(b[1].label,'ru'));
+  for(const [key,data] of sortedCats){
+   const catWrap=document.createElement('div');catWrap.className='category-subfolder';
+   const child=document.createElement('button');child.className='category-node category-child';child.textContent=data.label.replace(/^\\d+(?:\\.\\d+)*\\.?\\s*/,'');child.title=data.label;child.dataset.category=key;
+   child.onclick=()=>{wrap.classList.add('expanded');chooseCategory(key,data.label,child);};
+   catWrap.append(child);
+   const brandWrap=document.createElement('div');brandWrap.className='category-brands';
+   [...data.brands].sort((a,b)=>a.localeCompare(b,'ru')).forEach(brand=>{const b=document.createElement('button');b.className='category-node category-brand';b.textContent=brand;b.title='Показать товары бренда '+brand;b.dataset.category=key;b.dataset.brand=brand;b.onclick=()=>{wrap.classList.add('expanded');chooseBrand(key,brand,data.label+' · '+brand,b);};brandWrap.append(b);});
+   catWrap.append(brandWrap);wrap.append(catWrap);
+  }
+  tree.append(wrap);
+ }
+}
+function chooseCategory(cat,label,button){selectedCategory=cat;selectedBrand='';document.querySelectorAll('.category-node').forEach(x=>x.classList.remove('selected'));document.querySelectorAll('.category-subfolder').forEach(x=>x.classList.remove('active-category'));button.classList.add('selected');if(button.classList.contains('category-child'))button.closest('.category-subfolder').classList.add('active-category');document.getElementById('catalogCurrent').textContent=label;apply();}
+function chooseBrand(cat,brand,label,button){selectedCategory=cat;selectedBrand=brand;document.querySelectorAll('.category-node').forEach(x=>x.classList.remove('selected'));document.querySelectorAll('.category-subfolder').forEach(x=>x.classList.remove('active-category'));button.classList.add('selected');button.closest('.category-subfolder').classList.add('active-category');document.getElementById('catalogCurrent').textContent=label;apply();}
 search.addEventListener('input',apply);more.addEventListener('click',page);
 fetch('./TECHNODOM_catalog_2.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(d=>{if(!Array.isArray(d.products))throw new Error('Неверная структура каталога');products=d.products;buildTree();apply();}).catch(err=>{grid.innerHTML='<div class="empty">Не удалось загрузить каталог. Обновите страницу позднее или свяжитесь с TECHNODOM.</div>';console.error('TECHNODOM catalog:',err);});
 })();
