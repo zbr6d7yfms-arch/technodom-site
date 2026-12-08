@@ -45,6 +45,9 @@ jobs:
                   raise RuntimeError(f"No metallic foreground detected in {source_path}")
               return rgba.crop(bounds)
 
+          out = Path("assets/brand")
+          out.mkdir(parents=True, exist_ok=True)
+
           # Horizontal wordmark: retain the original metallic finish, remove navy backdrop.
           logo = transparent_metallic("ТЕХНОДОМ сайт лого.png")
           logo.save(out/"technodom-logo.png", optimize=True)
