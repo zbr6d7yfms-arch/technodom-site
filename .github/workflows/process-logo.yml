@@ -26,21 +26,27 @@ jobs:
           import numpy as np
           from pathlib import Path
 
+          from scipy import ndimage
+
           def transparent_metallic(source_path):
               src = Image.open(source_path).convert("RGB")
-              arr = np.asarray(src).astype(np.float32)/255.0
+              arr = np.asarray(src).astype(np.int16)
               mx = arr.max(axis=2)
               mn = arr.min(axis=2)
-              sat = (mx-mn)/np.maximum(mx,1e-5)
-              # Silver metal is nearly neutral; navy/blue backdrop is strongly saturated.
-              neutral = np.clip((0.28-sat)/0.16,0,1)
-              bright = np.clip((mx-0.12)/0.20,0,1)
-              alpha = neutral*bright
-              alpha = alpha*alpha*(3-2*alpha)
-              matte = Image.fromarray(np.uint8(alpha*255),"L").filter(ImageFilter.GaussianBlur(0.45))
+              sat = (mx-mn)/np.maximum(mx,1)
+              blue = arr[:,:,2]-arr[:,:,0]
+              # Identify the blue/navy background, including its brighter gradient,
+              # and remove only regions connected to the outer image boundary.
+              bg_candidate = (blue > 9) & (sat > 0.10) & (mx < 250)
+              labels, _ = ndimage.label(bg_candidate, structure=np.ones((3,3),dtype=np.uint8))
+              edge = np.unique(np.concatenate([labels[0,:],labels[-1,:],labels[:,0],labels[:,-1]]))
+              bg = np.isin(labels,edge[edge!=0])
+              bg = ndimage.binary_dilation(bg,iterations=1)
+              alpha = np.where(bg,0,255).astype(np.uint8)
+              matte = Image.fromarray(alpha,"L").filter(ImageFilter.GaussianBlur(0.55))
               rgba = src.convert("RGBA")
               rgba.putalpha(matte)
-              bounds = matte.point(lambda p:255 if p>24 else 0).getbbox()
+              bounds = matte.point(lambda p:255 if p>20 else 0).getbbox()
               if not bounds:
                   raise RuntimeError(f"No metallic foreground detected in {source_path}")
               return rgba.crop(bounds)
