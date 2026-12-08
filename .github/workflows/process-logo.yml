@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install image tools
-        run: pip install pillow numpy
+        run: pip install pillow numpy scipy
       - name: Remove navy background and create logo assets
         run: |
           cat > /tmp/process_logo.py <<'PY'
