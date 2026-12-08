@@ -1,0 +1,96 @@
+name: Process TECHNODOM logo
+
+on:
+  push:
+    paths:
+      - ".github/workflows/process-logo.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install image tools
+        run: pip install pillow numpy scipy
+      - name: Extract logo and create favicon
+        run: |
+          cat > /tmp/process_logo.py <<'PY'
+          from PIL import Image, ImageFilter
+          import numpy as np
+          from scipy import ndimage
+          from pathlib import Path
+
+          src = Path("ТЕХНОДОМ сайт лого.png")
+          im = Image.open(src).convert("RGB")
+          a = np.asarray(im).astype(np.int16)
+          h, w = a.shape[:2]
+
+          # Estimate the navy background from the outer border.
+          border = np.concatenate([a[0,:,:], a[-1,:,:], a[:,0,:], a[:,-1,:]], axis=0)
+          bg = np.median(border, axis=0)
+          mx = a.max(axis=2)
+          mn = a.min(axis=2)
+          sat = (mx - mn) / np.maximum(mx, 1)
+          blue = (a[:,:,2] - a[:,:,0])
+          # Navy textured background: blue-dominant and moderately saturated.
+          candidate = (blue > 10) & (sat > 0.16) & (mx < 150)
+          # Keep only candidate pixels connected to the image boundary.
+          labels, count = ndimage.label(candidate, structure=np.ones((3,3), dtype=np.uint8))
+          edge_labels = np.unique(np.concatenate([labels[0,:], labels[-1,:], labels[:,0], labels[:,-1]]))
+          bgmask = np.isin(labels, edge_labels[edge_labels != 0])
+
+          # Extend the matte slightly into antialiased edge pixels, then soften only the edge.
+          bgmask = ndimage.binary_dilation(bgmask, iterations=1)
+          alpha = np.where(bgmask, 0, 255).astype(np.uint8)
+          matte = Image.fromarray(alpha, "L").filter(ImageFilter.GaussianBlur(0.65))
+          rgba = im.convert("RGBA")
+          rgba.putalpha(matte)
+
+          # Tight crop around the actual logo, retaining a small breathing margin.
+          bbox = matte.point(lambda p: 255 if p > 12 else 0).getbbox()
+          if not bbox:
+              raise RuntimeError("Could not detect logo foreground")
+          l,t,r,b = bbox
+          pad = 14
+          bbox = (max(0,l-pad), max(0,t-pad), min(w,r+pad), min(h,b+pad))
+          logo = rgba.crop(bbox)
+
+          out = Path("assets/brand")
+          out.mkdir(parents=True, exist_ok=True)
+          logo.save(out / "technodom-logo.png", optimize=True)
+
+          # The emblem is on the left side of the original horizontal lockup.
+          # Crop relative to the detected complete-logo bounds, then trim transparent edges.
+          left = max(0, l - 10)
+          right = min(w, l + int((r-l) * 0.25))
+          emblem = rgba.crop((left, max(0,t-10), right, min(h,b+10)))
+          eb = emblem.getchannel("A").point(lambda p: 255 if p > 12 else 0).getbbox()
+          if not eb:
+              raise RuntimeError("Could not detect emblem")
+          emblem = emblem.crop(eb)
+
+          # Center the emblem on a transparent square and export favicon variants.
+          side = max(emblem.size) + 32
+          square = Image.new("RGBA", (side, side), (0,0,0,0))
+          square.alpha_composite(emblem, ((side-emblem.width)//2, (side-emblem.height)//2))
+          square.thumbnail((512,512), Image.Resampling.LANCZOS)
+          square.save(out / "technodom-icon.png", optimize=True)
+          square.save("favicon.ico", sizes=[(16,16),(32,32),(48,48),(64,64),(128,128),(256,256)])
+
+          print("Source:", im.size, "logo crop:", bbox, "output:", logo.size, "emblem:", emblem.size)
+          PY
+          python /tmp/process_logo.py
+      - name: Commit generated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/brand/technodom-logo.png assets/brand/technodom-icon.png favicon.ico
+          git commit -m "Add processed TECHNODOM logo assets"
+          git push
