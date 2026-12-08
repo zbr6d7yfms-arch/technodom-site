@@ -81,15 +81,16 @@ function folderFor(c){const x=(c||'').trim();
 if(/^03(?:\.|\s)/.test(x))return 'Канализация и водоотведение';
 if(/^(01|02|24|27|29)\./.test(x))return 'Трубы и фитинги';
 if(/^07\./.test(x))return 'Коллекторы и распределительные узлы';
-if(/^12\./.test(x))return 'Счетчики воды';
+if(/^12\./.test(x))return 'Приборы учёта воды';
 if(/^19\./.test(x))return 'Насосное оборудование';
-if(/^23\.1\s/.test(x))return 'Водонагреватели';
+if(/^23\.1\.6(?:\.|\s)/.test(x))return 'Электрическое отопление';
+if(/^23\.1\s/.test(x))return 'ТЕРМЕКС';
 if(/^18\.|^20\./.test(x))return 'Промышленная арматура и КИП';
 if(/^17\./.test(x))return 'Инструмент';
 if(/^30\./.test(x))return 'Санфаянс';
 if(/^36\./.test(x))return 'Прочее';
 if(/^14\.(2|3)/.test(x)||/^14\.4/.test(x)||/^15\./.test(x)||/^11\./.test(x))return 'Изоляция и расходные материалы';
-if(/^(04|13|16|23\.1\.6|26)\./.test(x))return 'Отопление и комплектующие';
+if(/^(04|13|16|26)\./.test(x))return 'Отопление и комплектующие';
 if(/^(05|06|08|09|10|22|25)\./.test(x))return 'Арматура и соединения';
 return 'Прочее';}
 function categoryKey(c){if(/^14\.4\s/.test(c)||/^15\./.test(c))return 'merged:consumables';return c;}
