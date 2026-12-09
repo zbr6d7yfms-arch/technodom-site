@@ -22,33 +22,32 @@ jobs:
       - name: Remove navy background and create logo assets
         run: |
           cat > /tmp/process_logo.py <<'PY'
-          from PIL import Image, ImageFilter
+          from PIL import Image
           import numpy as np
           from pathlib import Path
-
           from scipy import ndimage
 
           def transparent_metallic(source_path):
               src = Image.open(source_path).convert("RGB")
-              arr = np.asarray(src).astype(np.int16)
-              mx = arr.max(axis=2)
-              mn = arr.min(axis=2)
-              sat = (mx-mn)/np.maximum(mx,1)
-              blue = arr[:,:,2]-arr[:,:,0]
-              # Identify the blue/navy background, including its brighter gradient,
-              # and remove only regions connected to the outer image boundary.
-              bg_candidate = (blue > 9) & (sat > 0.10) & (mx < 250)
-              labels, _ = ndimage.label(bg_candidate, structure=np.ones((3,3),dtype=np.uint8))
-              edge = np.unique(np.concatenate([labels[0,:],labels[-1,:],labels[:,0],labels[:,-1]]))
-              bg = np.isin(labels,edge[edge!=0])
-              bg = ndimage.binary_dilation(bg,iterations=1)
-              alpha = np.where(bg,0,255).astype(np.uint8)
-              matte = Image.fromarray(alpha,"L").filter(ImageFilter.GaussianBlur(0.55))
+              rgb = np.asarray(src).astype(np.uint8)
+              hsv = np.asarray(src.convert("HSV"))
+              hue, sat, val = hsv[:,:,0], hsv[:,:,1], hsv[:,:,2]
+
+              # The source artwork uses a saturated navy-blue photographic backdrop.
+              # Metallic lettering/emblem is predominantly neutral silver, so remove
+              # blue pixels by hue/saturation rather than relying on edge connectivity.
+              navy = (hue >= 105) & (hue <= 180) & (sat >= 28) & (val <= 245)
+              navy = ndimage.binary_dilation(navy, iterations=1)
+              alpha = np.where(navy, 0, 255).astype(np.uint8)
+
+              # Keep a softly antialiased edge without leaving a blue fringe.
+              alpha_img = Image.fromarray(alpha, "L")
+              alpha_img = alpha_img.filter(Image.Resampling.LANCZOS)
               rgba = src.convert("RGBA")
-              rgba.putalpha(matte)
-              bounds = matte.point(lambda p:255 if p>20 else 0).getbbox()
+              rgba.putalpha(alpha_img)
+              bounds = alpha_img.point(lambda p: 255 if p > 24 else 0).getbbox()
               if not bounds:
-                  raise RuntimeError(f"No metallic foreground detected in {source_path}")
+                  raise RuntimeError(f"No foreground detected in {source_path}")
               return rgba.crop(bounds)
 
           out = Path("assets/brand")
