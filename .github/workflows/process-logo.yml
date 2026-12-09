@@ -76,3 +76,5 @@ jobs:
           git add assets/brand/technodom-logo.png assets/brand/technodom-icon.png favicon.ico
           git commit -m "Refine transparent TECHNODOM logo assets"
           git push
+
+# Re-run logo asset processing for the published site.
