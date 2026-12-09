@@ -22,7 +22,7 @@ jobs:
       - name: Remove navy background and create logo assets
         run: |
           cat > /tmp/process_logo.py <<'PY'
-          from PIL import Image
+          from PIL import Image, ImageFilter
           import numpy as np
           from pathlib import Path
           from scipy import ndimage
@@ -42,7 +42,7 @@ jobs:
 
               # Keep a softly antialiased edge without leaving a blue fringe.
               alpha_img = Image.fromarray(alpha, "L")
-              alpha_img = alpha_img.filter(Image.Resampling.LANCZOS)
+              alpha_img = alpha_img.filter(ImageFilter.GaussianBlur(radius=0.45))
               rgba = src.convert("RGBA")
               rgba.putalpha(alpha_img)
               bounds = alpha_img.point(lambda p: 255 if p > 24 else 0).getbbox()
