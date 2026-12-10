@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-10",
+  "branch": "catalog-review-dec-2026",
+  "source_files": {
+    "brand_catalog_enrichment_json": {
+      "path": "brand_catalog_enrichment.json",
+      "blob_sha": "6f2f353e9e33ce256f072bc74df604882296603f",
+      "records": 2408
+    },
+    "mvi_catalog_enrichment_json": {
+      "path": "MVI_catalog_enrichment.json",
+      "blob_sha": "d1b223adb344e6fe588fd6a2fd47a4e10132b9f3",
+      "records": 1089
+    }
+  },
+  "summary": {
+    "records_total": 3497,
+    "cross_file_sku_overlaps": 0,
+    "brand_file_duplicate_sku_groups": 4,
+    "mvi_file_duplicate_sku_groups": 1,
+    "brand_file_records_with_empty_technical_specs": 1218,
+    "note": "Empty technical_specs are flagged for review, not automatically treated as errors: some product types may legitimately lack dimensional fields."
+  },
+  "duplicate_sku_review": [
+    {
+      "file": "brand_catalog_enrichment.json",
+      "sku": "VT.1550.UCZ.220",
+      "severity": "likely_exact_duplicate",
+      "records": [
+        "Пресс-инструмент электрический VALTEC \"CZ\" (без насадок) в стальном ящике, шт",
+        "Пресс-инструмент электрический VALTEC \"CZ\" (без насадок) в стальном ящике, шт"
+      ],
+      "action": "Compare records and retain one only if every field is identical."
+    },
+    {
+      "file": "brand_catalog_enrichment.json",
+      "sku": "RBM-1210-050008",
+      "severity": "sku_conflict",
+      "records": [
+        "Радиатор биметалл ROMMER Profi BM 500/80 8 секций, шт",
+        "Радиатор биметалл ROMMER Profi BM 500/80 8 секций УЦЕНКА!!!, шт"
+      ],
+      "action": "Keep separate sale condition only if source system supports unique item identity; otherwise reconcile with stock/pricing source."
+    },
+    {
+      "file": "brand_catalog_enrichment.json",
+      "sku": "RTBNSS50012",
+      "severity": "sku_conflict",
+      "records": [
+        "Радиатор ROYAL THERMO BiLiner 500 Noir Sable 12 секц., шт",
+        "Радиатор ROYAL THERMO BiLiner 500 Silver Satin 12 секц., шт"
+      ],
+      "action": "Different colors share one SKU; verify manufacturer article numbers before merge."
+    },
+    {
+      "file": "brand_catalog_enrichment.json",
+      "sku": "НС-1196706",
+      "severity": "sku_conflict",
+      "records": [
+        "Радиатор ROYAL THERMO Vittoria Super 350 VDR 8 секц. (нижнее подключение), шт",
+        "Радиатор ROYAL THERMO Vittoria Super 350 VDR 10 секц. (нижнее подключение), шт"
+      ],
+      "action": "Section count conflicts under same SKU; verify original source and manufacturer article."
+    },
+    {
+      "file": "MVI_catalog_enrichment.json",
+      "sku": "PE.420.04",
+      "severity": "sku_conflict",
+      "records": [
+        "Труба PEX-A EVOH MVI 16*2,2 (бухта 20 м), шт",
+        "Труба PEX-A EVOH MVI 16*2,2 (бухта 200 м) (режем кратно 20 м), (200 м)"
+      ],
+      "action": "Different coil/package lengths share one SKU; verify source article and sales unit."
+    }
+  ],
+  "next_steps": [
+    "Resolve SKU collisions against the original source catalog and manufacturer references; do not delete records automatically.",
+    "Review the 1,218 empty technical_specs records by product category and enrich only verified fields.",
+    "Continue remaining catalog enrichment in the test branch; keep production branch untouched."
+  ]
+}
