@@ -1,0 +1,21 @@
+{
+  "products": [
+    {
+      "sku": "PA14530PG",
+      "name": "Тройник переходной 32-20-20 RRO-AQUA СЕРЫЙ, шт",
+      "brand": "PRO AQUA",
+      "description": "Серый полипропиленовый переходной тройник PRO AQUA для разветвления трубопровода с переходом между диаметрами. Официальная карточка производителя подтверждает артикул PA14530PG, размер 32 × 20 × 20 мм, материал PP-R 100 тип 3 и рабочее давление 25 бар.",
+      "technical_specs": {
+        "type": "переходной тройник PP-R",
+        "dimensions_mm": "32 × 20 × 20",
+        "color": "серый",
+        "material": "PP-R 100 тип 3",
+        "working_pressure_bar": 25,
+        "maximum_working_temperature_c": 95
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-perekhodnoy-pp-r85/?tovar=PA14530PG",
+      "technical_documentation_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-perekhodnoy-pp-r85/?tovar=PA14530PG",
+      "technical_source": "Точное совпадение артикула PA14530PG проверено на официальном сайте PRO AQUA; исходная строка прайса содержит опечатку RRO-AQUA."
+    }
+  ]
+}

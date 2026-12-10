@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "sku": "33493",
+      "name": "Переход внутренний ВК ПП110/50,сер,G",
+      "brand": "РТП",
+      "description": "Переход внутренней канализации из полипропилена для соединения элементов разных диаметров. Диаметр основной части 110 мм, переход 50 мм; серое исполнение. Производитель указывает артикул 33493.",
+      "technical_specs": {
+        "type": "переход внутренний канализационный",
+        "main_diameter_mm": 110,
+        "transition_diameter_mm": 50,
+        "material": "полипропилен",
+        "color": "серый"
+      },
+      "manufacturer_url": "https://rtp.ru/product/perekhod-vnutrvk-pp110-50-ser-g/",
+      "technical_documentation_url": "https://rtp.ru/information/tech-passports/",
+      "technical_source": "Артикул 33493 и размеры подтверждены официальной карточкой RTP и техническим каталогом производителя."
+    },
+    {
+      "sku": "33494",
+      "name": "Переход внутренний ВК ПП110/75,сер,G",
+      "brand": "РТП",
+      "description": "Переход внутренней канализации из полипропилена для соединения элементов разных диаметров. Диаметр основной части 110 мм, переход 75 мм; серое исполнение. Производитель указывает артикул 33494.",
+      "technical_specs": {
+        "type": "переход внутренний канализационный",
+        "main_diameter_mm": 110,
+        "transition_diameter_mm": 75,
+        "material": "полипропилен",
+        "color": "серый"
+      },
+      "manufacturer_url": "https://rtp.ru/product/perekhod-vnutrvk-pp110-75-ser-g/",
+      "technical_documentation_url": "https://rtp.ru/information/tech-passports/",
+      "technical_source": "Артикул 33494 и размеры подтверждены официальной карточкой RTP и техническим каталогом производителя."
+    }
+  ]
+}

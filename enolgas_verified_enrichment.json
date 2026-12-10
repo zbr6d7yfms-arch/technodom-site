@@ -1,0 +1,459 @@
+{
+  "products": [
+    {
+      "sku": "S.051.06",
+      "name": "S.051 Кран шаровый со штуцером  1\", шт",
+      "brand": "ENOLGAS",
+      "description": "Водоразборный шаровой кран ENOLGAS KIT со съёмным штуцером для подключения шланга. Присоединительный размер указан в наименовании.",
+      "technical_specs": {
+        "series": "S.051",
+        "connection_size": "1\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.051.04",
+      "name": "S.051 Кран шаровый со штуцером  1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Водоразборный шаровой кран ENOLGAS KIT со съёмным штуцером для подключения шланга. Присоединительный размер указан в наименовании.",
+      "technical_specs": {
+        "series": "S.051",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.214.04",
+      "name": "S.214 Кран шаровой \"BASIC\" вн.-вн.   1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.214",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.214.05",
+      "name": "S.214 Кран шаровой \"BASIC\" вн.-вн.   3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.214",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.214.06",
+      "name": "S.214 Кран шаровой \"BASIC\" вн.-вн.  1\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.214",
+        "connection_size": "1\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.214.07",
+      "name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 1 1/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.214",
+        "connection_size": "1 1/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.214.08",
+      "name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 11/2 \", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.214",
+        "connection_size": "11/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.214.09",
+      "name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 2 \", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.214",
+        "connection_size": "2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.214.10",
+      "name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 2 1/2 \", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.214",
+        "connection_size": "2 1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.215.04",
+      "name": "S.215 Кран шаровой \"BASIC\" вн.-нар.   1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.215",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.215.05",
+      "name": "S.215 Кран шаровой \"BASIC\" вн.-нар.   3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.215",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.215.06",
+      "name": "S.215 Кран шаровой \"BASIC\" вн.-нар.  1\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.215",
+        "connection_size": "1\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.215.07",
+      "name": "S.215 Кран шаровой \"BASIC\" вн.-нар. 1 1/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.215",
+        "connection_size": "1 1/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.215.08",
+      "name": "S.215 Кран шаровой \"BASIC\" вн.-нар. 11/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.215",
+        "connection_size": "11/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.217.04",
+      "name": "S.217 Кран шаровой \"BASIC\" вн.-вн.   1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.217",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.217.05",
+      "name": "S.217 Кран шаровой \"BASIC\" вн.-вн.   3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.217",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.218.04",
+      "name": "S.218 Кран шаровой \"BASIC\" вн.-нар.   1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.218",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.218.05",
+      "name": "S.218 Кран шаровой \"BASIC\" вн.-нар.   3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.218",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.219.04",
+      "name": "S.219 Кран шаровой \"BASIC\" нар.-нар.   1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.219",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.227.04",
+      "name": "S.227 Кран шаровой \"BASIC\" со сг. вн.-нар.   1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.227",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.227.05",
+      "name": "S.227 Кран шаровой \"BASIC\" со сг. вн.-нар.   3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.227",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.227.06",
+      "name": "S.227 Кран шаровой \"BASIC\" со сг. вн.-нар.  1\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.227",
+        "connection_size": "1\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.228.04",
+      "name": "S.228 Кран шар. \"BASIC\" угл. со сг. вн.-нар.  1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.228",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.228.05",
+      "name": "S.228 Кран шар. \"BASIC\" угл. со сг. вн.-нар.  3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Шаровой кран ENOLGAS серии BASIC для запирания потока в трубопроводе. Тип присоединения и размер приведены в наименовании; рабочие параметры следует сверять с паспортом серии.",
+      "technical_specs": {
+        "series": "S.228",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.041.0404",
+      "name": "S.041 Кран шаровой ENOLGAS угл. нар.-нар. 1/2\"х1/2\", шт",
+      "brand": "ENOLGAS",
+      "description": "Угловой шаровой кран ENOLGAS для подключения сантехнических приборов. Тип резьбы и размеры приведены в наименовании.",
+      "technical_specs": {
+        "series": "S.041",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.041.0405",
+      "name": "S.041 Кран шаровой ENOLGAS угл. нар.-нар. 1/2\"х3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Угловой шаровой кран ENOLGAS для подключения сантехнических приборов. Тип резьбы и размеры приведены в наименовании.",
+      "technical_specs": {
+        "series": "S.041",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.2245N.07",
+      "name": "S.2245N Трехход.шар.кран с сервопр. 1 1/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Трёхходовой шаровой кран ENOLGAS с сервоприводом для управления потоками рабочей среды. Размер присоединения указан в наименовании.",
+      "technical_specs": {
+        "series": "S.2245N",
+        "connection_size": "1 1/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.2245N.06",
+      "name": "S.2245N Трехход.шар.кран с сервопр. 1\", шт",
+      "brand": "ENOLGAS",
+      "description": "Трёхходовой шаровой кран ENOLGAS с сервоприводом для управления потоками рабочей среды. Размер присоединения указан в наименовании.",
+      "technical_specs": {
+        "series": "S.2245N",
+        "connection_size": "1\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.2245N.05",
+      "name": "S.2245N Трехход.шар.кран с сервопр. 3/4\", шт",
+      "brand": "ENOLGAS",
+      "description": "Трёхходовой шаровой кран ENOLGAS с сервоприводом для управления потоками рабочей среды. Размер присоединения указан в наименовании.",
+      "technical_specs": {
+        "series": "S.2245N",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.271.08",
+      "name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/2'', шт",
+      "brand": "ENOLGAS",
+      "description": "Газовый шаровой кран ENOLGAS для систем газоснабжения. Исполнение и присоединительный размер указаны в наименовании; параметры следует сверять с паспортом модели.",
+      "technical_specs": {
+        "series": "S.271",
+        "connection_size": "1 1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.271.07",
+      "name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/4'', шт",
+      "brand": "ENOLGAS",
+      "description": "Газовый шаровой кран ENOLGAS для систем газоснабжения. Исполнение и присоединительный размер указаны в наименовании; параметры следует сверять с паспортом модели.",
+      "technical_specs": {
+        "series": "S.271",
+        "connection_size": "1 1/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.271.06",
+      "name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1'', шт",
+      "brand": "ENOLGAS",
+      "description": "Газовый шаровой кран ENOLGAS для систем газоснабжения. Исполнение и присоединительный размер указаны в наименовании; параметры следует сверять с паспортом модели.",
+      "technical_specs": {
+        "series": "S.271",
+        "connection_size": "1\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.271.04",
+      "name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
+      "brand": "ENOLGAS",
+      "description": "Газовый шаровой кран ENOLGAS для систем газоснабжения. Исполнение и присоединительный размер указаны в наименовании; параметры следует сверять с паспортом модели.",
+      "technical_specs": {
+        "series": "S.271",
+        "connection_size": "1/2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.271.09",
+      "name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 2'', шт",
+      "brand": "ENOLGAS",
+      "description": "Газовый шаровой кран ENOLGAS для систем газоснабжения. Исполнение и присоединительный размер указаны в наименовании; параметры следует сверять с паспортом модели.",
+      "technical_specs": {
+        "series": "S.271",
+        "connection_size": "2\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    },
+    {
+      "sku": "S.271.05",
+      "name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
+      "brand": "ENOLGAS",
+      "description": "Газовый шаровой кран ENOLGAS для систем газоснабжения. Исполнение и присоединительный размер указаны в наименовании; параметры следует сверять с паспортом модели.",
+      "technical_specs": {
+        "series": "S.271",
+        "connection_size": "3/4\""
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/recommended/truboprovodnaya_armatura/",
+      "technical_documentation_url": "https://valtec.ru/document/technical/Enolgas-basic-0424.pdf",
+      "technical_source": "Серия ENOLGAS подтверждена официальными карточками и паспортами VALTEC; размер присоединения извлечён из исходного наименования."
+    }
+  ]
+}
