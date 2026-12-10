@@ -125,6 +125,18 @@
       "brand_assignment_candidates": 113,
       "policy": "Merge only by exact SKU and exact product name. Fill blank/placeholder brand only from verified enrichment; preserve existing non-empty technical data."
     },
-    "note": "The two ambiguous brand_catalog_enrichment records were not merged automatically. The source catalog was not overwritten in this pass."
+    "note": "Enrichment files are being reconciled against the source catalog. They remain separate until a safe, complete merge can be verified; production branch remains untouched.",
+    "mvi_catalog_enrichment": {
+      "records": 1089,
+      "exact_unique_sku_and_name_matches": 1089,
+      "ambiguous_matches": 0,
+      "unmatched": 0,
+      "brand_conflicts_on_exact_matches": 0,
+      "description_candidates": 1019,
+      "technical_specs_candidates": 1019,
+      "manufacturer_url_candidates": 1019,
+      "documentation_url_candidates": 1089,
+      "policy": "Merge only by exact SKU and exact name; preserve source price, stock, category, unit and publication fields. Existing non-empty values are not overwritten."
+    }
   }
 }
