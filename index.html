@@ -286,7 +286,7 @@ document.getElementById('requestForm').addEventListener('submit',async e=>{
 });
 let selectedCategory='',selectedBrand='';
 function brandFor(p){return (p.brand||'').trim()||'Бренд не указан';}
-function isExcludedBrand(p){const b=(p.brand||'').trim().toLocaleLowerCase('ru-RU');return b==='мирпласт'||b==='кросс';}
+function isExcludedBrand(p){const b=(p.brand||'').trim().toLocaleLowerCase('ru-RU');const n=(p.name||'').toLocaleLowerCase('ru-RU');return b==='мирпласт'||b==='кросс'||b==='aqualink'||b==='eral'||['мирпласт','кросс','aqualink','eral'].some(x=>n.includes(x));}
 function folderFor(c){const x=(c||'').trim();
 if(/^03(?:\.|\s)/.test(x))return 'Канализация и водоотведение';
 if(/^(01|02|24|27|29)\./.test(x))return 'Трубы и фитинги';
