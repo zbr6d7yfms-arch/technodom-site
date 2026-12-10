@@ -290,7 +290,7 @@ function brandFor(p){return (p.brand||'').trim()||'Бренд не указан'
 function isExcludedBrand(p){const b=(p.brand||'').trim().toLocaleLowerCase('ru-RU');const n=(p.name||'').toLocaleLowerCase('ru-RU');return b==='мирпласт'||b==='кросс'||b==='aqualink'||b==='eral'||['мирпласт','кросс','aqualink','eral'].some(x=>n.includes(x));}
 function folderFor(c){const x=(c||'').trim();
 if(/^03(?:\.|\s)/.test(x))return 'Канализация и водоотведение';
-if(/^(01|02|24|27|29)\./.test(x))return 'Трубы и фитинги';
+if(/^(01|02|21|24|27|29)\./.test(x))return 'Трубы и фитинги';
 if(/^07\./.test(x))return 'Коллекторы и распределительные узлы';
 if(/^12\./.test(x))return 'Приборы учёта воды';
 if(/^19\./.test(x))return 'Насосное оборудование';
@@ -362,7 +362,7 @@ const heroSearch=document.getElementById('heroSearch'),heroSearchButton=document
 function runHeroSearch(){search.value=heroSearch.value;apply();document.getElementById('catalog').scrollIntoView({behavior:'smooth'});search.focus();}
 heroSearchButton.addEventListener('click',runHeroSearch);heroSearch.addEventListener('keydown',e=>{if(e.key==='Enter')runHeroSearch();});
 document.querySelectorAll('[data-jump-group]').forEach(card=>card.addEventListener('click',()=>{const group=card.dataset.jumpGroup;setTimeout(()=>{const target=[...document.querySelectorAll('#categoryTree .category-parent')].find(x=>x.dataset.category==='group:'+group);if(target){target.click();document.getElementById('catalog').scrollIntoView({behavior:'smooth'});}},350);}));
-fetch('./TECHNODOM_catalog_2.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(d=>{if(!Array.isArray(d.products))throw new Error('Неверная структура каталога');products=d.products.filter(p=>p.published!==false&&!isExcludedBrand(p));buildTree();apply();}).catch(err=>{grid.innerHTML='<div class="empty">Не удалось загрузить каталог. Обновите страницу позднее или свяжитесь с TECHNODOM.</div>';console.error('TECHNODOM catalog:',err);});
+fetch('./TECHNODOM_catalog_2.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(d=>{if(!Array.isArray(d.products))throw new Error('Неверная структура каталога');products=d.products.filter(p=>p.published!==false&&!isExcludedBrand(p));products.forEach(p=>{if(p.brand==='MVI'&&/^SS\./i.test(p.sku||''))p.category='21. Системы из нержавеющей стали';});buildTree();apply();}).catch(err=>{grid.innerHTML='<div class="empty">Не удалось загрузить каталог. Обновите страницу позднее или свяжитесь с TECHNODOM.</div>';console.error('TECHNODOM catalog:',err);});
 })();
 </script>
 </body></html>
