@@ -84,7 +84,36 @@
     "blob_sha": "c0f64467019bef7038b14193a33cf47a88e54fa4",
     "records": 11931,
     "unique_sku": 11863,
-    "duplicate_sku_groups": 33
+    "duplicate_sku_groups": 33,
+    "duplicate_sku_analysis": {
+      "duplicate_groups": 33,
+      "rows_in_duplicate_groups": 101,
+      "groups_with_identical_names": 1,
+      "groups_with_different_names": 32,
+      "policy": "Do not deduplicate by SKU alone. Match using exact SKU plus exact name and retain separate rows where names, categories, units, prices, colors, package sizes, or sale conditions differ.",
+      "examples": [
+        {
+          "sku": "28123",
+          "issue": "Same SKU used for a PPR reducer and a sewerage transition gasket; different categories and prices."
+        },
+        {
+          "sku": "VT.1550.UCZ.220",
+          "issue": "Same product name in two categories with different prices; source row identity must be reconciled."
+        },
+        {
+          "sku": "RBM-1210-050008",
+          "issue": "Standard ROMMER radiator and discounted/defective-condition variant."
+        },
+        {
+          "sku": "RTBNSS50012",
+          "issue": "ROYAL THERMO radiator variants differ by color."
+        },
+        {
+          "sku": "НС-1196706",
+          "issue": "ROYAL THERMO radiator variants differ by section count."
+        }
+      ]
+    }
   },
   "merge_readiness": {
     "brand_catalog_enrichment": {
