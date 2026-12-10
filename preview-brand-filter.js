@@ -13,10 +13,18 @@
 
   search.removeEventListener("input",applyFilter);
 
+  function isExcludedProduct(p){
+    const brand=String(p.brand||"").toLocaleUpperCase("ru");
+    const name=String(p.name||"").toLocaleUpperCase("ru");
+    return brand.includes("МИРПЛАСТ")||brand.includes("КРОСС")||
+      name.includes("МИРПЛАСТ")||name.includes("КРОСС");
+  }
+
   function applyCombinedFilter(){
     const q=search.value.trim().toLocaleLowerCase("ru");
     const selectedBrand=brandSelect.value;
-    filteredProducts=allProducts.filter(p=>{
+    const allowedProducts=allProducts.filter(p=>!isExcludedProduct(p));
+    filteredProducts=allowedProducts.filter(p=>{
       const brand=String(p.brand||"").trim();
       const matchesBrand=!selectedBrand||brand===selectedBrand;
       const matchesQuery=!q||
@@ -35,6 +43,7 @@
   const observer=new MutationObserver(()=>{
     if(count.textContent.startsWith("Найдено товаров:")){
       const brands=[...new Set(allProducts
+        .filter(p=>!isExcludedProduct(p))
         .map(p=>String(p.brand||"").trim())
         .filter(b=>b&&b!=="Бренд не указан"))]
         .sort((a,b)=>a.localeCompare(b,"ru"));
