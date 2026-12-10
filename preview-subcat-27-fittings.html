@@ -5,4 +5,4 @@ function renderProducts(){grid.innerHTML="";for(const p of filteredProducts.slic
 function applyFilter(){const q=search.value.trim().toLocaleLowerCase("ru");filteredProducts=allProducts.filter(p=>!q||String(p.name||"").toLocaleLowerCase("ru").includes(q)||String(p.sku||"").toLocaleLowerCase("ru").includes(q)||String(p.brand||"").toLocaleLowerCase("ru").includes(q));visibleCount=PAGE_SIZE;renderProducts();}
 search.addEventListener("input",applyFilter);more.addEventListener("click",()=>{visibleCount+=PAGE_SIZE;renderProducts();});
 fetch("TECHNODOM_catalog_2.json").then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{allProducts=(data.products||[]).filter(p=>p.published===true&&p.category===CATEGORY&&(!/труб/i.test(p.name||"")&&!/каталог.*наклейк/i.test(p.name||"")));applyFilter();}).catch(()=>{count.textContent="";document.getElementById("catalogError").hidden=false;});
-</script></body></html>
+</script><script src="preview-brand-filter.js"></script></body></html>
