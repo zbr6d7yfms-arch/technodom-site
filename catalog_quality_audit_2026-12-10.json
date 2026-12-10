@@ -74,8 +74,28 @@
     }
   ],
   "next_steps": [
-    "Resolve SKU collisions against the original source catalog and manufacturer references; do not delete records automatically.",
-    "Review the 1,218 empty technical_specs records by product category and enrich only verified fields.",
-    "Continue remaining catalog enrichment in the test branch; keep production branch untouched."
-  ]
+    "Inspect the two ambiguous exact-SKU records and determine if they are duplicate or distinct sale variants.",
+    "Continue matching each enrichment file to the source catalog by exact SKU and exact name; fill only missing verified fields.",
+    "Review the 33 duplicate-SKU groups in the source catalog against original price rows and manufacturer article references.",
+    "Keep production branch untouched; all changes remain in catalog-review-dec-2026."
+  ],
+  "source_catalog": {
+    "path": "TECHNODOM_catalog_2.json",
+    "blob_sha": "c0f64467019bef7038b14193a33cf47a88e54fa4",
+    "records": 11931,
+    "unique_sku": 11863,
+    "duplicate_sku_groups": 33
+  },
+  "merge_readiness": {
+    "brand_catalog_enrichment": {
+      "records": 2408,
+      "exact_unique_sku_and_name_matches": 2406,
+      "ambiguous_matches": 2,
+      "unmatched": 0,
+      "brand_conflicts_on_exact_matches": 0,
+      "brand_assignment_candidates": 113,
+      "policy": "Merge only by exact SKU and exact product name. Fill blank/placeholder brand only from verified enrichment; preserve existing non-empty technical data."
+    },
+    "note": "The two ambiguous brand_catalog_enrichment records were not merged automatically. The source catalog was not overwritten in this pass."
+  }
 }
