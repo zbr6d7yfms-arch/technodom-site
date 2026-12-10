@@ -27476,6 +27476,123 @@
       "manufacturer_url": "https://ld-global.com/catalog/",
       "technical_documentation_url": "https://ld-global.com/catalog/",
       "technical_source": "Описание и структурированные параметры сформированы по данным наименования и категории исходного товарного прайса. Ссылка ведёт на официальный каталог/сайт бренда; паспортные характеристики не подменяются предположениями."
+    },
+    {
+      "sku": "Я00000000012764",
+      "name": "Радиатор ROYAL THERMO Indigo 500/100  6 секц., шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500/100"
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "Я00000000010343",
+      "name": "Радиатор ROYAL THERMO Indigo 500/100  8 секц., шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500/100"
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "Я00000000012763",
+      "name": "Радиатор ROYAL THERMO Indigo 500/100 10 секц. (1880 Вт), шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500/100"
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "Я00000000010597",
+      "name": "Радиатор ROYAL THERMO Indigo 500/100 12 секц., шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500/100"
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "RTISN50004",
+      "name": "Радиатор Royal Thermo Indigo Super+ 500 -  4 секц., шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500 -  4 секц."
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "RTISN50006",
+      "name": "Радиатор Royal Thermo Indigo Super+ 500 -  6 секц., шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500 -  6 секц."
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "RTISN50008",
+      "name": "Радиатор Royal Thermo Indigo Super+ 500 -  8 секц., шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500 -  8 секц."
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "RTISN50010",
+      "name": "Радиатор Royal Thermo Indigo Super+ 500 - 10 секц. (1900Вт), шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500 - 10 секц."
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
+    },
+    {
+      "sku": "RTISN50012",
+      "name": "Радиатор Royal Thermo Indigo Super+ 500 - 12 секц., шт",
+      "brand": "ROYAL THERMO",
+      "description": "Радиатор отопления коллекции Indigo. Серия и исполнение указаны в наименовании товара; технические параметры следует сверять с документацией производителя.",
+      "technical_specs": {
+        "series": "Indigo",
+        "parameters_from_name": "500 - 12 секц."
+      },
+      "manufacturer_url": "https://www.royal-thermo.ru/",
+      "technical_documentation_url": "https://www.royal-thermo.ru/upload/iblock/637/n3es344d6kth6xih4owlhfmnpl0m81j3/2023_rt_katalog_radiator_web.pdf",
+      "technical_source": "Бренд и серия подтверждены официальным каталогом Royal Thermo: коллекция INDIGO / INDIGO SUPER+. Характеристики, не указанные в прайс-листе, не добавлялись."
     }
   ]
 }
