@@ -138,5 +138,182 @@
       "documentation_url_candidates": 1089,
       "policy": "Merge only by exact SKU and exact name; preserve source price, stock, category, unit and publication fields. Existing non-empty values are not overwritten."
     }
+  },
+  "reconciliation_pass_2026_12_10": {
+    "match_rule": "Exact SKU plus exact product name, unique source row required",
+    "files": [
+      {
+        "file": "brand_catalog_enrichment.json",
+        "records": 2408,
+        "exact_unique_matches": 2406,
+        "ambiguous": 2,
+        "unmatched": 0
+      },
+      {
+        "file": "MVI_catalog_enrichment.json",
+        "records": 1089,
+        "exact_unique_matches": 1089,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "additional_brands_enrichment.json",
+        "records": 200,
+        "exact_unique_matches": 200,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "aquaflax_shinhoo_enrichment.json",
+        "records": 15,
+        "exact_unique_matches": 15,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "aqualine_enrichment.json",
+        "records": 39,
+        "exact_unique_matches": 39,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "aqualink_enrichment.json",
+        "records": 227,
+        "exact_unique_matches": 227,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "bathroom_brands_enrichment.json",
+        "records": 109,
+        "exact_unique_matches": 109,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "enolgas_verified_enrichment.json",
+        "records": 35,
+        "exact_unique_matches": 35,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "gidrotek_enrichment.json",
+        "records": 24,
+        "exact_unique_matches": 24,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "indigo_enrichment.json",
+        "records": 151,
+        "exact_unique_matches": 151,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "mofem_verified_enrichment.json",
+        "records": 5,
+        "exact_unique_matches": 5,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "proaqua_pa14530pg_enrichment.json",
+        "records": 1,
+        "exact_unique_matches": 1,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "proaqua_tools_enrichment.json",
+        "records": 3,
+        "exact_unique_matches": 3,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "proaqua_verified_enrichment.json",
+        "records": 710,
+        "exact_unique_matches": 710,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "rtp_catalog_enrichment.json",
+        "records": 1453,
+        "exact_unique_matches": 1453,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "rtp_verified_missing_enrichment.json",
+        "records": 2,
+        "exact_unique_matches": 0,
+        "ambiguous": 0,
+        "unmatched": 2
+      },
+      {
+        "file": "sanitary_brands_enrichment.json",
+        "records": 518,
+        "exact_unique_matches": 518,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "shinhoo_enrichment.json",
+        "records": 43,
+        "exact_unique_matches": 43,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "slt_aqua_enrichment.json",
+        "records": 328,
+        "exact_unique_matches": 328,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "small_brands_enrichment.json",
+        "records": 10,
+        "exact_unique_matches": 10,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "unipak_ostendorf_sealants_enrichment.json",
+        "records": 19,
+        "exact_unique_matches": 19,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "valtec_verified_enrichment.json",
+        "records": 1798,
+        "exact_unique_matches": 1798,
+        "ambiguous": 0,
+        "unmatched": 0
+      },
+      {
+        "file": "watergate_enrichment.json",
+        "records": 6,
+        "exact_unique_matches": 6,
+        "ambiguous": 0,
+        "unmatched": 0
+      }
+    ],
+    "total_records": 9193,
+    "total_exact_unique_matches": 9189,
+    "total_ambiguous": 2,
+    "total_unmatched": 2,
+    "notes": [
+      "Counts are per enrichment file and may overlap across files; do not sum them as unique products.",
+      "brand_catalog_enrichment.json has two duplicate source-row matches for the same VALTEC SKU/name; not safe to auto-merge.",
+      "Two records in rtp_verified_missing_enrichment.json did not match source catalog by exact SKU and name; keep pending manual/source verification.",
+      "All exact matches showed zero conflicts against existing non-placeholder source brands.",
+      "Source catalog remains unchanged in this reconciliation pass; enrichment files are preserved separately."
+    ]
   }
 }
