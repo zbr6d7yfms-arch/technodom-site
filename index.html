@@ -225,7 +225,7 @@ const bottom=document.createElement('div');bottom.className='product-bottom';
 const btn=document.createElement('button');btn.className='btn small add-catalog';btn.type='button';btn.textContent='В заявку +';btn.dataset.sku=p.sku||'';btn.dataset.name=p.name||'';btn.dataset.unit=p.unit||'шт.';
 bottom.append(btn);body.append(brand,name,sku,cat,bottom);el.append(art,body);return el;}
 function page(){const end=Math.min(shown+pageSize,filtered.length);for(let i=shown;i<end;i++)grid.append(card(filtered[i]));shown=end;more.style.display=shown<filtered.length?'inline-flex':'none';let s=document.getElementById('catalogStatus');if(!s){s=document.createElement('p');s.id='catalogStatus';s.className='catalog-status';grid.parentNode.insertBefore(s,grid);}s.textContent='Найдено товаров: '+filtered.length.toLocaleString('ru-RU')+' · Показано: '+shown.toLocaleString('ru-RU');if(!filtered.length){const e=document.createElement('div');e.className='empty';e.textContent='По вашему запросу ничего не найдено. Попробуйте изменить поиск или фильтр.';grid.append(e);}}
-function apply(){const q=(search.value||'').trim().toLowerCase();filtered=products.filter(p=>{const c=p.category||'';const inCat=!selectedCategory||(selectedCategory.startsWith('group:')?folderFor(c)===selectedCategory.slice(6):selectedCategory==='merged:consumables'?(/^14\.4\s/.test(c)||/^15\./.test(c)):c===selectedCategory);const inBrand=!selectedBrand||brandFor(p)===selectedBrand;return inCat&&inBrand&&(!q||[p.sku,p.name,p.category,p.brand,brandFor(p)].join(' ').toLowerCase().includes(q));});shown=0;grid.innerHTML='';page();}
+function apply(){const q=(search.value||'').trim().toLowerCase();filtered=products.filter(p=>{const c=p.category||'';const inCat=!selectedCategory||(selectedCategory.startsWith('group:')?folderFor(c)===selectedCategory.slice(6):productCategoryKey(p)===selectedCategory);const inBrand=!selectedBrand||brandFor(p)===selectedBrand;return inCat&&inBrand&&(!q||[p.sku,p.name,p.category,p.brand,brandFor(p)].join(' ').toLowerCase().includes(q));});shown=0;grid.innerHTML='';page();}
 grid.addEventListener('click',e=>{const b=e.target.closest('.add-catalog');if(!b)return;const key=b.dataset.sku+'::'+b.dataset.name;cart.set(key,(cart.get(key)||0)+1);productMap.set(key,{sku:b.dataset.sku,name:b.dataset.name,unit:b.dataset.unit});renderCart();openCart();});
 renderCart=function(){document.getElementById('cartCount').textContent=[...cart.values()].reduce((a,b)=>a+b,0);if(!cart.size){cartItems.innerHTML='<p class="notice">Добавьте товары из каталога, чтобы отправить запрос.</p>';return;}cartItems.innerHTML='';cart.forEach((qty,key)=>{const p=productMap.get(key)||{},row=document.createElement('div');row.className='cartitem';const t=document.createElement('div'),b=document.createElement('strong'),sm=document.createElement('small');b.textContent=p.name||key;sm.textContent='Артикул: '+(p.sku||'—')+' · '+(p.unit||'шт.');t.append(b,sm);const c=document.createElement('div');c.className='qty';const minus=document.createElement('button');minus.type='button';minus.textContent='−';minus.onclick=()=>{if(qty<=1)cart.delete(key);else cart.set(key,qty-1);renderCart();};const n=document.createElement('span');n.textContent=qty;const plus=document.createElement('button');plus.type='button';plus.textContent='+';plus.onclick=()=>{cart.set(key,qty+1);renderCart();};c.append(minus,n,plus);row.append(t,c);cartItems.append(row);});};
 document.getElementById('requestForm').addEventListener('submit',async e=>{
@@ -303,13 +303,38 @@ if(/^14\.(2|3)/.test(x)||/^14\.4/.test(x)||/^15\./.test(x)||/^11\./.test(x))retu
 if(/^(04|13|16|26)\./.test(x))return 'Отопление и комплектующие';
 if(/^(05|06|08|09|10|22|25)\./.test(x))return 'Арматура и соединения';
 return 'Прочее';}
-function categoryKey(c){if(/^14\.4\s/.test(c)||/^15\./.test(c))return 'merged:consumables';return c;}
-function categoryLabel(c){return categoryKey(c)==='merged:consumables'?'Расходные материалы':c;}
+function productCategoryKey(p){
+ const c=(p.category||'').trim(),n=(p.name||'').toLowerCase();
+ if(/^01\./.test(c)&&/^труба\b/.test(n)){
+  const arm=/стекловол/.test(n)?'армированная — стекловолокно':/(арм\.?\s*алюм|ppr-al)/.test(n)?'армированная — алюминий':/армир/.test(n)?'армирование не уточнено':'армирование не указано';
+  const color=/сер(ый|ая|ое|ые)/.test(n)?'серые':/бел(ый|ая|ое|ые)/.test(n)?'белые':'цвет не указан';
+  return 'ppr:'+arm+':'+color;
+ }
+ if(/^03\./.test(c)){
+  if(/stilte|малошум|бесшум/.test(n))return 'sewer:quiet';
+  if(/наруж|prokan|terra|рыж|оранж/.test(n))return 'sewer:outdoor';
+  if(/внутр|comfort|сер(ый|ая|ое|ые)/.test(n))return 'sewer:indoor';
+  return 'sewer:unclassified';
+ }
+ if(/^14\.4\s/.test(c)||/^15\./.test(c))return 'merged:consumables';
+ return c;
+}
+function productCategoryLabel(p){
+ const key=productCategoryKey(p);
+ if(key.startsWith('ppr:')){const parts=key.split(':');return 'ППР — '+parts[1]+' — '+parts[2];}
+ if(key==='sewer:quiet')return 'Канализация — малошумная / бесшумная';
+ if(key==='sewer:outdoor')return 'Канализация — наружная';
+ if(key==='sewer:indoor')return 'Канализация — внутренняя';
+ if(key==='sewer:unclassified')return 'Канализация — назначение не уточнено';
+ return key==='merged:consumables'?'Расходные материалы':(p.category||'Без категории');
+}
+function categoryKey(c,p){return p?productCategoryKey(p):((/^14\.4\s/.test(c)||/^15\./.test(c))?'merged:consumables':c);}
+function categoryLabel(c,p){return p?productCategoryLabel(p):(categoryKey(c)==='merged:consumables'?'Расходные материалы':c);}
 function buildTree(){
  const tree=document.getElementById('categoryTree');tree.innerHTML='';
  const all=document.createElement('button');all.className='category-node category-parent selected';all.textContent='Все товары';all.dataset.category='';all.onclick=()=>chooseCategory('','Все товары',all);tree.append(all);
  const groups=new Map();
- products.forEach(p=>{const c=p.category||'Без категории',g=folderFor(c);if(!groups.has(g))groups.set(g,new Map());const cats=groups.get(g);if(!cats.has(categoryKey(c)))cats.set(categoryKey(c),{label:categoryLabel(c),source:c,brands:new Set()});cats.get(categoryKey(c)).brands.add(brandFor(p));});
+ products.forEach(p=>{const c=p.category||'Без категории',g=folderFor(c),key=categoryKey(c,p);if(!groups.has(g))groups.set(g,new Map());const cats=groups.get(g);if(!cats.has(key))cats.set(key,{label:categoryLabel(c,p),source:c,brands:new Set()});cats.get(key).brands.add(brandFor(p));});
  for(const [g,cats] of [...groups].sort((a,b)=>a[0].localeCompare(b[0],'ru'))){
   const wrap=document.createElement('div');wrap.className='category-folder';
   const parent=document.createElement('button');parent.className='category-node category-parent';parent.textContent=g;parent.dataset.category='group:'+g;
