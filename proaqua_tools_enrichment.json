@@ -1,0 +1,50 @@
+{
+  "products": [
+    {
+      "sku": "CM-01",
+      "name": "Сварочный аппарат PRO-AQUA 1500 Вт (насадки 20-40 мм), шт",
+      "brand": "PRO AQUA",
+      "description": "Комплект сварочного оборудования PRO AQUA для раструбной сварки полипропиленовых труб. Производитель указывает мощность 1500 Вт, рабочую температуру 270 °C и диапазон свариваемых диаметров 20–63 мм.",
+      "technical_specs": {
+        "type": "инструмент для PP-R",
+        "power_w": 1500,
+        "working_temperature_c": 270,
+        "pipe_diameter_range_mm": "20–63",
+        "source_model": "CM-01"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/pp-r-komplekt-svarochnogo-oborudovaniya96/?tovar=CM-01",
+      "technical_documentation_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/"
+    },
+    {
+      "sku": "CM-02",
+      "name": "Сварочный аппарат PRO-AQUA 1500 Вт (эконом), шт",
+      "brand": "PRO AQUA",
+      "description": "Эконом-комплект сварочного оборудования PRO AQUA для раструбной сварки полипропиленовых труб. Производитель указывает мощность 1500 Вт, рабочую температуру 270 °C и диапазон свариваемых диаметров 20–63 мм.",
+      "technical_specs": {
+        "type": "инструмент для PP-R",
+        "power_w": 1500,
+        "working_temperature_c": 270,
+        "pipe_diameter_range_mm": "20–63",
+        "source_model": "CM-02"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/pp-r-komplekt-svarochnogo-oborudovaniya7941/?tovar=CM-02",
+      "technical_documentation_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/"
+    },
+    {
+      "sku": "CM-04",
+      "name": "Сварочный аппарат PRO-AQUA 2000 Вт (насадки 50-110 мм), шт",
+      "brand": "PRO AQUA",
+      "description": "Комплект сварочного оборудования PRO AQUA для монтажа полипропиленовых труб большого диаметра. Производитель указывает мощность 2000 Вт и диапазон свариваемых диаметров 20–110 мм.",
+      "technical_specs": {
+        "type": "инструмент для PP-R",
+        "power_w": 2000,
+        "working_temperature_c": 270,
+        "pipe_diameter_range_mm": "20–110",
+        "heating_elements": "2 × 1000 Вт",
+        "source_model": "CM-04"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/pp-r-komplekt-svarochnogo-oborudovaniya-dlya-trub-bolshogo-diametra27/?tovar=CM-04",
+      "technical_documentation_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/"
+    }
+  ]
+}
