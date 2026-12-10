@@ -312,9 +312,9 @@ function productCategoryKey(p){
  }
  if(/^03\./.test(c)){
   if(/stilte|малошум|бесшум/.test(n))return 'sewer:quiet';
-  if(/наруж|prokan|terra|рыж|оранж/.test(n))return 'sewer:outdoor';
-  if(/внутр|comfort|сер(ый|ая|ое|ые)/.test(n))return 'sewer:indoor';
-  return 'sewer:unclassified';
+  if(/наруж|prokan/.test(n))return 'sewer:outdoor';
+  if(/внутр|comfort/.test(n))return 'sewer:indoor';
+  return /труб/.test(n)?'sewer:pipe-unclassified':'sewer:fittings-unclassified';
  }
  if(/^14\.4\s/.test(c)||/^15\./.test(c))return 'merged:consumables';
  return c;
@@ -325,7 +325,8 @@ function productCategoryLabel(p){
  if(key==='sewer:quiet')return 'Канализация — малошумная / бесшумная';
  if(key==='sewer:outdoor')return 'Канализация — наружная';
  if(key==='sewer:indoor')return 'Канализация — внутренняя';
- if(key==='sewer:unclassified')return 'Канализация — назначение не уточнено';
+ if(key==='sewer:pipe-unclassified')return 'Канализационные трубы — система не уточнена';
+ if(key==='sewer:fittings-unclassified')return 'Фитинги и комплектующие — система не уточнена';
  return key==='merged:consumables'?'Расходные материалы':(p.category||'Без категории');
 }
 function categoryKey(c,p){return p?productCategoryKey(p):((/^14\.4\s/.test(c)||/^15\./.test(c))?'merged:consumables':c);}
