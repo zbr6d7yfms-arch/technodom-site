@@ -224,7 +224,6 @@ function mviDocument(sku){
   [/^BF\.5/, 'https://mvi-rus.ru/upload/uf/fb8/e58g3nz717pqgcg1nd6flju14snxmouj/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-BF.5XX.05.2024.001.pdf','Паспорт производителя MVI'],
   [/^BF\.671\./, 'https://mvi-rus.ru/information/interaktivnyy-tekhnicheskiy-katalog/files/basic-html/page112.html','Технический каталог MVI'],
   [/^SS\./, 'https://mvi-rus.ru/upload/uf/2ac/m5bqya3o4wa0nhxivbxa0nz00xxx64eo/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-SS.2026.002.pdf','Паспорт системы из нержавеющей стали'],
-  [/^MS\.4/, 'https://mvi-rus.ru/upload/uf/165/5uguz1i3dpo66lcxrdt3aqwbw1g9e1o0/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-MS.4.08.2018.030.pdf','Паспорт коллектора MVI'],
   [/^MS\.5/, 'https://mvi-rus.ru/upload/uf/4fa/lm9hodsqucgdir1tt9ykxznxjvgejlqf/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-MS.5.08.2018.009.pdf','Паспорт коллектора MVI'],
   [/^MS\.6/, 'https://mvi-rus.ru/upload/uf/0bd/jbabj4p3s1wq0ssnjdp7y60vensbexy9/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-MS.6.05.2019.063.pdf','Паспорт коллектора MVI'],
   [/^MS\.7/, 'https://mvi-rus.ru/upload/uf/988/szfz91pk8norp27nd9m5muod1hfvcksg/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-MS.07.05.2019.062.pdf','Паспорт коллектора MVI'],
@@ -241,8 +240,15 @@ function mviDocument(sku){
   [/^CV\.630\./, 'https://mvi-rus.ru/upload/uf/93b/ta9yw2afh5on42mobdh8bpvi0u2c2opu/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-CV.630.04.2024.001.pdf','Паспорт обратного клапана MVI'],
   [/^CV\.320\./, 'https://mvi-rus.ru/upload/uf/4f3/zxnpq2aec8gb2wu51f8ewiha3d9ex4y1/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-CV.320.2026.001.pdf','Паспорт обратного клапана MVI'],
   [/^CV\.110\./, 'https://mvi-rus.ru/upload/uf/733/kfa2zj3zfff1594jfjqnmqdnfcxrcryx/%D0%9F%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-CV.110.2024.002.pdf','Паспорт обратного клапана MVI'],
-  [/^CV\.215\./, 'https://mvi-rus.ru/upload/uf/f56/f5606ba344fc33353ce8f2c8fc139028.pdf','Паспорт обратного клапана MVI'],
-  [/^PDR\.12\./, 'https://mvi-rus.ru/upload/uf/8ca/06z8sphyi43tbzxau6sr4uj7xvrzqlew/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-PDR.2024.001.pdf','Паспорт насоса MVI'],
+  [/^PDR\.12-/, 'https://mvi-rus.ru/upload/uf/8ca/06z8sphyi43tbzxau6sr4uj7xvrzqlew/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%9F%D0%A1-PDR.2024.001.pdf','Паспорт насоса MVI'],
+
+  [/^FW\.(210|211)\./, 'https://mvi-rus.ru/information/pasport/','Паспорт фильтра MVI (раздел документации)'],
+  [/^FW\.310\./, 'https://mvi-rus.ru/information/pasport/','Паспорт фильтра EasyServ MVI (раздел документации)'],
+  [/^PF\./, 'https://mvi-rus.ru/information/pasport/','Паспорт системы металлопластиковых труб MVI'],
+  [/^TR\./, 'https://mvi-rus.ru/information/pasport/','Паспорта радиаторной арматуры MVI'],
+  [/^MC\.(201|4)/, 'https://mvi-rus.ru/information/pasport/','Паспорт комплектующих для тёплого пола MVI'],
+  [/^ML\./, 'https://mvi-rus.ru/information/pasport/','Паспорт коллекторной системы MVI'],
+  [/^MU\./, 'https://mvi-rus.ru/information/pasport/','Паспорт коллекторной системы MVI'],
  ];
  for(const d of docs)if(d[0].test(s))return {url:d[1],label:d[2]};
  return null;
