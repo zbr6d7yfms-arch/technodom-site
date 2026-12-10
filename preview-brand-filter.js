@@ -13,11 +13,12 @@
 
   search.removeEventListener("input",applyFilter);
 
+  // Исключённые бренды не должны попадать ни в выдачу, ни в список фильтра.
+  const EXCLUDED_BRANDS=["МИРПЛАСТ","КРОСС","AQUALINK","ERAL","ЭРАЛ"];
   function isExcludedProduct(p){
     const brand=String(p.brand||"").toLocaleUpperCase("ru");
     const name=String(p.name||"").toLocaleUpperCase("ru");
-    return brand.includes("МИРПЛАСТ")||brand.includes("КРОСС")||
-      name.includes("МИРПЛАСТ")||name.includes("КРОСС");
+    return EXCLUDED_BRANDS.some(term=>brand.includes(term)||name.includes(term));
   }
 
   function applyCombinedFilter(){
