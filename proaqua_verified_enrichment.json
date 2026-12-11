@@ -263,20 +263,28 @@
     },
     {
       "sku": "PA35208P",
-      "name": "Труба PPR-FB-PPR 20х2,8мм (PN-20) армиров. стекловол. PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 20 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах питьевого горячего и холодного водоснабжения, низкотемпературного радиаторного отопления, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "20 × 2,8 мм"
         ],
         "length_m": 2,
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, коды PA35008P и другие типоразмеры.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35010P",
@@ -296,20 +304,28 @@
     },
     {
       "sku": "PA35210P",
-      "name": "Труба PPR-FB-PPR 25х3,5мм (PN-20) армиров. стекловол. PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 25 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах питьевого горячего и холодного водоснабжения, низкотемпературного радиаторного отопления, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "25 × 3,5 мм"
         ],
         "length_m": 2,
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, коды PA35008P и другие типоразмеры.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35012P",
@@ -329,20 +345,28 @@
     },
     {
       "sku": "PA35212P",
-      "name": "Труба PPR-FB-PPR 32х4,4мм (PN-20) армиров. стекловол. PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 32 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах питьевого горячего и холодного водоснабжения, низкотемпературного радиаторного отопления, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "32 × 4,4 мм"
         ],
         "length_m": 2,
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, коды PA35008P и другие типоразмеры.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35014P",
@@ -474,20 +498,28 @@
     },
     {
       "sku": "PA37208P",
-      "name": "Труба PPR-FB-PPR 20х3,4мм (PN-25) армиров. стекловол. PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 20 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "20 × 3,4 мм"
         ],
         "length_m": 2,
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37010P",
@@ -507,20 +539,28 @@
     },
     {
       "sku": "PA37210P",
-      "name": "Труба PPR-FB-PPR 25х4,2мм (PN-25) армиров. стекловол. PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 25 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "25 × 4,2 мм"
         ],
         "length_m": 2,
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37012P",
@@ -540,20 +580,28 @@
     },
     {
       "sku": "PA37212P",
-      "name": "Труба PPR-FB-PPR 32х5,4мм (PN-25) армиров. стекловол. PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 32 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "32 × 5,4 мм"
         ],
         "length_m": 2,
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37014P",
@@ -573,20 +621,28 @@
     },
     {
       "sku": "PA37214P",
-      "name": "Труба PPR-FB-PPR 40х6,7мм (PN-25) армиров. стекловол. PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 40 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "40 × 6,7 мм"
         ],
         "length_m": 2,
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37016P",
@@ -8156,108 +8212,164 @@
     },
     {
       "sku": "PERT5S7416100",
-      "name": "PE-RT Труба пятислойная SDR 7,4  16x2,2 100м PRO AQUA, м",
+      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2,2 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "SDR": "7,4",
+        "color": "фиолетовый",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "10 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
     },
     {
       "sku": "PERT5S7416200",
-      "name": "PE-RT Труба пятислойная SDR 7,4  16x2,2 200м PRO AQUA, м",
+      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2,2 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "SDR": "7,4",
+        "color": "фиолетовый",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "10 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
     },
     {
       "sku": "PERT5S7416300",
-      "name": "PE-RT Труба пятислойная SDR 7,4  16x2,2 300м PRO AQUA, м",
+      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 300м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2,2 мм"
         ],
-        "length_m": 300
+        "length_m": 300,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "SDR": "7,4",
+        "color": "фиолетовый",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "10 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
     },
     {
       "sku": "PERT5S7416600",
-      "name": "PE-RT Труба пятислойная SDR 7,4  16x2,2 600м PRO AQUA, м",
+      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 600м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2,2 мм"
         ],
-        "length_m": 600
+        "length_m": 600,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "SDR": "7,4",
+        "color": "фиолетовый",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "10 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
     },
     {
       "sku": "PERT5S7420100",
-      "name": "PE-RT Труба пятислойная SDR 7,4  20x2,8 100м PRO AQUA, м",
+      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 20x2.8 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2,8 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "SDR": "7,4",
+        "color": "фиолетовый",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "10 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
     },
     {
       "sku": "PERT5S7420200",
-      "name": "PE-RT Труба пятислойная SDR 7,4  20x2,8 200м PRO AQUA, м",
+      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 20x2.8 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2,8 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "SDR": "7,4",
+        "color": "фиолетовый",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "10 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
     },
     {
       "sku": "PERT5S7425050",
-      "name": "PE-RT Труба пятислойная SDR 7,4  25x3,5 50м PRO AQUA, м",
+      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 25x3.5 50м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "25 × 3,5 мм"
         ],
-        "length_m": 50
+        "length_m": 50,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "SDR": "7,4",
+        "color": "фиолетовый",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "10 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
     },
     {
       "sku": "AX6001634.EK",
@@ -8329,78 +8441,118 @@
     },
     {
       "sku": "PXA.03.06.100.R",
-      "name": "Труба PEXa PRO AQUA с антидиффузионным слоем SDR8/S3,5 красная 16x2.0 (бухта 100м), м",
+      "name": "Труба AquaFloor PE-Xa с толщиной стенки 2,0 с антидиффузионным слоем EVOH — красная 16x2.0 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PEXa с антидиффузионным слоем для трубопроводных систем отопления. Диаметр, толщина стенки и длина бухты указаны в наименовании товара.",
+      "description": "Универсальная напорная труба PRO AQUA PE-Xa AquaFloor красного цвета с антидиффузионным слоем EVOH. Предназначена для систем холодного и горячего водоснабжения, высокотемпературного радиаторного отопления и водяного тёплого пола.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2.0 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "сшитый полиэтилен PE-Xa",
+        "oxygen_barrier": "EVOH",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pex-truby/truba-pexa-s-antidiffuzionnym-sloem-krasnaya17/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-Xa EVOH, коды серии PXA.03.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/e8b/wc25oe9r0ypb91y95tmcfidofigfz9bj/600_600_1/002217.JPG"
     },
     {
       "sku": "PXA.03.06.200.R",
-      "name": "Труба PEXa PRO AQUA с антидиффузионным слоем SDR8/S3,5 красная 16x2.0 (бухта 200м), м",
+      "name": "Труба AquaFloor PE-Xa с толщиной стенки 2,0 с антидиффузионным слоем EVOH — красная 16x2.0 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PEXa с антидиффузионным слоем для трубопроводных систем отопления. Диаметр, толщина стенки и длина бухты указаны в наименовании товара.",
+      "description": "Универсальная напорная труба PRO AQUA PE-Xa AquaFloor красного цвета с антидиффузионным слоем EVOH. Предназначена для систем холодного и горячего водоснабжения, высокотемпературного радиаторного отопления и водяного тёплого пола.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2.0 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "сшитый полиэтилен PE-Xa",
+        "oxygen_barrier": "EVOH",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pex-truby/truba-pexa-s-antidiffuzionnym-sloem-krasnaya17/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-Xa EVOH, коды серии PXA.03.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/e8b/wc25oe9r0ypb91y95tmcfidofigfz9bj/600_600_1/002217.JPG"
     },
     {
       "sku": "PXA.03.06.500.R",
-      "name": "Труба PEXa PRO AQUA с антидиффузионным слоем SDR8/S3,5 красная 16x2.0 (бухта 500м), м",
+      "name": "Труба AquaFloor PE-Xa с толщиной стенки 2,0 с антидиффузионным слоем EVOH — красная 16x2.0 500м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PEXa с антидиффузионным слоем для трубопроводных систем отопления. Диаметр, толщина стенки и длина бухты указаны в наименовании товара.",
+      "description": "Универсальная напорная труба PRO AQUA PE-Xa AquaFloor красного цвета с антидиффузионным слоем EVOH. Предназначена для систем холодного и горячего водоснабжения, высокотемпературного радиаторного отопления и водяного тёплого пола.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2.0 мм"
         ],
-        "length_m": 500
+        "length_m": 500,
+        "material": "сшитый полиэтилен PE-Xa",
+        "oxygen_barrier": "EVOH",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pex-truby/truba-pexa-s-antidiffuzionnym-sloem-krasnaya17/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-Xa EVOH, коды серии PXA.03.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/e8b/wc25oe9r0ypb91y95tmcfidofigfz9bj/600_600_1/002217.JPG"
     },
     {
       "sku": "PXA.03.08.100.R",
-      "name": "Труба PEXa PRO AQUA с антидиффузионным слоем SDR8/S3,5 красная 20x2.0 (бухта 100м), м",
+      "name": "Труба AquaFloor PE-Xa с толщиной стенки 2,0 с антидиффузионным слоем EVOH — красная 20x2.0 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PEXa с антидиффузионным слоем для трубопроводных систем отопления. Диаметр, толщина стенки и длина бухты указаны в наименовании товара.",
+      "description": "Универсальная напорная труба PRO AQUA PE-Xa AquaFloor красного цвета с антидиффузионным слоем EVOH. Предназначена для систем холодного и горячего водоснабжения, высокотемпературного радиаторного отопления и водяного тёплого пола.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2.0 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "сшитый полиэтилен PE-Xa",
+        "oxygen_barrier": "EVOH",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pex-truby/truba-pexa-s-antidiffuzionnym-sloem-krasnaya17/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-Xa EVOH, коды серии PXA.03.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/e8b/wc25oe9r0ypb91y95tmcfidofigfz9bj/600_600_1/002217.JPG"
     },
     {
       "sku": "PXA.03.08.200.R",
-      "name": "Труба PEXa PRO AQUA с антидиффузионным слоем SDR8/S3,5 красная 20x2.0 (бухта 200м), м",
+      "name": "Труба AquaFloor PE-Xa с толщиной стенки 2,0 с антидиффузионным слоем EVOH — красная 20x2.0 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PEXa с антидиффузионным слоем для трубопроводных систем отопления. Диаметр, толщина стенки и длина бухты указаны в наименовании товара.",
+      "description": "Универсальная напорная труба PRO AQUA PE-Xa AquaFloor красного цвета с антидиффузионным слоем EVOH. Предназначена для систем холодного и горячего водоснабжения, высокотемпературного радиаторного отопления и водяного тёплого пола.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2.0 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "сшитый полиэтилен PE-Xa",
+        "oxygen_barrier": "EVOH",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pex-truby/truba-pexa-s-antidiffuzionnym-sloem-krasnaya17/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-Xa EVOH, коды серии PXA.03.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/e8b/wc25oe9r0ypb91y95tmcfidofigfz9bj/600_600_1/002217.JPG"
     },
     {
       "sku": "PERT1RD16100",
