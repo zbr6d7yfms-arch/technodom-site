@@ -1,0 +1,192 @@
+{
+  "review_date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "category": "MVI / Краны MVI / шаровые краны ГОСТ: серии VT.214, VT.215, VT.217, VT.218, VT.219",
+  "source_catalog": "TECHNODOM_catalog_2.json",
+  "enrichment_file": "MVI_catalog_enrichment.json",
+  "manufacturer_sources": [
+    "https://www.mvi-rus.ru/catalog/krany-mvi/"
+  ],
+  "policy": "Точное совпадение SKU и наименования с исходным каталогом обязательно. Название TECHNODOM не переписывать автоматически по каталогу производителя: сохранить исходное, а различия в официальном отображаемом названии фиксировать отдельно. Не изменять коммерческие поля.",
+  "checked_products": [
+    {
+      "sku": "BV.911.04",
+      "name": "VT.214 Кран шаровый вн.-вн.  1/2\"  MVI  ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1/2\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.05",
+      "name": "VT.214 Кран шаровый вн.-вн.  3/4\"  MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 3/4\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.06",
+      "name": "VT.214 Кран шаровый вн.-вн. 1\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.08",
+      "name": "VT.214 Кран шаровый вн.-вн. 11/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1 1/2\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.07",
+      "name": "VT.214 Кран шаровый вн.-вн. 11/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1 1/4\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.10",
+      "name": "VT.214 Кран шаровый вн.-вн. 2 1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 2 1/2\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.09",
+      "name": "VT.214 Кран шаровый вн.-вн. 2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 2\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.11",
+      "name": "VT.214 Кран шаровый вн.-вн. 3\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 3\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.911.12",
+      "name": "VT.214 Кран шаровый вн.-вн. 4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 4\" вн.-вн., рычажная рукоятка (РММ)"
+    },
+    {
+      "sku": "BV.912.04",
+      "name": "VT.215 Кран шаровый вн.-нар.  1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1/2\" вн.-нар., рычажная рукоятка (РМЦ)"
+    },
+    {
+      "sku": "BV.912.05",
+      "name": "VT.215 Кран шаровый вн.-нар.  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 3/4\" вн.-нар., рычажная рукоятка (РМЦ)"
+    },
+    {
+      "sku": "BV.912.06",
+      "name": "VT.215 Кран шаровый вн.-нар. 1\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1\" вн.-нар., рычажная рукоятка (РМЦ)"
+    },
+    {
+      "sku": "BV.912.08",
+      "name": "VT.215 Кран шаровый вн.-нар. 11/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1 1/2\" вн.-нар., рычажная рукоятка (РМЦ)"
+    },
+    {
+      "sku": "BV.912.07",
+      "name": "VT.215 Кран шаровый вн.-нар. 11/4' MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1 1/4\" вн.-нар., рычажная рукоятка (РМЦ)"
+    },
+    {
+      "sku": "BV.912.09",
+      "name": "VT.215 Кран шаровый вн.-нар. 2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 2\" вн.-нар., рычажная рукоятка (РМЦ)"
+    },
+    {
+      "sku": "BV.913.04",
+      "name": "VT.217 Кран шаровый вн.-вн.  1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1/2\" вн.-вн., рукоятка «бабочка» (БММ)"
+    },
+    {
+      "sku": "BV.913.05",
+      "name": "VT.217 Кран шаровый вн.-вн.  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 3/4\" вн.-вн., рукоятка «бабочка» (БММ)"
+    },
+    {
+      "sku": "BV.913.06",
+      "name": "VT.217 Кран шаровый вн.-вн. 1\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1\" вн.-вн., рукоятка «бабочка» (БММ)"
+    },
+    {
+      "sku": "BV.914.04",
+      "name": "VT.218 Кран шаровый вн.-нар.  1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1/2\" вн.-нар., рукоятка «бабочка» (БМЦ)"
+    },
+    {
+      "sku": "BV.914.05",
+      "name": "VT.218 Кран шаровый вн.-нар.  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 3/4\" вн.-нар., рукоятка «бабочка» (БМЦ)"
+    },
+    {
+      "sku": "BV.914.06",
+      "name": "VT.218 Кран шаровый вн.-нар. 1\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1\" вн.-нар., рукоятка «бабочка» (БМЦ)"
+    },
+    {
+      "sku": "BV.915.04",
+      "name": "VT.219 Кран шаровой нар.-нар.  1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1/2\" нар.-нар., рукоятка «бабочка» (БЦЦ)"
+    },
+    {
+      "sku": "BV.915.05",
+      "name": "VT.219 Кран шаровой нар.-нар.  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 3/4\" нар.-нар., рукоятка «бабочка» (БЦЦ)"
+    },
+    {
+      "sku": "BV.915.06",
+      "name": "VT.219 Кран шаровой нар.-нар. 1\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU confirmed in official MVI ball-valve category",
+      "manufacturer_product_title": "Кран шаровой ГОСТ, 1\" нар.-нар., рукоятка «бабочка» (БЦЦ)"
+    }
+  ],
+  "manufacturer_verified_description": "Официальная категория MVI связывает артикулы серий BV.911–BV.915 с шаровыми кранами ГОСТ соответствующего типа присоединения, диаметра и типа рукоятки. Для каждой позиции точный диаметр и тип соединения подтверждаются отображаемым названием рядом с артикулом. Рабочие параметры и материалы корпуса/шара/уплотнений не переносить между моделями без индивидуальной карточки или паспорта.",
+  "image_status": "На странице категории рядом с товарами есть изображения, но индивидуальное извлечение и сопоставление фото с каждым SKU не выполнялось. images_confirmed = 0.",
+  "result": {
+    "checked": 24,
+    "exact_source_matches": 24,
+    "manufacturer_confirmed": 24,
+    "images_confirmed": 0,
+    "production_catalog_modified": false,
+    "public_site_modified": false
+  },
+  "next_step": "Продолжить BV: водоразборные краны, краны со штуцером, дренажные, с фильтром и специальные краны; затем отдельно сверить точные технические характеристики и фото."
+}
