@@ -6008,6 +6008,54 @@
       },
       "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf",
       "technical_source": "Официальный каталог VALTEC: артикул, размер и технические данные подтверждены. https://valtec.ru/document/Catalog_VALTEC.pdf"
+    },
+    {
+      "sku": "VTp.789.110.04",
+      "brand": "VALTEC",
+      "category": "02. Приборы учета",
+      "unit": "шт",
+      "name": "Вставка ремонтная для счетчика воды, 110 мм",
+      "description": "Нейлоновая ремонтная вставка для временной замены водосчетчика на период промывки системы или поверки прибора. Условный диаметр — 1/2″, длина — 110 мм; присоединительная резьба патрубков — 3/4″.",
+      "technical_specs": {
+        "nominal_diameter": "1/2″",
+        "length_mm": 110,
+        "connection_thread": "3/4″",
+        "material": "нейлон"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_110_mm_vtp789110.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул, длина и резьбовые размеры подтверждены. https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_110_mm_vtp789110.html"
+    },
+    {
+      "sku": "VTp.789.080.04",
+      "brand": "VALTEC",
+      "category": "02. Приборы учета",
+      "unit": "шт",
+      "name": "Вставка ремонтная для счетчика воды, 80 мм",
+      "description": "Нейлоновая ремонтная вставка для временной замены водосчетчика на период промывки системы или поверки прибора. Условный диаметр — 1/2″, длина — 80 мм; присоединительная резьба патрубков — 3/4″.",
+      "technical_specs": {
+        "nominal_diameter": "1/2″",
+        "length_mm": 80,
+        "connection_thread": "3/4″",
+        "material": "нейлон"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_80_mm_vtp789080.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул, длина и резьбовые размеры подтверждены. https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_80_mm_vtp789080.html"
+    },
+    {
+      "sku": "VTp.789.105.05",
+      "brand": "VALTEC",
+      "category": "02. Приборы учета",
+      "unit": "шт",
+      "name": "Вставка ремонтная для счетчика воды, 105 мм",
+      "description": "Нейлоновая ремонтная вставка для временной замены водосчетчика на период промывки системы или поверки прибора. Условный диаметр — 3/4″, длина — 105 мм; присоединительная резьба патрубков — 1″.",
+      "technical_specs": {
+        "nominal_diameter": "3/4″",
+        "length_mm": 105,
+        "connection_thread": "1″",
+        "material": "нейлон"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_105_mm_vtp789105.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул, длина и резьбовые размеры подтверждены. https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_105_mm_vtp789105.html"
     }
   ],
   "review_queue": [
@@ -6026,18 +6074,6 @@
     {
       "sku": "VTp.792.0.0",
       "reason": "Артикул не найден в официальном каталоге VALTEC. Требуется уточнение по исходному прайсу."
-    },
-    {
-      "sku": "VTp.789.110.04",
-      "reason": "Для серии VTp.789 официальный каталог подтверждает вставки 3/4×80, 1×105 и 3/4×110 мм, но артикул и резьбовой размер в прайсе не совпадают однозначно. Не угадывать соответствие."
-    },
-    {
-      "sku": "VTp.789.080.04",
-      "reason": "Для серии VTp.789 официальный каталог подтверждает вставки 3/4×80, 1×105 и 3/4×110 мм, но артикул и резьбовой размер в прайсе не совпадают однозначно. Не угадывать соответствие."
-    },
-    {
-      "sku": "VTp.789.105.05",
-      "reason": "Для серии VTp.789 официальный каталог подтверждает вставки 3/4×80, 1×105 и 3/4×110 мм, но артикул и резьбовой размер в прайсе не совпадают однозначно. Не угадывать соответствие."
     }
   ]
 }
