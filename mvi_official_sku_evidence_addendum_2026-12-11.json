@@ -1,0 +1,482 @@
+{
+  "report": "MVI additional official catalogue SKU evidence",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "count_unique_skus": 50,
+  "evidence": [
+    {
+      "sku": "MC.422.06",
+      "source": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/sharovye-krany-dlya-kollektora-komplekt-2-shtuki/",
+      "source_title": "Шаровые краны для коллектора (комплект 2 штуки)",
+      "proof": "SKU указан в официальной карточке/категории",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Шаровые краны без термометра для коллектора 1\" MVI (комплект 2 шт.), компл."
+      ]
+    },
+    {
+      "sku": "MC.412.06",
+      "source": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/sharovye-krany-dlya-kollektora-komplekt-2-shtuki/",
+      "source_title": "Шаровые краны для коллектора (комплект 2 штуки)",
+      "proof": "SKU указан в официальной карточке/категории",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Шаровые краны с термометром для коллектора 1\" MVI (комплект 2 шт.), компл."
+      ]
+    },
+    {
+      "sku": "SP.300.00",
+      "source": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/",
+      "source_title": "Комплектующие для водяного тёплого пола",
+      "proof": "SKU указан в официальном каталоге",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Расходомер коллекторный MVI 1/2\" с ниппелем для коллекторного блока, компл."
+      ]
+    },
+    {
+      "sku": "MC.401.06",
+      "source": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/",
+      "source_title": "Комплектующие для водяного тёплого пола",
+      "proof": "SKU указан в официальном каталоге",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Заглушка д/коллектора 1\" MVI (комплект 2 шт) , компл."
+      ]
+    },
+    {
+      "sku": "MC.403.05",
+      "source": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/",
+      "source_title": "Комплектующие для водяного тёплого пола",
+      "proof": "SKU указан в официальном каталоге",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Фитинг обжимной для полиэтиленовой и металполимерной трубы (евроконус) 3/4\"x16x2.2 MVI, шт"
+      ]
+    },
+    {
+      "sku": "MC.402.05",
+      "source": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/",
+      "source_title": "Комплектующие для водяного тёплого пола",
+      "proof": "SKU указан в официальном каталоге",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Фитинг обжимной для полиэтиленовой и металполимерной трубы (евроконус) 3/4\"x16x2.0 MVI, шт"
+      ]
+    },
+    {
+      "sku": "BF.511.04",
+      "source": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-vnutrenney-rezboy-mvi/",
+      "source_title": "Тройник с внутренней резьбой MVI",
+      "proof": "SKU и размер резьбы приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.130 Тройник вн.р.  1/2\" никель MVI, шт"
+      ]
+    },
+    {
+      "sku": "BF.511.05",
+      "source": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-vnutrenney-rezboy-mvi/",
+      "source_title": "Тройник с внутренней резьбой MVI",
+      "proof": "SKU и размер резьбы приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.130 Тройник вн.р.  3/4\" никель MVI, шт"
+      ]
+    },
+    {
+      "sku": "BF.511.06",
+      "source": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-vnutrenney-rezboy-mvi/",
+      "source_title": "Тройник с внутренней резьбой MVI",
+      "proof": "SKU и размер резьбы приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.130 Тройник вн.р. 1\" никель MVI, шт"
+      ]
+    },
+    {
+      "sku": "BF.511.07",
+      "source": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-vnutrenney-rezboy-mvi/",
+      "source_title": "Тройник с внутренней резьбой MVI",
+      "proof": "SKU и размер резьбы приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.130 Тройник вн.р. 1,1/4\" никель MVI, шт"
+      ]
+    },
+    {
+      "sku": "BF.511.08",
+      "source": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-vnutrenney-rezboy-mvi/",
+      "source_title": "Тройник с внутренней резьбой MVI",
+      "proof": "SKU и размер резьбы приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.130 Тройник вн.р. 1,1/2\" никель MVI, шт"
+      ]
+    },
+    {
+      "sku": "BF.511.09",
+      "source": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-vnutrenney-rezboy-mvi/",
+      "source_title": "Тройник с внутренней резьбой MVI",
+      "proof": "SKU и размер резьбы приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.130 Тройник вн.р. 2\" никель MVI, шт"
+      ]
+    },
+    {
+      "sku": "CV.110.04",
+      "source": "https://www.mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "source_title": "Сетка для обратного клапана MVI",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Сетка для обратного клапана MVI 1/2\", шт"
+      ]
+    },
+    {
+      "sku": "CV.110.05",
+      "source": "https://www.mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "source_title": "Сетка для обратного клапана MVI",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Сетка для обратного клапана MVI 3/4\", шт"
+      ]
+    },
+    {
+      "sku": "CV.110.06",
+      "source": "https://www.mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "source_title": "Сетка для обратного клапана MVI",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Сетка для обратного клапана MVI 1\", шт"
+      ]
+    },
+    {
+      "sku": "CV.110.07",
+      "source": "https://www.mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "source_title": "Сетка для обратного клапана MVI",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Сетка для обратного клапана MVI 1 1/4\", шт"
+      ]
+    },
+    {
+      "sku": "BL.220.04",
+      "source": "https://www.mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/",
+      "source_title": "Балансировочный клапан MVI с наклонным штоком",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Балансировочный клапан с наклонным штоком  1/2\" MVI, шт"
+      ]
+    },
+    {
+      "sku": "BL.220.05",
+      "source": "https://www.mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/",
+      "source_title": "Балансировочный клапан MVI с наклонным штоком",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Балансировочный клапан с наклонным штоком  3/4\"  MVI, шт"
+      ]
+    },
+    {
+      "sku": "BL.220.06",
+      "source": "https://www.mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/",
+      "source_title": "Балансировочный клапан MVI с наклонным штоком",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Балансировочный клапан с наклонным штоком 1\" MVI, шт"
+      ]
+    },
+    {
+      "sku": "BL.220.07",
+      "source": "https://www.mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/",
+      "source_title": "Балансировочный клапан MVI с наклонным штоком",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Балансировочный клапан с наклонным штоком 11/4\" MVI , шт"
+      ]
+    },
+    {
+      "sku": "BL.220.08",
+      "source": "https://www.mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/",
+      "source_title": "Балансировочный клапан MVI с наклонным штоком",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Балансировочный клапан с наклонным штоком 11/2\" MVI , шт"
+      ]
+    },
+    {
+      "sku": "BL.220.09",
+      "source": "https://www.mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/",
+      "source_title": "Балансировочный клапан MVI с наклонным штоком",
+      "proof": "SKU и размер приведены на официальной странице",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "Балансировочный клапан с наклонным штоком 2\" MVI , шт"
+      ]
+    },
+    {
+      "sku": "BV.630.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.630.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.630.06",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.630.07",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.830.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.245 Кран шар. с дренажем и воздух. вн.-вн.  1/2\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.830.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.245 Кран шар. с дренажем и воздух. вн.-вн.  3/4\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.830.06",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.245 Кран шар. с дренажем и воздух. вн.-вн. 1\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.830.07",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.245 Кран шар. с дренажем и воздух. вн.-вн. 11/4\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.631.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.631.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.831.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.292 Кран шаровой с фильтром вн.-вн. 1/2\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.831.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.292 Кран шаровой с фильтром вн.-вн. 3/4\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.632.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.832.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.293 Кран шаровой с фильтром вн.-вн. 1/2\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.633.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.633.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.833.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.051 Кран водоразборный со штуцером  1/2\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.833.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.051 Кран водоразборный со штуцером  3/4\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.635.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.835.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.430 Кран сливной дренажный 1/2\" MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.648.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.648.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.848.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.247 Кран шар. для подкл. датчика темп. вн.-вн. 1/2\"x8мм MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.848.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.649.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.649.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    },
+    {
+      "sku": "BV.849.04",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 1,
+      "enrichment_names": [
+        "VT.247 Кран шар. для подкл. датчика темп. вн.-вн. 1/2\"x9мм MVI ГОСТ, шт"
+      ]
+    },
+    {
+      "sku": "BV.849.05",
+      "source": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
+      "source_title": "Самый большой ассортимент кранов по ГОСТу",
+      "proof": "SKU перечислен в официальной публикации MVI",
+      "enrichment_count": 0,
+      "enrichment_names": []
+    }
+  ],
+  "notes": [
+    "This addendum records only SKUs explicitly visible in the cited official MVI pages or publication.",
+    "A category/page-level match does not establish that every technical specification in the enrichment file is correct.",
+    "Images are not approved by this addendum; exact product-image matching remains open.",
+    "If the same SKU appears multiple times in the source assortment with different pack lengths, preserve both lines for manual resolution; do not merge them."
+  ]
+}
