@@ -1,0 +1,272 @@
+{
+  "report": "MVI stainless steel system official SKU evidence addendum",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "source_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+  "source_scope": "First visible product page of the official MVI AISI 304 category listing.",
+  "source_note": "Only SKUs present in MVI_catalog_enrichment.json and not already recorded in the progress index are included. Product photos are not approved by this evidence.",
+  "verified_count": 29,
+  "products": [
+    {
+      "sku": "SS.623.10",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 54 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 54 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.13",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 108 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 108 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.11",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 76 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 76 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.05",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 18 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 18 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.08",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 35 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 35 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.06",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 22 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 22 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.12",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 88 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 88 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.09",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 42 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 42 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.04",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 15 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 15 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.623.07",
+      "source_name": "Осевой компенсатор с раструбом  MVI, 28 (нержавеющая сталь), шт",
+      "official_listing_title": "Осевой компенсатор с раструбом MVI, 28 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.542.100910",
+      "source_name": "Пресс-тройник с ВР MVI, 54x2\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник с ВР MVI, 54x2\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.541.100410",
+      "source_name": "Пресс-тройник переходной MVI, 54x15 x 54 (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник переходной MVI, 54x15 x 54 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.542.080508",
+      "source_name": "Пресс-тройник с ВР MVI, 35x3/4\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник с ВР MVI, 35x3/4\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.642.100910",
+      "source_name": "Пресс-тройник с НР MVI, 54x2\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник с НР MVI, 54x2\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.526.0807",
+      "source_name": "Разъёмное соединение с НР MVI, 35x1 1/4\" (нержавеющая сталь), шт",
+      "official_listing_title": "Разъёмное соединение с НР MVI, 35x1 1/4\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.526.0808",
+      "source_name": "Разъёмное соединение с НР MVI, 35x1 1/2\" (нержавеющая сталь), шт",
+      "official_listing_title": "Разъёмное соединение с НР MVI, 35x1 1/2\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.537.0807",
+      "source_name": "Пресс-угольник с НР MVI, 35x1 1/4\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-угольник с НР MVI, 35x1 1/4\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.526.1009",
+      "source_name": "Разъёмное соединение с НР MVI, 54x2\" (нержавеющая сталь), шт",
+      "official_listing_title": "Разъёмное соединение с НР MVI, 54x2\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.541.131113",
+      "source_name": "Пресс-тройник переходной MVI, 108?76?108 (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник переходной MVI, 108×76×108 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.541.090409",
+      "source_name": "Пресс-тройник переходной MVI, 42x15 x 42 (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник переходной MVI, 42x15 x 42 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.537.0806",
+      "source_name": "Пресс-угольник с НР MVI, 35x1\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-угольник с НР MVI, 35x1\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.526.0706",
+      "source_name": "Разъёмное соединение с НР MVI, 28x1\" (нержавеющая сталь), шт",
+      "official_listing_title": "Разъёмное соединение с НР MVI, 28x1\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.525.0909",
+      "source_name": "Пресс-фитинг с накидной гайкой MVI, 42х2 (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-фитинг с накидной гайкой MVI, 42х2 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.541.131213",
+      "source_name": "Пресс-тройник переходной MVI, 108?88?108 (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник переходной MVI, 108×88×108 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.541.090509",
+      "source_name": "Пресс-тройник переходной MVI, 42x18 x 42 (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник переходной MVI, 42x18 x 42 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.541.120812",
+      "source_name": "Пресс-тройник переходной MVI, 88x35?88 (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник переходной MVI, 88x35×88 (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.542.130913",
+      "source_name": "Пресс-тройник с ВР MVI, 108x2\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник с ВР MVI, 108x2\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.642.100710",
+      "source_name": "Пресс-тройник с НР MVI, 54х1 1/4\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-тройник с НР MVI, 54х1 1/4\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    },
+    {
+      "sku": "SS.536.1009",
+      "source_name": "Пресс-угольник с ВР MVI, 54x2\" (нержавеющая сталь), шт",
+      "official_listing_title": "Пресс-угольник с ВР MVI, 54x2\" (нержавеющая сталь AISI 304)",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "evidence": "The exact article number and its product title are displayed together on the official MVI AISI 304 stainless-steel system listing.",
+      "verification_status": "official_sku_and_title_confirmed",
+      "photo_status": "not_individually_verified"
+    }
+  ]
+}
