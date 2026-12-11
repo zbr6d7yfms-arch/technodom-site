@@ -1,0 +1,318 @@
+{
+  "report": "MVI official SKU evidence addendum 2",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 30,
+  "evidence": [
+    {
+      "sku": "BF.514.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-rezbovoy-vnn-mvi/",
+      "title": "Тройник резьбовой ВНН MVI",
+      "product_names": [
+        "Тройник резьбовой ВНН MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.514.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-rezbovoy-vnn-mvi/",
+      "title": "Тройник резьбовой ВНН MVI",
+      "product_names": [
+        "Тройник резьбовой ВНН MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.516.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-rezbovoy-vvn-mvi/",
+      "title": "Тройник резьбовой ВВН MVI",
+      "product_names": [
+        "Тройник резьбовой ВВН MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.516.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-rezbovoy-vvn-mvi/",
+      "title": "Тройник резьбовой ВВН MVI",
+      "product_names": [
+        "Тройник резьбовой ВВН MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.502.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "product_names": [
+        "VT.98  Сгон угловой ВН 1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.502.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "product_names": [
+        "VT.98  Сгон угловой ВН 3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.502.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "product_names": [
+        "VT.98 Сгон угловой ВН 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.502.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "product_names": [
+        "VT.98 Сгон угловой ВН 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.533.04",
+      "url": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Угольник с наружной резьбой MVI",
+      "product_names": [
+        "VT.93  Угольник НН 1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.533.05",
+      "url": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Угольник с наружной резьбой MVI",
+      "product_names": [
+        "VT.93  Угольник НН 3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.533.06",
+      "url": "https://www.mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Угольник с наружной резьбой MVI",
+      "product_names": [
+        "VT.93 Угольник НН 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.515.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Тройник с наружной резьбой MVI",
+      "product_names": [
+        "VT.131 Тройник нар.р.  1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.515.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Тройник с наружной резьбой MVI",
+      "product_names": [
+        "VT.131 Тройник нар.р.  3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.541.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-mvi/",
+      "title": "Ниппель MVI",
+      "product_names": [
+        "VT.582 Ниппель НН 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.541.08",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-mvi/",
+      "title": "Ниппель MVI",
+      "product_names": [
+        "VT.582 Ниппель НН 1,1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "BF.541.09",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-mvi/",
+      "title": "Ниппель MVI",
+      "product_names": [
+        "VT.582 Ниппель НН 2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SF.642.040404",
+      "url": "https://mvi-rus.ru/catalog/sistema_trub_pex/troynik-aksialnyy-s-vnutrenney-rezboy-mvi/",
+      "title": "Тройник аксиальный с внутренней резьбой MVI",
+      "product_names": [
+        "Тройник аксиальный с внутренней резьбой MVI 16*1/2\"*16, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SF.642.050405",
+      "url": "https://mvi-rus.ru/catalog/sistema_trub_pex/troynik-aksialnyy-s-vnutrenney-rezboy-mvi/",
+      "title": "Тройник аксиальный с внутренней резьбой MVI",
+      "product_names": [
+        "Тройник аксиальный с внутренней резьбой MVI 20*1/2\"*20, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SF.423.0406",
+      "url": "https://mvi-rus.ru/catalog/aksialnye_fitingi_dlya_polietilenovykh_trub/mufta-aksialnaya-perekhodnaya-mvi/",
+      "title": "Муфта аксиальная переходная MVI",
+      "product_names": [
+        "Муфта аксиальная переходная MVI 16*25, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SF.423.0607",
+      "url": "https://mvi-rus.ru/catalog/aksialnye_fitingi_dlya_polietilenovykh_trub/mufta-aksialnaya-perekhodnaya-mvi/",
+      "title": "Муфта аксиальная переходная MVI",
+      "product_names": [
+        "Муфта аксиальная переходная MVI 25*32, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SF.423.0506",
+      "url": "https://mvi-rus.ru/catalog/aksialnye_fitingi_dlya_polietilenovykh_trub/mufta-aksialnaya-perekhodnaya-mvi/",
+      "title": "Муфта аксиальная переходная MVI",
+      "product_names": [
+        "Муфта аксиальная переходная MVI 20*25, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SF.423.0405",
+      "url": "https://mvi-rus.ru/catalog/aksialnye_fitingi_dlya_polietilenovykh_trub/mufta-aksialnaya-perekhodnaya-mvi/",
+      "title": "Муфта аксиальная переходная MVI",
+      "product_names": [
+        "Муфта аксиальная переходная MVI 16*20, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SE.130.04",
+      "url": "https://www.mvi-rus.ru/catalog/armatura-bezopasnosti/vozdukhootvodchik-avtomaticheskiy-pryamoy/",
+      "title": "Воздухоотводчик автоматический прямой / компоненты",
+      "product_names": [
+        "VT.502 Автоматический воздухоотводчик прямой MVI 1/2\" (новая конструкция), шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SE.121.04",
+      "url": "https://www.mvi-rus.ru/catalog/armatura-bezopasnosti/vozdukhootvodchik-avtomaticheskiy-pryamoy/",
+      "title": "Воздухоотводчик автоматический прямой / компоненты",
+      "product_names": [
+        "VT.539 Клапан отсек.для монт.воздухоотв. 3/8'' MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SE.111.04",
+      "url": "https://www.mvi-rus.ru/catalog/armatura-bezopasnosti/vozdukhootvodchik-avtomaticheskiy-pryamoy/",
+      "title": "Воздухоотводчик автоматический прямой / компоненты",
+      "product_names": [
+        "VT.539 Клапан отсек.для монт.воздухоотв. 1/2'' MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SE.120.04",
+      "url": "https://www.mvi-rus.ru/catalog/armatura-bezopasnosti/vozdukhootvodchik-avtomaticheskiy-pryamoy/",
+      "title": "Воздухоотводчик автоматический прямой / компоненты",
+      "product_names": [
+        "VT.502 Воздухоотводчик автоматический прямой MVI Anti-leak 3/8\", шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SE.110.04",
+      "url": "https://www.mvi-rus.ru/catalog/armatura-bezopasnosti/vozdukhootvodchik-avtomaticheskiy-pryamoy/",
+      "title": "Воздухоотводчик автоматический прямой / компоненты",
+      "product_names": [
+        "VT.502 Автоматический воздухоотводчик MVI 1/2\" , шт"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SS.101.04",
+      "url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "title": "Система из нержавеющей стали AISI 304",
+      "product_names": [
+        "Труба из нержавеющей стали MVI, 15х1 mm (4 м.), м"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SS.101.06",
+      "url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "title": "Система из нержавеющей стали AISI 304",
+      "product_names": [
+        "Труба из нержавеющей стали MVI, 22х1.2 mm (4 м.), м"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    },
+    {
+      "sku": "SS.101.07",
+      "url": "https://www.mvi-rus.ru/catalog/sistema_iz_nerzhaveyushchey_stali_aisi_304/",
+      "title": "Система из нержавеющей стали AISI 304",
+      "product_names": [
+        "Труба из нержавеющей стали MVI, 28х1.2 mm (4 м.), м"
+      ],
+      "enrichment_matches": 1,
+      "official_match": "SKU explicitly shown on official MVI product/category page"
+    }
+  ],
+  "excluded_not_in_enrichment": [
+    "SF.660.050405",
+    "SF.660.050404",
+    "SF.642.060506"
+  ],
+  "limitations": [
+    "This verifies only SKU visibility on official MVI pages; it does not certify every technical attribute.",
+    "Images remain unapproved unless individually matched to SKU.",
+    "Do not import products absent from TECHNODOM source assortment."
+  ]
+}
