@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "sku": "911000",
+      "name": "Патрубок компенсационный 110 мм PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Компенсационный патрубок PRO AQUA Comfort для внутренней безнапорной канализации. Элемент применяется для компенсации температурных изменений длины трубопровода при монтаже канализационной системы.",
+      "technical_specs": {
+        "system": "Внутренняя безнапорная канализация PRO AQUA Comfort",
+        "product_type": "Компенсационный патрубок",
+        "material": "Полипропилен (PP)",
+        "nominal_diameter_mm": 110,
+        "color": "серый",
+        "maximum_working_temperature": "+95 °C"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/",
+      "technical_source": "Официальный каталог PRO AQUA Comfort: раздел фитингов внутренней канализации; компенсационный патрубок представлен в номенклатуре производителя. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/"
+    },
+    {
+      "sku": "925110",
+      "name": "Переход на черную ПНД канализацию Pro Aqua Comfort 110/108, шт",
+      "brand": "PRO AQUA",
+      "description": "Переход PRO AQUA Comfort для соединения внутренней канализационной системы с черной ПНД-канализацией. Изделие выполнено из полипропилена и комплектуется резиновыми манжетами (прокладками).",
+      "technical_specs": {
+        "system": "Внутренняя канализация PRO AQUA Comfort",
+        "product_type": "Переход на ПНД-канализацию",
+        "material": "Полипропилен (PP)",
+        "nominal_dimensions": "110/108 мм",
+        "connection": "Переходное соединение с резиновыми манжетами",
+        "color": "черный"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/",
+      "technical_source": "Официальная новость PRO AQUA от 29.01.2021: переходы Comfort на черную ПНД-канализацию 110/108 мм выполнены из полипропилена и поставляются с резиновыми манжетами. https://www.proaqua.pro/news/novosti-produktsii/"
+    }
+  ]
+}
