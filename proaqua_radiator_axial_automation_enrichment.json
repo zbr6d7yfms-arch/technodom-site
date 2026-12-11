@@ -1,0 +1,1246 @@
+{
+  "products": [
+    {
+      "sku": "MVS-m15-f15x",
+      "name": "Вентиль прямой ручной регулировки 1/2\" PRO AQUA , шт",
+      "brand": "PRO AQUA",
+      "description": "Вентиль ручного регулирования PRO AQUA прямой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Вентиль ручного регулирования",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "прямой",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "MVS-m20-f20x",
+      "name": "Вентиль прямой ручной регулировки 3/4\" PRO AQUA , шт",
+      "brand": "PRO AQUA",
+      "description": "Вентиль ручного регулирования PRO AQUA прямой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Вентиль ручного регулирования",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "прямой",
+        "nominal_size_inch": "3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "MVA-m15-f15x",
+      "name": "Вентиль угловой ручной регулировки 1/2\" PRO AQUA , шт",
+      "brand": "PRO AQUA",
+      "description": "Вентиль ручного регулирования PRO AQUA угловой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Вентиль ручного регулирования",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "угловой",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "LVS-m15-f15x",
+      "name": "Клапан прямой запорно-регулируемый 1/2\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан запорно-регулируемый PRO AQUA прямой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан запорно-регулируемый",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "прямой",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "LVS-m20-f20x",
+      "name": "Клапан прямой запорно-регулируемый 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан запорно-регулируемый PRO AQUA прямой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан запорно-регулируемый",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "прямой",
+        "nominal_size_inch": "3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "BVN-015",
+      "name": "Клапан ручной балансировочный с ниппелями 1/2 PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан ручной балансировочный PRO AQUA для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан ручной балансировочный",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "INS103ST12x",
+      "name": "Клапан термостатический прямой 1/2\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан термостатический PRO AQUA прямой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан термостатический",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "прямой",
+        "nominal_size_inch": "1/2",
+        "maximum_working_pressure_mpa": 1,
+        "maximum_working_temperature_c": 120
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "INS104ST34x",
+      "name": "Клапан термостатический прямой 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан термостатический PRO AQUA прямой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан термостатический",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "прямой",
+        "nominal_size_inch": "3/4",
+        "maximum_working_pressure_mpa": 1,
+        "maximum_working_temperature_c": 120
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "INS101AT12x",
+      "name": "Клапан термостатический угловой 1/2\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан термостатический PRO AQUA угловой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан термостатический",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "угловой",
+        "nominal_size_inch": "1/2",
+        "maximum_working_pressure_mpa": 1,
+        "maximum_working_temperature_c": 120
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "INS102AT34x",
+      "name": "Клапан термостатический угловой 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан термостатический PRO AQUA угловой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан термостатический",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "угловой",
+        "nominal_size_inch": "3/4",
+        "maximum_working_pressure_mpa": 1,
+        "maximum_working_temperature_c": 120
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "LVA-m15-f15x",
+      "name": "Клапан угловой  запорно-регулируемый 1/2\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан запорно-регулируемый PRO AQUA угловой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан запорно-регулируемый",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "угловой",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "LVA-m20-f20x",
+      "name": "Клапан угловой  запорно-регулируемый 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Клапан запорно-регулируемый PRO AQUA угловой конструкции для регулирования или балансировки расхода теплоносителя в системе отопления.",
+      "technical_specs": {
+        "product_type": "Клапан запорно-регулируемый",
+        "body_material": "Латунь",
+        "surface_finish": "Никелированное",
+        "construction": "угловой",
+        "nominal_size_inch": "3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре: ручные вентили, запорно-регулируемые и термостатические клапаны; корпус латунный, никелированное покрытие. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "INS1000TH",
+      "name": "Термоголовка жидкостная  М30 х 1,5, 6-28C  PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Жидкостная термоголовка PRO AQUA для автоматического регулирования температуры радиатора через термостатический клапан. Резьбовое присоединение M30 × 1,5. Диапазон настройки: 6-28 °C.",
+      "technical_specs": {
+        "product_type": "Термоголовка жидкостная",
+        "sensor_type": "Жидкостный",
+        "thread_connection": "M30 × 1,5",
+        "temperature_setting_range_c": "6-28"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре и номенклатура термоголовок; резьба и температурный диапазон указаны по наименованию позиции. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "INS3000THS",
+      "name": "Термоголовка жидкостная с выносным датчиком М30 х 1,5, 20-60 C  PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Жидкостная термоголовка PRO AQUA для автоматического регулирования температуры радиатора через термостатический клапан. Резьбовое присоединение M30 × 1,5. Диапазон настройки: 20-60 °C.",
+      "technical_specs": {
+        "product_type": "Термоголовка жидкостная",
+        "sensor_type": "Жидкостный",
+        "thread_connection": "M30 × 1,5",
+        "temperature_setting_range_c": "20-60",
+        "remote_sensor": true
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/",
+      "technical_source": "Официальный раздел PRO AQUA по радиаторной арматуре и номенклатура термоголовок; резьба и температурный диапазон указаны по наименованию позиции. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "TMV-F25-F25-F25",
+      "name": "Трехходовой смесительный клапан 1\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Трёхходовой смесительный клапан PRO AQUA для смешения потоков теплоносителя с разной температурой в отопительной системе.",
+      "technical_specs": {
+        "product_type": "Трёхходовой смесительный клапан",
+        "connection_size": "1″",
+        "function": "Смешение потоков теплоносителя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/smesitelnye-uzly-dlya-teplogo-pola/",
+      "technical_source": "Официальный раздел PRO AQUA по смесительным узлам: назначение трёхходового клапана — смешение потоков теплоносителя. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX10016ST",
+      "name": "Гильза 16 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Гильза аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 16.",
+      "technical_specs": {
+        "product_type": "Гильза аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "16"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX10016",
+      "name": "Гильза 16 латунь Pro Aqua (укорочен.), шт",
+      "brand": "PRO AQUA",
+      "description": "Гильза аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 16.",
+      "technical_specs": {
+        "product_type": "Гильза аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "16"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX10020ST",
+      "name": "Гильза 20 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Гильза аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 20.",
+      "technical_specs": {
+        "product_type": "Гильза аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "20"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX10020",
+      "name": "Гильза 20 латунь Pro Aqua (укорочен.), шт",
+      "brand": "PRO AQUA",
+      "description": "Гильза аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 20.",
+      "technical_specs": {
+        "product_type": "Гильза аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "20"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX10025",
+      "name": "Гильза 25 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Гильза аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25.",
+      "technical_specs": {
+        "product_type": "Гильза аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX10032",
+      "name": "Гильза 32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Гильза аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32.",
+      "technical_specs": {
+        "product_type": "Гильза аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX10040",
+      "name": "Гильза 40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Гильза аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40.",
+      "technical_specs": {
+        "product_type": "Гильза аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX11025",
+      "name": "Муфта 25x25 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x25.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x25"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX11032",
+      "name": "Муфта 32x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x32.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX11040",
+      "name": "Муфта 40x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x40.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1802501",
+      "name": "Муфта ВР 25x1 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с внутренней резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x1.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с внутренней резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x1"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1802534",
+      "name": "Муфта ВР 25x3/4 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с внутренней резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x3/4.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с внутренней резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1803201",
+      "name": "Муфта ВР 32x1 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с внутренней резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x1.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с внутренней резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x1"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1702501",
+      "name": "Муфта НР 25x1 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с наружной резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x1.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с наружной резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x1"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1702512",
+      "name": "Муфта НР 25x1/2 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с наружной резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x1/2.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с наружной резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1702534",
+      "name": "Муфта НР 25x3/4 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с наружной резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x3/4.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с наружной резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1703201",
+      "name": "Муфта НР 32x1 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с наружной резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x1.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с наружной резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x1"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX1703234",
+      "name": "Муфта НР 32x3/4 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с наружной резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x3/4.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с наружной резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX17040114",
+      "name": "Муфта НР 40x11/4 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с наружной резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x11/4.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с наружной резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x11/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX102520",
+      "name": "Муфта переходная 20x25 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная переходная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 20x25.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная переходная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "20x25"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX103225",
+      "name": "Муфта переходная 25x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная переходная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x32.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная переходная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX102540",
+      "name": "Муфта переходная 25x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная переходная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x40.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная переходная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX103240",
+      "name": "Муфта переходная 32x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная переходная PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x40.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная переходная",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX60040112",
+      "name": "Муфта с накидной гайкой 40x11/2 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта аксиальная с накидной гайкой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x11/2.",
+      "technical_specs": {
+        "product_type": "Муфта аксиальная с накидной гайкой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x11/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX20025",
+      "name": "Тройник 25x25x25 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x25x25.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x25x25"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX20032",
+      "name": "Тройник 32x32x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x32x32.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x32x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX20040",
+      "name": "Тройник 40x40x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x40x40.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x40x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8202516",
+      "name": "Тройник переходной 20x25x16 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 20x25x16.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "20x25x16"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8251616",
+      "name": "Тройник переходной 25x16x16 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x16x16.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x16x16"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8251620",
+      "name": "Тройник переходной 25x16x20 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x16x20.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x16x20"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8251625",
+      "name": "Тройник переходной 25x16x25 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x16x25.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x16x25"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8252020",
+      "name": "Тройник переходной 25x20x20 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x20x20.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x20x20"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8322025",
+      "name": "Тройник переходной 25x20x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x20x32.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x20x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8252516",
+      "name": "Тройник переходной 25x25x16 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x25x16.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x25x16"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8252520",
+      "name": "Тройник переходной 25x25x20 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x25x20.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x25x20"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8321632",
+      "name": "Тройник переходной 32x16x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x16x32.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x16x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8322032",
+      "name": "Тройник переходной 32x20x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x20x32.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x20x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8402040",
+      "name": "Тройник переходной 40x20x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x20x40.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x20x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8402540",
+      "name": "Тройник переходной 40x25x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x25x40.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x25x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8403232",
+      "name": "Тройник переходной 40x32x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x32x32.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x32x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX8403240",
+      "name": "Тройник переходной 40x32x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник аксиальный переходной PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x32x40.",
+      "technical_specs": {
+        "product_type": "Тройник аксиальный переходной",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x32x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX716250",
+      "name": "Трубка Г-образная для подключения радиатора 250x16 хром Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Трубка Г-образная для подключения радиатора PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 250x16.",
+      "technical_specs": {
+        "product_type": "Трубка Г-образная для подключения радиатора",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "250x16",
+        "surface_finish": "Хромированное"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX716300",
+      "name": "Трубка Г-образная для подключения радиатора 300x16 хром Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Трубка Г-образная для подключения радиатора PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 300x16.",
+      "technical_specs": {
+        "product_type": "Трубка Г-образная для подключения радиатора",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "300x16",
+        "surface_finish": "Хромированное"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX3009025",
+      "name": "Угольник 25x25 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Угольник аксиальный PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x25.",
+      "technical_specs": {
+        "product_type": "Угольник аксиальный",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x25"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX3009032",
+      "name": "Угольник 32x32 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Угольник аксиальный PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 32x32.",
+      "technical_specs": {
+        "product_type": "Угольник аксиальный",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "32x32"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX3009040",
+      "name": "Угольник 40x40 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Угольник аксиальный PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 40x40.",
+      "technical_specs": {
+        "product_type": "Угольник аксиальный",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "40x40"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX3502534",
+      "name": "Угольник ВР 25x3/4 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Угольник аксиальный с внутренней резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x3/4.",
+      "technical_specs": {
+        "product_type": "Угольник аксиальный с внутренней резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX3302534",
+      "name": "Угольник НР 25x3/4 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Угольник аксиальный с наружной резьбой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x3/4.",
+      "technical_specs": {
+        "product_type": "Угольник аксиальный с наружной резьбой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AX3502534NG",
+      "name": "Угольник с накидной гайкой 25x3/4 латунь Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Угольник аксиальный с накидной гайкой PRO AQUA для аксиальных систем трубопроводов PE-Xa и PE-RT SDR 7.4. Соединение выполняется методом надвижной гильзы, без резиновых уплотнительных колец. Типоразмер: 25x3/4.",
+      "technical_specs": {
+        "product_type": "Угольник аксиальный с накидной гайкой",
+        "body_material": "Латунь CW617N (EN 12165)",
+        "connection_type": "Аксиальное соединение с надвижной гильзой",
+        "compatible_pipe_materials": "PE-Xa, PE-RT",
+        "pipe_series": "S 3.2 (SDR 7.4)",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 95,
+        "service_life_years": 50,
+        "warranty_years": 10,
+        "dimensions_as_marked": "25x3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/",
+      "technical_source": "Официальный раздел латунных аксиальных фитингов PRO AQUA: латунь CW617N, совместимость с PE-X/PE-RT S3.2 (SDR 7.4), рабочее давление до 10 бар, температура до +95 °C, срок службы 50 лет и гарантия 10 лет. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "AIR-M15",
+      "name": "VT.502 Автомат. воздухоотводчик PRO AQUA 1/2\" никель, шт",
+      "brand": "PRO AQUA",
+      "description": "Автоматический поплавковый воздухоотводчик PRO AQUA для удаления скопившегося воздуха из систем отопления, горячего и холодного водоснабжения.",
+      "technical_specs": {
+        "product_type": "Автоматический воздухоотводчик",
+        "body_material": "Никелированная латунь",
+        "float_material": "Полипропилен",
+        "seal_material": "NBR",
+        "nominal_size_inch": "1/2",
+        "maximum_working_temperature_c": 110,
+        "maximum_working_pressure_bar": 6
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/vozdukhootvodchiki-dlya-vodosnabzheniya/",
+      "technical_source": "Официальная карточка автоматического воздухоотводчика PRO AQUA: никелированная латунь, поплавок PP, уплотнение NBR, температура до 110 °C, давление до 6 бар. https://www.proaqua.pro/techinformation/catalogs/"
+    },
+    {
+      "sku": "CVA-M15",
+      "name": "VT.539 Клапан отсек.для монт.воздухоотв. 1/2''ник PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Отсекающий клапан PRO AQUA для монтажа автоматического воздухоотводчика. Позволяет демонтировать воздухоотводчик для обслуживания без опорожнения системы.",
+      "technical_specs": {
+        "product_type": "Отсекающий клапан для воздухоотводчика",
+        "body_material": "Никелированная латунь",
+        "nominal_size_inch": "1/2",
+        "function": "Отсечение воздухоотводчика от трубопровода"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/vozdukhootvodchiki-dlya-vodosnabzheniya/",
+      "technical_source": "Официальный раздел PRO AQUA по воздухоотводчикам: отсечной клапан предназначен для монтажа воздухоотводчика; категория указывает никелированную латунь, 1/2 дюйма, рабочее давление до 6 бар и температуру до 110 °C. https://www.proaqua.pro/techinformation/catalogs/"
+    }
+  ]
+}
