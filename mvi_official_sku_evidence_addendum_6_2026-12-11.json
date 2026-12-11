@@ -1,0 +1,232 @@
+{
+  "report": "MVI official SKU evidence addendum 6",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 19,
+  "evidence": [
+    {
+      "sku": "TR.110.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-nastroechnyy-uglovoy-mvi/",
+      "title": "Клапан настроечный угловой MVI",
+      "source_ref": "turn478566view0",
+      "product_names": [
+        "Клапан настроечный угловой MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.110.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-nastroechnyy-uglovoy-mvi/",
+      "title": "Клапан настроечный угловой MVI",
+      "source_ref": "turn478566view0",
+      "product_names": [
+        "Клапан настроечный угловой MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.111.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-nastroechnyy-uglovoy-mvi/",
+      "title": "Клапан настроечный угловой MVI",
+      "source_ref": "turn478566view0",
+      "product_names": [
+        "Клапан настроечный угловой с самоуплотняющимся кольцом 1/2\" MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.312.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-pryamoy-mvi/",
+      "title": "Клапан термостатический прямой MVI",
+      "source_ref": "turn478566view1",
+      "product_names": [
+        "Клапан термостатический прямой MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.722.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-pryamoy-s-prednastroykoy-mvi/",
+      "title": "Клапан термостатический прямой с преднастройкой MVI",
+      "source_ref": "turn478566view3",
+      "product_names": [
+        "Клапан термостатический прямой MVI с преднастройкой 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.712.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-pryamoy-s-prednastroykoy-mvi/",
+      "title": "Клапан термостатический прямой с преднастройкой MVI",
+      "source_ref": "turn478566view3",
+      "product_names": [
+        "Клапан термостатический прямой MVI с преднастройкой 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.310.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-uglovoy-mvi/",
+      "title": "Клапан термостатический угловой MVI",
+      "source_ref": "turn478566view4",
+      "product_names": [
+        "Клапан термостатический угловой MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.310.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-uglovoy-mvi/",
+      "title": "Клапан термостатический угловой MVI",
+      "source_ref": "turn478566view4",
+      "product_names": [
+        "Клапан термостатический угловой MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.710.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-uglovoy-s-prednastroykoy-mvi/",
+      "title": "Клапан термостатический угловой с преднастройкой MVI",
+      "source_ref": "turn478566view5",
+      "product_names": [
+        "Клапан термостатический угловой MVI с преднастройкой 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.623.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/komplekt-termoreguliruyushchiy-dlya-podklyucheniya-radiatora-3-v-1-mvi/",
+      "title": "Комплект терморегулирующий для подключения радиатора, 3 в 1 MVI",
+      "source_ref": "turn478566view6",
+      "product_names": [
+        "Комплект терморегулирующий прямой для подключения радиатора, 3 в 1 MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.621.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/komplekt-termoreguliruyushchiy-dlya-podklyucheniya-radiatora-3-v-1-mvi/",
+      "title": "Комплект терморегулирующий для подключения радиатора, 3 в 1 MVI",
+      "source_ref": "turn478566view6",
+      "product_names": [
+        "Комплект терморегулирующий угловой для подключения радиатора, 3 в 1 MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.623.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/komplekt-termoreguliruyushchiy-dlya-podklyucheniya-radiatora-3-v-1-mvi/",
+      "title": "Комплект терморегулирующий для подключения радиатора, 3 в 1 MVI",
+      "source_ref": "turn478566view6",
+      "product_names": [
+        "Комплект терморегулирующий прямой для подключения радиатора, 3 в 1 MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.621.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/komplekt-termoreguliruyushchiy-dlya-podklyucheniya-radiatora-3-v-1-mvi/",
+      "title": "Комплект терморегулирующий для подключения радиатора, 3 в 1 MVI",
+      "source_ref": "turn478566view6",
+      "product_names": [
+        "Комплект терморегулирующий угловой для подключения радиатора, 3 в 1 MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.550.01.R",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/termostaticheskaya-golovka-s-zhidkostnym-datchikom/",
+      "title": "Термостатическая головка с жидкостным датчиком",
+      "source_ref": "turn478566view7",
+      "product_names": [
+        "Термостатическая головка MVI с выносным датчиком, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.550.01.F",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/termostaticheskaya-golovka-s-zhidkostnym-datchikom/",
+      "title": "Термостатическая головка с жидкостным датчиком",
+      "source_ref": "turn478566view7",
+      "product_names": [
+        "Термостатическая головка MVI с погружным датчиком, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.550.02",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/termostaticheskaya-golovka-s-zhidkostnym-datchikom/",
+      "title": "Термостатическая головка с жидкостным датчиком",
+      "source_ref": "turn478566view7",
+      "product_names": [
+        "Термостатическая головка с жидкостным датчиком MVI 30x1,5 черная/графит, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.550.01.DA",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/termostaticheskaya-golovka-s-zhidkostnym-datchikom/",
+      "title": "Термостатическая головка с жидкостным датчиком",
+      "source_ref": "turn478566view7",
+      "product_names": [
+        "Термостатическая головка с жидкостным датчиком MVI DA (под термостатический клапан Danfoss), шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.425.0505",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/uzel-nizhnego-podklyucheniya-dlya-dvukhtrubnykh-sistem/",
+      "title": "Узел нижнего подключения для двухтрубных систем",
+      "source_ref": "turn478566view9",
+      "product_names": [
+        "Узел нижнего подключения угловой, с шаровым затвором MVI 3/4\"*3/4\"  (без ниппелей), шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.430.0405",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/uzel-nizhnego-podklyucheniya-dlya-dvukhtrubnykh-sistem/",
+      "title": "Узел нижнего подключения для двухтрубных систем",
+      "source_ref": "turn478566view9",
+      "product_names": [
+        "Переходник с герметичной прокладкой MVI 1/2\"*3/4\" (под конус, для двухтрубных систем), шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    }
+  ],
+  "excluded_not_in_enrichment": [
+    "TR.115.04",
+    "TR.313.04",
+    "TR.314.04",
+    "TR.313.05",
+    "TR.311.04",
+    "TR.315.04",
+    "TR.720.04",
+    "TR.440.0505"
+  ],
+  "notes": [
+    "SKU verified against official MVI listing page.",
+    "Product dimensions and displayed title may be confirmed as shown; no extrapolation of hidden technical specs.",
+    "Image identity remains pending individual confirmation."
+  ]
+}
