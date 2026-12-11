@@ -1,0 +1,319 @@
+{
+  "products": [
+    {
+      "sku": "BL.220.04",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI с наклонным штоком 1/2\"",
+      "description": "Запорно-регулирующий балансировочный клапан для гидравлической настройки и балансировки отопительных контуров. Исполнение с наклонным штоком; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/"
+    },
+    {
+      "sku": "BL.220.05",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI с наклонным штоком 3/4\"",
+      "description": "Запорно-регулирующий балансировочный клапан для гидравлической настройки и балансировки отопительных контуров. Исполнение с наклонным штоком; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/"
+    },
+    {
+      "sku": "BL.220.06",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI с наклонным штоком 1\"",
+      "description": "Запорно-регулирующий балансировочный клапан для гидравлической настройки и балансировки отопительных контуров. Исполнение с наклонным штоком; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/"
+    },
+    {
+      "sku": "BL.220.07",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI с наклонным штоком 1 1/4\"",
+      "description": "Запорно-регулирующий балансировочный клапан для гидравлической настройки и балансировки отопительных контуров. Исполнение с наклонным штоком; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/"
+    },
+    {
+      "sku": "BL.220.08",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI с наклонным штоком 1 1/2\"",
+      "description": "Запорно-регулирующий балансировочный клапан для гидравлической настройки и балансировки отопительных контуров. Исполнение с наклонным штоком; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/"
+    },
+    {
+      "sku": "BL.220.09",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI с наклонным штоком 2\"",
+      "description": "Запорно-регулирующий балансировочный клапан для гидравлической настройки и балансировки отопительных контуров. Исполнение с наклонным штоком; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/"
+    },
+    {
+      "sku": "BL.230.08",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN040",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.09",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN050",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.10",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN065",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.11",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN080",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.12",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN100",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.13",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN125",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.14",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN150",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.15",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN200",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.230.16",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI фланцевый, PN16 DN250",
+      "description": "Фланцевый запорно-регулирующий клапан для гидравлической балансировки трубопроводных систем. Исполнение PN16; номинальный диаметр DN указан в наименовании. Корпус — чугун.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-flantsevyy/"
+    },
+    {
+      "sku": "BL.210.04",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI PN25 1/2\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.210.05",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI PN25 3/4\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.210.06",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI PN25 1\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.210.07",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI PN25 1 1/4\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.210.08",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI PN25 1 1/2\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.210.09",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI PN25 2\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.200.04",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI PN20 1/2\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.110.04",
+      "brand": "MVI",
+      "name": "Клапан балансировочный комбинированный MVI 1/2\", с входом для датчика температуры",
+      "description": "Комбинированный балансировочный клапан для настройки расхода теплоносителя в гидравлическом контуре. Конструкция предусматривает вход для подключения датчика температуры.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/kombinirovannyy-balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.110.05",
+      "brand": "MVI",
+      "name": "Клапан балансировочный комбинированный MVI 3/4\", с входом для датчика температуры",
+      "description": "Комбинированный балансировочный клапан для настройки расхода теплоносителя в гидравлическом контуре. Конструкция предусматривает вход для подключения датчика температуры.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/kombinirovannyy-balansirovochnyy-klapan-mvi/"
+    },
+    {
+      "sku": "BL.510.04",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 5-30 кПа 1/2\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 5–30 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.510.05",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 5-30 кПа 3/4\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 5–30 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.510.06",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 5-30 кПа 1\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 5–30 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.530.04",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 20-60 кПа 1/2\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 20–60 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.530.05",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 20-60 кПа 3/4\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 20–60 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.530.06",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 20-60 кПа 1\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 20–60 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.520.07",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 20-80 кПа 1 1/4\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 20–80 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.520.08",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 20-80 кПа 1 1/2\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 20–80 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.520.09",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 20-80 кПа 2\"",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 20–80 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.540.10",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 80-160 кПа DN065",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 80–160 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.540.11",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 80-160 кПа DN080",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 80–160 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.540.12",
+      "brand": "MVI",
+      "name": "Регулятор перепада давления MVI 80-160 кПа DN100",
+      "description": "Регулятор перепада давления для автоматического поддержания заданного перепада давления в гидравлическом контуре. Диапазон настройки 80–160 кПа; присоединительный размер указан в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-perepada-davleniya-mvi/"
+    },
+    {
+      "sku": "BL.610.04",
+      "brand": "MVI",
+      "name": "Регулятор расхода MVI, PN16 1/2\"",
+      "description": "Регулятор расхода для настройки и ограничения расчетного расхода теплоносителя в гидравлическом контуре. Номинальное давление и присоединительный размер указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-raskhoda/"
+    },
+    {
+      "sku": "BL.610.05",
+      "brand": "MVI",
+      "name": "Регулятор расхода MVI, PN16 3/4\"",
+      "description": "Регулятор расхода для настройки и ограничения расчетного расхода теплоносителя в гидравлическом контуре. Номинальное давление и присоединительный размер указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-raskhoda/"
+    },
+    {
+      "sku": "BL.610.06",
+      "brand": "MVI",
+      "name": "Регулятор расхода MVI, PN16 1\"",
+      "description": "Регулятор расхода для настройки и ограничения расчетного расхода теплоносителя в гидравлическом контуре. Номинальное давление и присоединительный размер указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-raskhoda/"
+    },
+    {
+      "sku": "BL.610.07",
+      "brand": "MVI",
+      "name": "Регулятор расхода MVI, PN16 1 1/4\"",
+      "description": "Регулятор расхода для настройки и ограничения расчетного расхода теплоносителя в гидравлическом контуре. Номинальное давление и присоединительный размер указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-raskhoda/"
+    },
+    {
+      "sku": "BL.611.04",
+      "brand": "MVI",
+      "name": "Регулятор расхода MVI, PN16 1/2\"",
+      "description": "Регулятор расхода для настройки и ограничения расчетного расхода теплоносителя в гидравлическом контуре. Номинальное давление и присоединительный размер указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/regulyator-raskhoda/"
+    },
+    {
+      "sku": "BL.250.06",
+      "brand": "MVI",
+      "name": "Ручной запорно-регулирующий балансировочный клапан MVI 1\"",
+      "description": "Балансировочный клапан для гидравлической настройки и регулирования распределения теплоносителя по отдельным контурам системы отопления. Присоединительный размер и номинальное давление указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/balansirovochnyy-klapan-mvi-s-naklonnym-shtokom/"
+    },
+    {
+      "sku": "BL.710.04",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI термостатический для ГВС PN25 1/2\"",
+      "description": "Термостатический балансировочный клапан для систем горячего водоснабжения. Предназначен для температурной балансировки циркуляционных контуров ГВС; присоединительный размер и PN указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/termostaticheskiy-balansirovochnyy-klapan-dlya-gvs/"
+    },
+    {
+      "sku": "BL.710.05",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI термостатический для ГВС PN25 3/4\"",
+      "description": "Термостатический балансировочный клапан для систем горячего водоснабжения. Предназначен для температурной балансировки циркуляционных контуров ГВС; присоединительный размер и PN указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/termostaticheskiy-balansirovochnyy-klapan-dlya-gvs/"
+    },
+    {
+      "sku": "BL.710.06",
+      "brand": "MVI",
+      "name": "Балансировочный клапан MVI термостатический для ГВС PN25 1\"",
+      "description": "Термостатический балансировочный клапан для систем горячего водоснабжения. Предназначен для температурной балансировки циркуляционных контуров ГВС; присоединительный размер и PN указаны в наименовании.",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/termostaticheskiy-balansirovochnyy-klapan-dlya-gvs/"
+    }
+  ]
+}
