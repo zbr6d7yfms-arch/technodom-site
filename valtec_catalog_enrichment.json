@@ -6056,6 +6056,413 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_105_mm_vtp789105.html",
       "technical_source": "Официальная карточка VALTEC: точный артикул, длина и резьбовые размеры подтверждены. https://valtec.ru/catalog/pribory_ucheta/komplektuyuschie_dlya_priborov_ucheta/vstavka_remontnaya_dlya_schetchika_vody_105_mm_vtp789105.html"
+    },
+    {
+      "sku": "VTp.712.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вентиль полипропиленовый, 20 мм",
+      "description": "Запорно-регулирующий вентиль с полипропиленовым корпусом для систем водоснабжения, отопления, пневматических и технологических установок. Монтаж производится методом раструбной сварки. Серия снята производителем с производства.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "body_material": "полипропилен",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 6000,
+        "mean_time_between_failures_cycles": 3000,
+        "repairable": true,
+        "kv_max_m3_h": 3.95,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_vtp7120.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_vtp7120.html"
+    },
+    {
+      "sku": "VTp.712.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вентиль полипропиленовый, 25 мм",
+      "description": "Запорно-регулирующий вентиль с полипропиленовым корпусом для систем водоснабжения, отопления, пневматических и технологических установок. Монтаж производится методом раструбной сварки. Серия снята производителем с производства.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "body_material": "полипропилен",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 6000,
+        "mean_time_between_failures_cycles": 3000,
+        "repairable": true,
+        "kv_max_m3_h": 6.52,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_vtp7120.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_vtp7120.html"
+    },
+    {
+      "sku": "VTp.712.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вентиль полипропиленовый, 32 мм",
+      "description": "Запорно-регулирующий вентиль с полипропиленовым корпусом для систем водоснабжения, отопления, пневматических и технологических установок. Монтаж производится методом раструбной сварки. Серия снята производителем с производства.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "body_material": "полипропилен",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 6000,
+        "mean_time_between_failures_cycles": 3000,
+        "repairable": true,
+        "kv_max_m3_h": 10.22,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_vtp7120.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_vtp7120.html"
+    },
+    {
+      "sku": "VTp.799.E.020040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект сварочного оборудования VALTEC ER-04, 20–40 мм",
+      "description": "Комплект для ручной полифузионной сварки напорных полипропиленовых систем. Аппарат мощностью 1200 Вт рассчитан на трубы диаметром 20–40 мм; в комплект входят аппарат, подставка, насадки 20–40 мм, ножницы, инструмент для насадок, рулетка и уровень с монтажными пробками.",
+      "technical_specs": {
+        "model": "ER-04",
+        "power_w": 1200,
+        "pipe_diameter_range_mm": "20–40",
+        "maximum_pipe_diameter_mm": 40,
+        "kit_contents": [
+          "сварочный аппарат",
+          "подставка",
+          "насадки 20–40 мм",
+          "ножницы",
+          "инструмент для установки насадок",
+          "рулетка 2 м",
+          "уровень и пробки для монтажа водорозеток"
+        ],
+        "case": "металлический"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_svarochnogo_oborudovaniya_er_04_vtp799e.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_svarochnogo_oborudovaniya_er_04_vtp799e.html"
+    },
+    {
+      "sku": "VTp.799.E.050075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект сварочного оборудования VALTEC ER-03, 50–75 мм",
+      "description": "Комплект для ручной полифузионной сварки напорных полипропиленовых систем. Аппарат мощностью 2000 Вт предназначен для сварки труб диаметром до 125 мм; в комплект входят аппарат, насадки 50, 63 и 75 мм, опора со струбциной, цилиндрическая отвертка и шестигранник.",
+      "technical_specs": {
+        "model": "ER-03",
+        "power_w": 2000,
+        "pipe_diameter_range_mm": "50–75",
+        "maximum_pipe_diameter_mm": 125,
+        "kit_contents": [
+          "сварочный аппарат",
+          "насадки 50, 63 и 75 мм",
+          "опора со струбциной",
+          "цилиндрическая отвертка",
+          "шестигранник"
+        ],
+        "case": "металлический"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_svarochnogo_oborudovaniya_er_04_vtp799e.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_svarochnogo_oborudovaniya_er_04_vtp799e.html"
+    },
+    {
+      "sku": "VTp.797.W.000110",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 110 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 110,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 20 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 25 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 32 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 40 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 40,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 50 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 50,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 63 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 63,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 75 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 75,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.797.W.000090",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект насадок для сварки полипропилена, 90 мм",
+      "description": "Комплект сменных насадок для полифузионной сварки полипропиленовых труб. Включает насадку для трубы, насадку для фитинга и соединительный винт. Изготовлен в соответствии с немецким стандартом DVS 2208; рабочие поверхности покрыты тефлоновой краской, устойчивой к механическому воздействию.",
+      "technical_specs": {
+        "diameter_mm": 90,
+        "standard": "DVS 2208",
+        "coating": "тефлоновое покрытие",
+        "set_contents": [
+          "насадка для трубы",
+          "насадка для фитинга",
+          "соединительный винт"
+        ]
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_nasadok_dlya_svarki_polipropilena.html"
+    },
+    {
+      "sku": "VTp.795.0.2025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Торцеватель для армированной полипропиленовой трубы, 20 × 25 мм",
+      "description": "Инструмент для подготовки к раструбной сварке полипропиленовых труб VALTEC PP-ALUX, армированных алюминием. Удаляет алюминиевую прослойку на срезе трубы на глубину 1–2 мм, исключая контакт алюминия с водой в зоне сварного соединения.",
+      "technical_specs": {
+        "pipe_diameters_mm": "20 × 25 мм",
+        "application": "торцевание армированных PP-ALUX труб",
+        "aluminum_removal_depth_mm": "1–2",
+        "type": "ручной торцеватель"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_vtp7950.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_vtp7950.html"
+    },
+    {
+      "sku": "VTp.795.0.3240",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Торцеватель для армированной полипропиленовой трубы, 32 × 40 мм",
+      "description": "Инструмент для подготовки к раструбной сварке полипропиленовых труб VALTEC PP-ALUX, армированных алюминием. Удаляет алюминиевую прослойку на срезе трубы на глубину 1–2 мм, исключая контакт алюминия с водой в зоне сварного соединения.",
+      "technical_specs": {
+        "pipe_diameters_mm": "32 × 40 мм",
+        "application": "торцевание армированных PP-ALUX труб",
+        "aluminum_removal_depth_mm": "1–2",
+        "type": "ручной торцеватель"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_vtp7950.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_vtp7950.html"
+    },
+    {
+      "sku": "VTp.795.E.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Торцеватель для армированной трубы под электроинструмент, 20 мм",
+      "description": "Торцеватель-насадка для удаления алюминиевой фольги на срезе полипропиленовых труб с внутренним армированием перед сваркой. Обрабатывает торец на глубину до 2 мм, имеет сменный нож и стандартный хвостовик SDS+, совместимый с большинством патронов электроинструмента.",
+      "technical_specs": {
+        "pipe_diameter_mm": 20,
+        "tool_shank": "SDS+",
+        "aluminum_removal_depth_mm": 2,
+        "replaceable_blade": true,
+        "type": "насадка-торцеватель"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html"
+    },
+    {
+      "sku": "VTp.795.E.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Торцеватель для армированной трубы под электроинструмент, 25 мм",
+      "description": "Торцеватель-насадка для удаления алюминиевой фольги на срезе полипропиленовых труб с внутренним армированием перед сваркой. Обрабатывает торец на глубину до 2 мм, имеет сменный нож и стандартный хвостовик SDS+, совместимый с большинством патронов электроинструмента.",
+      "technical_specs": {
+        "pipe_diameter_mm": 25,
+        "tool_shank": "SDS+",
+        "aluminum_removal_depth_mm": 2,
+        "replaceable_blade": true,
+        "type": "насадка-торцеватель"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html"
+    },
+    {
+      "sku": "VTp.795.E.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Торцеватель для армированной трубы под электроинструмент, 32 мм",
+      "description": "Торцеватель-насадка для удаления алюминиевой фольги на срезе полипропиленовых труб с внутренним армированием перед сваркой. Обрабатывает торец на глубину до 2 мм, имеет сменный нож и стандартный хвостовик SDS+, совместимый с большинством патронов электроинструмента.",
+      "technical_specs": {
+        "pipe_diameter_mm": 32,
+        "tool_shank": "SDS+",
+        "aluminum_removal_depth_mm": 2,
+        "replaceable_blade": true,
+        "type": "насадка-торцеватель"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html"
+    },
+    {
+      "sku": "VTp.795.E.040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Торцеватель для армированной трубы под электроинструмент, 40 мм",
+      "description": "Торцеватель-насадка для удаления алюминиевой фольги на срезе полипропиленовых труб с внутренним армированием перед сваркой. Обрабатывает торец на глубину до 2 мм, имеет сменный нож и стандартный хвостовик SDS+, совместимый с большинством патронов электроинструмента.",
+      "technical_specs": {
+        "pipe_diameter_mm": 40,
+        "tool_shank": "SDS+",
+        "aluminum_removal_depth_mm": 2,
+        "replaceable_blade": true,
+        "type": "насадка-торцеватель"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html"
+    },
+    {
+      "sku": "VTp.795.E.050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Торцеватель для армированной трубы под электроинструмент, 50 мм",
+      "description": "Торцеватель-насадка для удаления алюминиевой фольги на срезе полипропиленовых труб с внутренним армированием перед сваркой. Обрабатывает торец на глубину до 2 мм, имеет сменный нож и стандартный хвостовик SDS+, совместимый с большинством патронов электроинструмента.",
+      "technical_specs": {
+        "pipe_diameter_mm": 50,
+        "tool_shank": "SDS+",
+        "aluminum_removal_depth_mm": 2,
+        "replaceable_blade": true,
+        "type": "насадка-торцеватель"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/svarochnye_apparaty/torcevatel_dlya_armirovannoj_truby_pod_lektroinstrument_vtp795e.html"
     }
   ],
   "review_queue": [
@@ -6074,6 +6481,14 @@
     {
       "sku": "VTp.792.0.0",
       "reason": "Артикул не найден в официальном каталоге VALTEC. Требуется уточнение по исходному прайсу."
+    },
+    {
+      "sku": "VTp.798.C.020040",
+      "reason": "Артикул сварочного аппарата VTp.798.C.020040 не найден в доступном официальном каталоге VALTEC. Нужна дополнительная сверка модели и комплектации."
+    },
+    {
+      "sku": "VTp.799.L.020032",
+      "reason": "Официальный технический каталог подтверждает комплект VTp.799.L с насадками 20, 25 и 32 мм, но полный артикул .020032 не указан. До подтверждения точного SKU не обогащать автоматически."
     }
   ]
 }
