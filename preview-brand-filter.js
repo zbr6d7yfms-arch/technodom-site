@@ -1,9 +1,23 @@
 (function(){
+  // Общая карточка товара: только артикул, наименование, фото и описание.
   const toolsBar=document.querySelector(".catalog-tools");
   const count=document.getElementById("productCount");
   const search=document.getElementById("productFilter");
-  if(!toolsBar||!count||!search||typeof applyFilter!=="function") return;
+  const grid=document.getElementById("productGrid");
+  const more=document.getElementById("loadMore");
 
+  function loadSearch(){
+    if(document.querySelector('script[data-site-search]')) return;
+    const script=document.createElement("script");
+    script.src="preview-site-search.js";
+    script.dataset.siteSearch="true";
+    document.body.appendChild(script);
+  }
+  loadSearch();
+
+  if(!toolsBar||!count||!search||!grid||typeof applyFilter!=="function") return;
+
+  const oldApplyFilter=window.applyFilter;
   const brandSelect=document.createElement("select");
   brandSelect.id="brandFilter";
   brandSelect.className="brand-filter";
@@ -11,58 +25,57 @@
   brandSelect.add(new Option("Все бренды",""));
   toolsBar.insertBefore(brandSelect,count);
 
-  search.removeEventListener("input",applyFilter);
-
-  // Исключённые бренды не должны попадать ни в выдачу, ни в список фильтра.
-  const EXCLUDED_BRANDS=["МИРПЛАСТ","КРОСС","AQUALINK","ERAL","ЭРАЛ"];
-  function isExcludedProduct(p){
-    const brand=String(p.brand||"").toLocaleUpperCase("ru");
-    const name=String(p.name||"").toLocaleUpperCase("ru");
-    return EXCLUDED_BRANDS.some(term=>brand.includes(term)||name.includes(term));
+  function makeCard(p){
+    const card=document.createElement("article");
+    card.className="product-card";
+    const media=document.createElement("div");
+    media.className="product-media";
+    const imageUrl=String(p.image||"").trim();
+    if(imageUrl && (/^https?:\/\//i.test(imageUrl)||/^(?!javascript:)[./a-z0-9_-]/i.test(imageUrl))){
+      const img=document.createElement("img");
+      img.src=imageUrl;
+      img.alt=p.name||"Фотография товара";
+      img.loading="lazy";
+      img.onerror=function(){media.replaceChildren();const placeholder=document.createElement("span");placeholder.className="product-placeholder";placeholder.textContent="Фотография уточняется";media.append(placeholder);};
+      media.append(img);
+    }else{
+      const placeholder=document.createElement("span");
+      placeholder.className="product-placeholder";
+      placeholder.textContent="Фотография уточняется";
+      media.append(placeholder);
+    }
+    const sku=document.createElement("span");
+    sku.className="product-sku";
+    sku.textContent="АРТИКУЛ: "+(p.sku||"—");
+    const title=document.createElement("h3");
+    title.textContent=p.name||"Наименование уточняется";
+    const description=document.createElement("p");
+    description.className="product-description";
+    description.textContent=String(p.description||"").trim()||"Описание будет добавлено после сверки с производителем.";
+    card.append(media,sku,title,description);
+    return card;
   }
 
-  // В карточках подкатегорий показываем фактическую цену и единицу измерения из каталога.
-  // Все страницы подкатегорий подключают этот общий скрипт.
   window.renderProducts=function(){
-    grid.innerHTML="";
-    for(const p of filteredProducts.slice(0,visibleCount)){
-      const card=document.createElement("article");
-      card.className="product-card";
-      const sku=document.createElement("span");
-      sku.className="product-sku";
-      sku.textContent="АРТИКУЛ: "+(p.sku||"—");
-      const title=document.createElement("h3");
-      title.textContent=p.name||"Товар";
-      const brand=document.createElement("p");
-      brand.className="product-brand";
-      brand.textContent=p.brand&&p.brand!=="Бренд не указан"?"Бренд: "+p.brand:"";
-      const price=document.createElement("div");
-      price.className="product-price";
-      const numericPrice=Number(p.price);
-      if(Number.isFinite(numericPrice)&&numericPrice>0){
-        price.textContent=new Intl.NumberFormat("ru-RU",{minimumFractionDigits:2,maximumFractionDigits:2}).format(numericPrice)+" ₽";
-        const unit=document.createElement("small");
-        unit.textContent=" за "+(p.unit||"ед.");
-        price.append(unit);
-      }else{
-        price.textContent="Цена по запросу";
-      }
-      const link=document.createElement("a");
-      link.className="product-request";
-      link.textContent="Запросить цену";
-      link.href="mailto:technodom.pro@bk.ru?subject="+encodeURIComponent("Запрос цены: "+(p.sku||"")+" "+(p.name||""));
-      card.append(sku,title,brand,price,link);
-      grid.append(card);
-    }
+    grid.replaceChildren();
+    for(const p of filteredProducts.slice(0,visibleCount)) grid.append(makeCard(p));
     count.textContent="Найдено товаров: "+filteredProducts.length;
-    more.hidden=visibleCount>=filteredProducts.length;
+    if(more) more.hidden=visibleCount>=filteredProducts.length;
   };
+
+  function populateBrands(){
+    const brands=[...new Set(allProducts.map(p=>String(p.brand||"").trim()).filter(b=>b&&b!=="Бренд не указан"))]
+      .sort((a,b)=>a.localeCompare(b,"ru"));
+    const selected=brandSelect.value;
+    brandSelect.replaceChildren(new Option("Все бренды",""));
+    brands.forEach(brand=>brandSelect.add(new Option(brand,brand)));
+    if(brands.includes(selected)) brandSelect.value=selected;
+  }
 
   function applyCombinedFilter(){
     const q=search.value.trim().toLocaleLowerCase("ru");
     const selectedBrand=brandSelect.value;
-    const allowedProducts=allProducts.filter(p=>!isExcludedProduct(p));
-    filteredProducts=allowedProducts.filter(p=>{
+    filteredProducts=allProducts.filter(p=>{
       const brand=String(p.brand||"").trim();
       const matchesBrand=!selectedBrand||brand===selectedBrand;
       const matchesQuery=!q||
@@ -72,24 +85,24 @@
       return matchesBrand&&matchesQuery;
     });
     visibleCount=PAGE_SIZE;
-    renderProducts();
+    window.renderProducts();
   }
 
+  if(oldApplyFilter) search.removeEventListener("input",oldApplyFilter);
+  window.applyFilter=applyCombinedFilter;
   search.addEventListener("input",applyCombinedFilter);
   brandSelect.addEventListener("change",applyCombinedFilter);
 
-  const observer=new MutationObserver(()=>{
-    if(count.textContent.startsWith("Найдено товаров:")){
-      const brands=[...new Set(allProducts
-        .filter(p=>!isExcludedProduct(p))
-        .map(p=>String(p.brand||"").trim())
-        .filter(b=>b&&b!=="Бренд не указан"))]
-        .sort((a,b)=>a.localeCompare(b,"ru"));
-      brandSelect.replaceChildren(new Option("Все бренды",""));
-      for(const brand of brands) brandSelect.add(new Option(brand,brand));
-      applyCombinedFilter();
-      observer.disconnect();
-    }
-  });
-  observer.observe(count,{childList:true,subtree:true,characterData:true});
+  // Первый вызов applyFilter произойдёт после загрузки товаров из JSON.
+  const originalFetch=window.fetch;
+  if(typeof originalFetch==="function"){
+    const observer=new MutationObserver(()=>{
+      if(Array.isArray(allProducts)&&allProducts.length){
+        populateBrands();
+        applyCombinedFilter();
+        observer.disconnect();
+      }
+    });
+    observer.observe(count,{childList:true,subtree:true,characterData:true});
+  }
 })();
