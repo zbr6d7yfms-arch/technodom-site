@@ -3527,93 +3527,156 @@
     },
     {
       "sku": "PA15008P",
-      "name": "Заглушка  20 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 20",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15010P",
-      "name": "Заглушка  25 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 25",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15012P",
-      "name": "Заглушка  32 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 32",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15014P",
-      "name": "Заглушка  40 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 40",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15016P",
-      "name": "Заглушка  50 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 50",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15018P",
-      "name": "Заглушка  63 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 63",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15020P",
-      "name": "Заглушка  75 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 75",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15022P",
-      "name": "Заглушка  90 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 90",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA15024",
-      "name": "Заглушка 110 PPR PRO AQUA, шт",
+      "name": "PP-R Заглушка Белая 110",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150.",
+      "image": "https://www.proaqua.pro/upload/iblock/b20/wpr2j2rkoyxyr8109thn3oaen0v8ptt5/005208.JPG"
     },
     {
       "sku": "PA54008P",
@@ -7121,93 +7184,147 @@
     },
     {
       "sku": "PA15024G",
-      "name": "Заглушка 110 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 110",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15008PG",
-      "name": "Заглушка 20 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 20",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15010PG",
-      "name": "Заглушка 25 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 25",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15012PG",
-      "name": "Заглушка 32 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 32",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15014PG",
-      "name": "Заглушка 40 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 40",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15016PG",
-      "name": "Заглушка 50 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 50",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15018PG",
-      "name": "Заглушка 63 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 63",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15020PG",
-      "name": "Заглушка 75 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 75",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15022PG",
-      "name": "Заглушка 90 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка Серая 90",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая заглушка PRO AQUA для герметичного перекрытия конца трубопровода в системах внутреннего холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R заглушка, семейство PA150."
     },
     {
       "sku": "PA15508PG",
@@ -12944,17 +13061,23 @@
     },
     {
       "sku": "AX6001634.EK",
-      "name": "Муфта евроконус с накидной гайкой 16x3/4 PRO AQUA, шт",
+      "name": "Муфта евроконус с накидной гайкой 16x3/4",
       "brand": "PRO AQUA",
-      "description": "Евроконус PRO AQUA для подключения трубы к коллекторному или распределительному узлу с соответствующим евроконусным соединением. Размер трубы и резьба указаны в наименовании; совместимость проверяйте по типоразмеру узла.",
+      "description": "Латунная аксиальная муфта PRO AQUA с накидной гайкой под евроконус 3/4 для подключения труб PE-Xa и PE-RT к коллекторам и другим элементам с наружной резьбой 3/4.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 3 мм"
-        ]
+        ],
+        "material": "латунь CW617N (EN 12165)",
+        "connection": "аксиальная x евроконус 3/4",
+        "pipe_size": "16 x 2,2",
+        "max_working_pressure": "10 бар",
+        "max_working_temperature": "+95 °C",
+        "service_life": "50 лет"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/latunnye-aksialnye-fitingi/mufta-s-nakidnoy-gaykoy-evrokonus/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта с накидной гайкой Евроконус AX6001634.EK."
     },
     {
       "sku": "PA65000P",
@@ -13136,183 +13259,273 @@
     },
     {
       "sku": "PERT1RD16100",
-      "name": "Труба полимерная PRO AQUA PE-RT 16x2  8бар бухта 100м (красная), м",
+      "name": "Труба AquaTech PE-RT однослойная Красная 16x2 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Однослойная труба PRO AQUA AquaTech PE-RT красного цвета для систем холодного и горячего водоснабжения. При отсутствии ограничений по содержанию растворённого кислорода допускается применение в системах водяного тёплого пола и стен.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "PE-RT",
+        "construction": "однослойная",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-odnosloynaya-krasnaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaTech PE-RT однослойная красная, семейство PERT1RD/PERT1R."
     },
     {
       "sku": "PERT1RD16200",
-      "name": "Труба полимерная PRO AQUA PE-RT 16x2  8бар бухта 200м (красная), м",
+      "name": "Труба AquaTech PE-RT однослойная Красная 16x2 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Однослойная труба PRO AQUA AquaTech PE-RT красного цвета для систем холодного и горячего водоснабжения. При отсутствии ограничений по содержанию растворённого кислорода допускается применение в системах водяного тёплого пола и стен.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "PE-RT",
+        "construction": "однослойная",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-odnosloynaya-krasnaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaTech PE-RT однослойная красная, семейство PERT1RD/PERT1R."
     },
     {
       "sku": "PERT1RD16300",
-      "name": "Труба полимерная PRO AQUA PE-RT 16x2  8бар бухта 300м (красная), м",
+      "name": "Труба AquaTech PE-RT однослойная Красная 16x2 300м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Однослойная труба PRO AQUA AquaTech PE-RT красного цвета для систем холодного и горячего водоснабжения. При отсутствии ограничений по содержанию растворённого кислорода допускается применение в системах водяного тёплого пола и стен.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 300
+        "length_m": 300,
+        "material": "PE-RT",
+        "construction": "однослойная",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-odnosloynaya-krasnaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaTech PE-RT однослойная красная, семейство PERT1RD/PERT1R."
     },
     {
       "sku": "PERT1RD16600",
-      "name": "Труба полимерная PRO AQUA PE-RT 16x2  8бар бухта 600м (красная), м",
+      "name": "Труба AquaTech PE-RT однослойная Красная 16x2 600м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Однослойная труба PRO AQUA AquaTech PE-RT красного цвета для систем холодного и горячего водоснабжения. При отсутствии ограничений по содержанию растворённого кислорода допускается применение в системах водяного тёплого пола и стен.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 600
+        "length_m": 600,
+        "material": "PE-RT",
+        "construction": "однослойная",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-odnosloynaya-krasnaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaTech PE-RT однослойная красная, семейство PERT1RD/PERT1R."
     },
     {
       "sku": "PERT1R20100",
-      "name": "Труба полимерная PRO AQUA PE-RT 20x2  6бар бухта 100м (красная), м",
+      "name": "Труба AquaTech PE-RT однослойная Красная 20x2 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Однослойная труба PRO AQUA AquaTech PE-RT красного цвета для систем холодного и горячего водоснабжения. При отсутствии ограничений по содержанию растворённого кислорода допускается применение в системах водяного тёплого пола и стен.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "PE-RT",
+        "construction": "однослойная",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "6 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-odnosloynaya-krasnaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaTech PE-RT однослойная красная, семейство PERT1RD/PERT1R."
     },
     {
       "sku": "PERT1R20200",
-      "name": "Труба полимерная PRO AQUA PE-RT 20x2  6бар бухта 200м (красная), м",
+      "name": "Труба AquaTech PE-RT однослойная Красная 20x2 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Однослойная труба PRO AQUA AquaTech PE-RT красного цвета для систем холодного и горячего водоснабжения. При отсутствии ограничений по содержанию растворённого кислорода допускается применение в системах водяного тёплого пола и стен.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "PE-RT",
+        "construction": "однослойная",
+        "color": "красный",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "6 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-odnosloynaya-krasnaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaTech PE-RT однослойная красная, семейство PERT1RD/PERT1R."
     },
     {
       "sku": "PERT5O16100",
-      "name": "Труба полимерная PRO AQUA PE-RT с антидиф. слоем 16x2  8бар бухта 100м (оранжевая), м",
+      "name": "Труба AquaFloor PE-RT EVOH пятислойная Оранжевая 16x2 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA AquaFloor PE-RT с кислородным барьером EVOH для систем водяного тёплого пола и низкотемпературного отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "color": "оранжевый",
+        "oxygen_barrier": "EVOH",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-oranzhevaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-RT EVOH пятислойная оранжевая, семейство PERT5O."
     },
     {
       "sku": "PERT5O16200",
-      "name": "Труба полимерная PRO AQUA PE-RT с антидиф. слоем 16x2  8бар бухта 200м (оранжевая), м",
+      "name": "Труба AquaFloor PE-RT EVOH пятислойная Оранжевая 16x2 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA AquaFloor PE-RT с кислородным барьером EVOH для систем водяного тёплого пола и низкотемпературного отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "color": "оранжевый",
+        "oxygen_barrier": "EVOH",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-oranzhevaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-RT EVOH пятислойная оранжевая, семейство PERT5O."
     },
     {
       "sku": "PERT5O16300",
-      "name": "Труба полимерная PRO AQUA PE-RT с антидиф. слоем 16x2  8бар бухта 300м (оранжевая), м",
+      "name": "Труба AquaFloor PE-RT EVOH пятислойная Оранжевая 16x2 300м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA AquaFloor PE-RT с кислородным барьером EVOH для систем водяного тёплого пола и низкотемпературного отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 300
+        "length_m": 300,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "color": "оранжевый",
+        "oxygen_barrier": "EVOH",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-oranzhevaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-RT EVOH пятислойная оранжевая, семейство PERT5O."
     },
     {
       "sku": "PERT5O16600",
-      "name": "Труба полимерная PRO AQUA PE-RT с антидиф. слоем 16x2  8бар бухта 600м (оранжевая), м",
+      "name": "Труба AquaFloor PE-RT EVOH пятислойная Оранжевая 16x2 600м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA AquaFloor PE-RT с кислородным барьером EVOH для систем водяного тёплого пола и низкотемпературного отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "16 × 2 мм"
         ],
-        "length_m": 600
+        "length_m": 600,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "color": "оранжевый",
+        "oxygen_barrier": "EVOH",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "8 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-oranzhevaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-RT EVOH пятислойная оранжевая, семейство PERT5O."
     },
     {
       "sku": "PERT5O20100",
-      "name": "Труба полимерная PRO AQUA PE-RT с антидиф. слоем 20x2  6бар бухта 100м (оранжевая), м",
+      "name": "Труба AquaFloor PE-RT EVOH пятислойная Оранжевая 20x2 100м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA AquaFloor PE-RT с кислородным барьером EVOH для систем водяного тёплого пола и низкотемпературного отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2 мм"
         ],
-        "length_m": 100
+        "length_m": 100,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "color": "оранжевый",
+        "oxygen_barrier": "EVOH",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "6 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-oranzhevaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-RT EVOH пятислойная оранжевая, семейство PERT5O."
     },
     {
       "sku": "PERT5O20200",
-      "name": "Труба полимерная PRO AQUA PE-RT с антидиф. слоем 20x2  6бар бухта 200м (оранжевая), м",
+      "name": "Труба AquaFloor PE-RT EVOH пятислойная Оранжевая 20x2 200м",
       "brand": "PRO AQUA",
-      "description": "Труба PRO AQUA PE-RT для систем напольного отопления и других низкотемпературных контуров. Диаметр, толщина стенки и длина бухты указаны в наименовании; рабочие параметры следует сверять с паспортом конкретной серии.",
+      "description": "Пятислойная труба PRO AQUA AquaFloor PE-RT с кислородным барьером EVOH для систем водяного тёплого пола и низкотемпературного отопления.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 2 мм"
         ],
-        "length_m": 200
+        "length_m": 200,
+        "material": "PE-RT/EVOH/PE-RT",
+        "construction": "пятислойная",
+        "color": "оранжевый",
+        "oxygen_barrier": "EVOH",
+        "max_working_temperature": "+90 °C",
+        "max_working_pressure": "6 бар",
+        "classes": "ХВ, 2, 4, 5",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-oranzhevaya-rossiya23/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: AquaFloor PE-RT EVOH пятислойная оранжевая, семейство PERT5O."
     },
     {
       "sku": "PRV-F25",
