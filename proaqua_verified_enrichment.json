@@ -3525,43 +3525,67 @@
     },
     {
       "sku": "PA54008P",
-      "name": "Компенсатор 20 (под сварку) PRO AQUA, шт",
+      "name": "PP-R Компенсатор Белый 20",
       "brand": "PRO AQUA",
-      "description": "Компенсатор PRO AQUA PP-R под сварку для компенсации температурных удлинений полипропиленового трубопровода. Диаметр и исполнение указаны в наименовании; размещение и монтаж выполняются с учётом проекта трубопровода.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый компенсатор PRO AQUA для компенсации линейного температурного расширения труб и снижения напряжений в трубопроводах систем водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/kompensator-polipropilenovyy-pro-aqua-pp-r21/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R компенсатор, серия PA54008P–PA54014P."
     },
     {
       "sku": "PA54010P",
-      "name": "Компенсатор 25 (под сварку) PRO AQUA, шт",
+      "name": "PP-R Компенсатор Белый 25",
       "brand": "PRO AQUA",
-      "description": "Компенсатор PRO AQUA PP-R под сварку для компенсации температурных удлинений полипропиленового трубопровода. Диаметр и исполнение указаны в наименовании; размещение и монтаж выполняются с учётом проекта трубопровода.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый компенсатор PRO AQUA для компенсации линейного температурного расширения труб и снижения напряжений в трубопроводах систем водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/kompensator-polipropilenovyy-pro-aqua-pp-r21/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R компенсатор, серия PA54008P–PA54014P."
     },
     {
       "sku": "PA54012P",
-      "name": "Компенсатор 32 (под сварку) PRO AQUA, шт",
+      "name": "PP-R Компенсатор Белый 32",
       "brand": "PRO AQUA",
-      "description": "Компенсатор PRO AQUA PP-R под сварку для компенсации температурных удлинений полипропиленового трубопровода. Диаметр и исполнение указаны в наименовании; размещение и монтаж выполняются с учётом проекта трубопровода.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый компенсатор PRO AQUA для компенсации линейного температурного расширения труб и снижения напряжений в трубопроводах систем водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/kompensator-polipropilenovyy-pro-aqua-pp-r21/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R компенсатор, серия PA54008P–PA54014P."
     },
     {
       "sku": "PA54014P",
-      "name": "Компенсатор 40 (под сварку) PRO AQUA, шт",
+      "name": "PP-R Компенсатор Белый 40",
       "brand": "PRO AQUA",
-      "description": "Компенсатор PRO AQUA PP-R под сварку для компенсации температурных удлинений полипропиленового трубопровода. Диаметр и исполнение указаны в наименовании; размещение и монтаж выполняются с учётом проекта трубопровода.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый компенсатор PRO AQUA для компенсации линейного температурного расширения труб и снижения напряжений в трубопроводах систем водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/kompensator-polipropilenovyy-pro-aqua-pp-r21/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R компенсатор, серия PA54008P–PA54014P."
     },
     {
       "sku": "PA17008P",
@@ -5945,271 +5969,493 @@
     },
     {
       "sku": "PA42009",
-      "name": "Вентиль 20 PRO AQUA, шт",
+      "name": "PP-R Клапан (вентиль) 90 градусов Белый 20",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый вентиль PRO AQUA для регулирования и полного перекрытия потока в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "вентиль",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ventil-polipropilenovyy-pro-aqua-90-gradusov-pp-r95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: клапан (вентиль) 90 градусов, серия PA420.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/0d6/frnr37902rsxqhl4eyyvye8t6xde32tw/600_600_1/002890.JPG"
     },
     {
       "sku": "PA42011",
-      "name": "Вентиль 25 PRO AQUA, шт",
+      "name": "PP-R Клапан (вентиль) 90 градусов Белый 25",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый вентиль PRO AQUA для регулирования и полного перекрытия потока в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "вентиль",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ventil-polipropilenovyy-pro-aqua-90-gradusov-pp-r95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: клапан (вентиль) 90 градусов, серия PA420.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/0d6/frnr37902rsxqhl4eyyvye8t6xde32tw/600_600_1/002890.JPG"
     },
     {
       "sku": "PA40008",
-      "name": "Кран шаровый для г.в. 20 PRO AQUA, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Белый 20",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/733/jbidqsvgp4ufo4tehtq8inzis73axw1n/600_600_1/002905.JPG"
     },
     {
       "sku": "PA40010",
-      "name": "Кран шаровый для г.в. 25 PRO AQUA, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Белый 25",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/733/jbidqsvgp4ufo4tehtq8inzis73axw1n/600_600_1/002905.JPG"
     },
     {
       "sku": "PA40012",
-      "name": "Кран шаровый для г.в. 32 PRO AQUA, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Белый 32",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/733/jbidqsvgp4ufo4tehtq8inzis73axw1n/600_600_1/002905.JPG"
     },
     {
       "sku": "PA40014",
-      "name": "Кран шаровый для г.в. 40 PRO AQUA, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Белый 40",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/733/jbidqsvgp4ufo4tehtq8inzis73axw1n/600_600_1/002905.JPG"
     },
     {
       "sku": "PA40016",
-      "name": "Кран шаровый для г.в. 50 PRO AQUA, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Белый 50",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/733/jbidqsvgp4ufo4tehtq8inzis73axw1n/600_600_1/002905.JPG"
     },
     {
       "sku": "PA40018",
-      "name": "Кран шаровый для г.в. 63 PRO AQUA, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Белый 63",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/733/jbidqsvgp4ufo4tehtq8inzis73axw1n/600_600_1/002905.JPG"
     },
     {
       "sku": "PA40020",
-      "name": "Кран шаровый для г.в. 75 PRO AQUA, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Белый 75",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/733/jbidqsvgp4ufo4tehtq8inzis73axw1n/600_600_1/002905.JPG"
     },
     {
       "sku": "PA47008",
-      "name": "Обратный клапан 20 PPR PRO AQUA, шт",
+      "name": "PP-R Обратный клапан Белый 20",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обратный клапан PRO AQUA пропускает транспортируемую среду в одном направлении и препятствует обратному потоку в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "обратный",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obratnyy-klapan-polipropilenovyy-pro-aqua-pp-r999/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R обратный клапан, серия PA47008–PA47012.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/7bb/ly0a5n1x3il76wzuzf44a0fu2dzp4mpe/600_600_1/002931.JPG"
     },
     {
       "sku": "PA47010",
-      "name": "Обратный клапан 25 PPR PRO AQUA, шт",
+      "name": "PP-R Обратный клапан Белый 25",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обратный клапан PRO AQUA пропускает транспортируемую среду в одном направлении и препятствует обратному потоку в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "обратный",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obratnyy-klapan-polipropilenovyy-pro-aqua-pp-r999/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R обратный клапан, серия PA47008–PA47012.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/7bb/ly0a5n1x3il76wzuzf44a0fu2dzp4mpe/600_600_1/002931.JPG"
     },
     {
       "sku": "PA47012",
-      "name": "Обратный клапан 32 PPR PRO AQUA, шт",
+      "name": "PP-R Обратный клапан Белый 32",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обратный клапан PRO AQUA пропускает транспортируемую среду в одном направлении и препятствует обратному потоку в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "обратный",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obratnyy-klapan-polipropilenovyy-pro-aqua-pp-r999/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R обратный клапан, серия PA47008–PA47012.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/7bb/ly0a5n1x3il76wzuzf44a0fu2dzp4mpe/600_600_1/002931.JPG"
     },
     {
       "sku": "PA41008",
-      "name": "Прямой шар. кран д/от. 20х1/2\" PPR PRO AQUA, шт",
+      "name": "PP-R Шаровой кран для радиатора прямой Белый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Запорный кран PRO AQUA для управления потоком рабочей среды в трубопроводе. Тип подключения, размер и исполнение приведены в наименовании товара.",
+      "description": "Полипропиленовый шаровой кран PRO AQUA для подключения радиатора отопления, прямое исполнение. Предназначен для полного открытия или перекрытия потока теплоносителя, не для регулировки расхода.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 1 мм"
         ],
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "valve_type": "шаровой",
+        "connection_size": "20 x 1/2",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/polipropilenovyy-sharovoy-kran-pro-aqua-dlya-radiatora-pryamoy-pp-r66/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: шаровой кран для радиатора прямой, семейство PA410.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/824/sf0j2tr4zdve7yxckqkw2gnwtv1bfnz5/600_600_1/002882.JPG"
     },
     {
       "sku": "PA41010",
-      "name": "Прямой шар. кран д/от. 25х3/4\" PPR PRO AQUA, шт",
+      "name": "PP-R Шаровой кран для радиатора прямой Белый 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Запорный кран PRO AQUA для управления потоком рабочей среды в трубопроводе. Тип подключения, размер и исполнение приведены в наименовании товара.",
+      "description": "Полипропиленовый шаровой кран PRO AQUA для подключения радиатора отопления, прямое исполнение. Предназначен для полного открытия или перекрытия потока теплоносителя, не для регулировки расхода.",
       "technical_specs": {
         "dimensions_from_name": [
           "25 × 3 мм"
         ],
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "valve_type": "шаровой",
+        "connection_size": "25 x 3/4",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/polipropilenovyy-sharovoy-kran-pro-aqua-dlya-radiatora-pryamoy-pp-r66/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: шаровой кран для радиатора прямой, семейство PA410.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/824/sf0j2tr4zdve7yxckqkw2gnwtv1bfnz5/600_600_1/002882.JPG"
     },
     {
       "sku": "PA42108",
-      "name": "Угловой шар. кран д/от. 20х1/2\" PPR PRO AQUA, шт",
+      "name": "PP-R Шаровой кран для радиатора угловой Белый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Запорный кран PRO AQUA для управления потоком рабочей среды в трубопроводе. Тип подключения, размер и исполнение приведены в наименовании товара.",
+      "description": "Полипропиленовый шаровой кран PRO AQUA для подключения радиатора отопления, угловое исполнение. Предназначен для полного открытия или перекрытия потока теплоносителя, не для регулировки расхода.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 1 мм"
         ],
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "valve_type": "шаровой",
+        "connection_size": "20 x 1/2",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-dlya-radiatora-uglovoy-pp-r25/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: шаровой кран для радиатора угловой, семейство PA421.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/451/9e8l6gylf0jbt8rgemqfzehw8g3saf25/600_600_1/002885.JPG"
     },
     {
       "sku": "PA42110",
-      "name": "Угловой шар. кран д/от. 25х3/4\" PPR PRO AQUA, шт",
+      "name": "PP-R Шаровой кран для радиатора угловой Белый 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Запорный кран PRO AQUA для управления потоком рабочей среды в трубопроводе. Тип подключения, размер и исполнение приведены в наименовании товара.",
+      "description": "Полипропиленовый шаровой кран PRO AQUA для подключения радиатора отопления, угловое исполнение. Предназначен для полного открытия или перекрытия потока теплоносителя, не для регулировки расхода.",
       "technical_specs": {
         "dimensions_from_name": [
           "25 × 3 мм"
         ],
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "valve_type": "шаровой",
+        "connection_size": "25 x 3/4",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-dlya-radiatora-uglovoy-pp-r25/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: шаровой кран для радиатора угловой, семейство PA421.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/451/9e8l6gylf0jbt8rgemqfzehw8g3saf25/600_600_1/002885.JPG"
     },
     {
       "sku": "PA440008",
-      "name": "Фильтр сетчатый внутр./внутр.20 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый В-В Белый 20",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA440010",
-      "name": "Фильтр сетчатый внутр./внутр.25 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый В-В Белый 25",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA440012",
-      "name": "Фильтр сетчатый внутр./внутр.32 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый В-В Белый 32",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA440014",
-      "name": "Фильтр сетчатый внутр./внутр.40 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый В-В Белый 40",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA450008",
-      "name": "Фильтр сетчатый внутр./нар.20 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый Н-В Белый 20",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением наружная/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua-vnutrenniy-naruzhnyy99/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый Н-В, серия PA45.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/2c5/8sc05bjbpgr1kq1794978pw2r1ipjjzj/600_600_1/002901.JPG"
     },
     {
       "sku": "PA450010",
-      "name": "Фильтр сетчатый внутр./нар.25 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый Н-В Белый 25",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением наружная/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua-vnutrenniy-naruzhnyy99/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый Н-В, серия PA45.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/2c5/8sc05bjbpgr1kq1794978pw2r1ipjjzj/600_600_1/002901.JPG"
     },
     {
       "sku": "PA450012",
-      "name": "Фильтр сетчатый внутр./нар.32 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый Н-В Белый 32",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением наружная/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua-vnutrenniy-naruzhnyy99/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый Н-В, серия PA45.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/2c5/8sc05bjbpgr1kq1794978pw2r1ipjjzj/600_600_1/002901.JPG"
     },
     {
       "sku": "PA450014",
-      "name": "Фильтр сетчатый нар./внутр.40 PRO AQUA, шт",
+      "name": "PP-R Фильтр сетчатый Н-В Белый 40",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением наружная/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua-vnutrenniy-naruzhnyy99/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый Н-В, серия PA45.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/2c5/8sc05bjbpgr1kq1794978pw2r1ipjjzj/600_600_1/002901.JPG"
     },
     {
       "sku": "PA18508P",
@@ -6623,13 +6869,22 @@
     },
     {
       "sku": "PA42009G",
-      "name": "Вентиль РР 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Клапан (вентиль) 90 градусов Серый 20",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый вентиль PRO AQUA для регулирования и полного перекрытия потока в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "вентиль",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ventil-polipropilenovyy-pro-aqua-90-gradusov-pp-r95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: клапан (вентиль) 90 градусов, серия PA420."
     },
     {
       "sku": "PA42008G",
@@ -6817,63 +7072,105 @@
     },
     {
       "sku": "PA40008G",
-      "name": "Кран шаровый для г.в. 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Серый 20",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016."
     },
     {
       "sku": "PA40010G",
-      "name": "Кран шаровый для г.в. 25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Серый 25",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016."
     },
     {
       "sku": "PA40012G",
-      "name": "Кран шаровый для г.в. 32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Серый 32",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016."
     },
     {
       "sku": "PA40014G",
-      "name": "Кран шаровый для г.в. 40 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Серый 40",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016."
     },
     {
       "sku": "PA40016G",
-      "name": "Кран шаровый для г.в. 50 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Серый 50",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016."
     },
     {
       "sku": "PA40018G",
-      "name": "Кран шаровый для г.в. 63 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран полнопроходной Ultra Серый 63",
       "brand": "PRO AQUA",
-      "description": "Шаровой кран PRO AQUA для перекрытия потока в трубопроводной системе. Тип среды, присоединительный размер и конструктивное исполнение указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полнопроходной полипропиленовый шаровой кран PRO AQUA Ultra для полного перекрытия потока в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "полнопроходной шаровой",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-polnoprokhodnoy-pp-r29/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: кран Ultra полнопроходной, серия PA40008–PA40016."
     },
     {
       "sku": "PA17008PG",
@@ -8780,33 +9077,60 @@
     },
     {
       "sku": "PA47008G",
-      "name": "Обратный клапан 20 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Обратный клапан Серый 20",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обратный клапан PRO AQUA пропускает транспортируемую среду в одном направлении и препятствует обратному потоку в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "обратный",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obratnyy-klapan-polipropilenovyy-pro-aqua-pp-r999/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R обратный клапан, серия PA47008–PA47012."
     },
     {
       "sku": "PA47010G",
-      "name": "Обратный клапан 25 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Обратный клапан Серый 25",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обратный клапан PRO AQUA пропускает транспортируемую среду в одном направлении и препятствует обратному потоку в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "обратный",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obratnyy-klapan-polipropilenovyy-pro-aqua-pp-r999/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R обратный клапан, серия PA47008–PA47012."
     },
     {
       "sku": "PA47012G",
-      "name": "Обратный клапан 32 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Обратный клапан Серый 32",
       "brand": "PRO AQUA",
-      "description": "Элемент запорной или регулирующей арматуры PRO AQUA для инженерного трубопровода. Исполнение и присоединительные размеры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обратный клапан PRO AQUA пропускает транспортируемую среду в одном направлении и препятствует обратному потоку в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "valve_type": "обратный",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obratnyy-klapan-polipropilenovyy-pro-aqua-pp-r999/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R обратный клапан, серия PA47008–PA47012."
     },
     {
       "sku": "PA18510PG",
@@ -8947,37 +9271,55 @@
     },
     {
       "sku": "PA41008G",
-      "name": "Прямоточный шар. кран д/от. 20х1/2\" PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран для радиатора прямой Серый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Запорный кран PRO AQUA для управления потоком рабочей среды в трубопроводе. Тип подключения, размер и исполнение приведены в наименовании товара.",
+      "description": "Полипропиленовый шаровой кран PRO AQUA для подключения радиатора отопления, прямое исполнение. Предназначен для полного открытия или перекрытия потока теплоносителя, не для регулировки расхода.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 1 мм"
         ],
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "valve_type": "шаровой",
+        "connection_size": "20 x 1/2",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/polipropilenovyy-sharovoy-kran-pro-aqua-dlya-radiatora-pryamoy-pp-r66/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: шаровой кран для радиатора прямой, семейство PA410."
     },
     {
       "sku": "PA41010G",
-      "name": "Прямоточный шар. кран д/от. 25х3/4\" PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран для радиатора прямой Серый 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Запорный кран PRO AQUA для управления потоком рабочей среды в трубопроводе. Тип подключения, размер и исполнение приведены в наименовании товара.",
+      "description": "Полипропиленовый шаровой кран PRO AQUA для подключения радиатора отопления, прямое исполнение. Предназначен для полного открытия или перекрытия потока теплоносителя, не для регулировки расхода.",
       "technical_specs": {
         "dimensions_from_name": [
           "25 × 3 мм"
         ],
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "valve_type": "шаровой",
+        "connection_size": "25 x 3/4",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-radiatorov/polipropilenovyy-sharovoy-kran-pro-aqua-dlya-radiatora-pryamoy-pp-r66/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: шаровой кран для радиатора прямой, семейство PA410."
     },
     {
       "sku": "PA63010PG",
@@ -10824,20 +11166,29 @@
     },
     {
       "sku": "PA42108G",
-      "name": "Угловой шар. кран д/от. 20х1/2\" PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Шаровой кран для радиатора угловой Серый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Запорный кран PRO AQUA для управления потоком рабочей среды в трубопроводе. Тип подключения, размер и исполнение приведены в наименовании товара.",
+      "description": "Полипропиленовый шаровой кран PRO AQUA для подключения радиатора отопления, угловое исполнение. Предназначен для полного открытия или перекрытия потока теплоносителя, не для регулировки расхода.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 1 мм"
         ],
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "valve_type": "шаровой",
+        "connection_size": "20 x 1/2",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/polipropilenovyy-sharovoy-kran-pro-aqua-dlya-radiatora-uglovoy-pp-r25/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: шаровой кран для радиатора угловой, семейство PA421."
     },
     {
       "sku": "PA13524G",
@@ -11625,73 +11976,136 @@
     },
     {
       "sku": "PA440008G",
-      "name": "Фильтр сетчатый внутр./внутр.20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Фильтр сетчатый В-В Серый 20",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA440010G",
-      "name": "Фильтр сетчатый внутр./внутр.25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Фильтр сетчатый В-В Серый 25",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA440012G",
-      "name": "Фильтр сетчатый внутр./внутр.32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Фильтр сетчатый В-В Серый 32",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA440014G",
-      "name": "Фильтр сетчатый внутр./внутр.40 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Фильтр сетчатый В-В Серый 40",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением внутренняя/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua1/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый В-В, серия PA44."
     },
     {
       "sku": "PA450008G",
-      "name": "Фильтр сетчатый внутр./нар.20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Фильтр сетчатый Н-В Серый 20",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением наружная/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua-vnutrenniy-naruzhnyy99/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый Н-В, серия PA45."
     },
     {
       "sku": "PA450010G",
-      "name": "Фильтр сетчатый внутр./нар.25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Фильтр сетчатый Н-В Серый 25",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением наружная/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua-vnutrenniy-naruzhnyy99/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый Н-В, серия PA45."
     },
     {
       "sku": "PA450012G",
-      "name": "Фильтр сетчатый внутр./нар.32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Фильтр сетчатый Н-В Серый 32",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый сетчатый фильтр PRO AQUA с соединением наружная/внутренняя защищает трубопровод и оборудование от ржавчины, окалины, песка и других механических примесей.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "working_pressure": "10 бар",
+        "max_working_temperature": "+90 °C кратковременно",
+        "seal_material": "EPDM",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-polipropilenovyy-setchatyy-pro-aqua-vnutrenniy-naruzhnyy99/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R фильтр сетчатый Н-В, серия PA45."
     },
     {
       "sku": "PA70010G",
