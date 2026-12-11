@@ -9273,6 +9273,434 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_uglovoj_s_polusgonom_vt328n.html",
       "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_uglovoj_s_polusgonom_vt328n.html"
+    },
+    {
+      "sku": "VT.161.N.04",
+      "brand": "VALTEC",
+      "category": "09. Обратные клапана",
+      "unit": "шт",
+      "name": "Клапан обратный пружинный VALTEC никелированный, внутренняя–внутренняя резьба, 1/2″",
+      "description": "Пружинный обратный клапан с золотниковым механизмом для пропуска рабочей среды только в одном направлении. Корпус изготовлен из латуни CW617N методом объемного горячего штампования с никелированием; шток и тарелки золотника — из стеклонаполненного полиамида; пружина — нержавеющая сталь AISI 306. Монтаж допускается в любом положении.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "connection": "внутренняя–внутренняя",
+        "body_material": "латунь CW617N, никелированная",
+        "spool_material": "стеклонаполненный полиамид",
+        "spring_material": "нержавеющая сталь AISI 306",
+        "working_temperature_c": "−20…+90",
+        "nominal_pressure_bar": 40,
+        "minimum_working_pressure_bar": 0.05,
+        "service_life_years": 15,
+        "weight_g": 119
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html"
+    },
+    {
+      "sku": "VT.161.N.05",
+      "brand": "VALTEC",
+      "category": "09. Обратные клапана",
+      "unit": "шт",
+      "name": "Клапан обратный пружинный VALTEC никелированный, внутренняя–внутренняя резьба, 3/4″",
+      "description": "Пружинный обратный клапан с золотниковым механизмом для пропуска рабочей среды только в одном направлении. Корпус изготовлен из латуни CW617N методом объемного горячего штампования с никелированием; шток и тарелки золотника — из стеклонаполненного полиамида; пружина — нержавеющая сталь AISI 306. Монтаж допускается в любом положении.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "connection": "внутренняя–внутренняя",
+        "body_material": "латунь CW617N, никелированная",
+        "spool_material": "стеклонаполненный полиамид",
+        "spring_material": "нержавеющая сталь AISI 306",
+        "working_temperature_c": "−20…+90",
+        "nominal_pressure_bar": 40,
+        "minimum_working_pressure_bar": 0.05,
+        "service_life_years": 15,
+        "weight_g": 138
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html"
+    },
+    {
+      "sku": "VT.161.N.06",
+      "brand": "VALTEC",
+      "category": "09. Обратные клапана",
+      "unit": "шт",
+      "name": "Клапан обратный пружинный VALTEC никелированный, внутренняя–внутренняя резьба, 1″",
+      "description": "Пружинный обратный клапан с золотниковым механизмом для пропуска рабочей среды только в одном направлении. Корпус изготовлен из латуни CW617N методом объемного горячего штампования с никелированием; шток и тарелки золотника — из стеклонаполненного полиамида; пружина — нержавеющая сталь AISI 306. Монтаж допускается в любом положении.",
+      "technical_specs": {
+        "nominal_size": "1″",
+        "connection": "внутренняя–внутренняя",
+        "body_material": "латунь CW617N, никелированная",
+        "spool_material": "стеклонаполненный полиамид",
+        "spring_material": "нержавеющая сталь AISI 306",
+        "working_temperature_c": "−20…+90",
+        "nominal_pressure_bar": 40,
+        "minimum_working_pressure_bar": 0.05,
+        "service_life_years": 15,
+        "weight_g": 241
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html"
+    },
+    {
+      "sku": "VT.161.N.08",
+      "brand": "VALTEC",
+      "category": "09. Обратные клапана",
+      "unit": "шт",
+      "name": "Клапан обратный пружинный VALTEC никелированный, внутренняя–внутренняя резьба, 1½″",
+      "description": "Пружинный обратный клапан с золотниковым механизмом для пропуска рабочей среды только в одном направлении. Корпус изготовлен из латуни CW617N методом объемного горячего штампования с никелированием; шток и тарелки золотника — из стеклонаполненного полиамида; пружина — нержавеющая сталь AISI 306. Монтаж допускается в любом положении.",
+      "technical_specs": {
+        "nominal_size": "1½″",
+        "connection": "внутренняя–внутренняя",
+        "body_material": "латунь CW617N, никелированная",
+        "spool_material": "стеклонаполненный полиамид",
+        "spring_material": "нержавеющая сталь AISI 306",
+        "working_temperature_c": "−20…+90",
+        "nominal_pressure_bar": 25,
+        "minimum_working_pressure_bar": 0.05,
+        "service_life_years": 15,
+        "weight_g": 545
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html"
+    },
+    {
+      "sku": "VT.161.N.07",
+      "brand": "VALTEC",
+      "category": "09. Обратные клапана",
+      "unit": "шт",
+      "name": "Клапан обратный пружинный VALTEC никелированный, внутренняя–внутренняя резьба, 1¼″",
+      "description": "Пружинный обратный клапан с золотниковым механизмом для пропуска рабочей среды только в одном направлении. Корпус изготовлен из латуни CW617N методом объемного горячего штампования с никелированием; шток и тарелки золотника — из стеклонаполненного полиамида; пружина — нержавеющая сталь AISI 306. Монтаж допускается в любом положении.",
+      "technical_specs": {
+        "nominal_size": "1¼″",
+        "connection": "внутренняя–внутренняя",
+        "body_material": "латунь CW617N, никелированная",
+        "spool_material": "стеклонаполненный полиамид",
+        "spring_material": "нержавеющая сталь AISI 306",
+        "working_temperature_c": "−20…+90",
+        "nominal_pressure_bar": 25,
+        "minimum_working_pressure_bar": 0.05,
+        "service_life_years": 15,
+        "weight_g": 331
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html"
+    },
+    {
+      "sku": "VT.161.N.09",
+      "brand": "VALTEC",
+      "category": "09. Обратные клапана",
+      "unit": "шт",
+      "name": "Клапан обратный пружинный VALTEC никелированный, внутренняя–внутренняя резьба, 2″",
+      "description": "Пружинный обратный клапан с золотниковым механизмом для пропуска рабочей среды только в одном направлении. Корпус изготовлен из латуни CW617N методом объемного горячего штампования с никелированием; шток и тарелки золотника — из стеклонаполненного полиамида; пружина — нержавеющая сталь AISI 306. Монтаж допускается в любом положении.",
+      "technical_specs": {
+        "nominal_size": "2″",
+        "connection": "внутренняя–внутренняя",
+        "body_material": "латунь CW617N, никелированная",
+        "spool_material": "стеклонаполненный полиамид",
+        "spring_material": "нержавеющая сталь AISI 306",
+        "working_temperature_c": "−20…+90",
+        "nominal_pressure_bar": 25,
+        "minimum_working_pressure_bar": 0.05,
+        "service_life_years": 15,
+        "weight_g": 789
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/catalog/reguliruyuschaya_armatura/obratnye_klapany/obratnyj_klapan_nikelirovannyj_vt161n.html"
+    },
+    {
+      "sku": "VT.004.N.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Кран радиаторный двойной регулировки VALTEC (КРДП), 1/2″",
+      "description": "Радиаторный кран двойной регулировки для подключения и ручного регулирования расхода теплоносителя через отопительный прибор. Предназначен для настройки расчетного расхода и последующего отключения радиатора.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "кран радиаторный двойной регулировки",
+        "connection": "резьбовое",
+        "function": "ручная регулировка и отключение радиатора"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.004.N.05",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Кран радиаторный двойной регулировки VALTEC (КРДП), 3/4″",
+      "description": "Радиаторный кран двойной регулировки для подключения и ручного регулирования расхода теплоносителя через отопительный прибор. Предназначен для настройки расчетного расхода и последующего отключения радиатора.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "type": "кран радиаторный двойной регулировки",
+        "connection": "резьбовое",
+        "function": "ручная регулировка и отключение радиатора"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.007.N.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC угловой, 1/2″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — угловое.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "угловой регулирующий клапан",
+        "compact": false,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.007.LN.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC угловой компактный, 1/2″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — угловое, компактная конструкция.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "угловой регулирующий клапан",
+        "compact": true,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.007.N.05",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC угловой, 3/4″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — угловое.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "type": "угловой регулирующий клапан",
+        "compact": false,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.007.LN.05",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC угловой компактный, 3/4″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — угловое, компактная конструкция.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "type": "угловой регулирующий клапан",
+        "compact": true,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.008.N.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC прямой, 1/2″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — прямое.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "прямой регулирующий клапан",
+        "compact": false,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.008.LN.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC прямой компактный, 1/2″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — прямое, компактная конструкция.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "прямой регулирующий клапан",
+        "compact": true,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.008.N.05",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC прямой, 3/4″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — прямое.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "type": "прямой регулирующий клапан",
+        "compact": false,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.008.LN.05",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный регулирующий VALTEC прямой компактный, 3/4″",
+      "description": "Ручной регулирующий клапан для радиаторного отопления, предназначенный для настройки расхода теплоносителя и отключения отопительного прибора. Исполнение — прямое, компактная конструкция.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "type": "прямой регулирующий клапан",
+        "compact": true,
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.018.N.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный ручной регулирующий VALTEC мини, прямой, 1/2″",
+      "description": "Компактный ручной радиаторный клапан для регулирования и перекрытия потока теплоносителя через отопительный прибор. Прямое исполнение.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "прямой ручной регулирующий клапан мини",
+        "manual_adjustment": true,
+        "application": "радиаторное отопление"
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_2024_compressed.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/TechCat_2024_compressed.pdf"
+    },
+    {
+      "sku": "VT.019.N.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный настроечный VALTEC угловой, 1/2″",
+      "description": "Настроечный радиаторный клапан для монтажной балансировки расчетного расхода теплоносителя через отопительный прибор и его отключения от сети. Базовое исполнение N: муфтовое присоединение с внутренней резьбой и обычным полусгоном.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "угловой настроечный клапан",
+        "connection": "внутренняя резьба с обычным полусгоном",
+        "nominal_pressure_mpa": 1,
+        "max_temperature_c": 130,
+        "service_life_years": 15,
+        "kv_m3_h_by_turns": {
+          "1": 0.12,
+          "2": 0.45,
+          "3": 0.8,
+          "4": 1.25,
+          "1.5": 0.21,
+          "2.5": 0.63,
+          "3.5": 1.1
+        },
+        "weight_g": 151
+      },
+      "manufacturer_url": "https://valtec.ru/document/technical/VT.019-020-0425.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/technical/VT.019-020-0425.pdf"
+    },
+    {
+      "sku": "VT.019.N.05",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный настроечный VALTEC угловой, 3/4″",
+      "description": "Настроечный радиаторный клапан для монтажной балансировки расчетного расхода теплоносителя через отопительный прибор и его отключения от сети. Базовое исполнение N: муфтовое присоединение с внутренней резьбой и обычным полусгоном.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "type": "угловой настроечный клапан",
+        "connection": "внутренняя резьба с обычным полусгоном",
+        "nominal_pressure_mpa": 1,
+        "max_temperature_c": 130,
+        "service_life_years": 15,
+        "kv_m3_h_by_turns": {
+          "1": 0.12,
+          "2": 0.45,
+          "3": 0.8,
+          "4": 1.25,
+          "1.5": 0.21,
+          "2.5": 0.63,
+          "3.5": 1.1
+        },
+        "weight_g": 211
+      },
+      "manufacturer_url": "https://valtec.ru/document/technical/VT.019-020-0425.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/technical/VT.019-020-0425.pdf"
+    },
+    {
+      "sku": "VT.020.N.04",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный настроечный VALTEC прямой, 1/2″",
+      "description": "Настроечный радиаторный клапан для монтажной балансировки расчетного расхода теплоносителя через отопительный прибор и его отключения от сети. Базовое исполнение N: муфтовое присоединение с внутренней резьбой и обычным полусгоном.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "type": "прямой настроечный клапан",
+        "connection": "внутренняя резьба с обычным полусгоном",
+        "nominal_pressure_mpa": 1,
+        "max_temperature_c": 130,
+        "service_life_years": 15,
+        "kv_m3_h_by_turns": {
+          "1": 0.12,
+          "2": 0.45,
+          "3": 0.8,
+          "4": 1.25,
+          "1.5": 0.21,
+          "2.5": 0.63,
+          "3.5": 1.1
+        },
+        "weight_g": 159
+      },
+      "manufacturer_url": "https://valtec.ru/document/technical/VT.019-020-0425.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/technical/VT.019-020-0425.pdf"
+    },
+    {
+      "sku": "VT.020.N.05",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Клапан радиаторный настроечный VALTEC прямой, 3/4″",
+      "description": "Настроечный радиаторный клапан для монтажной балансировки расчетного расхода теплоносителя через отопительный прибор и его отключения от сети. Базовое исполнение N: муфтовое присоединение с внутренней резьбой и обычным полусгоном.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "type": "прямой настроечный клапан",
+        "connection": "внутренняя резьба с обычным полусгоном",
+        "nominal_pressure_mpa": 1,
+        "max_temperature_c": 130,
+        "service_life_years": 15,
+        "kv_m3_h_by_turns": {
+          "1": 0.12,
+          "2": 0.45,
+          "3": 0.8,
+          "4": 1.25,
+          "1.5": 0.21,
+          "2.5": 0.63,
+          "3.5": 1.1
+        },
+        "weight_g": 257
+      },
+      "manufacturer_url": "https://valtec.ru/document/technical/VT.019-020-0425.pdf",
+      "technical_source": "Официальный каталог/паспорт VALTEC: артикул, исполнение и размер подтверждены. https://valtec.ru/document/technical/VT.019-020-0425.pdf"
     }
   ],
   "review_queue": [
