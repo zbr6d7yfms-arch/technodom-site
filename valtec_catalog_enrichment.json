@@ -5908,6 +5908,38 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html",
       "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html"
+    },
+    {
+      "sku": "VTp.788.0.050110",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Резак роликовый для полипропиленовых труб, 50–110 мм",
+      "description": "Инструмент для резки однослойных и армированных полипропиленовых труб диаметром 50–110 мм. Роликовый механизм обеспечивает ровный срез без скоса. Для резки труб из других материалов не предназначен.",
+      "technical_specs": {
+        "pipe_diameter_range_mm": "50–110",
+        "cutting_mechanism": "роликовый",
+        "application": "однослойные и армированные полипропиленовые трубы"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/rezaki/rezak_dlya_polipropilenovyh_trub.html",
+      "technical_source": "Официальный каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/instrument/rezaki/rezak_dlya_polipropilenovyh_trub.html"
+    },
+    {
+      "sku": "VTp.792.M.04R",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Комплект пробок полипропиленовых с резьбой, 1/2″",
+      "description": "Комплект длинных полипропиленовых пробок — синей и красной — для герметичного перекрытия неиспользуемых патрубков фитингов или арматуры с внутренней резьбой. Применяется при тестовой опрессовке гидравлических систем и как временная заглушка на период общестроительных работ. Конструкция не имеет расширения в основании; уплотнительное кольцо располагается в углублении с буртом.",
+      "technical_specs": {
+        "thread_size": "1/2″",
+        "quantity": 2,
+        "color": "синяя и красная",
+        "type": "длинные монтажные пробки",
+        "application": "временное перекрытие патрубков при опрессовке и строительных работах"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/komplekt_probok_polipropilenovyh_s_rezboj_vtp792m04r.html",
+      "technical_source": "Официальный каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/komplekt_probok_polipropilenovyh_s_rezboj_vtp792m04r.html"
     }
   ],
   "review_queue": [
