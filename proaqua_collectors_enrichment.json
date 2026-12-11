@@ -1,0 +1,653 @@
+{
+  "products": [
+    {
+      "sku": "V100.04-m20-f20",
+      "name": "VT.580 Коллектор с шаровыми кранами 4 вых 3/4\"х1/2\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA с шаровыми кранами для распределения и перекрытия потоков в системе водоснабжения или отопления.",
+      "technical_specs": {
+        "product_type": "Коллектор с шаровыми кранами",
+        "body_material": "Латунь",
+        "shutoff_valves": "шаровые краны",
+        "outlets": 4,
+        "connection_size": "3/4″ × 1/2″"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "k05-20-20",
+      "name": "VT.4420 Евроконус (компресс.) 20x3/4  PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Компрессионный евроконус PRO AQUA для присоединения труб к коллекторному блоку с соответствующим резьбовым выходом.",
+      "technical_specs": {
+        "product_type": "Евроконус компрессионный",
+        "connection_type": "Компрессионное",
+        "tube_size_mm": 20,
+        "thread_size_inch": "3/4″"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S530MB.03",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1 1/4\"х 3 вых. 3/4\" нар.  PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 3,
+        "main_connection": "1 1/4″",
+        "outlet_connection": "3/4″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S530MB.04",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1 1/4\"х 4 вых. 3/4\" нар.  PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 4,
+        "main_connection": "1 1/4″",
+        "outlet_connection": "3/4″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S530MB.06",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1 1/4\"х 6 вых. 3/4\" нар.  PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 6,
+        "main_connection": "1 1/4″",
+        "outlet_connection": "3/4″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S520MB.02",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1\"х2 вых. 1/2\" нар. PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 2,
+        "main_connection": "1″",
+        "outlet_connection": "1/2″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S520MB.03",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1\"х3 вых. 1/2\" нар. PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 3,
+        "main_connection": "1″",
+        "outlet_connection": "1/2″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S520MB.04",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1\"х4 вых. 1/2\" нар. PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 4,
+        "main_connection": "1″",
+        "outlet_connection": "1/2″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S520MB.05",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1\"х5 вых. 1/2\" нар. PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 5,
+        "main_connection": "1″",
+        "outlet_connection": "1/2″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "S520MB.06",
+      "name": "Коллектор из нерж. стали, с м-о расст вых. 100мм, 1\"х6 вых. 1/2\" нар. PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллектор PRO AQUA из нержавеющей стали с межосевым расстоянием выходов 100 мм. Предназначен для распределения теплоносителя по отдельным контурам.",
+      "technical_specs": {
+        "product_type": "Коллектор из нержавеющей стали",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 6,
+        "main_connection": "1″",
+        "outlet_connection": "1/2″ наружная",
+        "outlet_spacing_mm": 100
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.AV.05",
+      "name": "PRO AQUA Коллекторный блок с расходомерами и автоматическими воздухоотводчиками  5 выходов, 330 мм, , шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторный блок PRO AQUA для водяного тёплого пола, оснащённый расходомерами и автоматическими воздухоотводчиками. Предназначен для распределения и настройки расхода теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторный блок с расходомерами и автоматическими воздухоотводчиками",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 5,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин",
+        "maximum_working_pressure_bar": 10,
+        "overall_length_mm": 330
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.AV.07",
+      "name": "PRO AQUA Коллекторный блок с расходомерами и автоматическими воздухоотводчиками  7 выходов, 430 мм, , шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторный блок PRO AQUA для водяного тёплого пола, оснащённый расходомерами и автоматическими воздухоотводчиками. Предназначен для распределения и настройки расхода теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторный блок с расходомерами и автоматическими воздухоотводчиками",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 7,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин",
+        "maximum_working_pressure_bar": 10,
+        "overall_length_mm": 430
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.AV.08",
+      "name": "PRO AQUA Коллекторный блок с расходомерами и автоматическими воздухоотводчиками  8 выходов, 430 мм, , шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторный блок PRO AQUA для водяного тёплого пола, оснащённый расходомерами и автоматическими воздухоотводчиками. Предназначен для распределения и настройки расхода теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторный блок с расходомерами и автоматическими воздухоотводчиками",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 8,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин",
+        "maximum_working_pressure_bar": 10,
+        "overall_length_mm": 430
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.AV.09",
+      "name": "PRO AQUA Коллекторный блок с расходомерами и автоматическими воздухоотводчиками  9 выходов, 530 мм, , шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторный блок PRO AQUA для водяного тёплого пола, оснащённый расходомерами и автоматическими воздухоотводчиками. Предназначен для распределения и настройки расхода теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторный блок с расходомерами и автоматическими воздухоотводчиками",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 9,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин",
+        "maximum_working_pressure_bar": 10,
+        "overall_length_mm": 530
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.AV.10",
+      "name": "PRO AQUA Коллекторный блок с расходомерами и автоматическими воздухоотводчиками 10 выходов, 580 мм, , шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторный блок PRO AQUA для водяного тёплого пола, оснащённый расходомерами и автоматическими воздухоотводчиками. Предназначен для распределения и настройки расхода теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторный блок с расходомерами и автоматическими воздухоотводчиками",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 10,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин",
+        "maximum_working_pressure_bar": 10,
+        "overall_length_mm": 580
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.AV.12",
+      "name": "PRO AQUA Коллекторный блок с расходомерами и автоматическими воздухоотводчиками 12 выходов, 580 мм, , шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторный блок PRO AQUA для водяного тёплого пола, оснащённый расходомерами и автоматическими воздухоотводчиками. Предназначен для распределения и настройки расхода теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторный блок с расходомерами и автоматическими воздухоотводчиками",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 12,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин",
+        "maximum_working_pressure_bar": 10,
+        "overall_length_mm": 580
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.02",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе,  1\"х2 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 2,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.03",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе,  1\"х3 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 3,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.04",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе,  1\"х4 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 4,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.05",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе,  1\"х5 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 5,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.06",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе,  1\"х6 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 6,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.07",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе,  1\"х7 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 7,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.09",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе,  1\"х9 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 9,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.10",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе, 1\"х10 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 10,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.11",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе, 1\"х11 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 11,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "R510MB.12",
+      "name": "VT.588 Коллекторная группа НЕРЖ в сборе, 1\"х12 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали с регулировочными клапанами для распределения теплоносителя по контурам системы отопления или водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с регулировочными клапанами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 12,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "maximum_working_pressure_bar": 10,
+        "maximum_working_temperature_c": 90,
+        "outlet_spacing_mm": 50
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.02",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 2 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 2,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.03",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 3 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 3,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.04",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 4 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 4,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.05",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 5 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 5,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.06",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 6 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 6,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.07",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 7 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 7,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.08",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 8 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 8,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.09",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х 9 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 9,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.10",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х10 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 10,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.11",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х11 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 11,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500MB.12",
+      "name": "VT.589 Коллекторная группа НЕРЖ со встр. расх. в сборе, 1\"х12 вых. Евроконус 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Коллекторная группа PRO AQUA из нержавеющей стали со встроенными расходомерами для распределения и балансировки потоков теплоносителя по контурам.",
+      "technical_specs": {
+        "product_type": "Коллекторная группа с расходомерами",
+        "body_material": "Нержавеющая сталь",
+        "outlets": 12,
+        "main_connection": "1″",
+        "outlet_connection": "G3/4″ евроконус",
+        "flowmeter_adjustment": "0,5–5 л/мин"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "V500FM",
+      "name": "Расходомер для коллекторного блока 0 - 5 л/мин, 1/2 PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Расходомер PRO AQUA для контроля расхода теплоносителя в коллекторном блоке системы водяного тёплого пола.",
+      "technical_specs": {
+        "product_type": "Расходомер для коллекторного блока",
+        "measuring_range_l_min": "0–5",
+        "connection_size": "1/2″"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    },
+    {
+      "sku": "MIX-m25-m25k",
+      "name": "Насосно-смесительный узел PRO AQUA EasyMix с термоголовкой 1 (без насоса), шт",
+      "brand": "PRO AQUA",
+      "description": "Насосно-смесительный узел PRO AQUA EasyMix с термоголовкой, предназначенный для подготовки и регулирования температуры теплоносителя в системе водяного тёплого пола. Насос в комплект не входит.",
+      "technical_specs": {
+        "product_type": "Насосно-смесительный узел",
+        "series": "EasyMix",
+        "included_control": "Термоголовка",
+        "pump_included": false,
+        "connection_size": "1″"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/kollektory/",
+      "technical_source": "Официальный раздел PRO AQUA «Коллекторы» и карточки коллекторных блоков: конструкция, назначение, материалы и подтверждённые параметры подключения/рабочего диапазона. Для конкретной позиции типоразмеры и число выходов сверены с точным наименованием и SKU. https://www.proaqua.pro/catalog/kollektory/ ; https://www.proaqua.pro/catalog/kollektory/kollektornye-bloki-dlya-teplykh-polov/"
+    }
+  ]
+}
