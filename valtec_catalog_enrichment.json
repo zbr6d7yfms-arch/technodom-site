@@ -5418,6 +5418,494 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_pryamoj_vtp7170.html",
       "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_pryamoj_vtp7170.html"
+    },
+    {
+      "sku": "VTp.781.0.04004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Коллектор полипропиленовый наборный с шаровым краном, 40 мм × undefined",
+      "description": "Полипропиленовый коллекторный тройник с шаровым краном для сборки распределительного коллектора с необходимым количеством выходов. Межцентровое расстояние — 54 мм. Корпус — PPR100; резьбовая закладная деталь — никелированная латунь CW614N; шаровой затвор хромирован по медной подложке и уплотнён тефлоновыми кольцами, шток — двумя кольцами EPDM Sh70.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "center_distance_mm": 54,
+        "body_material": "PPR100",
+        "insert_material": "латунь CW614N, никелированная",
+        "ball_seal": "PTFE",
+        "stem_seal": "EPDM Sh70",
+        "type": "коллекторный тройник с шаровым краном"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html"
+    },
+    {
+      "sku": "VTp.781.0.04005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Коллектор полипропиленовый наборный с шаровым краном, 40 мм × undefined",
+      "description": "Полипропиленовый коллекторный тройник с шаровым краном для сборки распределительного коллектора с необходимым количеством выходов. Межцентровое расстояние — 54 мм. Корпус — PPR100; резьбовая закладная деталь — никелированная латунь CW614N; шаровой затвор хромирован по медной подложке и уплотнён тефлоновыми кольцами, шток — двумя кольцами EPDM Sh70.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "center_distance_mm": 54,
+        "body_material": "PPR100",
+        "insert_material": "латунь CW614N, никелированная",
+        "ball_seal": "PTFE",
+        "stem_seal": "EPDM Sh70",
+        "type": "коллекторный тройник с шаровым краном"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html"
+    },
+    {
+      "sku": "VTp.745.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой латунный с двумя переходами на полипропиленовую трубу, 20 мм",
+      "description": "Полнопроходной латунный шаровой кран для систем водоснабжения, отопления и технологических установок на полипропиленовых трубопроводах. Оба перехода на PPR выполняются с помощью накидных гаек; соединение с трубопроводом — раструбная сварка. Флажковая рукоятка изготовлена из оцинкованной стали с ПВХ-покрытием.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "body_material": "латунь",
+        "connection": "две накидные гайки и раструбная сварка",
+        "nominal_pressure_bar": 25,
+        "max_temperature_c": 90,
+        "full_bore": true,
+        "minimum_service_life_cycles": 8000,
+        "handle_material": "оцинкованная сталь с ПВХ-покрытием"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_dvumya_perehodami_na_polipropilenovuyu_trubu.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_dvumya_perehodami_na_polipropilenovuyu_trubu.html"
+    },
+    {
+      "sku": "VTp.745.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой латунный с двумя переходами на полипропиленовую трубу, 25 мм",
+      "description": "Полнопроходной латунный шаровой кран для систем водоснабжения, отопления и технологических установок на полипропиленовых трубопроводах. Оба перехода на PPR выполняются с помощью накидных гаек; соединение с трубопроводом — раструбная сварка. Флажковая рукоятка изготовлена из оцинкованной стали с ПВХ-покрытием.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "body_material": "латунь",
+        "connection": "две накидные гайки и раструбная сварка",
+        "nominal_pressure_bar": 25,
+        "max_temperature_c": 90,
+        "full_bore": true,
+        "minimum_service_life_cycles": 8000,
+        "handle_material": "оцинкованная сталь с ПВХ-покрытием"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_dvumya_perehodami_na_polipropilenovuyu_trubu.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_dvumya_perehodami_na_polipropilenovuyu_trubu.html"
+    },
+    {
+      "sku": "VTp.745.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой латунный с двумя переходами на полипропиленовую трубу, 32 мм",
+      "description": "Полнопроходной латунный шаровой кран для систем водоснабжения, отопления и технологических установок на полипропиленовых трубопроводах. Оба перехода на PPR выполняются с помощью накидных гаек; соединение с трубопроводом — раструбная сварка. Флажковая рукоятка изготовлена из оцинкованной стали с ПВХ-покрытием.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "body_material": "латунь",
+        "connection": "две накидные гайки и раструбная сварка",
+        "nominal_pressure_bar": 25,
+        "max_temperature_c": 90,
+        "full_bore": true,
+        "minimum_service_life_cycles": 8000,
+        "handle_material": "оцинкованная сталь с ПВХ-покрытием"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_dvumya_perehodami_na_polipropilenovuyu_trubu.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_dvumya_perehodami_na_polipropilenovuyu_trubu.html"
+    },
+    {
+      "sku": "VTp.744.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран полипропиленовый шаровой с латунной обоймой, 20 мм",
+      "description": "Полипропиленовый шаровой кран с латунной обоймой затворного узла. Латунная сальниковая обойма снижает риск протечек и заклинивания затвора, связанных с деформацией пластикового узла. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "body_material": "PP-R",
+        "gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 14
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_sharovoj_s_latunnoj_obojmoj.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_sharovoj_s_latunnoj_obojmoj.html"
+    },
+    {
+      "sku": "VTp.744.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран полипропиленовый шаровой с латунной обоймой, 25 мм",
+      "description": "Полипропиленовый шаровой кран с латунной обоймой затворного узла. Латунная сальниковая обойма снижает риск протечек и заклинивания затвора, связанных с деформацией пластикового узла. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "body_material": "PP-R",
+        "gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_sharovoj_s_latunnoj_obojmoj.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_sharovoj_s_latunnoj_obojmoj.html"
+    },
+    {
+      "sku": "VTp.744.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран полипропиленовый шаровой с латунной обоймой, 32 мм",
+      "description": "Полипропиленовый шаровой кран с латунной обоймой затворного узла. Латунная сальниковая обойма снижает риск протечек и заклинивания затвора, связанных с деформацией пластикового узла. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "body_material": "PP-R",
+        "gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 52
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_sharovoj_s_latunnoj_obojmoj.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_sharovoj_s_latunnoj_obojmoj.html"
+    },
+    {
+      "sku": "VTp.742.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой латунный с переходом на полипропиленовую трубу, 20 мм × 1/2″",
+      "description": "Полнопроходной латунный шаровой кран для полипропиленовых трубопроводов водоснабжения, отопления и технологических установок. Переход на PPR выполняется накидной гайкой и раструбной сваркой; второй патрубок имеет внутреннюю резьбу. Рукоятка — флажковая, оцинкованная сталь с ПВХ-покрытием.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "connection": "накидная гайка и раструбная сварка",
+        "nominal_pressure_bar": 25,
+        "max_temperature_c": 90,
+        "full_bore": true,
+        "service_life_cycles": 8000,
+        "mean_time_between_failures_cycles": 8000
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html"
+    },
+    {
+      "sku": "VTp.742.0.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой латунный с переходом на полипропиленовую трубу, 25 мм × 3/4″",
+      "description": "Полнопроходной латунный шаровой кран для полипропиленовых трубопроводов водоснабжения, отопления и технологических установок. Переход на PPR выполняется накидной гайкой и раструбной сваркой; второй патрубок имеет внутреннюю резьбу. Рукоятка — флажковая, оцинкованная сталь с ПВХ-покрытием.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "connection": "накидная гайка и раструбная сварка",
+        "nominal_pressure_bar": 25,
+        "max_temperature_c": 90,
+        "full_bore": true,
+        "service_life_cycles": 8000,
+        "mean_time_between_failures_cycles": 8000
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html"
+    },
+    {
+      "sku": "VTp.742.0.03206",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой латунный с переходом на полипропиленовую трубу, 32 мм × 1″",
+      "description": "Полнопроходной латунный шаровой кран для полипропиленовых трубопроводов водоснабжения, отопления и технологических установок. Переход на PPR выполняется накидной гайкой и раструбной сваркой; второй патрубок имеет внутреннюю резьбу. Рукоятка — флажковая, оцинкованная сталь с ПВХ-покрытием.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1″",
+        "thread_type": "внутренняя трубная",
+        "connection": "накидная гайка и раструбная сварка",
+        "nominal_pressure_bar": 25,
+        "max_temperature_c": 90,
+        "full_bore": true,
+        "service_life_cycles": 8000,
+        "mean_time_between_failures_cycles": 8000
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html"
+    },
+    {
+      "sku": "VTp.742.0.04007",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой латунный с переходом на полипропиленовую трубу, 40 мм × 1¼″",
+      "description": "Полнопроходной латунный шаровой кран для полипропиленовых трубопроводов водоснабжения, отопления и технологических установок. Переход на PPR выполняется накидной гайкой и раструбной сваркой; второй патрубок имеет внутреннюю резьбу. Рукоятка — флажковая, оцинкованная сталь с ПВХ-покрытием.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "thread_size": "1¼″",
+        "thread_type": "внутренняя трубная",
+        "connection": "накидная гайка и раструбная сварка",
+        "nominal_pressure_bar": 25,
+        "max_temperature_c": 90,
+        "full_bore": true,
+        "service_life_cycles": 8000,
+        "mean_time_between_failures_cycles": 8000
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html"
+    },
+    {
+      "sku": "VTp.743.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый, 20 мм",
+      "description": "Шаровой кран с корпусом из полипропилена для систем водоснабжения, отопления и технологических установок из PPR-труб. Оснащён латунным хромированным шаровым затвором и латунной сальниковой гильзой. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "body_material": "PP-R",
+        "ball_material": "латунь, хромированная",
+        "stem_gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 5000,
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 14
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html"
+    },
+    {
+      "sku": "VTp.743.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый, 25 мм",
+      "description": "Шаровой кран с корпусом из полипропилена для систем водоснабжения, отопления и технологических установок из PPR-труб. Оснащён латунным хромированным шаровым затвором и латунной сальниковой гильзой. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "body_material": "PP-R",
+        "ball_material": "латунь, хромированная",
+        "stem_gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 5000,
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html"
+    },
+    {
+      "sku": "VTp.743.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый, 32 мм",
+      "description": "Шаровой кран с корпусом из полипропилена для систем водоснабжения, отопления и технологических установок из PPR-труб. Оснащён латунным хромированным шаровым затвором и латунной сальниковой гильзой. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "body_material": "PP-R",
+        "ball_material": "латунь, хромированная",
+        "stem_gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 5000,
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 52
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html"
+    },
+    {
+      "sku": "VTp.743.0.040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый, 40 мм",
+      "description": "Шаровой кран с корпусом из полипропилена для систем водоснабжения, отопления и технологических установок из PPR-труб. Оснащён латунным хромированным шаровым затвором и латунной сальниковой гильзой. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 40,
+        "body_material": "PP-R",
+        "ball_material": "латунь, хромированная",
+        "stem_gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 5000,
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 69
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html"
+    },
+    {
+      "sku": "VTp.743.0.050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый, 50 мм",
+      "description": "Шаровой кран с корпусом из полипропилена для систем водоснабжения, отопления и технологических установок из PPR-труб. Оснащён латунным хромированным шаровым затвором и латунной сальниковой гильзой. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 50,
+        "body_material": "PP-R",
+        "ball_material": "латунь, хромированная",
+        "stem_gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 5000,
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 83
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html"
+    },
+    {
+      "sku": "VTp.743.0.063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый, 63 мм",
+      "description": "Шаровой кран с корпусом из полипропилена для систем водоснабжения, отопления и технологических установок из PPR-труб. Оснащён латунным хромированным шаровым затвором и латунной сальниковой гильзой. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 63,
+        "body_material": "PP-R",
+        "ball_material": "латунь, хромированная",
+        "stem_gland_material": "латунь",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 5000,
+        "mean_time_between_failures_cycles": 5000,
+        "kv_max_m3_h": 112
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html"
+    },
+    {
+      "sku": "VTp.786.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фильтр механической очистки полипропиленовый внутренний–внутренний, 20 мм",
+      "description": "Фильтр с полипропиленовым корпусом и сетчатым элементом из нержавеющей стали AISI 304 для удаления из транспортируемой жидкости нерастворимых примесей размером от 300 мкм. Рассчитан на рабочую температуру до 90 °C и номинальное давление PN 25. Пробка и закладная деталь — никелированная латунь CW617N, уплотнение — EPDM. Монтаж — раструбная сварка; присоединения — внутреннее/внутреннее.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "connection_type": "внутренняя–внутренняя",
+        "filter_mesh_material": "нержавеющая сталь AISI 304",
+        "filtration_microns": 300,
+        "max_temperature_c": 90,
+        "nominal_pressure_bar": 25,
+        "plug_material": "латунь CW617N, никелированная",
+        "seal_material": "EPDM",
+        "connection": "Раструбная сварка",
+        "kv_m3_h": 2.92
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7860.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7860.html"
+    },
+    {
+      "sku": "VTp.786.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фильтр механической очистки полипропиленовый внутренний–внутренний, 25 мм",
+      "description": "Фильтр с полипропиленовым корпусом и сетчатым элементом из нержавеющей стали AISI 304 для удаления из транспортируемой жидкости нерастворимых примесей размером от 300 мкм. Рассчитан на рабочую температуру до 90 °C и номинальное давление PN 25. Пробка и закладная деталь — никелированная латунь CW617N, уплотнение — EPDM. Монтаж — раструбная сварка; присоединения — внутреннее/внутреннее.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "connection_type": "внутренняя–внутренняя",
+        "filter_mesh_material": "нержавеющая сталь AISI 304",
+        "filtration_microns": 300,
+        "max_temperature_c": 90,
+        "nominal_pressure_bar": 25,
+        "plug_material": "латунь CW617N, никелированная",
+        "seal_material": "EPDM",
+        "connection": "Раструбная сварка",
+        "kv_m3_h": 4.55
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7860.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7860.html"
+    },
+    {
+      "sku": "VTp.786.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фильтр механической очистки полипропиленовый внутренний–внутренний, 32 мм",
+      "description": "Фильтр с полипропиленовым корпусом и сетчатым элементом из нержавеющей стали AISI 304 для удаления из транспортируемой жидкости нерастворимых примесей размером от 300 мкм. Рассчитан на рабочую температуру до 90 °C и номинальное давление PN 25. Пробка и закладная деталь — никелированная латунь CW617N, уплотнение — EPDM. Монтаж — раструбная сварка; присоединения — внутреннее/внутреннее.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "connection_type": "внутренняя–внутренняя",
+        "filter_mesh_material": "нержавеющая сталь AISI 304",
+        "filtration_microns": 300,
+        "max_temperature_c": 90,
+        "nominal_pressure_bar": 25,
+        "plug_material": "латунь CW617N, никелированная",
+        "seal_material": "EPDM",
+        "connection": "Раструбная сварка",
+        "kv_m3_h": 8.5
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7860.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7860.html"
+    },
+    {
+      "sku": "VTp.787.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фильтр механической очистки полипропиленовый внутренний–наружный, 20 мм",
+      "description": "Фильтр с полипропиленовым корпусом и сетчатым элементом из нержавеющей стали AISI 304 для удаления из транспортируемой жидкости нерастворимых примесей размером от 300 мкм. Рассчитан на рабочую температуру до 90 °C и номинальное давление PN 25. Пробка и закладная деталь — никелированная латунь CW617N, уплотнение — EPDM. Монтаж — раструбная сварка; присоединения — внутреннее/наружное.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "connection_type": "внутренняя–наружная",
+        "filter_mesh_material": "нержавеющая сталь AISI 304",
+        "filtration_microns": 300,
+        "max_temperature_c": 90,
+        "nominal_pressure_bar": 25,
+        "plug_material": "латунь CW617N, никелированная",
+        "seal_material": "EPDM",
+        "connection": "Раструбная сварка",
+        "kv_m3_h": 2.92
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html"
+    },
+    {
+      "sku": "VTp.787.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фильтр механической очистки полипропиленовый внутренний–наружный, 25 мм",
+      "description": "Фильтр с полипропиленовым корпусом и сетчатым элементом из нержавеющей стали AISI 304 для удаления из транспортируемой жидкости нерастворимых примесей размером от 300 мкм. Рассчитан на рабочую температуру до 90 °C и номинальное давление PN 25. Пробка и закладная деталь — никелированная латунь CW617N, уплотнение — EPDM. Монтаж — раструбная сварка; присоединения — внутреннее/наружное.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "connection_type": "внутренняя–наружная",
+        "filter_mesh_material": "нержавеющая сталь AISI 304",
+        "filtration_microns": 300,
+        "max_temperature_c": 90,
+        "nominal_pressure_bar": 25,
+        "plug_material": "латунь CW617N, никелированная",
+        "seal_material": "EPDM",
+        "connection": "Раструбная сварка",
+        "kv_m3_h": 4.55
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html"
+    },
+    {
+      "sku": "VTp.787.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фильтр механической очистки полипропиленовый внутренний–наружный, 32 мм",
+      "description": "Фильтр с полипропиленовым корпусом и сетчатым элементом из нержавеющей стали AISI 304 для удаления из транспортируемой жидкости нерастворимых примесей размером от 300 мкм. Рассчитан на рабочую температуру до 90 °C и номинальное давление PN 25. Пробка и закладная деталь — никелированная латунь CW617N, уплотнение — EPDM. Монтаж — раструбная сварка; присоединения — внутреннее/наружное.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "connection_type": "внутренняя–наружная",
+        "filter_mesh_material": "нержавеющая сталь AISI 304",
+        "filtration_microns": 300,
+        "max_temperature_c": 90,
+        "nominal_pressure_bar": 25,
+        "plug_material": "латунь CW617N, никелированная",
+        "seal_material": "EPDM",
+        "connection": "Раструбная сварка",
+        "kv_m3_h": 8.5
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html"
     }
   ],
   "review_queue": [
@@ -5436,6 +5924,22 @@
     {
       "sku": "VTp.792.0.0",
       "reason": "Артикул не найден в официальном каталоге VALTEC. Требуется уточнение по исходному прайсу."
+    },
+    {
+      "sku": "VTp.788.0.050110",
+      "reason": "Артикул резака для полипропиленовых труб не найден в официальном каталоге VALTEC по точному SKU; требуется дополнительная сверка."
+    },
+    {
+      "sku": "VTp.789.110.04",
+      "reason": "Для серии VTp.789 официальный каталог подтверждает вставки 3/4×80, 1×105 и 3/4×110 мм, но артикул и резьбовой размер в прайсе не совпадают однозначно. Не угадывать соответствие."
+    },
+    {
+      "sku": "VTp.789.080.04",
+      "reason": "Для серии VTp.789 официальный каталог подтверждает вставки 3/4×80, 1×105 и 3/4×110 мм, но артикул и резьбовой размер в прайсе не совпадают однозначно. Не угадывать соответствие."
+    },
+    {
+      "sku": "VTp.789.105.05",
+      "reason": "Для серии VTp.789 официальный каталог подтверждает вставки 3/4×80, 1×105 и 3/4×110 мм, но артикул и резьбовой размер в прайсе не совпадают однозначно. Не угадывать соответствие."
     }
   ]
 }
