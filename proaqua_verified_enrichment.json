@@ -8621,13 +8621,21 @@
     },
     {
       "sku": "PA18916G",
-      "name": "Опора с защелкой d 50mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора с защелкой Серая 50",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая опора PRO AQUA с защелкой для фиксации трубопроводов на горизонтальных и вертикальных поверхностях. Защелка удерживает трубу и препятствует её смещению.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "с защелкой",
+        "nominal_diameter": "50 мм",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/pp-r-opora-s-zashchelkoy/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора с защелкой, код PA18916G."
     },
     {
       "sku": "PA41008G",
