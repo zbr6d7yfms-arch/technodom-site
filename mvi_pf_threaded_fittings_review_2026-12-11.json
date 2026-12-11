@@ -1,0 +1,114 @@
+{
+  "review_date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "category": "MVI / Система металлопластиковых труб / пресс-фитинги с переходом на внутреннюю и наружную резьбу",
+  "source_catalog": "TECHNODOM_catalog_2.json",
+  "enrichment_file": "MVI_catalog_enrichment.json",
+  "manufacturer_sources": [
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-s-perekhodom-na-vnutrennyuyu-rezbu/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-s-perekhodom-na-naruzhnuyu-rezbu/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-s-perekhodom-na-vnutrennyuyu-rezbu/press-fiting-s-perekhodom-na-vnutrennyuyu-rezbu-mvi-26kh3-4.html",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-s-perekhodom-na-vnutrennyuyu-rezbu/press-fiting-s-perekhodom-na-vnutrennyuyu-rezbu-mvi-16kh1-2.html"
+  ],
+  "policy": "Точное совпадение SKU и наименования с исходным каталогом обязательно. Не изменять коммерческие поля. Фотографии допускаются только после проверки, что изображение относится к конкретному артикулу.",
+  "checked_products": [
+    {
+      "sku": "PF.521.0404",
+      "name": "Пресс-фитинг с переходом на внутреннюю резьбу MVI 16х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.521.0504",
+      "name": "Пресс-фитинг с переходом на внутреннюю резьбу MVI 20х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.521.0505",
+      "name": "Пресс-фитинг с переходом на внутреннюю резьбу MVI 20х3/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.521.0606",
+      "name": "Пресс-фитинг с переходом на внутреннюю резьбу MVI 26х1\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.521.0605",
+      "name": "Пресс-фитинг с переходом на внутреннюю резьбу MVI 26х3/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.521.0706",
+      "name": "Пресс-фитинг с переходом на внутреннюю резьбу MVI 32х1\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.521.0807",
+      "name": "Пресс-фитинг с переходом на внутреннюю резьбу MVI 40х1 1/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.520.0404",
+      "name": "Пресс-фитинг с переходом на наружную резьбу MVI 16х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.520.0504",
+      "name": "Пресс-фитинг с переходом на наружную резьбу MVI 20х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.520.0505",
+      "name": "Пресс-фитинг с переходом на наружную резьбу MVI 20х3/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.520.0606",
+      "name": "Пресс-фитинг с переходом на наружную резьбу MVI 26х1\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.520.0605",
+      "name": "Пресс-фитинг с переходом на наружную резьбу MVI 26х3/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.520.0706",
+      "name": "Пресс-фитинг с переходом на наружную резьбу MVI 32х1\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    },
+    {
+      "sku": "PF.520.0807",
+      "name": "Пресс-фитинг с переходом на наружную резьбу MVI 40х1 1/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official MVI category listing"
+    }
+  ],
+  "manufacturer_verified_description": {
+    "internal_thread": "Фитинг предназначен для подключения к металлопластиковому трубопроводу элементов с наружной резьбой. Для проверенных карточек производитель указывает латунь CW617N, уплотнительные кольца EPDM, пресс-гильзы из нержавеющей стали и пресс-инструмент с профилем TH.",
+    "external_thread": "Фитинг предназначен для подключения металлопластикового трубопровода к элементам с внутренней резьбой. Для конкретных моделей характеристики и рабочее давление сверять по индивидуальной карточке; не переносить числовые параметры между артикулами."
+  },
+  "image_status": "Изображения в категории/карточках присутствуют, но в этой партии не установлено надёжное соответствие отдельного изображения каждому SKU. Фото не считать подтверждёнными.",
+  "result": {
+    "checked": 14,
+    "exact_source_matches": 14,
+    "missing_or_ambiguous": 0,
+    "images_confirmed": 0,
+    "production_catalog_modified": false,
+    "public_site_modified": false
+  },
+  "next_step": "Продолжить проверку оставшихся PF пресс-фитингов: тройники, угольники, водорозетки и другие категории."
+}
