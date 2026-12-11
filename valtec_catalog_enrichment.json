@@ -2586,6 +2586,138 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_nakidnoj_gajkoj_vtp7080.html",
       "technical_source": "Официальная карточка VALTEC: артикул и размерный вариант сверены с таблицей производителя."
+    },
+    {
+      "sku": "VTp.721.0.02005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – патрубок под накидную гайку, 20 мм × 3/4″",
+      "description": "Фитинг предназначен для соединения полипропиленового трубопровода с компонентом инженерной системы посредством накидной гайки. Присоединительная резьба — наружная трубная по ГОСТ 6357. Комплектуется уплотнительной прокладкой.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "length_mm": 44,
+        "weight_g": 38
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_patrubok_pod_nakidnuyu_gajku.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_patrubok_pod_nakidnuyu_gajku.html"
+    },
+    {
+      "sku": "VTp.721.0.02506",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – патрубок под накидную гайку, 25 мм × 1″",
+      "description": "Фитинг предназначен для соединения полипропиленового трубопровода с компонентом инженерной системы посредством накидной гайки. Присоединительная резьба — наружная трубная по ГОСТ 6357. Комплектуется уплотнительной прокладкой.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "length_mm": 65,
+        "weight_g": 58
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_patrubok_pod_nakidnuyu_gajku.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_patrubok_pod_nakidnuyu_gajku.html"
+    },
+    {
+      "sku": "VTp.721.0.03207",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – патрубок под накидную гайку, 32 мм × 1¼″",
+      "description": "Фитинг предназначен для соединения полипропиленового трубопровода с компонентом инженерной системы посредством накидной гайки. Присоединительная резьба — наружная трубная по ГОСТ 6357. Комплектуется уплотнительной прокладкой.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1¼″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "length_mm": 82,
+        "weight_g": 134
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_patrubok_pod_nakidnuyu_gajku.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_patrubok_pod_nakidnuyu_gajku.html"
+    },
+    {
+      "sku": "VTp.722.0.02005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – штуцер с накидной гайкой, внутренняя резьба, 20 мм × 3/4″",
+      "description": "Штуцер предназначен для подключения к полипропиленовому трубопроводу элемента инженерной системы с резьбовым присоединением. Накидная гайка изготовлена из никелированной латуни; резьба — внутренняя.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "nut_material": "латунь, никелированная"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_shtucer_s_nakidnoj_gajkoj_vnutrennyaya_rezba_vtp7220.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_shtucer_s_nakidnoj_gajkoj_vnutrennyaya_rezba_vtp7220.html"
+    },
+    {
+      "sku": "VTp.722.0.02506",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – штуцер с накидной гайкой, внутренняя резьба, 25 мм × 1″",
+      "description": "Штуцер предназначен для подключения к полипропиленовому трубопроводу элемента инженерной системы с резьбовым присоединением. Накидная гайка изготовлена из никелированной латуни; резьба — внутренняя.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1″",
+        "thread_type": "внутренняя трубная",
+        "nut_material": "латунь, никелированная"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_shtucer_s_nakidnoj_gajkoj_vnutrennyaya_rezba_vtp7220.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_shtucer_s_nakidnoj_gajkoj_vnutrennyaya_rezba_vtp7220.html"
+    },
+    {
+      "sku": "VTp.722.0.03207",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – штуцер с накидной гайкой, внутренняя резьба, 32 мм × 1¼″",
+      "description": "Штуцер предназначен для подключения к полипропиленовому трубопроводу элемента инженерной системы с резьбовым присоединением. Накидная гайка изготовлена из никелированной латуни; резьба — внутренняя.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1¼″",
+        "thread_type": "внутренняя трубная",
+        "nut_material": "латунь, никелированная"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_shtucer_s_nakidnoj_gajkoj_vnutrennyaya_rezba_vtp7220.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_shtucer_s_nakidnoj_gajkoj_vnutrennyaya_rezba_vtp7220.html"
+    },
+    {
+      "sku": "VTp.724.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Планка полипропиленовая с водорозетками, 20 мм × 1/2″",
+      "description": "Монтажная планка с угловыми полипропиленовыми водорозетками предназначена для подключения смесителя со стандартным межосевым расстоянием 150 мм к водопроводу из полипропиленовых труб.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "center_distance_mm": 150
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/planka_polipropilenovaya_s_vodorozetkami.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/planka_polipropilenovaya_s_vodorozetkami.html"
+    },
+    {
+      "sku": "VTp.724.0.02504",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Планка полипропиленовая с водорозетками, 25 мм × 1/2″",
+      "description": "Монтажная планка с угловыми полипропиленовыми водорозетками предназначена для подключения смесителя со стандартным межосевым расстоянием 150 мм к водопроводу из полипропиленовых труб.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″",
+        "center_distance_mm": 150
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/planka_polipropilenovaya_s_vodorozetkami.html",
+      "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/planka_polipropilenovaya_s_vodorozetkami.html"
     }
   ],
   "review_queue": [
