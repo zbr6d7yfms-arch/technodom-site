@@ -5,7 +5,10 @@
       "brand": "MVI",
       "name": "Вентиль радиаторный прямой ручной 1/2\"",
       "description": "Радиаторный вентиль ручной регулировки для плавного изменения расхода теплоносителя через отопительный прибор. Прямое или угловое исполнение и размер присоединения указаны в наименовании. В исполнении с кольцом предусмотрен соответствующий уплотнительный элемент.",
-      "manufacturer_url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/"
+      "manufacturer_url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/",
+      "image": "https://inrusstrade.ru/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOFJoQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ%3D%3D--bf363ffd17ba78ff4e7284def805ab6c0dd666ef/TR.212.04-photo.jpg?locale=ru",
+      "image_source_url": "https://inrusstrade.ru/ru/categories/mvi-rus/series/293",
+      "image_note": "Фотография Inrusstrade; в каталоге продавца явно указан артикул TR.212.04 и совпадает наименование/исполнение. Изображение открыто напрямую, 450×450."
     },
     {
       "sku": "TR.212.05",
@@ -22,7 +25,10 @@
       "brand": "MVI",
       "name": "Вентиль радиаторный прямой ручной с кольцом 1/2\"",
       "description": "Радиаторный вентиль ручной регулировки для плавного изменения расхода теплоносителя через отопительный прибор. Прямое или угловое исполнение и размер присоединения указаны в наименовании. В исполнении с кольцом предусмотрен соответствующий уплотнительный элемент.",
-      "manufacturer_url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/"
+      "manufacturer_url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/",
+      "image": "https://inrusstrade.ru/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOGhoQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ%3D%3D--82d7af0c6323530f32035a4153b7990dc679f162/TR.213.04-photo.jpg?locale=ru",
+      "image_source_url": "https://inrusstrade.ru/ru/categories/mvi-rus/series/293",
+      "image_note": "Фотография Inrusstrade; в каталоге продавца явно указан артикул TR.213.04 и совпадает наименование/исполнение. Изображение открыто напрямую, 450×450."
     },
     {
       "sku": "TR.210.04",
