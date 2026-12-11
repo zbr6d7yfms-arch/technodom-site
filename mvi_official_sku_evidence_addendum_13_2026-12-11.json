@@ -1,0 +1,79 @@
+{
+  "report": "MVI official SKU evidence addendum 13 — specialized valves",
+  "date": "2026-12-11",
+  "brand": "MVI",
+  "source_type": "Official MVI specialized-valves category listing with visible product titles and exact SKU labels",
+  "scope": "Only SKUs present in TECHNODOM MVI enrichment and visibly listed on the official MVI manufacturer page are included. This confirms SKU/title identity, not individual photo approval.",
+  "items": [
+    {
+      "sku": "BV.880.06",
+      "source_name": "Задвижка клиновая латунная MVI  1\", шт",
+      "official_listing_title": "Задвижка клиновая MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.880.08",
+      "source_name": "Задвижка клиновая латунная MVI 1 1/2\", шт",
+      "official_listing_title": "Задвижка клиновая MVI 1 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.880.09",
+      "source_name": "Задвижка клиновая латунная MVI 2\", шт",
+      "official_listing_title": "Задвижка клиновая MVI 2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.880.05",
+      "source_name": "Задвижка клиновая латунная  MVI  3/4\", шт",
+      "official_listing_title": "Задвижка клиновая MVI 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.880.04",
+      "source_name": "Задвижка клиновая латунная  MVI  1/2\", шт",
+      "official_listing_title": "Задвижка клиновая MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.880.07",
+      "source_name": "Задвижка клиновая латунная MVI 1 1/4\", шт",
+      "official_listing_title": "Задвижка клиновая MVI 1 1/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.650.0404",
+      "source_name": "VT.806 Кран шаровый для подключения манометра 1/2\"HРx1/2\"BР MVI, шт",
+      "official_listing_title": "Кран шаровый для подключения манометра MVI 1/2\"НРx1/2\"ВР",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.650.0403",
+      "source_name": "VT.806 Кран шаровый для подключения манометра 1/2\"НРx1/4\"BР MVI, шт",
+      "official_listing_title": "Кран шаровый для подключения манометра MVI 1/2\"НРx1/4\"ВР",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.660.0403",
+      "source_name": "VT.807 Кран шаровый для подключения манометра 1/2\"ВРx1/4\"BР MVI, шт",
+      "official_listing_title": "Кран шаровый для подключения манометра MVI 1/2\"ВРx1/4\"ВР",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    },
+    {
+      "sku": "BV.660.0404",
+      "source_name": "VT.807 Кран шаровый для подключения манометра 1/2\"BРx1/2\"BР MVI, шт",
+      "official_listing_title": "Кран шаровый для подключения манометра MVI 1/2\"ВРx1/2\"ВР",
+      "match": "Exact SKU visibly displayed with product title on official MVI specialized-valves category page and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/spetsializirovannye_krany/"
+    }
+  ]
+}
