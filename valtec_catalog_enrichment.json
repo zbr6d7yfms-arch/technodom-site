@@ -9971,6 +9971,195 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/radiatornaya_armatura/ruchnye_klapany_dlya_radiatorov/uzel_dlya_nijnego_podklyucheniya_radiatora_komplekt_vt345kn.html",
       "technical_source": "Официальный технический каталог/карточка VALTEC: артикул и исполнение подтверждены. https://valtec.ru/catalog/radiatornaya_armatura/ruchnye_klapany_dlya_radiatorov/uzel_dlya_nijnego_podklyucheniya_radiatora_komplekt_vt345kn.html"
+    },
+    {
+      "sku": "VT.501.S.06",
+      "brand": "VALTEC",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Воздухоотводчик автоматический для радиатора VALTEC левый, 1″",
+      "description": "Компактный автоматический поплавковый воздухоотводчик для установки в свободное верхнее присоединительное отверстие радиатора. Присоединительная резьба — наружная 1″, исполнение — левое. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "1″",
+        "thread": "наружная",
+        "type": "автоматический поплавковый радиаторный воздухоотводчик",
+        "orientation": "левый",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/vozduhootvodchik_avtomaticheskij_dlya_radiatora_levyj_vt501s.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/vozduhootvodchik_avtomaticheskij_dlya_radiatora_levyj_vt501s.html"
+    },
+    {
+      "sku": "VT.501.D.06",
+      "brand": "VALTEC",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Воздухоотводчик автоматический для радиатора VALTEC правый, 1″",
+      "description": "Компактный автоматический поплавковый воздухоотводчик для установки в свободное верхнее присоединительное отверстие радиатора. Присоединительная резьба — наружная 1″, исполнение — правое. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "1″",
+        "thread": "наружная",
+        "type": "автоматический поплавковый радиаторный воздухоотводчик",
+        "orientation": "правый",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/vozduhootvodchik_avtomaticheskij_dlya_radiatora_pravyj_vt501d.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/vozduhootvodchik_avtomaticheskij_dlya_radiatora_pravyj_vt501d.html"
+    },
+    {
+      "sku": "VT.503.S.04",
+      "brand": "VALTEC",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Удлинитель потока для радиатора VALTEC левый, 1/2″",
+      "description": "Радиаторный удлинитель потока из никелированной латуни, устанавливаемый вместо радиаторной футорки. В штуцер ввинчивается отрезок металлополимерной трубы 16×2,0 мм длиной на 60–80 мм меньше длины радиатора. Создает псевдодиагональное одностороннее подключение и помогает равномерно прогреть многосекционный радиатор. Исполнение — левое.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "orientation": "левый",
+        "body_material": "латунь, никелированная",
+        "tube_connection": "16×2,0 мм, внутренняя треугольная резьба",
+        "tube_length_rule": "на 60–80 мм меньше длины радиатора",
+        "weight_g": 149,
+        "application": "псевдодиагональное подключение радиатора"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_levyj_vt503s.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_levyj_vt503s.html"
+    },
+    {
+      "sku": "VT.503.S.05",
+      "brand": "VALTEC",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Удлинитель потока для радиатора VALTEC левый, 3/4″",
+      "description": "Радиаторный удлинитель потока из никелированной латуни, устанавливаемый вместо радиаторной футорки. В штуцер ввинчивается отрезок металлополимерной трубы 16×2,0 мм длиной на 60–80 мм меньше длины радиатора. Создает псевдодиагональное одностороннее подключение и помогает равномерно прогреть многосекционный радиатор. Исполнение — левое.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "orientation": "левый",
+        "body_material": "латунь, никелированная",
+        "tube_connection": "16×2,0 мм, внутренняя треугольная резьба",
+        "tube_length_rule": "на 60–80 мм меньше длины радиатора",
+        "weight_g": 112,
+        "application": "псевдодиагональное подключение радиатора"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_levyj_vt503s.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_levyj_vt503s.html"
+    },
+    {
+      "sku": "VT.503.D.04",
+      "brand": "VALTEC",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Удлинитель потока для радиатора VALTEC правый, 1/2″",
+      "description": "Радиаторный удлинитель потока из никелированной латуни, устанавливаемый вместо радиаторной футорки. В штуцер ввинчивается отрезок металлополимерной трубы 16×2,0 мм длиной на 60–80 мм меньше длины радиатора. Создает псевдодиагональное одностороннее подключение и помогает равномерно прогреть многосекционный радиатор. Исполнение — правое.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "orientation": "правый",
+        "body_material": "латунь, никелированная",
+        "tube_connection": "16×2,0 мм, внутренняя треугольная резьба",
+        "tube_length_rule": "на 60–80 мм меньше длины радиатора",
+        "weight_g": 149,
+        "application": "псевдодиагональное подключение радиатора"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_pravyj_vt503d.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_pravyj_vt503d.html"
+    },
+    {
+      "sku": "VT.503.D.05",
+      "brand": "VALTEC",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Удлинитель потока для радиатора VALTEC правый, 3/4″",
+      "description": "Радиаторный удлинитель потока из никелированной латуни, устанавливаемый вместо радиаторной футорки. В штуцер ввинчивается отрезок металлополимерной трубы 16×2,0 мм длиной на 60–80 мм меньше длины радиатора. Создает псевдодиагональное одностороннее подключение и помогает равномерно прогреть многосекционный радиатор. Исполнение — правое.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "orientation": "правый",
+        "body_material": "латунь, никелированная",
+        "tube_connection": "16×2,0 мм, внутренняя треугольная резьба",
+        "tube_length_rule": "на 60–80 мм меньше длины радиатора",
+        "weight_g": 112,
+        "application": "псевдодиагональное подключение радиатора"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_pravyj_vt503d.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/udlinitel_potoka_dlya_radiatora_pravyj_vt503d.html"
+    },
+    {
+      "sku": "VT.5010.0.0",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Термостатическая головка VALTEC с выносным настенным датчиком",
+      "description": "Термостатическая головка с выносным настенным датчиком, соединенным с головкой медной капиллярной трубкой длиной 2 м. Датчик устанавливается вне зоны тепловых воздействий и сквозняков. Предназначена для управления регулирующим клапаном радиатора, коллектора или монтажного узла. Диапазон регулирования — 6,5–28 °C. Модель снята с производства.",
+      "technical_specs": {
+        "sensor_type": "настенный выносной",
+        "capillary_length_m": 2,
+        "temperature_adjustment_range_c": "6,5–28",
+        "hysteresis_max_c": 0.6,
+        "connection_thread": "M30 × 1,5",
+        "max_medium_temperature_c": 100,
+        "working_pressure_bar": 10,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/elementy_avtomatiki/termogolovki_i_privody/termostaticheskaya_golovka_s_vynosnym_nastennym_datchikom_vt50100.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/elementy_avtomatiki/termogolovki_i_privody/termostaticheskaya_golovka_s_vynosnym_nastennym_datchikom_vt50100.html"
+    },
+    {
+      "sku": "VT.5011.0.0",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Термостатическая головка VALTEC с выносным погружным датчиком",
+      "description": "Термостатическая головка с выносным погружным жидкостным датчиком, соединенным медной капиллярной трубкой длиной 2 м. Датчик устанавливается в латунную гильзу с наружной резьбой 1/2″. Предназначена для управления термостатическим клапаном насосно-смесительного узла водяного теплого пола. Диапазон регулирования — 20–60 °C.",
+      "technical_specs": {
+        "sensor_type": "погружной, жидкостный",
+        "capillary_length_m": 2,
+        "temperature_adjustment_range_c": "20–60",
+        "sensor_pocket_thread": "1/2″ наружная",
+        "application": "насосно-смесительный узел водяного теплого пола"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/elementy_avtomatiki/termogolovki_i_privody/termostaticheskaya_golovka_s_vynosnym_pogrujnym_datchikom_vt50110.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/elementy_avtomatiki/termogolovki_i_privody/termostaticheskaya_golovka_s_vynosnym_pogrujnym_datchikom_vt50110.html"
+    },
+    {
+      "sku": "VT.5012.0.0",
+      "brand": "VALTEC",
+      "category": "10. Терморегулирующая арматура",
+      "unit": "шт",
+      "name": "Термостатическая головка VALTEC с выносным накладным датчиком",
+      "description": "Термостатическая головка с выносным накладным датчиком температуры, соединенным медной капиллярной трубкой длиной 2 м. Датчик крепится к трубопроводу с помощью ложемента и хомутов. Применяется для управления термостатическим клапаном в насосно-смесительном узле теплого пола. Диапазон регулирования — 20–60 °C. Модель снята с производства.",
+      "technical_specs": {
+        "sensor_type": "накладной выносной",
+        "capillary_length_m": 2,
+        "temperature_adjustment_range_c": "20–60",
+        "sensor_mounting": "ложемент и хомуты",
+        "application": "насосно-смесительный узел водяного теплого пола",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/elementy_avtomatiki/termogolovki_i_privody/termostaticheskaya_golovka_s_vynosnym_nakladnym_datchikom_vt50120.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/elementy_avtomatiki/termogolovki_i_privody/termostaticheskaya_golovka_s_vynosnym_nakladnym_datchikom_vt50120.html"
+    },
+    {
+      "sku": "VT.502.NH.04",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Воздухоотводчик автоматический VALTEC VT.502.NH, никелированный, 1/2″",
+      "description": "Автоматический воздухоотводчик поплавкового типа с пружинным золотником. Корпус из сантехнической латуни CW617N с никелированием; уплотнение EPDM; поплавок — полипропилен; пружина — нержавеющая сталь AISI 306; держатель золотника и жиклер — нейлон. Предназначен для автоматического удаления воздуха из закрытых систем отопления и коллекторных групп. Ремонтопригодный.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "connection": "наружная резьба",
+        "body_material": "латунь CW617N, никелированная",
+        "seal_material": "EPDM",
+        "float_material": "полипропилен",
+        "spring_material": "нержавеющая сталь AISI 306",
+        "valve_holder_and_nozzle": "нейлон",
+        "max_temperature_c": 110,
+        "working_pressure_bar": 10,
+        "body_diameter_mm": 46,
+        "service_life_years": 30,
+        "repairable": true
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_novyj_vt502nh.html",
+      "technical_source": "Официальная карточка/каталог VALTEC: артикул и параметры подтверждены. https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_novyj_vt502nh.html"
     }
   ],
   "review_queue": [
@@ -10045,6 +10234,14 @@
     {
       "sku": "VT.327.N.06",
       "reason": "Точный артикул серии VT.327 с полусгоном не удалось подтвердить по доступной официальной карточке VALTEC; требуется дополнительная сверка."
+    },
+    {
+      "sku": "VT.502.N.04",
+      "reason": "Точный артикул VT.502.N.04 не найден в актуальном официальном каталоге VALTEC; требуется выяснить, соответствует ли он снятой с производства модификации или ошибке в прайсе."
+    },
+    {
+      "sku": "VT.502.NA.04",
+      "reason": "Артикул углового воздухоотводчика VT.502.NA.04 не подтвержден официальной карточкой VALTEC. Не подменять его на VT.502.NH.04."
     }
   ]
 }
