@@ -1,0 +1,425 @@
+{
+  "report": "MVI official SKU evidence addendum 9",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 37,
+  "evidence": [
+    {
+      "sku": "BF.563.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-vnutrenney-rezboy-mvi/",
+      "title": "Заглушка с внутренней резьбой MVI",
+      "source_ref": "turn102342view0",
+      "product_names": [
+        "VT.590  Заглушка вн.р. 1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.563.08",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-vnutrenney-rezboy-mvi/",
+      "title": "Заглушка с внутренней резьбой MVI",
+      "source_ref": "turn102342view0",
+      "product_names": [
+        "VT.590  Заглушка вн.р. 1,1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.563.09",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-vnutrenney-rezboy-mvi/",
+      "title": "Заглушка с внутренней резьбой MVI",
+      "source_ref": "turn102342view0",
+      "product_names": [
+        "VT.590  Заглушка вн.р. 2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.563.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-vnutrenney-rezboy-mvi/",
+      "title": "Заглушка с внутренней резьбой MVI",
+      "source_ref": "turn102342view0",
+      "product_names": [
+        "VT.590  Заглушка вн.р. 3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.563.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-vnutrenney-rezboy-mvi/",
+      "title": "Заглушка с внутренней резьбой MVI",
+      "source_ref": "turn102342view0",
+      "product_names": [
+        "VT.590  Заглушка вн.р. 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.563.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-vnutrenney-rezboy-mvi/",
+      "title": "Заглушка с внутренней резьбой MVI",
+      "source_ref": "turn102342view0",
+      "product_names": [
+        "VT.590  Заглушка вн.р. 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.561.08",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-naruzhnoy-rezboy-mvi/",
+      "title": "Заглушка с наружной резьбой MVI",
+      "source_ref": "turn102342view1",
+      "product_names": [
+        "VT.583 Пробка нар.р. 1,1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.561.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-naruzhnoy-rezboy-mvi/",
+      "title": "Заглушка с наружной резьбой MVI",
+      "source_ref": "turn102342view1",
+      "product_names": [
+        "VT.583 Пробка нар.р. 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.561.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-naruzhnoy-rezboy-mvi/",
+      "title": "Заглушка с наружной резьбой MVI",
+      "source_ref": "turn102342view1",
+      "product_names": [
+        "VT.583  Пробка нар.р. 3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.561.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-naruzhnoy-rezboy-mvi/",
+      "title": "Заглушка с наружной резьбой MVI",
+      "source_ref": "turn102342view1",
+      "product_names": [
+        "VT.583 Пробка нар.р. 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.561.09",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-naruzhnoy-rezboy-mvi/",
+      "title": "Заглушка с наружной резьбой MVI",
+      "source_ref": "turn102342view1",
+      "product_names": [
+        "VT.583 Пробка нар.р. 2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.561.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/zaglushka-s-naruzhnoy-rezboy-mvi/",
+      "title": "Заглушка с наружной резьбой MVI",
+      "source_ref": "turn102342view1",
+      "product_names": [
+        "VT.583  Пробка нар.р. 1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.593.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/kontrgayka-mvi/",
+      "title": "Контргайка MVI",
+      "source_ref": "turn102342view2",
+      "product_names": [
+        "Контргайка MVI 3/4\""
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.593.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/kontrgayka-mvi/",
+      "title": "Контргайка MVI",
+      "source_ref": "turn102342view2",
+      "product_names": [
+        "Контргайка MVI 1\""
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.593.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/kontrgayka-mvi/",
+      "title": "Контргайка MVI",
+      "source_ref": "turn102342view2",
+      "product_names": [
+        "Контргайка MVI 1/2\""
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.592.09",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/kontrgayka-s-rebordoy-mvi/",
+      "title": "Контргайка с ребордой MVI",
+      "source_ref": "turn102342view3",
+      "product_names": [
+        "Контргайка с ребордой MVI 2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.592.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/kontrgayka-s-rebordoy-mvi/",
+      "title": "Контргайка с ребордой MVI",
+      "source_ref": "turn102342view3",
+      "product_names": [
+        "Контргайка с ребордой MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.592.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/kontrgayka-s-rebordoy-mvi/",
+      "title": "Контргайка с ребордой MVI",
+      "source_ref": "turn102342view3",
+      "product_names": [
+        "Контргайка с ребордой MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.592.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/kontrgayka-s-rebordoy-mvi/",
+      "title": "Контргайка с ребордой MVI",
+      "source_ref": "turn102342view3",
+      "product_names": [
+        "Контргайка с ребордой MVI 1 1/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.520.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-soedinitelnaya-mvi/",
+      "title": "Муфта соединительная MVI",
+      "source_ref": "turn102342view5",
+      "product_names": [
+        "VT.270 Муфта вн.р.  1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.520.09",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-soedinitelnaya-mvi/",
+      "title": "Муфта соединительная MVI",
+      "source_ref": "turn102342view5",
+      "product_names": [
+        "VT.270 Муфта вн.р. 2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.520.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-soedinitelnaya-mvi/",
+      "title": "Муфта соединительная MVI",
+      "source_ref": "turn102342view5",
+      "product_names": [
+        "VT.270 Муфта вн.р. 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.520.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-soedinitelnaya-mvi/",
+      "title": "Муфта соединительная MVI",
+      "source_ref": "turn102342view5",
+      "product_names": [
+        "VT.270 Муфта вн.р. 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.520.08",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-soedinitelnaya-mvi/",
+      "title": "Муфта соединительная MVI",
+      "source_ref": "turn102342view5",
+      "product_names": [
+        "VT.270 Муфта вн.р. 1,1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.520.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-soedinitelnaya-mvi/",
+      "title": "Муфта соединительная MVI",
+      "source_ref": "turn102342view5",
+      "product_names": [
+        "VT.270 Муфта вн.р.  3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.575.0704",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/perehodnik-vnutrennyaya-naruzhnaya-rezba-mvi/",
+      "title": "Переходник внутренняя-наружная резьба MVI",
+      "source_ref": "turn102342view6",
+      "product_names": [
+        "VT.592  Переходник ВН 1,1/4\"х1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.575.0806",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/perehodnik-vnutrennyaya-naruzhnaya-rezba-mvi/",
+      "title": "Переходник внутренняя-наружная резьба MVI",
+      "source_ref": "turn102342view6",
+      "product_names": [
+        "VT.592  Переходник ВН 1,1/2\"х1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.575.0402",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/perehodnik-vnutrennyaya-naruzhnaya-rezba-mvi/",
+      "title": "Переходник внутренняя-наружная резьба MVI",
+      "source_ref": "turn102342view6",
+      "product_names": [
+        "VT.592  Переходник ВН 1/2\"х1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.575.0706",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/perehodnik-vnutrennyaya-naruzhnaya-rezba-mvi/",
+      "title": "Переходник внутренняя-наружная резьба MVI",
+      "source_ref": "turn102342view6",
+      "product_names": [
+        "VT.592  Переходник ВН 1,1/4\"х1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.575.0807",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/perehodnik-vnutrennyaya-naruzhnaya-rezba-mvi/",
+      "title": "Переходник внутренняя-наружная резьба MVI",
+      "source_ref": "turn102342view6",
+      "product_names": [
+        "VT.592  Переходник ВН 1,1/2\"х1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.575.0403",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/perehodnik-vnutrennyaya-naruzhnaya-rezba-mvi/",
+      "title": "Переходник внутренняя-наружная резьба MVI",
+      "source_ref": "turn102342view6",
+      "product_names": [
+        "VT.592  Переходник ВН 1/2\"х3/8\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.531.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-vnutrenney-rezboy-mvi/",
+      "title": "Угольник с внутренней резьбой MVI",
+      "source_ref": "turn102342view7",
+      "product_names": [
+        "VT.90  Угольник ВВ 3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.531.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-vnutrenney-rezboy-mvi/",
+      "title": "Угольник с внутренней резьбой MVI",
+      "source_ref": "turn102342view7",
+      "product_names": [
+        "VT.90 Угольник ВВ 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.531.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-vnutrenney-rezboy-mvi/",
+      "title": "Угольник с внутренней резьбой MVI",
+      "source_ref": "turn102342view7",
+      "product_names": [
+        "VT.90  Угольник ВВ 1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.533.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Угольник с наружной резьбой MVI",
+      "source_ref": "turn102342view8",
+      "product_names": [
+        "VT.93  Угольник НН 3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.533.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Угольник с наружной резьбой MVI",
+      "source_ref": "turn102342view8",
+      "product_names": [
+        "VT.93 Угольник НН 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.533.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/ugolnik-s-naruzhnoy-rezboy-mvi/",
+      "title": "Угольник с наружной резьбой MVI",
+      "source_ref": "turn102342view8",
+      "product_names": [
+        "VT.93  Угольник НН 1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    }
+  ],
+  "excluded_not_in_enrichment": [
+    "BF.562.04",
+    "BF.591.04",
+    "BF.591.05"
+  ],
+  "notes": [
+    "SKU and product title are taken from official MVI product listings.",
+    "Only SKUs present in the TECHNODOM MVI enrichment file are included.",
+    "This does not independently approve exact product images or technical data not displayed in the cited listing."
+  ]
+}
