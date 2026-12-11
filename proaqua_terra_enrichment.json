@@ -1,0 +1,982 @@
+{
+  "products": [
+    {
+      "sku": "1100500",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 110x 500 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "110×500",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-110-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1101000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 110x1000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "110×1000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-110-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1102000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 110x2000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "110×2000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-110-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1103000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 110x3000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "110×3000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-110-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1600500",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 160x 500 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "160×500",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-160-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1601000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 160x1000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "160×1000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-160-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1602000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 160x2000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "160×2000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-160-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1603000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 160x3000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "160×3000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-160-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "1605000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 160x5000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "160×5000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-160-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "2000500",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 200x 500 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "200×500",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-200-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "2001000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 200x1000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "200×1000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-200-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "2002000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 200x2000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "200×2000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-200-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "2003000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 200x3000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "200×3000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-200-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "2005000",
+      "name": "Труба для наружной канализации (класс жесткости SN4) 200x5000 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Труба наружная PRO AQUA TERRA для наружной гладкостенной канализации. Полипропиленовая труба оранжево-коричневого цвета для устройства наружных самотечных канализационных сетей. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Труба наружная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжево-коричневый",
+        "nominal_dimensions": "200×5000",
+        "maximum_working_temperature": "+95 °C",
+        "ring_stiffness": "SN4 (4 кН/м²)",
+        "standard": "ТУ 2248-005-16965449-2016",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/gladkie-truby-dlya-naruzhnoy-kanalizatsii/truba-naruzhnaya-dn-200-pro-aqua-terra/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH60110",
+      "name": "Заглушка для раструба наружной канализации 110 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Заглушка PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Заглушка",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH60160",
+      "name": "Заглушка для раструба наружной канализации 160 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Заглушка PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Заглушка",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH60200",
+      "name": "Заглушка для раструба наружной канализации 200 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Заглушка PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Заглушка",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH90111145",
+      "name": "Крестовина одноплоскостная для наружной канализации Pro Aqua Terra 110x110x110/45, шт",
+      "brand": "PRO AQUA",
+      "description": "Крестовина одноплоскостная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Крестовина одноплоскостная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH90111187",
+      "name": "Крестовина одноплоскостная для наружной канализации Pro Aqua Terra 110x110x110/87,5, шт",
+      "brand": "PRO AQUA",
+      "description": "Крестовина одноплоскостная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Крестовина одноплоскостная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH10110",
+      "name": "Муфта двойная для наружной канализации 110 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта двойная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Муфта двойная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH10160",
+      "name": "Муфта двойная для наружной канализации 160 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта двойная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Муфта двойная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH10200",
+      "name": "Муфта двойная для наружной канализации 200 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта двойная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Муфта двойная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH20110",
+      "name": "Муфта ремонтная для наружной канализации 110 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта ремонтная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Муфта ремонтная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH20160",
+      "name": "Муфта ремонтная для наружной канализации 160 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта ремонтная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Муфта ремонтная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH20200",
+      "name": "Муфта ремонтная для наружной канализации 200 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Муфта ремонтная PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Муфта ремонтная",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH80110",
+      "name": "Обратный клапан для наружней канализации 110 PRO AQUA Terra/ПОЛИТЭК, шт",
+      "brand": "PRO AQUA",
+      "description": "Обратный клапан PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Обратный клапан",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3011015",
+      "name": "Отвод для наружной канализации 110x15 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×15",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3011030",
+      "name": "Отвод для наружной канализации 110x30 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×30",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3011045",
+      "name": "Отвод для наружной канализации 110x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×45",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3011087",
+      "name": "Отвод для наружной канализации 110x87 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×87",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3016030",
+      "name": "Отвод для наружной канализации 160x30 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160×30",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3016045",
+      "name": "Отвод для наружной канализации 160x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160×45",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3016087",
+      "name": "Отвод для наружной канализации 160x87 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160×87",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3020045",
+      "name": "Отвод для наружной канализации 200x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200×45",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH3020087",
+      "name": "Отвод для наружной канализации 200x87,5 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Отвод PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Отвод",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200×87",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH4020016",
+      "name": "Переход эксцентрический 200/160 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Переход эксцентрический PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Переход эксцентрический",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH4016011",
+      "name": "Переход эксцентрический для наружной канализации 160/110 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Переход эксцентрический PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Переход эксцентрический",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH4020011",
+      "name": "Переход эксцентрический для наружной канализации Pro Aqua Terra 200x110, шт",
+      "brand": "PRO AQUA",
+      "description": "Переход эксцентрический PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Переход эксцентрический",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH50110",
+      "name": "Ревизия для наружной канализации 110 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Ревизия PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Ревизия",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH50160",
+      "name": "Ревизия для наружной канализации 160 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Ревизия PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Ревизия",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH70111145",
+      "name": "Тройник для наружной канализации 110x110x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH70111187",
+      "name": "Тройник для наружной канализации 110x110x87 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "110×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH70161145",
+      "name": "Тройник для наружной канализации 160x110x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH70161187",
+      "name": "Тройник для наружной канализации 160x110x87 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH70161645",
+      "name": "Тройник для наружной канализации 160x160x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160×160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH70161687",
+      "name": "Тройник для наружной канализации 160x160x87 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "160×160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH70201145",
+      "name": "Тройник для наружной канализации 200x110x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200×110",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH700201645",
+      "name": "Тройник для наружной канализации 200x160x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200×160",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH700202045",
+      "name": "Тройник для наружной канализации 200x200x45 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200×200",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    },
+    {
+      "sku": "PPH700202087",
+      "name": "Тройник для наружной канализации 200x200x87 PRO AQUA Terra, шт",
+      "brand": "PRO AQUA",
+      "description": "Тройник PRO AQUA TERRA для наружной гладкостенной канализации. Фасонная часть из полипропилена для сборки наружной самотечной канализационной сети. Предназначена для подземной прокладки в системах канализации жилых, административных и промышленных объектов.",
+      "technical_specs": {
+        "system": "Наружная гладкостенная канализация PRO AQUA TERRA",
+        "product_type": "Тройник",
+        "material": "Полипропилен (PP)",
+        "color": "оранжевый",
+        "nominal_dimensions": "200×200",
+        "maximum_working_temperature": "+95 °C",
+        "seal": "однолепестковое уплотнение из мягкой резины",
+        "service_life": "50 лет",
+        "application": "Наружные самотечные канализационные сети, преимущественно подземная прокладка"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/",
+      "technical_source": "Официальные страницы PRO AQUA TERRA: трубы и фитинги наружной гладкостенной канализации. Материал PP, максимальная рабочая температура +95 °C, кольцевая жёсткость SN4 для труб, срок службы 50 лет; типоразмеры сверены по коду и названию. https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-gladkoy-naruzhnoy-kanalizatsii/"
+    }
+  ]
+}
