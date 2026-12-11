@@ -1233,6 +1233,863 @@
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
       "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
       "unit": "м"
+    },
+    {
+      "sku": "VTp.703.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 20 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.703.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 25 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.703.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 32 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.703.0.040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 40 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.703.0.050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 50 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.703.0.063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 63 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.703.0.075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 75 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.703.0.090",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта, 90 мм",
+      "description": "Равнопроходной полипропиленовый фитинг для соединения труб из полипропилена методом раструбной сварки.",
+      "technical_specs": {
+        "fitting_type": "Равнопроходная муфта",
+        "connection": "Раструбная сварка",
+        "outer_diameter_mm": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html"
+    },
+    {
+      "sku": "VTp.704.0.025020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 25 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 25,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.032020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 32 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 32,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.032025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 32 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 32,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.040020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 40 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 40,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.040025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 40 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 40,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.040032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 40 × 32 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 40,
+        "outlet_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.050020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 50 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.050025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 50 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.050032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 50 × 32 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.050040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 50 × 40 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.063020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 63 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.063025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 63 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.063032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 63 × 32 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.063040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 63 × 40 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.063050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 63 × 50 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.075050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 75 × 50 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 75,
+        "outlet_diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.075063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 75 × 63 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 75,
+        "outlet_diameter_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.090063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 90 × 63 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 90,
+        "outlet_diameter_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.704.0.090075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная, 90 × 75 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр. Предназначен для перехода между диаметрами через фитинг, например полипропиленовый угольник или тройник. Свариваемые поверхности — внутренняя/наружная.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "weld_surfaces": "Внутренняя/наружная",
+        "inlet_diameter_mm": 90,
+        "outlet_diameter_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html"
+    },
+    {
+      "sku": "VTp.705.0.025020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 25 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 25,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.032020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 32 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 32,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.032025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 32 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 32,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.040020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 40 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 40,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.040025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 40 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 40,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.040032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 40 × 32 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 40,
+        "outlet_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.050020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 50 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.050025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 50 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.050032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 50 × 32 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.050040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 50 × 40 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 50,
+        "outlet_diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.063020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 63 × 20 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.063025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 63 × 25 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.063032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 63 × 32 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.063040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 63 × 40 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.063050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 63 × 50 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 63,
+        "outlet_diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.075032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 75 × 32 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 75,
+        "outlet_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.075040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 75 × 40 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 75,
+        "outlet_diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.075050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 75 × 50 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 75,
+        "outlet_diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.075063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 75 × 63 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 75,
+        "outlet_diameter_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.090063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 90 × 63 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 90,
+        "outlet_diameter_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.090075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 90 × 75 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 90,
+        "outlet_diameter_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    },
+    {
+      "sku": "VTp.705.0.090050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – муфта переходная, 90 × 50 мм",
+      "description": "Фитинг для соединения деталей полипропиленового трубопровода методом раструбной сварки с переходом на другой диаметр.",
+      "technical_specs": {
+        "fitting_type": "Переходная муфта",
+        "connection": "Раструбная сварка",
+        "inlet_diameter_mm": 90,
+        "outlet_diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
+    }
+  ],
+  "review_queue": [
+    {
+      "sku": "VTp.701.0.02004",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.701.0.02005",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.701.0.02504",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.701.0.02505",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.701.0.03206",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.701.0.03204",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.701.0.03205",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.702.0.02004",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.702.0.02005",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.702.0.02504",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.702.0.02505",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.702.0.03206",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.702.0.03204",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.702.0.03205",
+      "reason": "Не удалось разобрать типоразмер по коду артикула"
+    },
+    {
+      "sku": "VTp.703.0.110",
+      "reason": "Артикул отсутствует в официальном перечне VTp.703.0; производитель рекомендует другой фитинг для трубопроводов диаметром 100 мм."
     }
   ]
 }
