@@ -3538,12 +3538,581 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
       "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.754.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – водорозетка с внутренней резьбой, 20 мм × 1/2″",
+      "description": "Комбинированный угловой фитинг с креплением (полипропиленовая водорозетка) для подключения к полипропиленовому трубопроводу смесителя или другого компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90,
+        "mounting": "с креплением"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_vnutrennej_rezboj_vtp7540.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_vnutrennej_rezboj_vtp7540.html"
+    },
+    {
+      "sku": "VTp.755.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – водорозетка с наружной резьбой, 20 мм × 1/2″",
+      "description": "Комбинированный угловой фитинг с креплением (полипропиленовая водорозетка) для подключения к полипропиленовому трубопроводу смесителя или другого компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90,
+        "mounting": "с креплением"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_narujnoj_rezboj_vtp7550.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_narujnoj_rezboj_vtp7550.html"
+    },
+    {
+      "sku": "VTp.754.0.02504",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – водорозетка с внутренней резьбой, 25 мм × 1/2″",
+      "description": "Комбинированный угловой фитинг с креплением (полипропиленовая водорозетка) для подключения к полипропиленовому трубопроводу смесителя или другого компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90,
+        "mounting": "с креплением"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_vnutrennej_rezboj_vtp7540.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_vnutrennej_rezboj_vtp7540.html"
+    },
+    {
+      "sku": "VTp.755.0.02504",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – водорозетка с наружной резьбой, 25 мм × 1/2″",
+      "description": "Комбинированный угловой фитинг с креплением (полипропиленовая водорозетка) для подключения к полипропиленовому трубопроводу смесителя или другого компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90,
+        "mounting": "с креплением"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_narujnoj_rezboj_vtp7550.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_narujnoj_rezboj_vtp7550.html"
+    },
+    {
+      "sku": "VTp.752.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу, 20 мм × 1/2″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html"
+    },
+    {
+      "sku": "VTp.752.0.02005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу, 20 мм × 3/4″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html"
+    },
+    {
+      "sku": "VTp.752.0.02504",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу, 25 мм × 1/2″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html"
+    },
+    {
+      "sku": "VTp.752.0.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу, 25 мм × 3/4″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html"
+    },
+    {
+      "sku": "VTp.752.0.03206",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу, 32 мм × 1″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html"
+    },
+    {
+      "sku": "VTp.752.0.03205",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу, 32 мм × 3/4″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html"
+    },
+    {
+      "sku": "VTp.752.0.04006",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу, 40 мм × 1″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "thread_size": "1″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html"
+    },
+    {
+      "sku": "VTp.753.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу, 20 мм × 1/2″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html"
+    },
+    {
+      "sku": "VTp.753.0.02005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу, 20 мм × 3/4″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html"
+    },
+    {
+      "sku": "VTp.753.0.02504",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу, 25 мм × 1/2″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html"
+    },
+    {
+      "sku": "VTp.753.0.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу, 25 мм × 3/4″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html"
+    },
+    {
+      "sku": "VTp.753.0.03206",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу, 32 мм × 1″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html"
+    },
+    {
+      "sku": "VTp.753.0.03205",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу, 32 мм × 3/4″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "3/4″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html"
+    },
+    {
+      "sku": "VTp.753.0.04006",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу, 40 мм × 1″",
+      "description": "Двухсторонний комбинированный фитинг для соединения под углом 90° полипропиленового трубопровода и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. На корпусе предусмотрен участок шестигранной формы под ключ.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "thread_size": "1″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html"
+    },
+    {
+      "sku": "VTp.741.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – крестовина, 20 мм",
+      "description": "Фитинг для соединения четырёх полипропиленовых труб равного диаметра. Монтаж производится методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "connection": "Раструбная сварка",
+        "type": "равнопроходная крестовина"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html"
+    },
+    {
+      "sku": "VTp.741.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – крестовина, 25 мм",
+      "description": "Фитинг для соединения четырёх полипропиленовых труб равного диаметра. Монтаж производится методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "connection": "Раструбная сварка",
+        "type": "равнопроходная крестовина"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html"
+    },
+    {
+      "sku": "VTp.741.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – крестовина, 32 мм",
+      "description": "Фитинг для соединения четырёх полипропиленовых труб равного диаметра. Монтаж производится методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "connection": "Раструбная сварка",
+        "type": "равнопроходная крестовина"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html"
+    },
+    {
+      "sku": "VTp.741.0.040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – крестовина, 40 мм",
+      "description": "Фитинг для соединения четырёх полипропиленовых труб равного диаметра. Монтаж производится методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 40,
+        "connection": "Раструбная сварка",
+        "type": "равнопроходная крестовина"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html"
+    },
+    {
+      "sku": "VTp.741.0.050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – крестовина, 50 мм",
+      "description": "Фитинг для соединения четырёх полипропиленовых труб равного диаметра. Монтаж производится методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 50,
+        "connection": "Раструбная сварка",
+        "type": "равнопроходная крестовина"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html"
+    },
+    {
+      "sku": "VTp.738.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник двухплоскостной, 20 мм",
+      "description": "Полипропиленовый тройник для разветвления трубопровода в двух плоскостях. Монтаж выполняется методом раструбной сварки; свариваемые поверхности — внутренние.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "connection": "Раструбная сварка",
+        "type": "двухплоскостной тройник"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_dvuhploskostnoj_vtp7380.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_dvuhploskostnoj_vtp7380.html"
+    },
+    {
+      "sku": "VTp.738.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник двухплоскостной, 25 мм",
+      "description": "Полипропиленовый тройник для разветвления трубопровода в двух плоскостях. Монтаж выполняется методом раструбной сварки; свариваемые поверхности — внутренние.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "connection": "Раструбная сварка",
+        "type": "двухплоскостной тройник"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_dvuhploskostnoj_vtp7380.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_dvuhploskostnoj_vtp7380.html"
+    },
+    {
+      "sku": "VTp.738.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник двухплоскостной, 32 мм",
+      "description": "Полипропиленовый тройник для разветвления трубопровода в двух плоскостях. Монтаж выполняется методом раструбной сварки; свариваемые поверхности — внутренние.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "connection": "Раструбная сварка",
+        "type": "двухплоскостной тройник"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_dvuhploskostnoj_vtp7380.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_dvuhploskostnoj_vtp7380.html"
+    },
+    {
+      "sku": "VTp.751.0.110",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 110 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 110,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 20 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 25 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 32 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 40 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 40,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 50 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 50,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 63 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 63,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 75 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 75,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
+    },
+    {
+      "sku": "VTp.751.0.090",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – угольник 90°, 90 мм",
+      "description": "Двухсторонний полипропиленовый фитинг для соединения элементов трубопровода под углом 90°. Монтаж осуществляется методом раструбной сварки.",
+      "technical_specs": {
+        "diameter_mm": 90,
+        "angle_deg": 90,
+        "connection": "Раструбная сварка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html"
     }
   ],
   "review_queue": [
     {
       "sku": "VTp.703.0.110",
       "reason": "Артикул отсутствует в официальном перечне VTp.703.0; производитель рекомендует другой фитинг для трубопроводов диаметром 100 мм."
+    },
+    {
+      "sku": "VTp.751.0.110",
+      "reason": "Артикул отсутствует в официальной таблице VTp.751.0; производитель перечисляет исполнения 20–90 мм. Не добавлен автоматически до уточнения артикула."
     }
   ]
 }
