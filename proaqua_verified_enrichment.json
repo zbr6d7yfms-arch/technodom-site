@@ -5265,17 +5265,22 @@
     },
     {
       "sku": "PA14600P",
-      "name": "Тройник переходной 110х90х110 PRO AQUA, шт",
+      "name": "PP-R Тройник переходной Белый 110 x 90 x 110",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
+      "description": "Переходной полипропиленовый тройник PRO AQUA PP-R для разветвления трубопровода с переходом между диаметрами.",
       "technical_specs": {
         "dimensions_from_name": [
           "110 × 90 мм"
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-perekhodnoy-pp-r85/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходные PP-R тройники, типоразмер 110 x 90 x 110."
     },
     {
       "sku": "PA13524",
@@ -8880,17 +8885,22 @@
     },
     {
       "sku": "PA14600PG",
-      "name": "Тройник переходной 110х90х110 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник переходной Серый 110 x 90 x 110",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
+      "description": "Переходной полипропиленовый тройник PRO AQUA PP-R для разветвления трубопровода с переходом между диаметрами.",
       "technical_specs": {
         "dimensions_from_name": [
           "110 × 90 мм"
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-perekhodnoy-pp-r85/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходные PP-R тройники, типоразмер 110 x 90 x 110."
     },
     {
       "sku": "PA14518PG",
