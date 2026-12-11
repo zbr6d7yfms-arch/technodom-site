@@ -8336,6 +8336,391 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_cz_universalnyj.html",
       "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_cz_universalnyj.html"
+    },
+    {
+      "sku": "VTi.900.304.1208",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 12 × 0,8 мм AISI 304",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304, сварная, холоднокатаная; наружная поверхность полированная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304",
+        "outer_diameter_mm": 12,
+        "wall_thickness_mm": 0.8,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "полированная",
+        "system": "VT.INOX-PRESS",
+        "weight_per_meter_g": 219,
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html"
+    },
+    {
+      "sku": "VTi.900.304L.1510R",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 15 × 1,0 мм AISI 304L",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304L, сварная, холоднокатаная; наружная поверхность шлифованная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304L",
+        "outer_diameter_mm": 15,
+        "wall_thickness_mm": 1,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "шлифованная",
+        "system": "VT.INOX-PRESS",
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304L.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304L.html"
+    },
+    {
+      "sku": "VTi.900.304.1810",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 18 × 1,0 мм AISI 304",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304, сварная, холоднокатаная; наружная поверхность полированная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304",
+        "outer_diameter_mm": 18,
+        "wall_thickness_mm": 1,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "полированная",
+        "system": "VT.INOX-PRESS",
+        "weight_per_meter_g": 413,
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html"
+    },
+    {
+      "sku": "VTi.900.304L.1810R",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 18 × 1,0 мм AISI 304L",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304L, сварная, холоднокатаная; наружная поверхность шлифованная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304L",
+        "outer_diameter_mm": 18,
+        "wall_thickness_mm": 1,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "шлифованная",
+        "system": "VT.INOX-PRESS",
+        "weight_per_meter_g": 413,
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304L.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304L.html"
+    },
+    {
+      "sku": "VTi.900.304.3515",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 35 × 1,5 мм AISI 304",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304, сварная, холоднокатаная; наружная поверхность полированная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304",
+        "outer_diameter_mm": 35,
+        "wall_thickness_mm": 1.5,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "полированная",
+        "system": "VT.INOX-PRESS",
+        "weight_per_meter_g": 1240,
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html"
+    },
+    {
+      "sku": "VTi.900.304L.3515R",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 35 × 1,5 мм AISI 304L",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304L, сварная, холоднокатаная; наружная поверхность шлифованная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304L",
+        "outer_diameter_mm": 35,
+        "wall_thickness_mm": 1.5,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "шлифованная",
+        "system": "VT.INOX-PRESS",
+        "weight_per_meter_g": 1255,
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304L.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304L.html"
+    },
+    {
+      "sku": "VTi.900.304.4215",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 42 × 1,5 мм AISI 304",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304, сварная, холоднокатаная; наружная поверхность полированная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304",
+        "outer_diameter_mm": 42,
+        "wall_thickness_mm": 1.5,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "полированная",
+        "system": "VT.INOX-PRESS",
+        "weight_per_meter_g": 1479,
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html"
+    },
+    {
+      "sku": "VTi.900.304.5415",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "м",
+      "name": "Труба из нержавеющей стали VALTEC 54 × 1,5 мм AISI 304",
+      "description": "Труба из нержавеющей стали VALTEC для инженерных и технологических трубопроводов, транспортирующих жидкости и газы, неагрессивные по отношению к стали. Изготовлена из AISI 304, сварная, холоднокатаная; наружная поверхность полированная. Соответствует DIN EN 10312. Применяется в системах водоснабжения и отопления в составе пресс-системы VT.INOX-PRESS. Поставка — отрезками длиной 4 м.",
+      "technical_specs": {
+        "material": "AISI 304",
+        "outer_diameter_mm": 54,
+        "wall_thickness_mm": 1.5,
+        "standard": "DIN EN 10312",
+        "construction": "сварная, холоднокатаная",
+        "delivery_length_m": 4,
+        "outer_surface": "полированная",
+        "system": "VT.INOX-PRESS",
+        "weight_per_meter_g": 1938,
+        "nominal_pressure_mpa": 1.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/truby_iz_nerzhavejushhej_stali/truba_iz_nerjaveyushej_stali_vti900304.html"
+    },
+    {
+      "sku": "VTi.903.I.001815",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Соединитель прямой из нержавеющей стали VALTEC VTi.903, 18 × 15 мм",
+      "description": "Прямой пресс-соединитель системы VALTEC VT.INOX-PRESS с двумя раструбными концами для соединения труб из нержавеющей стали.",
+      "technical_specs": {
+        "connection": "пресс–пресс",
+        "diameter_1_mm": 18,
+        "diameter_2_mm": 15,
+        "length_mm": 67,
+        "weight_g": 41
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.903.I.002218",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Соединитель прямой из нержавеющей стали VALTEC VTi.903, 22 × 18 мм",
+      "description": "Прямой пресс-соединитель системы VALTEC VT.INOX-PRESS с двумя раструбными концами для соединения труб из нержавеющей стали.",
+      "technical_specs": {
+        "connection": "пресс–пресс",
+        "diameter_1_mm": 22,
+        "diameter_2_mm": 18,
+        "length_mm": 64,
+        "weight_g": 57
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.902.I.001804",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Соединитель прямой из нержавеющей стали с внутренней резьбой VALTEC VTi.902, 18 мм × 1/2″",
+      "description": "Прямой пресс-соединитель системы VALTEC VT.INOX-PRESS с переходом на внутреннюю трубную резьбу.",
+      "technical_specs": {
+        "pipe_diameter_mm": 18,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "length_mm": 51,
+        "weight_g": 49
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.902.I.003506",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Соединитель прямой из нержавеющей стали с внутренней резьбой VALTEC VTi.902, 35 мм × 1″",
+      "description": "Прямой пресс-соединитель системы VALTEC VT.INOX-PRESS с переходом на внутреннюю трубную резьбу.",
+      "technical_specs": {
+        "pipe_diameter_mm": 35,
+        "thread_size": "1″",
+        "thread_type": "внутренняя трубная",
+        "length_mm": 65,
+        "weight_g": 134
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.901.I.003506",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Соединитель прямой из нержавеющей стали с наружной резьбой VALTEC VTi.901, 35 мм × 1″",
+      "description": "Прямой пресс-соединитель системы VALTEC VT.INOX-PRESS с переходом на наружную трубную резьбу.",
+      "technical_specs": {
+        "pipe_diameter_mm": 35,
+        "thread_size": "1″",
+        "thread_type": "наружная трубная",
+        "length_mm": 69,
+        "weight_g": 151
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.931.I.353535",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Тройник из нержавеющей стали VALTEC VTi.931, 35 × 35 × 35 мм",
+      "description": "Равнопроходный тройник с тремя пресс-соединительными концами для разветвления трубопровода системы VALTEC VT.INOX-PRESS.",
+      "technical_specs": {
+        "diameters_mm": [
+          35,
+          35,
+          35
+        ],
+        "connection": "пресс–пресс–пресс",
+        "length_1_mm": 112,
+        "length_2_mm": 61,
+        "weight_g": 219
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.959.I.003535",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "угольник 45° из нержавеющей стали VALTEC раструб–раструб, 35 мм",
+      "description": "Угловой фитинг системы VALTEC VT.INOX-PRESS для изменения направления трубопровода на 45°. Исполнение соединительных концов — раструб–раструб.",
+      "technical_specs": {
+        "diameter_mm": 35,
+        "angle_deg": 45,
+        "connection_ends": "раструб–раструб",
+        "length_mm": 60,
+        "weight_g": 158
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.958.I.003535",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "угольник 45° из нержавеющей стали VALTEC раструб–труба, 35 мм",
+      "description": "Угловой фитинг системы VALTEC VT.INOX-PRESS для изменения направления трубопровода на 45°. Исполнение соединительных концов — раструб–труба.",
+      "technical_specs": {
+        "diameter_mm": 35,
+        "angle_deg": 45,
+        "connection_ends": "раструб–труба",
+        "length_1_mm": 60,
+        "length_2_mm": 70,
+        "weight_g": 160
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.951.I.001515",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "угольник 90° из нержавеющей стали VALTEC раструб–раструб, 15 мм",
+      "description": "Угловой фитинг системы VALTEC VT.INOX-PRESS для изменения направления трубопровода на 90°. Исполнение соединительных концов — раструб–раструб.",
+      "technical_specs": {
+        "diameter_mm": 15,
+        "angle_deg": 90,
+        "connection_ends": "раструб–раструб",
+        "length_mm": 48,
+        "weight_g": 45
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.951.I.001818",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "угольник 90° из нержавеющей стали VALTEC раструб–раструб, 18 мм",
+      "description": "Угловой фитинг системы VALTEC VT.INOX-PRESS для изменения направления трубопровода на 90°. Исполнение соединительных концов — раструб–раструб.",
+      "technical_specs": {
+        "diameter_mm": 18,
+        "angle_deg": 90,
+        "connection_ends": "раструб–раструб",
+        "length_mm": 48,
+        "weight_g": 45
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.951.I.003535",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "угольник 90° из нержавеющей стали VALTEC раструб–раструб, 35 мм",
+      "description": "Угловой фитинг системы VALTEC VT.INOX-PRESS для изменения направления трубопровода на 90°. Исполнение соединительных концов — раструб–раструб.",
+      "technical_specs": {
+        "diameter_mm": 35,
+        "angle_deg": 90,
+        "connection_ends": "раструб–раструб",
+        "length_mm": 48,
+        "weight_g": 45
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTi.950.I.003535",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "угольник 90° из нержавеющей стали VALTEC раструб–труба, 35 мм",
+      "description": "Угловой фитинг системы VALTEC VT.INOX-PRESS для изменения направления трубопровода на 90°. Исполнение соединительных концов — раструб–труба.",
+      "technical_specs": {
+        "diameter_mm": 35,
+        "angle_deg": 90,
+        "connection_ends": "раструб–труба",
+        "length_1_mm": 88,
+        "length_2_mm": 98,
+        "weight_g": 203
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
     }
   ],
   "review_queue": [
