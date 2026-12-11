@@ -8721,6 +8721,558 @@
       },
       "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
       "technical_source": "Официальный технический каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VT.250.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC с удлиненным штоком, внутренняя–внутренняя резьба, 1/2″",
+      "description": "Шаровой кран с удлиненным штоком для управления арматурой в стесненных условиях, при наличии теплоизоляции или закрытии трубопровода съемной панелью. Рукоятка типа «бабочка» соединена со штоком через съемный латунный удлинитель длиной 56 мм; удлинитель можно снять, превратив изделие в обычный шаровой кран.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "connection": "внутренняя–внутренняя",
+        "stem_extension_mm": 56,
+        "extension_removable": true,
+        "handle": "бабочка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_specialnogo_naznacheniya/kran_sharovoj_s_udlinennym_shtokom.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_specialnogo_naznacheniya/kran_sharovoj_s_udlinennym_shtokom.html"
+    },
+    {
+      "sku": "VT.250.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC с удлиненным штоком, внутренняя–внутренняя резьба, 3/4″",
+      "description": "Шаровой кран с удлиненным штоком для управления арматурой в стесненных условиях, при наличии теплоизоляции или закрытии трубопровода съемной панелью. Рукоятка типа «бабочка» соединена со штоком через съемный латунный удлинитель длиной 56 мм; удлинитель можно снять, превратив изделие в обычный шаровой кран.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "connection": "внутренняя–внутренняя",
+        "stem_extension_mm": 56,
+        "extension_removable": true,
+        "handle": "бабочка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_specialnogo_naznacheniya/kran_sharovoj_s_udlinennym_shtokom.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_specialnogo_naznacheniya/kran_sharovoj_s_udlinennym_shtokom.html"
+    },
+    {
+      "sku": "VT.090.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC COMPACT, стальная флажковая рукоятка, ВР–ВР, 1/2″",
+      "description": "Шаровой кран облегченной серии COMPACT стандартного прохода с стальная флажковая рукояткой. Присоединительная резьба — внутренняя–внутренняя. Модель неразборная, не предназначена для установки на стояках, магистральных трубопроводах и участках, где на корпус могут передаваться изгибающие усилия. Минимальный ресурс — 4 000 циклов. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "connection": "внутренняя–внутренняя",
+        "handle": "стальная флажковая",
+        "passage": "стандартный",
+        "repairable": false,
+        "minimum_service_life_cycles": 4000,
+        "weight_g": 133,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt090n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt090n.html"
+    },
+    {
+      "sku": "VT.090.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC COMPACT, стальная флажковая рукоятка, ВР–ВР, 3/4″",
+      "description": "Шаровой кран облегченной серии COMPACT стандартного прохода с стальная флажковая рукояткой. Присоединительная резьба — внутренняя–внутренняя. Модель неразборная, не предназначена для установки на стояках, магистральных трубопроводах и участках, где на корпус могут передаваться изгибающие усилия. Минимальный ресурс — 4 000 циклов. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "connection": "внутренняя–внутренняя",
+        "handle": "стальная флажковая",
+        "passage": "стандартный",
+        "repairable": false,
+        "minimum_service_life_cycles": 4000,
+        "weight_g": 179,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt090n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt090n.html"
+    },
+    {
+      "sku": "VT.092.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC COMPACT, рукоятка-бабочка, ВР–ВР, 1/2″",
+      "description": "Шаровой кран облегченной серии COMPACT стандартного прохода с бабочка из алюминиевого сплава рукояткой. Присоединительная резьба — внутренняя–внутренняя. Модель неразборная, не предназначена для установки на стояках, магистральных трубопроводах и участках, где на корпус могут передаваться изгибающие усилия. Минимальный ресурс — 4 000 циклов. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "connection": "внутренняя–внутренняя",
+        "handle": "бабочка из алюминиевого сплава",
+        "passage": "стандартный",
+        "repairable": false,
+        "minimum_service_life_cycles": 4000,
+        "weight_g": 97,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt092n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt092n.html"
+    },
+    {
+      "sku": "VT.092.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC COMPACT, рукоятка-бабочка, ВР–ВР, 3/4″",
+      "description": "Шаровой кран облегченной серии COMPACT стандартного прохода с бабочка из алюминиевого сплава рукояткой. Присоединительная резьба — внутренняя–внутренняя. Модель неразборная, не предназначена для установки на стояках, магистральных трубопроводах и участках, где на корпус могут передаваться изгибающие усилия. Минимальный ресурс — 4 000 циклов. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "connection": "внутренняя–внутренняя",
+        "handle": "бабочка из алюминиевого сплава",
+        "passage": "стандартный",
+        "repairable": false,
+        "minimum_service_life_cycles": 4000,
+        "weight_g": 164,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt092n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt092n.html"
+    },
+    {
+      "sku": "VT.093.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC COMPACT, рукоятка-бабочка, ВР–НР, 1/2″",
+      "description": "Шаровой кран облегченной серии COMPACT стандартного прохода с бабочка из алюминиевого сплава рукояткой. Присоединительная резьба — внутренняя–наружная. Модель неразборная, не предназначена для установки на стояках, магистральных трубопроводах и участках, где на корпус могут передаваться изгибающие усилия. Минимальный ресурс — 4 000 циклов. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "connection": "внутренняя–наружная",
+        "handle": "бабочка из алюминиевого сплава",
+        "passage": "стандартный",
+        "repairable": false,
+        "minimum_service_life_cycles": 4000,
+        "weight_g": 96,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt093n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt093n.html"
+    },
+    {
+      "sku": "VT.093.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC COMPACT, рукоятка-бабочка, ВР–НР, 3/4″",
+      "description": "Шаровой кран облегченной серии COMPACT стандартного прохода с бабочка из алюминиевого сплава рукояткой. Присоединительная резьба — внутренняя–наружная. Модель неразборная, не предназначена для установки на стояках, магистральных трубопроводах и участках, где на корпус могут передаваться изгибающие усилия. Минимальный ресурс — 4 000 циклов. Серия снята с производства.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "connection": "внутренняя–наружная",
+        "handle": "бабочка из алюминиевого сплава",
+        "passage": "стандартный",
+        "repairable": false,
+        "minimum_service_life_cycles": 4000,
+        "weight_g": 185,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt093n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_compact/kran_sharovoj_valtec_compact_vt093n.html"
+    },
+    {
+      "sku": "VT.314.N.08",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой, 1½″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1½″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html"
+    },
+    {
+      "sku": "VT.314.N.07",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой, 1¼″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1¼″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html"
+    },
+    {
+      "sku": "VT.314.N.06",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой, 1″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html"
+    },
+    {
+      "sku": "VT.314.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой, 1/2″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html"
+    },
+    {
+      "sku": "VT.314.N.09",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой, 2″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "2″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html"
+    },
+    {
+      "sku": "VT.314.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой, 3/4″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html"
+    },
+    {
+      "sku": "VT.315.N.07",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней–наружной резьбой, 1¼″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1¼″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–наружная",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html"
+    },
+    {
+      "sku": "VT.315.N.06",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней–наружной резьбой, 1″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–наружная",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html"
+    },
+    {
+      "sku": "VT.315.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней–наружной резьбой, 1/2″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–наружная",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html"
+    },
+    {
+      "sku": "VT.315.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней–наружной резьбой, 3/4″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "внутренняя–наружная",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html"
+    },
+    {
+      "sku": "VT.317.N.06",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с рукояткой-бабочкой и внутренней резьбой, 1″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "бабочка",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt317n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt317n.html"
+    },
+    {
+      "sku": "VT.317.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с рукояткой-бабочкой и внутренней резьбой, 1/2″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "бабочка",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt317n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt317n.html"
+    },
+    {
+      "sku": "VT.317.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с рукояткой-бабочкой и внутренней резьбой, 3/4″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "бабочка",
+        "connection": "внутренняя–внутренняя",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt317n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt317n.html"
+    },
+    {
+      "sku": "VT.318.N.06",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с рукояткой-бабочкой и внутренней–наружной резьбой, 1″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "бабочка",
+        "connection": "внутренняя–наружная",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html"
+    },
+    {
+      "sku": "VT.318.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с рукояткой-бабочкой и внутренней–наружной резьбой, 1/2″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "бабочка",
+        "connection": "внутренняя–наружная",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html"
+    },
+    {
+      "sku": "VT.318.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT с рукояткой-бабочкой и внутренней–наружной резьбой, 3/4″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. Поставки модели прекращены производителем; для актуальной замены необходимо сверять действующую серию.",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "бабочка",
+        "connection": "внутренняя–наружная",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html"
+    },
+    {
+      "sku": "VT.328.N.04",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT угловой с полусгоном, 1/2″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT угловой с полусгоном. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. ",
+      "technical_specs": {
+        "nominal_size": "1/2″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "угловой с полусгоном",
+        "status": "проверить актуальность",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_uglovoj_s_polusgonom_vt328n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_uglovoj_s_polusgonom_vt328n.html"
+    },
+    {
+      "sku": "VT.328.N.05",
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой VALTEC PERFECT угловой с полусгоном, 3/4″",
+      "description": "Полнопроходной усиленный шаровой кран VALTEC PERFECT угловой с полусгоном. Предназначен для эксплуатации в условиях возможной передачи на арматуру изгибающих моментов из-за несоосности или температурных деформаций трубопровода. Корпус и шаровой затвор — латунь CW602N, стойкая к вымыванию цинка; седельные кольца и сальниковые уплотнения — PTFE с термоприсадками. Кран ремонтопригодный, рабочая температура от −20 до +150 °C. ",
+      "technical_specs": {
+        "nominal_size": "3/4″",
+        "body_material": "латунь CW602N",
+        "ball_material": "латунь CW602N",
+        "seat_seal_material": "PTFE с термоприсадками",
+        "full_bore": true,
+        "repairable": true,
+        "working_temperature_c": "−20…+150",
+        "handle": "флажковая",
+        "connection": "угловой с полусгоном",
+        "status": "проверить актуальность",
+        "angle_deg": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_uglovoj_s_polusgonom_vt328n.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_uglovoj_s_polusgonom_vt328n.html"
     }
   ],
   "review_queue": [
@@ -8783,6 +9335,18 @@
     {
       "sku": "VTm.295.V.35",
       "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VT.327.N.04",
+      "reason": "Точный артикул серии VT.327 с полусгоном не удалось подтвердить по доступной официальной карточке VALTEC; требуется дополнительная сверка."
+    },
+    {
+      "sku": "VT.327.N.05",
+      "reason": "Точный артикул серии VT.327 с полусгоном не удалось подтвердить по доступной официальной карточке VALTEC; требуется дополнительная сверка."
+    },
+    {
+      "sku": "VT.327.N.06",
+      "reason": "Точный артикул серии VT.327 с полусгоном не удалось подтвердить по доступной официальной карточке VALTEC; требуется дополнительная сверка."
     }
   ]
 }
