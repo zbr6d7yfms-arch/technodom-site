@@ -1,0 +1,87 @@
+{
+  "report": "MVI official SKU evidence addendum 11 — threaded brass fittings page 1",
+  "date": "2026-12-11",
+  "brand": "MVI",
+  "source_type": "Official MVI category listing with visible product titles and exact SKU labels",
+  "source_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/",
+  "scope": "Includes only exact SKUs present in TECHNODOM MVI enrichment and visibly listed on the official manufacturer page. Listing presence confirms SKU/title identity; it does not approve photos or extend beyond the displayed listing.",
+  "items": [
+    {
+      "sku": "BF.671.04-L20",
+      "source_name": "VT.198 Удлинитель хромированный MVI 1/2\" x 20 mm, шт",
+      "official_listing_title": "Удлинитель хромированный MVI 1/2\" x 20 mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.671.05-L70",
+      "source_name": "VT.198 Удлинитель хромированный MVI 3/4\" x 70 mm, шт",
+      "official_listing_title": "Удлинитель хромированный MVI 3/4\" x 70 mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.582.04-D20",
+      "source_name": "Штуцер для шланга с внутренней резьбой MVI 1/2x20 mm, шт",
+      "official_listing_title": "Штуцер для шланга с внутренней резьбой MVI 1/2x20 mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.572.04-L100",
+      "source_name": "VT.652 Бочонок НН 1/2\"х100 мм никель MVI, шт",
+      "official_listing_title": "Бочонок резьбовой MVI 1/2\" x 100mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.581.05-D20",
+      "source_name": "Штуцер для шланга с наружной резьбой MVI 3/4x20 mm, шт",
+      "official_listing_title": "Штуцер для шланга с наружной резьбой MVI 3/4x20 mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.671.04-L70",
+      "source_name": "VT.198 Удлинитель хромированный MVI 1/2\" x 70 mm, шт",
+      "official_listing_title": "Удлинитель хромированный MVI 1/2\" x 70 mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.671.04-L30",
+      "source_name": "VT.198 Удлинитель хромированный MVI 1/2\" x 30 mm, шт",
+      "official_listing_title": "Удлинитель хромированный MVI 1/2\" x 30 mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.532.04",
+      "source_name": "VT.92  Угольник ВН 1/2'' никель MVI, шт",
+      "official_listing_title": "Угольник внутренняя-наружная резьба MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.597.04",
+      "source_name": "Штуцер врезной в бак MVI 1/2”, шт",
+      "official_listing_title": "Штуцер врезной в бак MVI 1/2”",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.532.06",
+      "source_name": "VT.92 Угольник ВН 1'' никель MVI, шт",
+      "official_listing_title": "Угольник внутренняя-наружная резьба MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    },
+    {
+      "sku": "BF.671.06-L50",
+      "source_name": "VT.198 Удлинитель хромированный MVI 1\" x 50 mm, шт",
+      "official_listing_title": "Удлинитель хромированный MVI 1\" x 50 mm",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing; SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/"
+    }
+  ]
+}
