@@ -1,0 +1,19 @@
+{
+  "report": "MVI official SKU evidence addendum 8",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 1,
+  "evidence": [
+    {
+      "sku": "TR.812.05",
+      "name_in_enrichment": "Клапан термостатический прямой MVI 3/4\" высокий расход , шт",
+      "official_url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-pryamoy-mvi-vysokiy-raskhod/",
+      "official_page_title": "Клапан термостатический прямой MVI (высокий расход)",
+      "verification": "Exact SKU TR.812.05 and product title displayed on official MVI listing (turn478566view2, lines 158-164)."
+    }
+  ],
+  "notes": [
+    "The official listing confirms SKU and title only.",
+    "Do not infer technical details or approve images from this listing alone."
+  ]
+}
