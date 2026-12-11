@@ -1,0 +1,298 @@
+{
+  "review_date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "brand": "MVI",
+  "category": "Специализированные краны, сантехнические краны и остальные краны MVI",
+  "source_catalog": "TECHNODOM_catalog_2.json",
+  "enrichment_file": "MVI_catalog_enrichment.json",
+  "manufacturer_catalog": "https://mvi-rus.ru/catalog/",
+  "official_category_pages": [
+    "https://mvi-rus.ru/catalog/spetsializirovannye_krany/vodorazbornye-i-drenazhnye-krany/",
+    "https://mvi-rus.ru/catalog/spetsializirovannye_krany/klinovye-zadvizhki/",
+    "https://mvi-rus.ru/catalog/spetsializirovannye_krany/krany-dlya-podklyucheniya-kip/",
+    "https://mvi-rus.ru/catalog/spetsializirovannye_krany/krany-s-drenazhem-i-vozdukhootvodchikom/",
+    "https://mvi-rus.ru/catalog/spetsializirovannye_krany/krany-s-filtrom/"
+  ],
+  "products": [
+    {
+      "sku": "BV.833.04",
+      "name": "VT.051 Кран водоразборный со штуцером  1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.833.05",
+      "name": "VT.051 Кран водоразборный со штуцером  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.921.04",
+      "name": "VT.227 Кран шар с полусгоном 1/2\" вн.-нар. с доп. упл. (белая рукоятка) MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.921.05",
+      "name": "VT.227 Кран шар с полусгоном 3/4\" вн.-нар. с доп. упл. (белая рукоятка) MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.920.04",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар.  1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.920.05",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар.  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.920.06",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар. 1\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.920.08",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар. 11/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.920.07",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар. 11/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.923.05",
+      "name": "VT.228 Кран шар. угловой с полусгоном 3/4\" вн.-нар. с доп. упл. (белая рукоятка) MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.922.05",
+      "name": "VT.228 Кран шаровой угл.со сг. вн.-нар.  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.522.06",
+      "name": "VT.228 Кран шаровой угл.со сг. вн.-нар. 1\" MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.730.04",
+      "name": "VT.241 Кран шаровой с накидкой гайкой  вн.-вн. 1/2 MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.830.04",
+      "name": "VT.245 Кран шар. с дренажем и воздух. вн.-вн.  1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.830.05",
+      "name": "VT.245 Кран шар. с дренажем и воздух. вн.-вн.  3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.830.06",
+      "name": "VT.245 Кран шар. с дренажем и воздух. вн.-вн. 1\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.830.07",
+      "name": "VT.245 Кран шар. с дренажем и воздух. вн.-вн. 11/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.848.04",
+      "name": "VT.247 Кран шар. для подкл. датчика темп. вн.-вн. 1/2\"x8мм MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.849.04",
+      "name": "VT.247 Кран шар. для подкл. датчика темп. вн.-вн. 1/2\"x9мм MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.461.040504",
+      "name": "VT.255 Вентиль пробк. для ст.маш.тройн.1/2х3/4х1/2 MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.462.040504",
+      "name": "VT.256 Вентиль шар. для ст.маш тройн. 1/2х3/4х1/2 MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.731.04",
+      "name": "VT.260 Кран шаровой с накидкой гайкой  вн.-нар. 1/2 MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.731.05",
+      "name": "VT.260 Кран шаровой с накидкой гайкой  вн.-нар. 3/4 MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.831.04",
+      "name": "VT.292 Кран шаровой с фильтром вн.-вн. 1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.831.05",
+      "name": "VT.292 Кран шаровой с фильтром вн.-вн. 3/4\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.832.04",
+      "name": "VT.293 Кран шаровой с фильтром вн.-вн. 1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.465.04",
+      "name": "VT.330 Кран шаровой \" MINI\" вн.-вн. 1/2\" MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.466.04",
+      "name": "VT.331 Кран шаровой \"MINI\" вн.-нар.1/2\" MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.463.04",
+      "name": "VT.392 Кран шаровой угловой нар.-нар. 1/2х1/2 MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.463.0405",
+      "name": "VT.392 Кран шаровой угловой нар.-нар. 1/2х3/4 MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.835.04",
+      "name": "VT.430 Кран сливной дренажный 1/2\" MVI ГОСТ, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.650.0404",
+      "name": "VT.806 Кран шаровый для подключения манометра 1/2\"HРx1/2\"BР MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.650.0403",
+      "name": "VT.806 Кран шаровый для подключения манометра 1/2\"НРx1/4\"BР MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.660.0404",
+      "name": "VT.807 Кран шаровый для подключения манометра 1/2\"BРx1/2\"BР MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.660.0403",
+      "name": "VT.807 Кран шаровый для подключения манометра 1/2\"ВРx1/4\"BР MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.460.05",
+      "name": "Вентиль-тройник сантехнический 3/4\" вн.-нар.-нар. MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.464.04",
+      "name": "Кран сантехнический 1/2\" х 1/2\" нар.-нар. MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.464.0405",
+      "name": "Кран сантехнический 1/2\" х 3/4\" нар.-нар. MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.464.04N",
+      "name": "Кран сантехнический 1/2*M10 нар MVI, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.880.04",
+      "name": "Задвижка клиновая латунная  MVI  1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.880.05",
+      "name": "Задвижка клиновая латунная  MVI  3/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.880.06",
+      "name": "Задвижка клиновая латунная MVI  1\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.880.08",
+      "name": "Задвижка клиновая латунная MVI 1 1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.880.07",
+      "name": "Задвижка клиновая латунная MVI 1 1/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    },
+    {
+      "sku": "BV.880.09",
+      "name": "Задвижка клиновая латунная MVI 2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_status": "Official category source identified; exact SKU-level matching remains to be completed"
+    }
+  ],
+  "status": "PARTIAL_CATEGORY_MAPPING_NOT_FINAL",
+  "result": {
+    "checked": 45,
+    "exact_source_matches": 45,
+    "manufacturer_sku_confirmed": 0,
+    "images_confirmed": 0,
+    "production_catalog_modified": false,
+    "public_site_modified": false
+  },
+  "note": "Категории официального сайта MVI найдены и открыты. Водоразборный раздел непосредственно показывает BV.833.04, BV.833.05 и BV.835.04. Для остальных позиций этой партии нельзя ставить статус подтверждено только по названию категории; необходимо сверить точные SKU в списках/индивидуальных карточках. Фото индивидуально не подтверждены."
+}
