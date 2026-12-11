@@ -1,0 +1,50 @@
+{
+  "review_date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "category": "MVI / Система металлопластиковых труб / пресс-фитинги-тройники с переходом на внутреннюю и наружную резьбу",
+  "source_catalog": "TECHNODOM_catalog_2.json",
+  "enrichment_file": "MVI_catalog_enrichment.json",
+  "manufacturer_sources": [
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-troynik-s-perekhodom-na-vnutrennyuyu-rezbu/press-fiting-troynik-s-perekhodom-na-vnutrennyuyu-rezbu-mvi-16kh1-2-kh16.html",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-troynik-s-perekhodom-na-naruzhnuyu-rezbu/press-fiting-troynik-s-perekhodom-na-naruzhnuyu-rezbu-mvi-16kh1-2-kh16.html",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-troynik-s-perekhodom-na-naruzhnuyu-rezbu/press-fiting-troynik-s-perekhodom-na-naruzhnuyu-rezbu-mvi-20kh1-2-kh20.html"
+  ],
+  "policy": "Точное совпадение SKU и наименования с исходным каталогом обязательно. Не изменять коммерческие поля. Фотографии допускаются только после проверки, что изображение относится к конкретному артикулу.",
+  "checked_products": [
+    {
+      "sku": "PF.542.040404",
+      "name": "Пресс-фитинг тройник с переходом на внутреннюю резьбу MVI 16х1/2\"х16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in individual official MVI product page"
+    },
+    {
+      "sku": "PF.542.050405",
+      "name": "Пресс-фитинг тройник с переходом на внутреннюю резьбу MVI 20х1/2\"х20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in individual official MVI product page"
+    },
+    {
+      "sku": "PF.543.040404",
+      "name": "Пресс-фитинг тройник с переходом на наружную резьбу MVI 16х1/2\"х16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in individual official MVI product page"
+    },
+    {
+      "sku": "PF.543.050405",
+      "name": "Пресс-фитинг тройник с переходом на наружную резьбу MVI 20х1/2\"х20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in individual official MVI product page"
+    }
+  ],
+  "manufacturer_verified_description": "Тройники с переходом на внутреннюю/наружную резьбу предназначены для подключения к металлопластиковому трубопроводу элемента с резьбовым соединением. В проверенных карточках производитель указывает латунь CW617N, уплотнительные кольца EPDM, пресс-гильзы из нержавеющей стали и пресс-инструмент с профилем TH.",
+  "image_status": "Изображения в карточках есть, но индивидуальное соответствие файла каждому SKU не подтверждено; фото не считать подтверждёнными.",
+  "result": {
+    "checked": 4,
+    "exact_source_matches": 4,
+    "missing_or_ambiguous": 0,
+    "images_confirmed": 0,
+    "production_catalog_modified": false,
+    "public_site_modified": false
+  },
+  "next_step": "Сверить переходные тройники PF.541 и угольники/водорозетки по полным официальным спискам; отдельно разрешить расхождения в размерных обозначениях."
+}
