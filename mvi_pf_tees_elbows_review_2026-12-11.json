@@ -1,0 +1,237 @@
+{
+  "review_date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "category": "MVI / Система металлопластиковых труб / переходные и равносторонние тройники, угольники, водорозетки",
+  "source_catalog": "TECHNODOM_catalog_2.json",
+  "enrichment_file": "MVI_catalog_enrichment.json",
+  "manufacturer_sources": [
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-troynik-perekhodnoy/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-troynik-ravnostoronniy/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-ugolnik-ravnostoronniy/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-ugolnik-s-perekhodom-na-vnutrennyuyu-rezbu/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-ugolnik-s-perekhodom-na-naruzhnuyu-rezbu/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/"
+  ],
+  "policy": "Точное совпадение SKU и наименования с исходным каталогом обязательно. Не изменять коммерческие поля. Фотографии допускаются только после проверки, что изображение относится к конкретному артикулу.",
+  "checked_products": [
+    {
+      "sku": "PF.541.050404",
+      "name": "Пресс-фитинг тройник переходной MVI 20х16х16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.050405",
+      "name": "Пресс-фитинг тройник переходной MVI 20х16х20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.060405",
+      "name": "Пресс-фитинг тройник переходной MVI 26х16х20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.060406",
+      "name": "Пресс-фитинг тройник переходной MVI 26х16х26, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.060505",
+      "name": "Пресс-фитинг тройник переходной MVI 26х20х20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.060506",
+      "name": "Пресс-фитинг тройник переходной MVI 26х20х26, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.070407",
+      "name": "Пресс-фитинг тройник переходной MVI 32х16х32, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.070507",
+      "name": "Пресс-фитинг тройник переходной MVI 32х20х32, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.070607",
+      "name": "Пресс-фитинг тройник переходной MVI 32х26х32, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.080508",
+      "name": "Пресс-фитинг тройник переходной MVI 40х20х40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.080608",
+      "name": "Пресс-фитинг тройник переходной MVI 40х26х40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.541.080708",
+      "name": "Пресс-фитинг тройник переходной MVI 40х32х40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.540.04",
+      "name": "Пресс-фитинг тройник равносторонний MVI 16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.540.05",
+      "name": "Пресс-фитинг тройник равносторонний MVI 20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.540.06",
+      "name": "Пресс-фитинг тройник равносторонний MVI 26, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.540.07",
+      "name": "Пресс-фитинг тройник равносторонний MVI 32, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.540.08",
+      "name": "Пресс-фитинг тройник равносторонний MVI 40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.530.04",
+      "name": "Пресс-фитинг угольник равносторонний MVI 16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.530.05",
+      "name": "Пресс-фитинг угольник равносторонний MVI 20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.530.06",
+      "name": "Пресс-фитинг угольник равносторонний MVI 26, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.530.07",
+      "name": "Пресс-фитинг угольник равносторонний MVI 32, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.530.08",
+      "name": "Пресс-фитинг угольник равносторонний MVI 40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.533.0404",
+      "name": "Пресс-фитинг угольник с креплением (водорозетка) внутренняя резьба MVI 16х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "Exact SKU not found in reviewed official category/search results; hold for individual product-page verification"
+    },
+    {
+      "sku": "PF.533.0504",
+      "name": "Пресс-фитинг угольник с креплением (водорозетка) внутренняя резьба MVI 20х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "Exact SKU not found in reviewed official category/search results; hold for individual product-page verification"
+    },
+    {
+      "sku": "PF.531.0404",
+      "name": "Пресс-фитинг угольник с переходом на внутреннюю резьбу MVI 16х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.531.0504",
+      "name": "Пресс-фитинг угольник с переходом на внутреннюю резьбу MVI 20х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.531.0505",
+      "name": "Пресс-фитинг угольник с переходом на внутреннюю резьбу MVI 20х3/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.531.0606",
+      "name": "Пресс-фитинг угольник с переходом на внутреннюю резьбу MVI 26х1\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.532.0404",
+      "name": "Пресс-фитинг угольник с переходом на наружную резьбу MVI 16х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.532.0504",
+      "name": "Пресс-фитинг угольник с переходом на наружную резьбу MVI 20х1/2\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.532.0505",
+      "name": "Пресс-фитинг угольник с переходом на наружную резьбу MVI 20х3/4\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    },
+    {
+      "sku": "PF.532.0606",
+      "name": "Пресс-фитинг угольник с переходом на наружную резьбу MVI 26х1\", шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in official MVI category listing"
+    }
+  ],
+  "manufacturer_verified_description": {
+    "transition_tee": "Переходной тройник соединяет три металлопластиковые трубы, одна из которых имеет другой диаметр. На проверенной карточке PF.541.060506 производитель указывает латунь CW617N, уплотнительные кольца EPDM, пресс-гильзы из нержавеющей стали, профиль TH и максимальное рабочее давление 16 бар. Числовые характеристики конкретной модели не переносить на остальные без индивидуальной проверки.",
+    "equal_tee": "Равносторонний тройник предназначен для соединения трёх металлопластиковых труб. На официальных карточках PF.540.06/PF.540.07 подтверждены корпус CW617N, уплотнения EPDM, гильзы из нержавеющей стали и профиль TH; у этих карточек заявлено максимальное рабочее давление 16 бар.",
+    "equal_elbow": "Равносторонний угольник предназначен для соединения двух металлопластиковых труб под углом 90°. На карточке PF.530.04 подтверждены CW617N, EPDM, нержавеющая пресс-гильза и профиль TH.",
+    "threaded_elbows": "Угольники с переходом на внутреннюю/наружную резьбу предназначены для подключения к металлопластиковому трубопроводу резьбового элемента. На карточке PF.532.0505 подтверждены CW617N, EPDM, нержавеющая пресс-гильза, профиль TH и давление 16 бар."
+  },
+  "image_status": "Фото в категориях/карточках присутствуют, но индивидуальное соответствие изображения каждому SKU в этой партии не проверено. images_confirmed = 0.",
+  "exceptions": [
+    {
+      "sku": "PF.533.0404",
+      "issue": "Водорозетка 16х1/2\": точный SKU не найден в проверенной выдаче официального каталога MVI. Не подтверждать название/фото до отдельной карточки."
+    },
+    {
+      "sku": "PF.533.0504",
+      "issue": "Водорозетка 20х1/2\": точный SKU не найден в проверенной выдаче официального каталога MVI. Не подтверждать название/фото до отдельной карточки."
+    }
+  ],
+  "result": {
+    "checked": 32,
+    "exact_source_matches": 32,
+    "manufacturer_confirmed": 30,
+    "manufacturer_unconfirmed": 2,
+    "images_confirmed": 0,
+    "production_catalog_modified": false,
+    "public_site_modified": false
+  },
+  "next_step": "Отдельно проверить две водорозетки PF.533.0404 и PF.533.0504 по индивидуальным карточкам производителя, затем перейти к оставшимся PF."
+}
