@@ -1,0 +1,55 @@
+{
+  "report": "MVI official SKU evidence addendum 4",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 5,
+  "evidence": [
+    {
+      "sku": "ST.102.07",
+      "name_in_enrichment": "Труба STABIL для водоснабжения и отопления PEX-A EVOH MVI 32*4,7  (бухта 25м), м",
+      "official_url": "https://mvi-rus.ru/catalog/sistema_trub_pex/truba-stabil/",
+      "official_page_title": "Труба Stabil PE-Xa/Al/PE-RT",
+      "evidence": "Exact SKU and corresponding pipe dimension/coil length shown in official MVI listing (lines 113-165 of source).",
+      "verification_status": "official SKU and product name/dimensions confirmed"
+    },
+    {
+      "sku": "ST.105.06",
+      "name_in_enrichment": "Труба STABIL для водоснабжения и отопления PEX-A EVOH MVI 25*3,7  (бухта 50м), м",
+      "official_url": "https://mvi-rus.ru/catalog/sistema_trub_pex/truba-stabil/",
+      "official_page_title": "Труба Stabil PE-Xa/Al/PE-RT",
+      "evidence": "Exact SKU and corresponding pipe dimension/coil length shown in official MVI listing (lines 113-165 of source).",
+      "verification_status": "official SKU and product name/dimensions confirmed"
+    },
+    {
+      "sku": "ST.110.04",
+      "name_in_enrichment": "Труба STABIL для водоснабжения и отопления PEX-A EVOH MVI 16,2*2,6  (бухта 100м), м",
+      "official_url": "https://mvi-rus.ru/catalog/sistema_trub_pex/truba-stabil/",
+      "official_page_title": "Труба Stabil PE-Xa/Al/PE-RT",
+      "evidence": "Exact SKU and corresponding pipe dimension/coil length shown in official MVI listing (lines 113-165 of source).",
+      "verification_status": "official SKU and product name/dimensions confirmed"
+    },
+    {
+      "sku": "ST.110.05",
+      "name_in_enrichment": "Труба STABIL для водоснабжения и отопления PEX-A EVOH MVI 20*2,9  (бухта 100м), м",
+      "official_url": "https://mvi-rus.ru/catalog/sistema_trub_pex/truba-stabil/",
+      "official_page_title": "Труба Stabil PE-Xa/Al/PE-RT",
+      "evidence": "Exact SKU and corresponding pipe dimension/coil length shown in official MVI listing (lines 113-165 of source).",
+      "verification_status": "official SKU and product name/dimensions confirmed"
+    },
+    {
+      "sku": "ST.120.04",
+      "name_in_enrichment": "Труба STABIL для водоснабжения и отопления PEX-A EVOH MVI 16,2*2,6  (бухта 200м)  (режем кратно 20м), м",
+      "official_url": "https://mvi-rus.ru/catalog/sistema_trub_pex/truba-stabil/",
+      "official_page_title": "Труба Stabil PE-Xa/Al/PE-RT",
+      "evidence": "Exact SKU and corresponding pipe dimension/coil length shown in official MVI listing (lines 113-165 of source).",
+      "verification_status": "official SKU and product name/dimensions confirmed"
+    }
+  ],
+  "source_url": "https://mvi-rus.ru/catalog/sistema_trub_pex/truba-stabil/",
+  "source_reference": "turn858845view1",
+  "notes": [
+    "The official page confirms the five STABIL SKUs and their dimensions/coil lengths.",
+    "This does not independently verify every other technical parameter in the enrichment record.",
+    "No image is marked approved based solely on a category page."
+  ]
+}
