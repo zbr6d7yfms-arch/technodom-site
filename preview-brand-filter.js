@@ -51,4 +51,19 @@
   if(oldApplyFilter)search.removeEventListener("input",oldApplyFilter);
   window.applyFilter=applyCombinedFilter;
   search.addEventListener("input",applyCombinedFilter);brandSelect.addEventListener("change",applyCombinedFilter);
+
+  // Официальные точечные уточнения MVI не переписывают исходный каталог.
+  fetch("MVI_verified_cards.json").then(r=>r.ok?r.json():null).then(data=>{
+    if(!data||!Array.isArray(data.products))return;
+    const applyOverlay=()=>{
+      if(!Array.isArray(allProducts)||!allProducts.length)return false;
+      const updates=new Map(data.products.map(p=>[p.sku,p]));
+      allProducts.forEach(p=>{const u=updates.get(p.sku);if(u)Object.assign(p,u);});
+      applyCombinedFilter();
+      return true;
+    };
+    if(applyOverlay())return;
+    const observer=new MutationObserver(()=>{if(applyOverlay())observer.disconnect();});
+    observer.observe(count,{childList:true,subtree:true,characterData:true});
+  }).catch(()=>{});
 })();

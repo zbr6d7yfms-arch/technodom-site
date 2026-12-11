@@ -1,7 +1,11 @@
 (function(){
   let catalogPromise=null;
   function getProducts(){
-    if(!catalogPromise)catalogPromise=fetch("TECHNODOM_catalog_2.json").then(r=>{if(!r.ok)throw Error("catalog");return r.json();}).then(d=>(d.products||[]).filter(p=>p.published===true)).catch(()=>[]);
+    if(!catalogPromise)catalogPromise=fetch("TECHNODOM_catalog_2.json").then(r=>{if(!r.ok)throw Error("catalog");return r.json();}).then(async d=>{
+      const products=(d.products||[]).filter(p=>p.published===true);
+      try{const response=await fetch("MVI_verified_cards.json");if(response.ok){const overlay=await response.json();const updates=new Map((overlay.products||[]).map(p=>[p.sku,p]));products.forEach(p=>{const u=updates.get(p.sku);if(u)Object.assign(p,u);});}}catch(e){}
+      return products;
+    }).catch(()=>[]);
     return catalogPromise;
   }
   const norm=v=>String(v||"").toLocaleLowerCase("ru").replace(/ё/g,"е").replace(/\s+/g," ").trim();
