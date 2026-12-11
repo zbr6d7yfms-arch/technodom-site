@@ -3389,43 +3389,67 @@
     },
     {
       "sku": "PA17008P",
-      "name": "Крестовина 20 PPR PRO AQUA, шт",
+      "name": "PP-R Крестовина Белый 20",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17010P",
-      "name": "Крестовина 25 PPR PRO AQUA, шт",
+      "name": "PP-R Крестовина Белый 25",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17012P",
-      "name": "Крестовина 32 PPR PRO AQUA, шт",
+      "name": "PP-R Крестовина Белый 32",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17014",
-      "name": "Крестовина 40 PPR PRO AQUA, шт",
+      "name": "PP-R Крестовина Белый 40",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17521",
@@ -3471,103 +3495,173 @@
     },
     {
       "sku": "PA12008P",
-      "name": "Муфта  20 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 20",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12010P",
-      "name": "Муфта  25 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 25",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12012P",
-      "name": "Муфта  32 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 32",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12014P",
-      "name": "Муфта  40 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 40",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12016P",
-      "name": "Муфта  50 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 50",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12018P",
-      "name": "Муфта  63 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 63",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12020P",
-      "name": "Муфта  75 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 75",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12022P",
-      "name": "Муфта  90 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 90",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12024P",
-      "name": "Муфта 110 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 110",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12026P",
-      "name": "Муфта 125 PRO AQUA, шт",
+      "name": "PP-R Муфта Белый 125",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/a78/br1y1ayq88xe7begkr8p2x7nk5u1n12f/600_600_1/002894.JPG"
     },
     {
       "sku": "PA12512P",
@@ -4053,43 +4147,67 @@
     },
     {
       "sku": "PA16008P",
-      "name": "Обвод 20 PRO AQUA, шт",
+      "name": "PP-R Обвод Белый 20",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16010P",
-      "name": "Обвод 25 PRO AQUA, шт",
+      "name": "PP-R Обвод Белый 25",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16012P",
-      "name": "Обвод 32 PRO AQUA, шт",
+      "name": "PP-R Обвод Белый 32",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16014P",
-      "name": "Обвод 40 PRO AQUA, шт",
+      "name": "PP-R Обвод Белый 40",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16116P",
@@ -4123,113 +4241,179 @@
     },
     {
       "sku": "PA14008P",
-      "name": "Тройник  20 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 20",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14010P",
-      "name": "Тройник  25 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 25",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14012P",
-      "name": "Тройник  32 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 32",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14014P",
-      "name": "Тройник  40 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 40",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14016P",
-      "name": "Тройник  50 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 50",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14018P",
-      "name": "Тройник  63 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 63",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14020P",
-      "name": "Тройник  75 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 75",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14022P",
-      "name": "Тройник  90 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 90",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14024P",
-      "name": "Тройник 110 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 110",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14026P",
-      "name": "Тройник 125 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 125",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14028P",
-      "name": "Тройник 160 PRO AQUA, шт",
+      "name": "PP-R Тройник Белый 160",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17308P",
@@ -5744,43 +5928,67 @@
     },
     {
       "sku": "PA17008PG",
-      "name": "Крестовина 20 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Крестовина Серый 20",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17010PG",
-      "name": "Крестовина 25 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Крестовина Серый 25",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17012PG",
-      "name": "Крестовина 32 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Крестовина Серый 32",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17014G",
-      "name": "Крестовина 40 PPR PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Крестовина Серый 40",
       "brand": "PRO AQUA",
-      "description": "Крестовина PRO AQUA PP-R для разветвления полипропиленового трубопровода в нескольких направлениях. Присоединительные диаметры указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая крестовина PRO AQUA PP-R для соединения труб одинакового диаметра в одной плоскости и организации нескольких ответвлений.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/krestovina-pro-aqua-polipropilenovaya-pp-r97/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: крестовина PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17521G",
@@ -5826,103 +6034,163 @@
     },
     {
       "sku": "PA12024PG",
-      "name": "Муфта 110 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 110",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12026PG",
-      "name": "Муфта 125 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 125",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12008PG",
-      "name": "Муфта 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 20",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12010PG",
-      "name": "Муфта 25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 25",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12012PG",
-      "name": "Муфта 32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 32",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12014PG",
-      "name": "Муфта 40 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 40",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12016PG",
-      "name": "Муфта 50 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 50",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12018PG",
-      "name": "Муфта 63 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 63",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12020PG",
-      "name": "Муфта 75 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 75",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA12022PG",
-      "name": "Муфта 90 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта Серый 90",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая муфта PRO AQUA PP-R для соединения труб и фитингов одного диаметра в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-pp-r37/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA22008PG",
@@ -7235,43 +7503,67 @@
     },
     {
       "sku": "PA16008PG",
-      "name": "Обвод 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Обвод Серый 20",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16010PG",
-      "name": "Обвод 25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Обвод Серый 25",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16012PG",
-      "name": "Обвод 32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Обвод Серый 32",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16014PG",
-      "name": "Обвод 40 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Обвод Серый 40",
       "brand": "PRO AQUA",
-      "description": "Обвод PRO AQUA PP-R для обхода пересечения труб или препятствия при монтаже полипропиленового трубопровода. Диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый обвод PRO AQUA PP-R для обхода препятствий на трассе трубопровода. Присоединяется к трубам раструбной сваркой с использованием муфт.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-pp-r7/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обвод PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA16122PG",
@@ -7499,33 +7791,51 @@
     },
     {
       "sku": "PA14024PG",
-      "name": "Тройник 110 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 110",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14026PG",
-      "name": "Тройник 125 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 125",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14008PG",
-      "name": "Тройник 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 20",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17308PG",
@@ -7539,13 +7849,19 @@
     },
     {
       "sku": "PA14010PG",
-      "name": "Тройник 25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 25",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA17310PG",
@@ -7559,63 +7875,99 @@
     },
     {
       "sku": "PA14012PG",
-      "name": "Тройник 32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 32",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14014PG",
-      "name": "Тройник 40 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 40",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14016PG",
-      "name": "Тройник 50 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 50",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14018PG",
-      "name": "Тройник 63 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 63",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14020PG",
-      "name": "Тройник 75 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 75",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA14022PG",
-      "name": "Тройник 90 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Тройник Серый 90",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый тройник PRO AQUA PP-R для разветвления трубопроводов одного диаметра в системах водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/troynik-polipropilenovyy-pro-aqua-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: тройник PP-R, подтверждённое семейство и размер по артикулу."
     },
     {
       "sku": "PA24008PG",
