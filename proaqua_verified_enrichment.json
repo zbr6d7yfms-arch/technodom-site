@@ -1049,23 +1049,39 @@
     },
     {
       "sku": "PA15508P",
-      "name": "Заглушка резьбовая HP20 - 1/2 PRO AQUA, шт",
+      "name": "PP-R Заглушка резьбовая Белая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Резьбовая полипропиленовая заглушка PRO AQUA для временного перекрытия резьбового выхода трубопровода, в том числе при испытании системы и монтаже водоразборной арматуры.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "наружная резьба",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-rezbovaya-pp-r36/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: резьбовая PP-R заглушка, семейство PA155.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/060/u9d7h3xbof002929mfi9glyuw3batee8/600_600_1/003024.JPG"
     },
     {
       "sku": "PA15510P",
-      "name": "Заглушка резьбовая HP25 - 3/4 PRO AQUA, шт",
+      "name": "PP-R Заглушка резьбовая Белая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Резьбовая полипропиленовая заглушка PRO AQUA для временного перекрытия резьбового выхода трубопровода, в том числе при испытании системы и монтаже водоразборной арматуры.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "наружная резьба",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-rezbovaya-pp-r36/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: резьбовая PP-R заглушка, семейство PA155.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/060/u9d7h3xbof002929mfi9glyuw3batee8/600_600_1/003024.JPG"
     },
     {
       "sku": "PA22008P",
@@ -2417,71 +2433,123 @@
     },
     {
       "sku": "PA29008",
-      "name": "Муфта с накидной гайкой BP20 - 1/2 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29010",
-      "name": "Муфта с накидной гайкой BP20 - 3/4 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 20-3/4",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29015",
-      "name": "Муфта с накидной гайкой BP25 - 1\"  PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 25-1",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29014",
-      "name": "Муфта с накидной гайкой BP25 - 3/4\"  PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29019",
-      "name": "Муфта с накидной гайкой BP32 - 1 1/4 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 32-1 1",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29018",
-      "name": "Муфта с накидной гайкой BP32 - 1 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 32-1",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA280008P",
@@ -2810,73 +2878,137 @@
     },
     {
       "sku": "PA29108",
-      "name": "Тройник с накидной гайкой BP20 - 1/2 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29110",
-      "name": "Тройник с накидной гайкой BP20 - 3/4 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 20-3/4",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29115",
-      "name": "Тройник с накидной гайкой BP25 - 1 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 25-1",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29114",
-      "name": "Тройник с накидной гайкой BP25 - 3/4 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29119",
-      "name": "Тройник с накидной гайкой BP32 - 1 1/4 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 32-1 1",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29118",
-      "name": "Тройник с накидной гайкой BP32 - 1 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 32-1",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA13912",
-      "name": "Уголок байпасный для смесителя BP20 - 1/2 PRO AQUA, шт",
+      "name": "PP-R Уголок байпасный для смесителя ВР Белый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Байпасный полипропиленовый уголок PRO AQUA с внутренней резьбой для подключения смесителя и организации компактного подключения к трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/pp-r-ugolok-polipropilenovyy-baypasnyy-dlya-smesitelya-s-vnutrenney-rezboy8/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: байпасный уголок для смесителя PA13912.",
+      "image": "https://www.proaqua.pro/upload/iblock/c80/tshfjg2cekxa1xweml38bwg3cn8hi283/045745.jpg"
     },
     {
       "sku": "PA26008P",
@@ -3181,57 +3313,101 @@
     },
     {
       "sku": "PA29218",
-      "name": "Уголок с накидной гайкой 32-1\" PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 32-1",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29208",
-      "name": "Угольник с накидной гайкой BP20 - 1/2 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29210",
-      "name": "Угольник с накидной гайкой BP20 - 3/4 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 20-3/4",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29215",
-      "name": "Угольник с накидной гайкой BP25 - 1 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 25-1",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA29214",
-      "name": "Угольник с накидной гайкой BP25 - 3/4 PRO AQUA, шт",
+      "name": "PP-R Муфта с накидной гайкой Белая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/81c/hex39j7m1ku8xk77iug8j4gqzbp2oez4/600_600_1/002921.JPG"
     },
     {
       "sku": "PA60008",
@@ -5519,103 +5695,183 @@
     },
     {
       "sku": "PA13024P",
-      "name": "Уголок 90 град. 110 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 110",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13026P",
-      "name": "Уголок 90 град. 125 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 125",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13008P",
-      "name": "Уголок 90 град. 20 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 20",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13010P",
-      "name": "Уголок 90 град. 25 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 25",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13012P",
-      "name": "Уголок 90 град. 32 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 32",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13014P",
-      "name": "Уголок 90 град. 40 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 40",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13016P",
-      "name": "Уголок 90 град. 50 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 50",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13018P",
-      "name": "Уголок 90 град. 63 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 63",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13020P",
-      "name": "Уголок 90 град. 75 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 75",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13022P",
-      "name": "Уголок 90 град. 90 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов Белый 90",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/559/v9enwaqhucuxlu02af99cdrjeddy5as0/600_600_1/002898.JPG"
     },
     {
       "sku": "PA13808",
@@ -6527,23 +6783,37 @@
     },
     {
       "sku": "PA15508PG",
-      "name": "Заглушка резьбовая HP20 - 1/2 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка резьбовая Серая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Резьбовая полипропиленовая заглушка PRO AQUA для временного перекрытия резьбового выхода трубопровода, в том числе при испытании системы и монтаже водоразборной арматуры.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "наружная резьба",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-rezbovaya-pp-r36/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: резьбовая PP-R заглушка, семейство PA155."
     },
     {
       "sku": "PA15510PG",
-      "name": "Заглушка резьбовая HP25 - 3/4 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Заглушка резьбовая Серая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Заглушка PRO AQUA для закрытия резьбового или полипропиленового отвода трубопровода. Тип соединения и присоединительный размер указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Резьбовая полипропиленовая заглушка PRO AQUA для временного перекрытия резьбового выхода трубопровода, в том числе при испытании системы и монтаже водоразборной арматуры.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "наружная резьба",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/zaglushka-polipropilenovaya-pro-aqua-rezbovaya-pp-r36/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: резьбовая PP-R заглушка, семейство PA155."
     },
     {
       "sku": "PA40008G",
@@ -8262,61 +8532,99 @@
     },
     {
       "sku": "PA29008G",
-      "name": "Муфта с накидной гайкой BP20 - 1/2 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29015G",
-      "name": "Муфта с накидной гайкой BP25 - 1\" PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 25-1",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29014G",
-      "name": "Муфта с накидной гайкой BP25 - 3/4\" PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29019G",
-      "name": "Муфта с накидной гайкой BP32 - 1 1/4 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 32-1 1",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29018G",
-      "name": "Муфта с накидной гайкой BP32 - 1 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 32-1",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R с накидной гайкой для разъёмного подключения полипропиленового трубопровода к резьбовому элементу. Присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA16008PG",
@@ -9613,63 +9921,111 @@
     },
     {
       "sku": "PA29108G",
-      "name": "Тройник с накидной гайкой BP20 - 1/2 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29110G",
-      "name": "Тройник с накидной гайкой BP20 - 3/4 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 20-3/4",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29115G",
-      "name": "Тройник с накидной гайкой BP25 - 1 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 25-1",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29114G",
-      "name": "Тройник с накидной гайкой BP25 - 3/4 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29119G",
-      "name": "Тройник с накидной гайкой BP32 - 1 1/4 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 32-1 1",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29118G",
-      "name": "Тройник с накидной гайкой BP32 - 1 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 32-1",
       "brand": "PRO AQUA",
-      "description": "Тройник PRO AQUA PP-R для устройства ответвления от полипропиленового трубопровода. Диаметры отводов и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA10024G",
@@ -10638,93 +10994,156 @@
     },
     {
       "sku": "PA13024PG",
-      "name": "Уголок 90 град. 110 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 110",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13008PG",
-      "name": "Уголок 90 град. 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 20",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13010PG",
-      "name": "Уголок 90 град. 25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 25",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13012PG",
-      "name": "Уголок 90 град. 32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 32",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13014PG",
-      "name": "Уголок 90 град. 40 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 40",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13016PG",
-      "name": "Уголок 90 град. 50 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 50",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13018PG",
-      "name": "Уголок 90 град. 63 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 63",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13020PG",
-      "name": "Уголок 90 град. 75 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 75",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13022PG",
-      "name": "Уголок 90 град. 90 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов Серый 90",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 90 градусов для изменения направления трубопровода или обхода препятствий в системах холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-90-gradusov-pp-r64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 90 градусов, серия PA130."
     },
     {
       "sku": "PA13912G",
@@ -11101,73 +11520,108 @@
     },
     {
       "sku": "PA29208G",
-      "name": "Угольник с накидной гайкой BP20 - 1/2\" PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29210G",
-      "name": "Угольник с накидной гайкой BP20 - 3/4\" PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 20-3/4",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29215G",
-      "name": "Угольник с накидной гайкой BP25 - 1\" PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 25-1",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29214G",
-      "name": "Угольник с накидной гайкой BP25 - 3/4\" PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 25-3/4",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA29218G",
-      "name": "Угольник с накидной гайкой BP32 - 1\" PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Муфта с накидной гайкой Серая 32-1",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
+      "description": "Комбинированная муфта PRO AQUA PP-R с накидной гайкой для соединения полипропиленовой трубы с резьбовым соединением или металлической трубой. Обеспечивает разборное соединение для обслуживания и замены оборудования.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-s-nakidnoy-gaykoy-pp-r91/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: муфта PP-R с накидной гайкой, серия PA29008–PA29019."
     },
     {
       "sku": "PA440008G",
