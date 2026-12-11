@@ -1,0 +1,424 @@
+{
+  "products": [
+    {
+      "sku": "PA11008",
+      "name": "Труба PN-10  20х1,9 мм PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 20,
+        "wall_thickness_mm": 1.9,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11010",
+      "name": "Труба PN-10  25х2,3 мм PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 25,
+        "wall_thickness_mm": 2.3,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11012",
+      "name": "Труба PN-10  32х3,0 мм  PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 32,
+        "wall_thickness_mm": 3,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11014",
+      "name": "Труба PN-10  40х3,7мм  PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 40,
+        "wall_thickness_mm": 3.7,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11016",
+      "name": "Труба PN-10  50х4,6 мм  PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 50,
+        "wall_thickness_mm": 4.6,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11018",
+      "name": "Труба PN-10  63х5,8мм  PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 63,
+        "wall_thickness_mm": 5.8,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11020",
+      "name": "Труба PN-10  75х6,9 мм  PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 75,
+        "wall_thickness_mm": 6.9,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11022",
+      "name": "Труба PN-10  90х8,2 мм PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 90,
+        "wall_thickness_mm": 8.2,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11024",
+      "name": "Труба PN-10 110х10,0 мм PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 110,
+        "wall_thickness_mm": 10,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11026",
+      "name": "Труба PN-10 125х11,4 мм PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 125,
+        "wall_thickness_mm": 11.4,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11028",
+      "name": "Труба PN-10 160х14,6 мм PRO AQUA, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), белая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 160,
+        "wall_thickness_mm": 14.6,
+        "color": "белый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/af5/mleztgq8gq5n1ci3m75slu0i2w3mmt6p/600_600_1/002850.JPG"
+    },
+    {
+      "sku": "PA11024G",
+      "name": "Труба PN-10 110х10,0 мм PRO AQUA СЕРЫЙ, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 110,
+        "wall_thickness_mm": 10,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11008G",
+      "name": "Труба PN-10 20х1,9 мм PRO AQUA СЕРЫЙ, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 20,
+        "wall_thickness_mm": 1.9,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11010G",
+      "name": "Труба PN-10 25х2,3 мм PRO AQUA СЕРЫЙ, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 25,
+        "wall_thickness_mm": 2.3,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11012G",
+      "name": "Труба PN-10 32х3,0 мм PRO AQUA СЕРЫЙ, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 32,
+        "wall_thickness_mm": 3,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11014G",
+      "name": "Труба PN-10 40х3,7мм PRO AQUA СЕРЫЙ, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 40,
+        "wall_thickness_mm": 3.7,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11016G",
+      "name": "Труба PN-10 50х4,6 мм PRO AQUA СЕРЫЙ (временно не производится), м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 50,
+        "wall_thickness_mm": 4.6,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11018G",
+      "name": "Труба PN-10 63х5,8мм PRO AQUA СЕРЫЙ (временно не производится), м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 63,
+        "wall_thickness_mm": 5.8,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11020G",
+      "name": "Труба PN-10 75х6,9 мм PRO AQUA СЕРЫЙ, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 75,
+        "wall_thickness_mm": 6.9,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    },
+    {
+      "sku": "PA11022G",
+      "name": "Труба PN-10 90х8,2 мм PRO AQUA СЕРЫЙ, м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA PP-R SDR 11 (PN 10), серая, для систем холодного водоснабжения. Изготовлена из рандом-сополимера PP-R тип 3 (PP-R 100).",
+      "technical_specs": {
+        "type": "PP-R",
+        "SDR": "11",
+        "nominal_pressure": "PN 10",
+        "material": "PP-R 100 (рандом-сополимер, тип 3)",
+        "diameter_mm": 90,
+        "wall_thickness_mm": 8.2,
+        "color": "серый",
+        "max_working_temperature": "+95 °C",
+        "short_term_temperature": "+100 °C",
+        "application": "холодное водоснабжение"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-sdr-11-pn1042/",
+      "technical_source": "Официальная карточка PRO AQUA: линейка PP-R труб SDR 11 (PN 10), коды PA11008–PA11028; материал PP-R 100, рабочая температура до +95 °C, кратковременно до +100 °C.",
+      "image": "https://www.proaqua.pro/upload/iblock/0dc/5aqjjtzsvepplcu08z7zv81cwokirk28/002851.jpg"
+    }
+  ]
+}
