@@ -1,0 +1,255 @@
+{
+  "report": "MVI official SKU evidence addendum 3",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 22,
+  "evidence": [
+    {
+      "sku": "PM.305.07",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/truba-metalloplastikovaya-mvi-standard/",
+      "title": "Труба металлопластиковая MVI Standard",
+      "source_ref": "turn732188view0",
+      "product_names": [
+        "Труба металлопластиковая MVI Standard 32×3,0 мм (50 м), м"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PM.305.06",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/truba-metalloplastikovaya-mvi-standard/",
+      "title": "Труба металлопластиковая MVI Standard",
+      "source_ref": "turn732188view0",
+      "product_names": [
+        "Труба металлопластиковая MVI Standard 26×3,0 мм (50 м), м"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PM.320.04",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/truba-metalloplastikovaya-mvi-standard/",
+      "title": "Труба металлопластиковая MVI Standard",
+      "source_ref": "turn732188view0",
+      "product_names": [
+        "Труба металлопластиковая MVI Standard 16×2,0 мм (200 м), м"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PM.310.05",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/truba-metalloplastikovaya-mvi-standard/",
+      "title": "Труба металлопластиковая MVI Standard",
+      "source_ref": "turn732188view0",
+      "product_names": [
+        "Труба металлопластиковая MVI Standard 20×2,0 мм (100 м), м"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PM.304.08",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/truba-metalloplastikovaya-mvi-standard/",
+      "title": "Труба металлопластиковая MVI Standard",
+      "source_ref": "turn732188view0",
+      "product_names": [
+        "Труба металлопластиковая MVI Standard 40×3,5 мм (4 м), м"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PM.310.04",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/truba-metalloplastikovaya-mvi-standard/",
+      "title": "Труба металлопластиковая MVI Standard",
+      "source_ref": "turn732188view0",
+      "product_names": [
+        "Труба металлопластиковая MVI Standard 16×2,0 мм (100 м), м"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.523.0608",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/",
+      "title": "Пресс-фитинг прямой переходной",
+      "source_ref": "turn256329view0",
+      "product_names": [
+        "Пресс-фитинг прямой переходной MVI 26х40, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.523.0708",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/",
+      "title": "Пресс-фитинг прямой переходной",
+      "source_ref": "turn256329view0",
+      "product_names": [
+        "Пресс-фитинг прямой переходной MVI 32х40, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.523.0406",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/",
+      "title": "Пресс-фитинг прямой переходной",
+      "source_ref": "turn256329view0",
+      "product_names": [
+        "Пресс-фитинг прямой переходной MVI 26х16, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.523.0506",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/",
+      "title": "Пресс-фитинг прямой переходной",
+      "source_ref": "turn256329view0",
+      "product_names": [
+        "Пресс-фитинг прямой переходной MVI 26х20, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.523.0607",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/",
+      "title": "Пресс-фитинг прямой переходной",
+      "source_ref": "turn256329view0",
+      "product_names": [
+        "Пресс-фитинг прямой переходной MVI 32х26, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.523.0405",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/",
+      "title": "Пресс-фитинг прямой переходной",
+      "source_ref": "turn256329view0",
+      "product_names": [
+        "Пресс-фитинг прямой переходной MVI 20х16, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.533.0504",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-s-krepleniem-vodorozetka/",
+      "title": "Пресс-фитинг с креплением (водорозетка)",
+      "source_ref": "turn256329view1",
+      "product_names": [
+        "Пресс-фитинг угольник с креплением (водорозетка) внутренняя резьба MVI 20х1/2\", шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "PF.533.0404",
+      "url": "https://mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-s-krepleniem-vodorozetka/",
+      "title": "Пресс-фитинг с креплением (водорозетка)",
+      "source_ref": "turn256329view1",
+      "product_names": [
+        "Пресс-фитинг угольник с креплением (водорозетка) внутренняя резьба MVI 16х1/2\", шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "CV.110.05",
+      "url": "https://mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "title": "Сетка для обратного клапана MVI",
+      "source_ref": "turn256329view2",
+      "product_names": [
+        "Сетка для обратного клапана MVI 3/4\", шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "CV.110.06",
+      "url": "https://mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "title": "Сетка для обратного клапана MVI",
+      "source_ref": "turn256329view2",
+      "product_names": [
+        "Сетка для обратного клапана MVI 1\", шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "CV.110.07",
+      "url": "https://mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "title": "Сетка для обратного клапана MVI",
+      "source_ref": "turn256329view2",
+      "product_names": [
+        "Сетка для обратного клапана MVI 1 1/4\", шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "CV.110.04",
+      "url": "https://mvi-rus.ru/catalog/obratnye-klapany/setka-dlya-obratnogo-klapana-mvi/",
+      "title": "Сетка для обратного клапана MVI",
+      "source_ref": "turn256329view2",
+      "product_names": [
+        "Сетка для обратного клапана MVI 1/2\", шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "MS.511.06",
+      "url": "https://mvi-rus.ru/catalog/kollektory/kollektor-iz-nerzhaveyushchey-stali-v-sbore-s-raskhodomerami/",
+      "title": "Коллектор из нержавеющей стали в сборе с расходомерами",
+      "source_ref": "turn256329view4",
+      "product_names": [
+        "Коллектор из нерж. стали в сборе с расходомерами, без дренажного крана и воздухоотв. 1\"х11 вых MVI, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "MS.509.06",
+      "url": "https://mvi-rus.ru/catalog/kollektory/kollektor-iz-nerzhaveyushchey-stali-v-sbore-s-raskhodomerami/",
+      "title": "Коллектор из нержавеющей стали в сборе с расходомерами",
+      "source_ref": "turn256329view4",
+      "product_names": [
+        "Коллектор из нерж. стали в сборе с расходомерами, без дренажного крана и воздухоотв. 1\"х9 вых MVI, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "MS.507.06",
+      "url": "https://mvi-rus.ru/catalog/kollektory/kollektor-iz-nerzhaveyushchey-stali-v-sbore-s-raskhodomerami/",
+      "title": "Коллектор из нержавеющей стали в сборе с расходомерами",
+      "source_ref": "turn256329view4",
+      "product_names": [
+        "Коллектор из нерж. стали в сборе с расходомерами, без дренажного крана и воздухоотв. 1\"х7 вых MVI, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    },
+    {
+      "sku": "MS.504.06",
+      "url": "https://mvi-rus.ru/catalog/kollektory/kollektor-iz-nerzhaveyushchey-stali-v-sbore-s-raskhodomerami/",
+      "title": "Коллектор из нержавеющей стали в сборе с расходомерами",
+      "source_ref": "turn256329view4",
+      "product_names": [
+        "Коллектор из нерж. стали в сборе с расходомерами, без дренажного крана и воздухоотв. 1\"х4 вых MVI, шт"
+      ],
+      "source_catalog_match_count": 1,
+      "verification": "SKU explicitly printed on official MVI category page"
+    }
+  ],
+  "excluded_not_in_enrichment": [
+    "MS.408.06",
+    "MS.412.06"
+  ],
+  "scope_note": "The manufacturer pages list these exact SKUs. This verifies SKU presence and displayed product names only; individual technical parameters and exact product-photo identity remain separate checks."
+}
