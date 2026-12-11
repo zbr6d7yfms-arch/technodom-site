@@ -1068,20 +1068,25 @@
     },
     {
       "sku": "PA75010P",
-      "name": "Евроконус 20х3/4\"  PPR PRO AQUA, шт",
+      "name": "PP-R Евроконус Белый 20x3/4",
       "brand": "PRO AQUA",
-      "description": "Евроконус PRO AQUA для подключения трубы к коллекторному или распределительному узлу с соответствующим евроконусным соединением. Размер трубы и резьба указаны в наименовании; совместимость проверяйте по типоразмеру узла.",
+      "description": "Полипропиленовый евроконус PRO AQUA для подключения PP-R труб к металлическим коллекторам с конусным уплотнительным соединением.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 3 мм"
         ],
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "connection": "20 x 3/4",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/pp-r-evrokonus53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R Евроконус PA75010P."
     },
     {
       "sku": "PA15508P",
@@ -3483,27 +3488,42 @@
     },
     {
       "sku": "PA60008",
-      "name": "Универсальный настенный комплект 20 x 1/2  PRO AQUA, шт",
+      "name": "PP-R Универсальный настенный комплект Белый 20 x 1/2",
       "brand": "PRO AQUA",
-      "description": "Универсальный настенный комплект PRO AQUA для организации фиксированной точки подключения сантехнического оборудования к полипропиленовому трубопроводу. Присоединительный диаметр и резьба указаны в наименовании.",
+      "description": "Универсальный настенный комплект PRO AQUA PP-R для подключения смесителя к полипропиленовой системе водоснабжения с настенным креплением.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 1 мм"
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "connection": "20 x 1/2",
+        "insert_material": "латунь CW617N",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/universalnyy-nastennyy-komplekt-polipropilenovyy-pro-aqua-pp-r30/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: универсальный настенный комплект PA60008."
     },
     {
       "sku": "PA70014",
-      "name": "Штуцер с накидной гайкой BP 25 - 1 PRO AQUA, шт",
+      "name": "PP-R Штуцер с накидной гайкой Белый 25-1",
       "brand": "PRO AQUA",
-      "description": "Соединительный элемент PRO AQUA для монтажа трубопроводной системы. Тип соединения и присоединительные размеры указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый штуцер PRO AQUA с накидной гайкой для подключения шланга к PP-R трубопроводу и создания разборного соединения.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "thread_size": "25 x 1",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/shtutser-polipropilenovyy-pro-aqua-s-nakidnoy-gaykoy20/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: штуцер с накидной гайкой, серия PA700."
     },
     {
       "sku": "PA15008P",
@@ -9476,13 +9496,20 @@
     },
     {
       "sku": "PA63010PG",
-      "name": "Распределительный блок для систем отопления 25-20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Распределительный блок для систем отопления Серый 25-20",
       "brand": "PRO AQUA",
-      "description": "Распределительный блок PRO AQUA для организации распределения потоков в системе отопления. Присоединительные размеры и исполнение указаны в наименовании; схема подключения определяется проектом системы.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый распределительный блок PRO AQUA для систем отопления и водоснабжения. Позволяет заменить сборку из переходных тройников и обводного колена, сохраняя компактную трассировку трубопровода.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "size": "25 x 20",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/raspredelitelnyy-blok-polipropilenovyy-pro-aqua-dlya-sistem-otopleniya-i-vodosnabzheniya-pp-r32/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: распределительный блок PA63010PG."
     },
     {
       "sku": "PA14024PG",
@@ -12345,297 +12372,418 @@
     },
     {
       "sku": "PA70010G",
-      "name": "Штуцер с накидной гайкой BP 20 - 3/4 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Штуцер с накидной гайкой Серый 20-3/4",
       "brand": "PRO AQUA",
-      "description": "Соединительный элемент PRO AQUA для монтажа трубопроводной системы. Тип соединения и присоединительные размеры указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый штуцер PRO AQUA с накидной гайкой для подключения шланга к PP-R трубопроводу и создания разборного соединения.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "thread_size": "20 x 3/4",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/shtutser-polipropilenovyy-pro-aqua-s-nakidnoy-gaykoy20/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: штуцер с накидной гайкой, серия PA700."
     },
     {
       "sku": "PA70014G",
-      "name": "Штуцер с накидной гайкой BP 25 - 1 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Штуцер с накидной гайкой Серый 25-1",
       "brand": "PRO AQUA",
-      "description": "Соединительный элемент PRO AQUA для монтажа трубопроводной системы. Тип соединения и присоединительные размеры указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый штуцер PRO AQUA с накидной гайкой для подключения шланга к PP-R трубопроводу и создания разборного соединения.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "thread_size": "25 x 1",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/shtutser-polipropilenovyy-pro-aqua-s-nakidnoy-gaykoy20/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: штуцер с накидной гайкой, серия PA700."
     },
     {
       "sku": "PA70016G",
-      "name": "Штуцер с накидной гайкой BP 32 - 11/4 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Штуцер с накидной гайкой Серый 32-1 1/4",
       "brand": "PRO AQUA",
-      "description": "Соединительный элемент PRO AQUA для монтажа трубопроводной системы. Тип соединения и присоединительные размеры указаны в наименовании товара.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый штуцер PRO AQUA с накидной гайкой для подключения шланга к PP-R трубопроводу и создания разборного соединения.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "thread_size": "32 x 1 1/4",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/shtutser-polipropilenovyy-pro-aqua-s-nakidnoy-gaykoy20/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: штуцер с накидной гайкой, серия PA700."
     },
     {
       "sku": "CM-01",
-      "name": "Сварочный аппарат PRO AQUA 1500 Вт (насадки 20-40 мм), шт",
+      "name": "PP-R Комплект сварочного оборудования 1500 Вт",
       "brand": "PRO AQUA",
-      "description": "Монтажный инструмент PRO AQUA для работы с полипропиленовыми трубопроводами. Мощность и комплектность следует сверять с паспортом конкретной модели.",
+      "description": "Комплект сварочного оборудования PRO AQUA для раструбной сварки PP-R труб небольших диаметров. Включает аппарат 1500 Вт, подставку-струбцину, нагреватели 20, 25, 32 и 40 мм, резак и металлический кейс.",
       "technical_specs": {
-        "power_w": 1500
+        "power_w": 1500,
+        "tool_type": "оборудование для раструбной сварки PP-R",
+        "power": "1500 Вт",
+        "pipe_diameters": "20–63 мм",
+        "voltage": "220–240 В",
+        "frequency": "50–60 Гц",
+        "working_temperature": "270 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/pp-r-komplekt-svarochnogo-oborudovaniya96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: CM-01, сварочное оборудование."
     },
     {
       "sku": "CM-02",
-      "name": "Сварочный аппарат PRO AQUA 1500 Вт (эконом), шт",
+      "name": "PP-R Комплект сварочного оборудования (эконом) 1500 Вт",
       "brand": "PRO AQUA",
-      "description": "Монтажный инструмент PRO AQUA для работы с полипропиленовыми трубопроводами. Мощность и комплектность следует сверять с паспортом конкретной модели.",
+      "description": "Эконом-комплект PRO AQUA для раструбной сварки PP-R труб. Включает сварочный аппарат с двумя нагревателями 850 и 650 Вт, струбцину, насадки 20, 25, 32 и 40 мм и металлический кейс.",
       "technical_specs": {
-        "power_w": 1500
+        "power_w": 1500,
+        "tool_type": "оборудование для раструбной сварки PP-R",
+        "power": "1500 Вт",
+        "pipe_diameters": "20–63 мм",
+        "voltage": "220–240 В",
+        "frequency": "50–60 Гц",
+        "working_temperature": "270 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/pp-r-komplekt-svarochnogo-oborudovaniya7941/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: CM-02, сварочное оборудование."
     },
     {
       "sku": "CM-04",
-      "name": "Сварочный аппарат PRO AQUA 2000 Вт (насадки 50-110 мм), шт",
+      "name": "PP-R Комплект сварочного оборудования для труб большого диаметра 2000 Вт",
       "brand": "PRO AQUA",
-      "description": "Монтажный инструмент PRO AQUA для работы с полипропиленовыми трубопроводами. Мощность и комплектность следует сверять с паспортом конкретной модели.",
+      "description": "Комплект сварочного оборудования PRO AQUA мощностью 2000 Вт для раструбной сварки PP-R труб большого диаметра. Двойной нагревательный элемент 1000+1000 Вт, рабочие диаметры 20–110 мм.",
       "technical_specs": {
-        "power_w": 2000
+        "power_w": 2000,
+        "tool_type": "оборудование для раструбной сварки PP-R",
+        "power": "2000 Вт",
+        "pipe_diameters": "20–110 мм",
+        "voltage": "220–240 В",
+        "frequency": "50–60 Гц",
+        "working_temperature": "270 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/pp-r-komplekt-svarochnogo-oborudovaniya-dlya-trub-bolshogo-diametra27/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: CM-04, сварочное оборудование."
     },
     {
       "sku": "STY-f15-f15x",
-      "name": "FT.192  PRO AQUA Фильтр косой сетчатый  вн-вн  1/2\", шт",
+      "name": "PA Фильтр сетчатый, В-В 1/2",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
+      "description": "Латунный сетчатый фильтр PRO AQUA для грубой очистки воды от твёрдых частиц, включая ржавчину и песок, в системах отопления, хозяйственно-питьевого водоснабжения и теплоснабжения.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "temperature_range": "-25…+150 °C",
+        "connection": "внутренняя/внутренняя",
+        "seal_material": "PTFE"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-gruboy-ochistki-setchatyy18/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PA фильтр сетчатый В-В, серия STY-F."
     },
     {
       "sku": "STY-f20-f20x",
-      "name": "FT.192  PRO AQUA Фильтр косой сетчатый  вн-вн  3/4\", шт",
+      "name": "PA Фильтр сетчатый, В-В 3/4",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
+      "description": "Латунный сетчатый фильтр PRO AQUA для грубой очистки воды от твёрдых частиц, включая ржавчину и песок, в системах отопления, хозяйственно-питьевого водоснабжения и теплоснабжения.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "body_material": "латунь",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "temperature_range": "-25…+150 °C",
+        "connection": "внутренняя/внутренняя",
+        "seal_material": "PTFE"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-gruboy-ochistki-setchatyy18/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PA фильтр сетчатый В-В, серия STY-F."
     },
     {
       "sku": "STY-f25-f25x",
-      "name": "FT.192  PRO AQUA Фильтр косой сетчатый вн-вн  1\", шт",
+      "name": "PA Фильтр сетчатый, В-В 1",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
+      "description": "Латунный сетчатый фильтр PRO AQUA для грубой очистки воды от твёрдых частиц, включая ржавчину и песок, в системах отопления, хозяйственно-питьевого водоснабжения и теплоснабжения.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "body_material": "латунь",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "temperature_range": "-25…+150 °C",
+        "connection": "внутренняя/внутренняя",
+        "seal_material": "PTFE"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-gruboy-ochistki-setchatyy18/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PA фильтр сетчатый В-В, серия STY-F."
     },
     {
       "sku": "STY-f40-f40x",
-      "name": "FT.192  PRO AQUA Фильтр косой сетчатый вн-вн 1 1/2\", шт",
+      "name": "PA Фильтр сетчатый, В-В 1 1/2",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
+      "description": "Латунный сетчатый фильтр PRO AQUA для грубой очистки воды от твёрдых частиц, включая ржавчину и песок, в системах отопления, хозяйственно-питьевого водоснабжения и теплоснабжения.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1 1/2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "temperature_range": "-25…+150 °C",
+        "connection": "внутренняя/внутренняя",
+        "seal_material": "PTFE"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-gruboy-ochistki-setchatyy18/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PA фильтр сетчатый В-В, серия STY-F."
     },
     {
       "sku": "STY-f32-f32x",
-      "name": "FT.192  PRO AQUA Фильтр косой сетчатый вн-вн 1 1/4\", шт",
+      "name": "PA Фильтр сетчатый, В-В 1 1/4",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
+      "description": "Латунный сетчатый фильтр PRO AQUA для грубой очистки воды от твёрдых частиц, включая ржавчину и песок, в системах отопления, хозяйственно-питьевого водоснабжения и теплоснабжения.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1 1/4\""
-        ]
+        ],
+        "body_material": "латунь",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "temperature_range": "-25…+150 °C",
+        "connection": "внутренняя/внутренняя",
+        "seal_material": "PTFE"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-gruboy-ochistki-setchatyy18/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PA фильтр сетчатый В-В, серия STY-F."
     },
     {
       "sku": "STY-f50-f50x",
-      "name": "FT.192  PRO AQUA Фильтр косой сетчатый вн-вн 2\", шт",
+      "name": "PA Фильтр сетчатый, В-В 2",
       "brand": "PRO AQUA",
-      "description": "Фильтр PRO AQUA предназначен для механической очистки рабочей среды от твёрдых примесей. Тип фильтра и присоединительный размер указаны в наименовании.",
+      "description": "Латунный сетчатый фильтр PRO AQUA для грубой очистки воды от твёрдых частиц, включая ржавчину и песок, в системах отопления, хозяйственно-питьевого водоснабжения и теплоснабжения.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "mesh_material": "нержавеющая сталь AISI 304",
+        "filtration": "500 мкм",
+        "temperature_range": "-25…+150 °C",
+        "connection": "внутренняя/внутренняя",
+        "seal_material": "PTFE"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/filtry/filtr-gruboy-ochistki-setchatyy18/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PA фильтр сетчатый В-В, серия STY-F."
     },
     {
       "sku": "CVH-f15-f15x",
-      "name": "VT.151 PRO AQUA Клапан обратный   1/2\" (латунный золотник), шт",
+      "name": "PA Клапан обратный с латунным диском, В-В 1/2",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с латунным запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "латунь",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-metallicheskim-diskom44/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с латунным диском, семейство CVH."
     },
     {
       "sku": "CVH-f20-f20x",
-      "name": "VT.151 PRO AQUA Клапан обратный   3/4\" (латунный золотник), шт",
+      "name": "PA Клапан обратный с латунным диском, В-В 3/4",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с латунным запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "латунь",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-metallicheskim-diskom44/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с латунным диском, семейство CVH."
     },
     {
       "sku": "CVH-f25-f25x",
-      "name": "VT.151 PRO AQUA Клапан обратный  1\" (латунный золотник), шт",
+      "name": "PA Клапан обратный с латунным диском, В-В 1",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с латунным запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "латунь",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-metallicheskim-diskom44/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с латунным диском, семейство CVH."
     },
     {
       "sku": "CVH-f40-f40x",
-      "name": "VT.151 PRO AQUA Клапан обратный  11/2\" (латунный золотник), шт",
+      "name": "PA Клапан обратный с латунным диском, В-В 1 1/2",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с латунным запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "11/2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "латунь",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-metallicheskim-diskom44/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с латунным диском, семейство CVH."
     },
     {
       "sku": "CVL-f15-f15x",
-      "name": "VT.161 PRO AQUA Клапан обратный   1/2\"  , шт",
+      "name": "PA Клапан обратный с пластиковым диском, В-В 1/2",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с пластиковым запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "пластик",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-plastikovym-diskom27/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с пластиковым диском, семейство CVL."
     },
     {
       "sku": "CVL-f20-f20x",
-      "name": "VT.161 PRO AQUA Клапан обратный   3/4\" , шт",
+      "name": "PA Клапан обратный с пластиковым диском, В-В 3/4",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с пластиковым запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "пластик",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-plastikovym-diskom27/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с пластиковым диском, семейство CVL."
     },
     {
       "sku": "CVL-f25-f25x",
-      "name": "VT.161 PRO AQUA Клапан обратный  1\", шт",
+      "name": "PA Клапан обратный с пластиковым диском, В-В 1",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с пластиковым запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "пластик",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-plastikovym-diskom27/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с пластиковым диском, семейство CVL."
     },
     {
       "sku": "CVL-f40-f40x",
-      "name": "VT.161 PRO AQUA Клапан обратный  11/2\" , шт",
+      "name": "PA Клапан обратный с пластиковым диском, В-В 1 1/2",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с пластиковым запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "11/2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "пластик",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-plastikovym-diskom27/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с пластиковым диском, семейство CVL."
     },
     {
       "sku": "CVL-f32-f32x",
-      "name": "VT.161 PRO AQUA Клапан обратный  11/4\", шт",
+      "name": "PA Клапан обратный с пластиковым диском, В-В 1 1/4",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с пластиковым запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "11/4\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "пластик",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-plastikovym-diskom27/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с пластиковым диском, семейство CVL."
     },
     {
       "sku": "CVL-f50-f50x",
-      "name": "VT.161 PRO AQUA Клапан обратный  2\", шт",
+      "name": "PA Клапан обратный с пластиковым диском, В-В 2",
       "brand": "PRO AQUA",
-      "description": "Обратный клапан PRO AQUA предотвращает обратное движение потока в трубопроводе. Присоединительный размер и конструкция указаны в наименовании товара.",
+      "description": "Обратный клапан PRO AQUA с пластиковым запорным диском для предотвращения обратного потока рабочей среды в трубопроводе. Резьбовое соединение внутренняя/внутренняя.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "2\""
-        ]
+        ],
+        "body_material": "латунь",
+        "disc_material": "пластик",
+        "connection": "внутренняя/внутренняя",
+        "temperature_range": "-25…+150 °C"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/obratnye-klapany/obratnye-klapany-pro-aqua-s-plastikovym-diskom27/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: обратный клапан с пластиковым диском, семейство CVL."
     },
     {
       "sku": "PERT5S7416100",
-      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 100м",
+      "name": "Труба AquaHeat PE-RT EVOH пятислойная SDR 7,4 Фиолетовая 16x2.2 100м",
       "brand": "PRO AQUA",
       "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
@@ -12652,13 +12800,13 @@
         "classes": "ХВ, 2, 4, 5",
         "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
+      "technical_source": "Официальная карточка PRO AQUA: AquaHeat PE-RT EVOH пятислойная SDR 7,4 фиолетовая."
     },
     {
       "sku": "PERT5S7416200",
-      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 200м",
+      "name": "Труба AquaHeat PE-RT EVOH пятислойная SDR 7,4 Фиолетовая 16x2.2 200м",
       "brand": "PRO AQUA",
       "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
@@ -12675,13 +12823,13 @@
         "classes": "ХВ, 2, 4, 5",
         "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
+      "technical_source": "Официальная карточка PRO AQUA: AquaHeat PE-RT EVOH пятислойная SDR 7,4 фиолетовая."
     },
     {
       "sku": "PERT5S7416300",
-      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 300м",
+      "name": "Труба AquaHeat PE-RT EVOH пятислойная SDR 7,4 Фиолетовая 16x2.2 300м",
       "brand": "PRO AQUA",
       "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
@@ -12698,13 +12846,13 @@
         "classes": "ХВ, 2, 4, 5",
         "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
+      "technical_source": "Официальная карточка PRO AQUA: AquaHeat PE-RT EVOH пятислойная SDR 7,4 фиолетовая."
     },
     {
       "sku": "PERT5S7416600",
-      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 16x2.2 600м",
+      "name": "Труба AquaHeat PE-RT EVOH пятислойная SDR 7,4 Фиолетовая 16x2.2 600м",
       "brand": "PRO AQUA",
       "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
@@ -12721,13 +12869,13 @@
         "classes": "ХВ, 2, 4, 5",
         "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
+      "technical_source": "Официальная карточка PRO AQUA: AquaHeat PE-RT EVOH пятислойная SDR 7,4 фиолетовая."
     },
     {
       "sku": "PERT5S7420100",
-      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 20x2.8 100м",
+      "name": "Труба AquaHeat PE-RT EVOH пятислойная SDR 7,4 Фиолетовая 20x2.8 100м",
       "brand": "PRO AQUA",
       "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
@@ -12744,13 +12892,13 @@
         "classes": "ХВ, 2, 4, 5",
         "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
+      "technical_source": "Официальная карточка PRO AQUA: AquaHeat PE-RT EVOH пятислойная SDR 7,4 фиолетовая."
     },
     {
       "sku": "PERT5S7420200",
-      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 20x2.8 200м",
+      "name": "Труба AquaHeat PE-RT EVOH пятислойная SDR 7,4 Фиолетовая 20x2.8 200м",
       "brand": "PRO AQUA",
       "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
@@ -12767,13 +12915,13 @@
         "classes": "ХВ, 2, 4, 5",
         "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
+      "technical_source": "Официальная карточка PRO AQUA: AquaHeat PE-RT EVOH пятислойная SDR 7,4 фиолетовая."
     },
     {
       "sku": "PERT5S7425050",
-      "name": "PE-RT Труба пятислойная SDR 7,4 Фиолетовая с EVOH 25x3.5 50м",
+      "name": "Труба AquaHeat PE-RT EVOH пятислойная SDR 7,4 Фиолетовая 25x3.5 50м",
       "brand": "PRO AQUA",
       "description": "Пятислойная труба PRO AQUA PE-RT/EVOH/PE-RT с кислородным барьером EVOH. Предназначена прежде всего для систем водяного тёплого пола и низкотемпературного отопления; также допускается применение в системах питьевого водоснабжения и отопления.",
       "technical_specs": {
@@ -12790,9 +12938,9 @@
         "classes": "ХВ, 2, 4, 5",
         "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-sdr-7-4-fioletovaya-rossiya95/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/pe-rt-truby/truba-pe-rt-evoh-pyatisloynaya-fioletovaya-rossiya95/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PE-RT EVOH пятислойная SDR 7,4, код PERT5S7416100 и другие типоразмеры."
+      "technical_source": "Официальная карточка PRO AQUA: AquaHeat PE-RT EVOH пятислойная SDR 7,4 фиолетовая."
     },
     {
       "sku": "AX6001634.EK",
@@ -12810,27 +12958,36 @@
     },
     {
       "sku": "PA65000P",
-      "name": "Фиксатор поворота трубы 14-18 PRO AQUA, шт",
+      "name": "Фиксатор поворота трубы 14–18",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA для монтажа трубопроводных систем. Типоразмер, класс PN и вид армирования (если указан) приведены в наименовании; точные рабочие параметры следует сверять с техническим паспортом серии.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Пластиковый фиксатор поворота PRO AQUA для закрепления полимерной или металлопластиковой трубы под углом 45° или 90° при подводе к коллекторному шкафу и отопительным приборам.",
+      "technical_specs": {
+        "material": "полиацеталь",
+        "bend_radius": "5 x D",
+        "bend_angles": "45°, 90°",
+        "color": "черный"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/aksessuary/aksessuary-dlya-tyeplogo-pola/ugolok-dlya-montazha-metalloplastikovykh-i-polietilenovykh-trub83/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: фиксатор поворота трубы, серия PA650."
     },
     {
       "sku": "PA65020P",
-      "name": "Фиксатор поворота трубы 20х90 PRO AQUA, шт",
+      "name": "Фиксатор поворота трубы 20",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA для монтажа трубопроводных систем. Типоразмер, класс PN и вид армирования (если указан) приведены в наименовании; точные рабочие параметры следует сверять с техническим паспортом серии.",
+      "description": "Пластиковый фиксатор поворота PRO AQUA для закрепления полимерной или металлопластиковой трубы под углом 45° или 90° при подводе к коллекторному шкафу и отопительным приборам.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 90 мм"
-        ]
+        ],
+        "material": "полиацеталь",
+        "bend_radius": "5 x D",
+        "bend_angles": "45°, 90°",
+        "color": "черный"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/aksessuary/aksessuary-dlya-tyeplogo-pola/ugolok-dlya-montazha-metalloplastikovykh-i-polietilenovykh-trub83/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: фиксатор поворота трубы, серия PA650."
     },
     {
       "sku": "PERT1WD16100",
@@ -13159,45 +13316,54 @@
     },
     {
       "sku": "PRV-F25",
-      "name": "Редуктор давления PRO AQUA от 0.5 до 4 бар 1\", шт",
+      "name": "PRO AQUA Редуктор давления 1",
       "brand": "PRO AQUA",
-      "description": "Редуктор давления PRO AQUA снижает входное давление и помогает поддерживать заданное давление в системе водоснабжения. Диапазон настройки и присоединительный размер указаны в наименовании.",
+      "description": "Редуктор давления PRO AQUA для регулируемого снижения давления в системах холодного и горячего водоснабжения. Поддерживает настроенное давление после редуктора при колебаниях давления на входе.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1\""
-        ]
+        ],
+        "adjustment_range": "0,5–4 бар",
+        "connection_size": "1",
+        "application": "холодное и горячее водоснабжение"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/reduktory-davleniya-vody-dlya-vodosnabzheniya/reduktor-davleniya-pro-aqua58/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: редуктор давления, серия PRV-F."
     },
     {
       "sku": "PRV-F15",
-      "name": "Редуктор давления PRO AQUA от 0.5 до 4 бар 1/2\", шт",
+      "name": "PRO AQUA Редуктор давления 1/2",
       "brand": "PRO AQUA",
-      "description": "Редуктор давления PRO AQUA снижает входное давление и помогает поддерживать заданное давление в системе водоснабжения. Диапазон настройки и присоединительный размер указаны в наименовании.",
+      "description": "Редуктор давления PRO AQUA для регулируемого снижения давления в системах холодного и горячего водоснабжения. Поддерживает настроенное давление после редуктора при колебаниях давления на входе.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "1/2\""
-        ]
+        ],
+        "adjustment_range": "0,5–4 бар",
+        "connection_size": "1/2",
+        "application": "холодное и горячее водоснабжение"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/reduktory-davleniya-vody-dlya-vodosnabzheniya/reduktor-davleniya-pro-aqua58/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: редуктор давления, серия PRV-F."
     },
     {
       "sku": "PRV-f20",
-      "name": "Редуктор давления PRO AQUA от 0.5 до 4 бар 3/4\", шт",
+      "name": "PRO AQUA Редуктор давления 3/4",
       "brand": "PRO AQUA",
-      "description": "Редуктор давления PRO AQUA снижает входное давление и помогает поддерживать заданное давление в системе водоснабжения. Диапазон настройки и присоединительный размер указаны в наименовании.",
+      "description": "Редуктор давления PRO AQUA для регулируемого снижения давления в системах холодного и горячего водоснабжения. Поддерживает настроенное давление после редуктора при колебаниях давления на входе.",
       "technical_specs": {
         "thread_sizes_from_name": [
           "3/4\""
-        ]
+        ],
+        "adjustment_range": "0,5–4 бар",
+        "connection_size": "3/4",
+        "application": "холодное и горячее водоснабжение"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/reduktory-davleniya-vody-dlya-vodosnabzheniya/reduktor-davleniya-pro-aqua58/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: редуктор давления, серия PRV-F."
     }
   ]
 }
