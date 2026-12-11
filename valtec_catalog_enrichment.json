@@ -2718,6 +2718,826 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/planka_polipropilenovaya_s_vodorozetkami.html",
       "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/planka_polipropilenovaya_s_vodorozetkami.html"
+    },
+    {
+      "sku": "VTp.734.0.04004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник коллекторный, 40 мм × 1/2″",
+      "description": "Полипропиленовый коллекторный тройник с наружной резьбой для изготовления распределительных коллекторов путём сварного соединения фитингов. Межцентровое расстояние — 53–54 мм. Корпус изготовлен из PP-R 100; закладная резьбовая деталь — никелированная латунь CW617N.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "thread_size": "1/2″",
+        "thread_type": "наружная",
+        "center_distance_mm": "53–54",
+        "body_material": "PP-R 100",
+        "insert_material": "латунь CW617N, никелированная"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_kollektornyj_vtp7340.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_kollektornyj_vtp7340.html"
+    },
+    {
+      "sku": "VTp.734.0.04005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник коллекторный, 40 мм × 3/4″",
+      "description": "Полипропиленовый коллекторный тройник с наружной резьбой для изготовления распределительных коллекторов путём сварного соединения фитингов. Межцентровое расстояние — 53–54 мм. Корпус изготовлен из PP-R 100; закладная резьбовая деталь — никелированная латунь CW617N.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "thread_size": "3/4″",
+        "thread_type": "наружная",
+        "center_distance_mm": "53–54",
+        "body_material": "PP-R 100",
+        "insert_material": "латунь CW617N, никелированная"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_kollektornyj_vtp7340.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_kollektornyj_vtp7340.html"
+    },
+    {
+      "sku": "VTp.732.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 20 мм × 1/2″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.732.0.02005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 20 мм × 3/4″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.732.0.02504",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 25 мм × 1/2″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.732.0.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 25 мм × 3/4″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.732.0.03206",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 32 мм × 1″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.732.0.03204",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 32 мм × 1/2″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1/2″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.732.0.03205",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 32 мм × 3/4″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "3/4″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.732.0.04006",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу, 40 мм × 1″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "thread_size": "1″",
+        "thread_type": "внутренняя трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html"
+    },
+    {
+      "sku": "VTp.733.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 20 мм × 1/2″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.733.0.02005",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 20 мм × 3/4″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.733.0.02504",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 25 мм × 1/2″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.733.0.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 25 мм × 3/4″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.733.0.03206",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 32 мм × 1″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.733.0.03204",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 32 мм × 1/2″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1/2″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.733.0.03205",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 32 мм × 3/4″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "3/4″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.733.0.04006",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу, 40 мм × 1″",
+      "description": "Трехсторонний полипропиленовый фитинг для подсоединения к полипропиленовому трубопроводу компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 40,
+        "thread_size": "1″",
+        "thread_type": "наружная трубная",
+        "thread_standard": "ГОСТ 6357"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html"
+    },
+    {
+      "sku": "VTp.731.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 20 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.731.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 25 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.731.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 32 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.731.0.040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 40 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.731.0.050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 50 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.731.0.063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 63 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.731.0.075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 75 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.731.0.090",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник, 90 мм",
+      "description": "Трехсторонний равнопроходный фитинг для монтажа полипропиленовой трубопроводной системы методом раструбной сварки.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "равнопроходный тройник",
+        "diameter_mm": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html"
+    },
+    {
+      "sku": "VTp.735.0.025020020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 25 × 20 × 20 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 25,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.025020025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 25 × 20 × 25 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 25,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.032020020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 32 × 20 × 20 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 32,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.032020025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 32 × 20 × 25 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 32,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.032020032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 32 × 20 × 32 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 32,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.032025020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 32 × 25 × 20 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 32,
+        "diameter_branch_mm": 25,
+        "diameter_other_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.032025025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 32 × 25 × 25 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 32,
+        "diameter_branch_mm": 25,
+        "diameter_other_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.032025032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 32 × 25 × 32 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 32,
+        "diameter_branch_mm": 25,
+        "diameter_other_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.040020040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 40 × 20 × 40 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 40,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.040025040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 40 × 25 × 40 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 40,
+        "diameter_branch_mm": 25,
+        "diameter_other_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.040032040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 40 × 32 × 40 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 40,
+        "diameter_branch_mm": 32,
+        "diameter_other_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.050020050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 50 × 20 × 50 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 50,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.050025050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 50 × 25 × 50 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 50,
+        "diameter_branch_mm": 25,
+        "diameter_other_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.050032050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 50 × 32 × 50 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 50,
+        "diameter_branch_mm": 32,
+        "diameter_other_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.050040050",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 50 × 40 × 50 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 50,
+        "diameter_branch_mm": 40,
+        "diameter_other_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.063020063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 63 × 20 × 63 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 63,
+        "diameter_branch_mm": 20,
+        "diameter_other_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.063025063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 63 × 25 × 63 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 63,
+        "diameter_branch_mm": 25,
+        "diameter_other_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.063032063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 63 × 32 × 63 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 63,
+        "diameter_branch_mm": 32,
+        "diameter_other_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.063040063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 63 × 40 × 63 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 63,
+        "diameter_branch_mm": 40,
+        "diameter_other_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.063050063",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 63 × 50 × 63 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 63,
+        "diameter_branch_mm": 50,
+        "diameter_other_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.075040075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 75 × 40 × 75 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 75,
+        "diameter_branch_mm": 40,
+        "diameter_other_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.075050075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 75 × 50 × 75 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 75,
+        "diameter_branch_mm": 50,
+        "diameter_other_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.075063075",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 75 × 63 × 75 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 75,
+        "diameter_branch_mm": 63,
+        "diameter_other_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
+    },
+    {
+      "sku": "VTp.735.0.110090110",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый – тройник переходной, 110 × 90 × 110 мм",
+      "description": "Трехсторонний полипропиленовый фитинг для монтажа трубопроводной системы методом раструбной сварки с переходом на меньший диаметр.",
+      "technical_specs": {
+        "connection": "Раструбная сварка",
+        "type": "переходной тройник",
+        "diameter_main_mm": 110,
+        "diameter_branch_mm": 90,
+        "diameter_other_mm": 110
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html"
     }
   ],
   "review_queue": [
