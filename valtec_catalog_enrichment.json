@@ -2028,65 +2028,233 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
       "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размерный вариант сопоставлен по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html"
-    }
-  ],
-  "review_queue": [
+    },
     {
       "sku": "VTp.701.0.02004",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на наружную резьбу, 20 мм × 1/2″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Наружная трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html"
     },
     {
       "sku": "VTp.701.0.02005",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на наружную резьбу, 20 мм × 3/4″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Наружная трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html"
     },
     {
       "sku": "VTp.701.0.02504",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на наружную резьбу, 25 мм × 1/2″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Наружная трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html"
     },
     {
       "sku": "VTp.701.0.02505",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на наружную резьбу, 25 мм × 3/4″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Наружная трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html"
     },
     {
       "sku": "VTp.701.0.03206",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на наружную резьбу, 32 мм × 1″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Наружная трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html"
     },
     {
       "sku": "VTp.701.0.03204",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на наружную резьбу, 32 мм × 1/2″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Наружная трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1/2″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html"
     },
     {
       "sku": "VTp.701.0.03205",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на наружную резьбу, 32 мм × 3/4″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — наружная трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Наружная трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "3/4″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html"
     },
     {
       "sku": "VTp.702.0.02004",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на внутреннюю резьбу, 20 мм × 1/2″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Внутренняя трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html"
     },
     {
       "sku": "VTp.702.0.02005",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на внутреннюю резьбу, 20 мм × 3/4″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Внутренняя трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "3/4″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html"
     },
     {
       "sku": "VTp.702.0.02504",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на внутреннюю резьбу, 25 мм × 1/2″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Внутренняя трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "1/2″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html"
     },
     {
       "sku": "VTp.702.0.02505",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на внутреннюю резьбу, 25 мм × 3/4″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Внутренняя трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html"
     },
     {
       "sku": "VTp.702.0.03206",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на внутреннюю резьбу, 32 мм × 1″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Внутренняя трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html"
     },
     {
       "sku": "VTp.702.0.03204",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на внутреннюю резьбу, 32 мм × 1/2″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Внутренняя трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "1/2″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html"
     },
     {
       "sku": "VTp.702.0.03205",
-      "reason": "Не удалось разобрать типоразмер по коду артикула"
-    },
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый с переходом на внутреннюю резьбу, 32 мм × 3/4″",
+      "description": "Прямой полипропиленовый фитинг для соединения полипропиленовой трубы и компонента инженерной системы с резьбовым подключением. Резьба — внутренняя трубная по ГОСТ 6357. Корпус имеет шестигранный участок под гаечный или трубный рычажный ключ.",
+      "technical_specs": {
+        "connection": "Внутренняя трубная резьба",
+        "thread_standard": "ГОСТ 6357",
+        "pipe_outer_diameter_mm": 32,
+        "thread_size": "3/4″"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размеры сверены по таблице артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html"
+    }
+  ],
+  "review_queue": [
     {
       "sku": "VTp.703.0.110",
       "reason": "Артикул отсутствует в официальном перечне VTp.703.0; производитель рекомендует другой фитинг для трубопроводов диаметром 100 мм."
