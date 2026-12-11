@@ -1,0 +1,87 @@
+{
+  "report": "MVI official catalog listing SKU evidence addendum 10",
+  "date": "2026-12-11",
+  "brand": "MVI",
+  "source_type": "Official MVI category listing; exact SKU visibly displayed with product title",
+  "source_url": "https://www.mvi-rus.ru/catalog/kollektory/",
+  "scope": "Only SKUs present in MVI_catalog_enrichment.json and visibly listed on the official MVI catalog page are included. This establishes catalog SKU/title evidence, not individual photo approval.",
+  "items": [
+    {
+      "sku": "MS.610.06",
+      "source_name": "Коллектор из нерж. стали в сборе без расходомеров, c дренажным краном и воздухоотв. 1\"х10 вых MVI, шт",
+      "official_listing_title": "Коллектор без расходомеров, c дренажным краном и краном Маевского. 10 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.608.06",
+      "source_name": "Коллектор из нерж. стали в сборе без расходомеров, c дренажным краном и воздухоотв. 1\"х8 вых MVI, шт",
+      "official_listing_title": "Коллектор без расходомеров, c дренажным краном и краном Маевского, 8 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.711.06",
+      "source_name": "Коллектор из нерж. стали в сборе с расходомерами, дренажным краном и воздухоотв.1\"x11 выходов MVI, шт",
+      "official_listing_title": "Коллектор с расходомерами, дренажным краном и краном Маевского. 11 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.710.06",
+      "source_name": "Коллектор из нерж. стали в сборе с расходомерами, дренажным краном и воздухоотв.1\"x10 выходов MVI, шт",
+      "official_listing_title": "Коллектор с расходомерами, дренажным краном и краном Маевского. 10 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.707.06",
+      "source_name": "Коллектор из нерж. стали в сборе с расходомерами, дренажным краном и воздухоотв.1\"x7 выходов MVI, шт",
+      "official_listing_title": "Коллектор с расходомерами, дренажным краном и краном Маевского, 7 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.709.06",
+      "source_name": "Коллектор из нерж. стали в сборе с расходомерами, дренажным краном и воздухоотв.1\"x9 выходов MVI, шт",
+      "official_listing_title": "Коллектор с расходомерами, дренажным краном и краном Маевского, 9 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.712.06",
+      "source_name": "Коллектор из нерж. стали в сборе с расходомерами, дренажным краном и воздухоотв.1\"x12 выходов MVI, шт",
+      "official_listing_title": "Коллектор с расходомерами, дренажным краном и краном Маевского. 12 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.611.06",
+      "source_name": "Коллектор из нерж. стали в сборе без расходомеров, c дренажным краном и воздухоотв. 1\"х11 вых MVI, шт",
+      "official_listing_title": "Коллектор без расходомеров, c дренажным краном и краном Маевского. 11 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MS.612.06",
+      "source_name": "Коллектор из нерж. стали в сборе без расходомеров, c дренажным краном и воздухоотв. 1\"х12 вых MVI, шт",
+      "official_listing_title": "Коллектор без расходомеров, c дренажным краном и краном Маевского. 12 вых.",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "ML.407.07",
+      "source_name": "Коллектор из нержавеющей стали MVI, м\\ц 100мм, 1 1/4\"x1/2\", 7 выходов, шт",
+      "official_listing_title": "Коллектор из нержавеющей стали MVI, м/ц 100мм, 1 1/4\"x1/2\", 7 выходов",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    },
+    {
+      "sku": "MM.403.0604",
+      "source_name": "Коллектор латунный с регулирующими вентилями MVI 1\"x1/2\"x3 выхода, шт",
+      "official_listing_title": "Коллектор латунный с регулирующими вентилями MVI 1\"x1/2\"x3 выхода",
+      "match": "exact SKU displayed in official MVI catalog listing; source assortment SKU confirmed",
+      "manufacturer_url": "https://www.mvi-rus.ru/catalog/kollektory/"
+    }
+  ]
+}
