@@ -9839,7 +9839,7 @@
           "регулирующий клапан с полусгоном",
           "жидкостная термоголовка"
         ],
-        "weight_g": 424
+        "weight_g": 448
       },
       "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=161",
       "technical_source": "Официальный технический каталог/карточка VALTEC: артикул и исполнение подтверждены. https://valtec.ru/document/Catalog_VALTEC.pdf#page=161"
@@ -9854,7 +9854,6 @@
       "technical_specs": {
         "nominal_size": "1/2″",
         "type": "угловой осевой радиаторный клапан",
-        "connection": "внутренняя–наружная",
         "actuator_connection": "M30 × 1,5",
         "automatic_control": true
       },
