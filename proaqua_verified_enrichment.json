@@ -247,25 +247,33 @@
     },
     {
       "sku": "PA35008P",
-      "name": "Труба PPR-FB-PPR 20х2,8мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 20",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "20 × 2,8 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35208P",
       "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 20 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах питьевого горячего и холодного водоснабжения, низкотемпературного радиаторного отопления, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
@@ -276,37 +284,45 @@
         "material": "PP-R (тип 3)",
         "reinforcement": "стекловолокно",
         "SDR": "7,4",
-        "color": "белый",
+        "color": "белая",
         "max_working_temperature": "+95 °C",
         "linear_expansion_coefficient": "0,035 мм/(м·К)",
         "standard": "ГОСТ 53630-2015"
       },
       "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, коды PA35008P и другие типоразмеры.",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
       "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35010P",
-      "name": "Труба PPR-FB-PPR 25х3,5мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 25",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "25 × 3,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35210P",
       "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 25 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах питьевого горячего и холодного водоснабжения, низкотемпературного радиаторного отопления, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
@@ -317,37 +333,45 @@
         "material": "PP-R (тип 3)",
         "reinforcement": "стекловолокно",
         "SDR": "7,4",
-        "color": "белый",
+        "color": "белая",
         "max_working_temperature": "+95 °C",
         "linear_expansion_coefficient": "0,035 мм/(м·К)",
         "standard": "ГОСТ 53630-2015"
       },
       "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, коды PA35008P и другие типоразмеры.",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
       "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35012P",
-      "name": "Труба PPR-FB-PPR 32х4,4мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 32",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "32 × 4,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35212P",
       "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 32 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах питьевого горячего и холодного водоснабжения, низкотемпературного радиаторного отопления, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
@@ -358,143 +382,207 @@
         "material": "PP-R (тип 3)",
         "reinforcement": "стекловолокно",
         "SDR": "7,4",
-        "color": "белый",
+        "color": "белая",
         "max_working_temperature": "+95 °C",
         "linear_expansion_coefficient": "0,035 мм/(м·К)",
         "standard": "ГОСТ 53630-2015"
       },
       "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, коды PA35008P и другие типоразмеры.",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
       "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35014P",
-      "name": "Труба PPR-FB-PPR 40х5,5мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 40",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "40 × 5,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35016P",
-      "name": "Труба PPR-FB-PPR 50х6,9мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 50",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "50 × 6,9 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35018P",
-      "name": "Труба PPR-FB-PPR 63х8,6мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 63",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "63 × 8,6 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35020P",
-      "name": "Труба PPR-FB-PPR 75х10,3мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 75",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "75 × 10,3 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35022P",
-      "name": "Труба PPR-FB-PPR 90х12,3мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 90",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "90 × 12,3 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35024P",
-      "name": "Труба PPR-FB-PPR110х15,1мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 110",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "110 × 15,1 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA35026P",
-      "name": "Труба PPR-FB-PPR125x17,1мм (PN-20) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Белая 125",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "125 × 17,1 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/69e/06wivnv9e319juq1y8o2pbgvj9k6usrz/600_600_1/002854.JPG"
     },
     {
       "sku": "PA37008P",
-      "name": "Труба PPR-FB-PPR 20х3,4мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 20",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "20 × 3,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37208P",
@@ -511,31 +599,39 @@
         "material": "PP-R (тип 3)",
         "reinforcement": "стекловолокно",
         "SDR": "6",
-        "color": "белый",
+        "color": "белая",
         "max_working_temperature": "+95 °C",
         "linear_expansion_coefficient": "0,033 мм/(м·К)",
         "standard": "ГОСТ 53630-2015"
       },
       "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
       "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37010P",
-      "name": "Труба PPR-FB-PPR 25х4,2мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 25",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "25 × 4,2 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37210P",
@@ -552,31 +648,39 @@
         "material": "PP-R (тип 3)",
         "reinforcement": "стекловолокно",
         "SDR": "6",
-        "color": "белый",
+        "color": "белая",
         "max_working_temperature": "+95 °C",
         "linear_expansion_coefficient": "0,033 мм/(м·К)",
         "standard": "ГОСТ 53630-2015"
       },
       "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
       "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37012P",
-      "name": "Труба PPR-FB-PPR 32х5,4мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 32",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "32 × 5,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37212P",
@@ -593,31 +697,39 @@
         "material": "PP-R (тип 3)",
         "reinforcement": "стекловолокно",
         "SDR": "6",
-        "color": "белый",
+        "color": "белая",
         "max_working_temperature": "+95 °C",
         "linear_expansion_coefficient": "0,033 мм/(м·К)",
         "standard": "ГОСТ 53630-2015"
       },
       "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
       "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37014P",
-      "name": "Труба PPR-FB-PPR 40х6,7мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 40",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "40 × 6,7 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37214P",
@@ -634,111 +746,159 @@
         "material": "PP-R (тип 3)",
         "reinforcement": "стекловолокно",
         "SDR": "6",
-        "color": "белый",
+        "color": "белая",
         "max_working_temperature": "+95 °C",
         "linear_expansion_coefficient": "0,033 мм/(м·К)",
         "standard": "ГОСТ 53630-2015"
       },
       "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, коды PA37008P и другие типоразмеры.",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
       "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37016P",
-      "name": "Труба PPR-FB-PPR 50х8,3мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 50",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "50 × 8,3 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37018P",
-      "name": "Труба PPR-FB-PPR 63х10,5мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 63",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "63 × 10,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37020P",
-      "name": "Труба PPR-FB-PPR 75х12,5мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 75",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "75 × 12,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37022P",
-      "name": "Труба PPR-FB-PPR 90х15мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 90",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "90 × 15 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37024P",
-      "name": "Труба PPR-FB-PPR110х18,4мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 110",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "110 × 18,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA37026P",
-      "name": "Труба PPR-FB-PPR125х20,8мм (PN-25) армиров. стекловол. PRO AQUA, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Белая 125",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "125 × 20,8 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/725/2mivj7y3apes7swyo3vcel7paodq6da2/600_600_1/002856.JPG"
     },
     {
       "sku": "PA28008P",
@@ -4305,172 +4465,260 @@
     },
     {
       "sku": "PA39008",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 20х3,4мм DUO PRO AQUA, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 20",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "20 × 3,4 мм"
-        ]
+        ],
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39208",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 20х3,4мм DUO PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 20 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "20 × 3,4 мм"
         ],
-        "length_m": 2
+        "length_m": 2,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39010",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 25х4,2мм DUO PRO AQUA, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 25",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "25 × 4,2 мм"
-        ]
+        ],
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39210",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 25х4,2мм DUO PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 25 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "25 × 4,2 мм"
         ],
-        "length_m": 2
+        "length_m": 2,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39012",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 32х5,4мм DUO PRO AQUA, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 32",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "32 × 5,4 мм"
-        ]
+        ],
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39212",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 32х5,4мм DUO PRO AQUA 2м, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 32 2м",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "32 × 5,4 мм"
         ],
-        "length_m": 2
+        "length_m": 2,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39014",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 40х6,7мм DUO PRO AQUA, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 40",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
-      "technical_specs": {
-        "pressure_class": "PN 25",
-        "dimensions_from_name": [
-          "40 × 6,7 мм"
-        ]
-      },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
-      "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
-    },
-    {
-      "sku": "PA39214",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 40х6,7мм DUO PRO AQUA 2м, м",
-      "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "40 × 6,7 мм"
         ],
-        "length_m": 2
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
+    },
+    {
+      "sku": "PA39214",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 40 2м",
+      "brand": "PRO AQUA",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
+      "technical_specs": {
+        "pressure_class": "PN 25",
+        "dimensions_from_name": [
+          "40 × 6,7 мм"
+        ],
+        "length_m": 2,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
+      "technical_documentation_url": "https://proaquasystems.com/info",
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39016",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 50х8,3мм DUO PRO AQUA, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 50",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "50 × 8,3 мм"
-        ]
+        ],
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39018",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 63х10,5мм DUO PRO AQUA, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 63",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "63 × 10,5 мм"
-        ]
+        ],
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA39020",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 75х12,5мм DUO PRO AQUA, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Белая 75",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "75 × 12,5 мм"
-        ]
+        ],
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "белая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/60e/km3m3ynp20udckq195k1akkgg4m1l1nk/600_600_1/002860.JPG"
     },
     {
       "sku": "PA42009G",
@@ -6943,363 +7191,555 @@
     },
     {
       "sku": "PA39008G",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 20мм DUO PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Серая 20",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
-        "pressure_class": "PN 25"
+        "pressure_class": "PN 25",
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/36a/g8ctnf452u7aoqbajez9b3rzbnd7u4du/002861.JPG"
     },
     {
       "sku": "PA39012G",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 32мм DUO PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Серая 32",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
-        "pressure_class": "PN 25"
+        "pressure_class": "PN 25",
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/36a/g8ctnf452u7aoqbajez9b3rzbnd7u4du/002861.JPG"
     },
     {
       "sku": "PA39014G",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 40мм DUO PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Серая 40",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
-        "pressure_class": "PN 25"
+        "pressure_class": "PN 25",
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/36a/g8ctnf452u7aoqbajez9b3rzbnd7u4du/002861.JPG"
     },
     {
       "sku": "PA39016G",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 50мм DUO PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Серая 50",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
-        "pressure_class": "PN 25"
+        "pressure_class": "PN 25",
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/36a/g8ctnf452u7aoqbajez9b3rzbnd7u4du/002861.JPG"
     },
     {
       "sku": "PA39018G",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 63мм DUO PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Серая 63",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
-        "pressure_class": "PN 25"
+        "pressure_class": "PN 25",
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/36a/g8ctnf452u7aoqbajez9b3rzbnd7u4du/002861.JPG"
     },
     {
       "sku": "PA39020G",
-      "name": "Труба PPR-AL-SUPER арм. алюм, PN25 75мм DUO PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная фольгой в центре DUO SDR 6 Серая 75",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA DUO с центральным армирующим слоем алюминиевой фольги, SDR 6. Армирование снижает температурное расширение и защищает систему от проникновения кислорода. Предназначена для систем холодного и горячего водоснабжения, отопления и водоподготовки.",
       "technical_specs": {
-        "pressure_class": "PN 25"
+        "pressure_class": "PN 25",
+        "material": "PP-R (тип 3)",
+        "reinforcement": "алюминиевая фольга в центре стенки",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,030 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-alyuminiem-poseredine-duo-sdr-6-pn2099/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R DUO SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/36a/g8ctnf452u7aoqbajez9b3rzbnd7u4du/002861.JPG"
     },
     {
       "sku": "PA35008PG",
-      "name": "Труба PPR-FB-PPR 20х2,8мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 20",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "20 × 2,8 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37008PG",
-      "name": "Труба PPR-FB-PPR 20х3,4мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 20",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "20 × 3,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA35010PG",
-      "name": "Труба PPR-FB-PPR 25х3,5мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 25",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "25 × 3,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37010PG",
-      "name": "Труба PPR-FB-PPR 25х4,2мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 25",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "25 × 4,2 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA35012PG",
-      "name": "Труба PPR-FB-PPR 32х4,4мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 32",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "32 × 4,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37012PG",
-      "name": "Труба PPR-FB-PPR 32х5,4мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 32",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "32 × 5,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA35014PG",
-      "name": "Труба PPR-FB-PPR 40х5,5мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 40",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "40 × 5,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37014PG",
-      "name": "Труба PPR-FB-PPR 40х6,7мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 40",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "40 × 6,7 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA35016PG",
-      "name": "Труба PPR-FB-PPR 50х6,9мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 50",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "50 × 6,9 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37016PG",
-      "name": "Труба PPR-FB-PPR 50х8,3мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 50",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "50 × 8,3 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA37018PG",
-      "name": "Труба PPR-FB-PPR 63х10,5мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 63",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "63 × 10,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA35018PG",
-      "name": "Труба PPR-FB-PPR 63х8,6мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 63",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "63 × 8,6 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA35020PG",
-      "name": "Труба PPR-FB-PPR 75х10,3мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 75",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "75 × 10,3 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37020PG",
-      "name": "Труба PPR-FB-PPR 75х12,5мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 75",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "75 × 12,5 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA35022PG",
-      "name": "Труба PPR-FB-PPR 90х12,3мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 90",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "90 × 12,3 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37022PG",
-      "name": "Труба PPR-FB-PPR 90х15мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 90",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "90 × 15 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA35024PG",
-      "name": "Труба PPR-FB-PPR110х15,1мм (PN-20) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 7,4 Серая 110",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 7,4, армированная стекловолокном. Применяется в системах низкотемпературного радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 20",
         "dimensions_from_name": [
           "110 × 15,1 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "7,4",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,035 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-7-421/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 7,4, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/6bf/zlsv02cmg5l1op7tw2kk79hj2i6qkyjl/002855.JPG"
     },
     {
       "sku": "PA37024PG",
-      "name": "Труба PPR-FB-PPR110х18,4мм (PN-25) армиров. стекловол. PRO AQUA СЕРЫЙ, м",
+      "name": "PP-R Труба армированная стекловолокном RUBIS SDR 6 Серая 110",
       "brand": "PRO AQUA",
-      "description": "Полипропиленовая труба PRO AQUA PP-R для монтажа трубопроводов холодного и горячего водоснабжения и отопления. Диаметр, толщина стенки, класс давления и армирование указаны в наименовании товара.",
+      "description": "Полипропиленовая труба PRO AQUA RUBIS SDR 6, армированная стекловолокном. Применяется в системах радиаторного отопления, питьевого горячего и холодного водоснабжения, кондиционирования и промышленных трубопроводах. Не требует обязательной предварительной зачистки перед сваркой.",
       "technical_specs": {
         "pressure_class": "PN 25",
         "dimensions_from_name": [
           "110 × 18,4 мм"
         ],
-        "reinforced": true
+        "reinforced": true,
+        "material": "PP-R (тип 3)",
+        "reinforcement": "стекловолокно",
+        "SDR": "6",
+        "color": "серая",
+        "max_working_temperature": "+95 °C",
+        "linear_expansion_coefficient": "0,033 мм/(м·К)",
+        "standard": "ГОСТ 53630-2015"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/truby/polipropilenovye-truby-pro-aqua/pro-aqua-polipropilenovye-truby-armirovannye-steklovoloknom-rubis-sdr-662/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R RUBIS SDR 6, семейство типоразмеров.",
+      "image": "https://www.proaqua.pro/upload/iblock/789/jkfya9imnl8887l7gggrwqxxkiw69l9u/002857.JPG"
     },
     {
       "sku": "PA42108G",
