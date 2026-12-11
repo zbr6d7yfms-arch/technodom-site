@@ -5106,6 +5106,318 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/probka_polipropilenovaya_s_rezboj_vtp7910.html",
       "technical_source": "Официальная карточка VALTEC и технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/probka_polipropilenovaya_s_rezboj_vtp7910.html"
+    },
+    {
+      "sku": "VTp.710.0.02016",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Фитинг полипропиленовый для коллектора с переходом на РЕ-Х, 20 мм × 16 × 2,0 мм",
+      "description": "Фитинг для подключения к полипропиленовому коллектору трубы из сшитого полиэтилена PEX размером 16 × 2,0 мм. К коллектору присоединяется раструбной сваркой (наружная свариваемая поверхность, диаметр 20 мм), труба подключается обжимным соединением. Металлические элементы изготовлены из латуни; закладная деталь и накидная гайка никелированы. Серия снята производителем с производства.",
+      "technical_specs": {
+        "pipe_connection_diameter_mm": 20,
+        "pex_pipe_size": "16 × 2,0 мм",
+        "collector_connection": "раструбная сварка",
+        "pipe_connection": "обжимное",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_dlya_kollektora_s_perehodom_na_reh_vtp7100.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_dlya_kollektora_s_perehodom_na_reh_vtp7100.html"
+    },
+    {
+      "sku": "VTp.713.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вентиль полипропиленовый хромированный, 25 мм",
+      "description": "Вентиль с полипропиленовым корпусом, предназначенным для установки в полипропиленовый трубопровод, и хромированными внешними деталями — удлинённой ручкой и декоративной чашкой. Предназначен для систем холодного и горячего водоснабжения. Монтаж — раструбная сварка. Серия снята производителем с производства.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "body_material": "полипропилен",
+        "finish": "хромированные внешние детали",
+        "connection": "Раструбная сварка",
+        "service_life_cycles": 6000,
+        "mean_time_between_failures_cycles": 3000,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_hromirovannyj_vtp7130.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_hromirovannyj_vtp7130.html"
+    },
+    {
+      "sku": "VTp.714.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вентиль полипропиленовый прямоточный, 20 мм",
+      "description": "Запорно-регулирующий прямоточный вентиль с полипропиленовым корпусом для систем водоснабжения, отопления, пневматических и технологических установок. Прямоточная конструкция обеспечивает малое гидравлическое сопротивление. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "connection": "Раструбная сварка",
+        "type": "прямоточный запорно-регулирующий вентиль",
+        "service_life_cycles": 12000,
+        "mean_time_between_failures_cycles": 4500,
+        "repairable": true,
+        "kv_max_m3_h": 4.31
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_pryamotochnyj_vtp7140.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_pryamotochnyj_vtp7140.html"
+    },
+    {
+      "sku": "VTp.714.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вентиль полипропиленовый прямоточный, 25 мм",
+      "description": "Запорно-регулирующий прямоточный вентиль с полипропиленовым корпусом для систем водоснабжения, отопления, пневматических и технологических установок. Прямоточная конструкция обеспечивает малое гидравлическое сопротивление. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "connection": "Раструбная сварка",
+        "type": "прямоточный запорно-регулирующий вентиль",
+        "service_life_cycles": 12000,
+        "mean_time_between_failures_cycles": 4500,
+        "repairable": true,
+        "kv_max_m3_h": 7.13
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_pryamotochnyj_vtp7140.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_pryamotochnyj_vtp7140.html"
+    },
+    {
+      "sku": "VTp.714.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вентиль полипропиленовый прямоточный, 32 мм",
+      "description": "Запорно-регулирующий прямоточный вентиль с полипропиленовым корпусом для систем водоснабжения, отопления, пневматических и технологических установок. Прямоточная конструкция обеспечивает малое гидравлическое сопротивление. Монтаж — раструбная сварка.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "connection": "Раструбная сварка",
+        "type": "прямоточный запорно-регулирующий вентиль",
+        "service_life_cycles": 12000,
+        "mean_time_between_failures_cycles": 4500,
+        "repairable": true,
+        "kv_max_m3_h": 11.64
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_pryamotochnyj_vtp7140.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_pryamotochnyj_vtp7140.html"
+    },
+    {
+      "sku": "VTp.717.V.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Клапан полипропиленовый со сгоном прямой, 20 мм × 1/2″",
+      "description": "Радиаторный клапан с полипропиленовым корпусом и разъёмным подключением через латунный никелированный полусгон. Предназначен для подключения радиатора к полипропиленовой разводке и ручного регулирования расхода теплоносителя. Исполнение — прямое.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "body_material": "PP-R",
+        "insert_material": "латунь CW617N, никелированная",
+        "stem_material": "латунь CW614N",
+        "seal_material": "EPDM",
+        "handle_material": "ABS",
+        "type": "прямой радиаторный клапан",
+        "dimensions_mm": {
+          "A": 88,
+          "B": 58
+        },
+        "weight_g": 218
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTp.717.V.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Клапан полипропиленовый со сгоном прямой, 25 мм × 3/4″",
+      "description": "Радиаторный клапан с полипропиленовым корпусом и разъёмным подключением через латунный никелированный полусгон. Предназначен для подключения радиатора к полипропиленовой разводке и ручного регулирования расхода теплоносителя. Исполнение — прямое.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "body_material": "PP-R",
+        "insert_material": "латунь CW617N, никелированная",
+        "stem_material": "латунь CW614N",
+        "seal_material": "EPDM",
+        "handle_material": "ABS",
+        "type": "прямой радиаторный клапан",
+        "dimensions_mm": {
+          "A": 95,
+          "B": 64
+        },
+        "weight_g": 389
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTp.718.V.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Клапан полипропиленовый со сгоном угловой, 20 мм × 1/2″",
+      "description": "Радиаторный клапан с полипропиленовым корпусом и разъёмным подключением через латунный никелированный полусгон. Предназначен для подключения радиатора к полипропиленовой разводке и ручного регулирования расхода теплоносителя. Исполнение — угловое.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "body_material": "PP-R",
+        "insert_material": "латунь CW617N, никелированная",
+        "stem_material": "латунь CW614N",
+        "seal_material": "EPDM",
+        "handle_material": "ABS",
+        "type": "угловой радиаторный клапан",
+        "dimensions_mm": {
+          "A": 59,
+          "B": 92
+        },
+        "weight_g": 219
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTp.718.0.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый со сгоном угловой, 25 мм × 3/4″",
+      "description": "Шаровой кран с полипропиленовым корпусом, угловой конструкции, для подключения элемента инженерной системы к полипропиленовой разводке и перекрытия потока теплоносителя через отопительный прибор. Подключение выполняется латунным никелированным полусгоном, закреплённым на закладной детали накидной гайкой.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "body_material": "полипропилен",
+        "union_connection": "латунный никелированный полусгон",
+        "type": "угловой шаровой кран"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_uglovoj_vtp7180.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_uglovoj_vtp7180.html"
+    },
+    {
+      "sku": "VTp.718.V.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Клапан полипропиленовый со сгоном угловой, 25 мм × 3/4″",
+      "description": "Радиаторный клапан с полипропиленовым корпусом и разъёмным подключением через латунный никелированный полусгон. Предназначен для подключения радиатора к полипропиленовой разводке и ручного регулирования расхода теплоносителя. Исполнение — угловое.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "body_material": "PP-R",
+        "insert_material": "латунь CW617N, никелированная",
+        "stem_material": "латунь CW614N",
+        "seal_material": "EPDM",
+        "handle_material": "ABS",
+        "type": "угловой радиаторный клапан",
+        "dimensions_mm": {
+          "A": 65,
+          "B": 98
+        },
+        "weight_g": 383
+      },
+      "manufacturer_url": "https://valtec.ru/document/TechCat_compressed.pdf",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/document/TechCat_compressed.pdf"
+    },
+    {
+      "sku": "VTp.716.0.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Клапан обратный полипропиленовый, 20 мм",
+      "description": "Обратный клапан с полипропиленовым корпусом, обеспечивающий движение жидкости только в одном направлении. Предназначен для систем водоснабжения, отопления и технологических установок. Монтаж — раструбная сварка; конструкция позволяет очищать и ремонтировать клапан через резьбовую пробку.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "connection": "Раструбная сварка",
+        "minimum_opening_pressure_difference_bar": 0.03,
+        "kv_max_m3_h": 4.2,
+        "serviceable": true
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_obratnyj_polipropilenovyj_vtp7160.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_obratnyj_polipropilenovyj_vtp7160.html"
+    },
+    {
+      "sku": "VTp.716.0.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Клапан обратный полипропиленовый, 25 мм",
+      "description": "Обратный клапан с полипропиленовым корпусом, обеспечивающий движение жидкости только в одном направлении. Предназначен для систем водоснабжения, отопления и технологических установок. Монтаж — раструбная сварка; конструкция позволяет очищать и ремонтировать клапан через резьбовую пробку.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "connection": "Раструбная сварка",
+        "minimum_opening_pressure_difference_bar": 0.03,
+        "kv_max_m3_h": 7.9,
+        "serviceable": true
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_obratnyj_polipropilenovyj_vtp7160.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_obratnyj_polipropilenovyj_vtp7160.html"
+    },
+    {
+      "sku": "VTp.716.0.032",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Клапан обратный полипропиленовый, 32 мм",
+      "description": "Обратный клапан с полипропиленовым корпусом, обеспечивающий движение жидкости только в одном направлении. Предназначен для систем водоснабжения, отопления и технологических установок. Монтаж — раструбная сварка; конструкция позволяет очищать и ремонтировать клапан через резьбовую пробку.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "connection": "Раструбная сварка",
+        "minimum_opening_pressure_difference_bar": 0.03,
+        "kv_max_m3_h": 10.8,
+        "serviceable": true
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_obratnyj_polipropilenovyj_vtp7160.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_obratnyj_polipropilenovyj_vtp7160.html"
+    },
+    {
+      "sku": "VTp.717.0.02505",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый со сгоном прямой, 25 мм × 3/4″",
+      "description": "Шаровой кран с полипропиленовым корпусом, прямой конструкции, для подключения элемента инженерной системы к полипропиленовой разводке и перекрытия потока теплоносителя через отопительный прибор. Подключение выполняется латунным никелированным полусгоном, закреплённым на закладной детали накидной гайкой.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 25,
+        "thread_size": "3/4″",
+        "body_material": "полипропилен",
+        "union_connection": "латунный никелированный полусгон",
+        "type": "прямой шаровой кран"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_pryamoj_vtp7170.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_pryamoj_vtp7170.html"
+    },
+    {
+      "sku": "VTp.718.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый со сгоном угловой, 20 мм × 1/2″",
+      "description": "Шаровой кран с полипропиленовым корпусом, угловой конструкции, для подключения элемента инженерной системы к полипропиленовой разводке и перекрытия потока теплоносителя через отопительный прибор. Подключение выполняется латунным никелированным полусгоном, закреплённым на закладной детали накидной гайкой.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "body_material": "полипропилен",
+        "union_connection": "латунный никелированный полусгон",
+        "type": "угловой шаровой кран"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_uglovoj_vtp7180.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_uglovoj_vtp7180.html"
+    },
+    {
+      "sku": "VTp.717.0.02004",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Кран шаровой полипропиленовый со сгоном прямой, 20 мм × 1/2″",
+      "description": "Шаровой кран с полипропиленовым корпусом, прямой конструкции, для подключения элемента инженерной системы к полипропиленовой разводке и перекрытия потока теплоносителя через отопительный прибор. Подключение выполняется латунным никелированным полусгоном, закреплённым на закладной детали накидной гайкой.",
+      "technical_specs": {
+        "pipe_outer_diameter_mm": 20,
+        "thread_size": "1/2″",
+        "body_material": "полипропилен",
+        "union_connection": "латунный никелированный полусгон",
+        "type": "прямой шаровой кран"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_pryamoj_vtp7170.html",
+      "technical_source": "Официальная карточка VALTEC и/или технический каталог производителя; артикул и размер сверены: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_pryamoj_vtp7170.html"
     }
   ],
   "review_queue": [
