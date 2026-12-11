@@ -1,0 +1,68 @@
+{
+  "report": "MVI official SKU evidence addendum 7",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 5,
+  "evidence": [
+    {
+      "sku": "TR.210.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/ventil-radiatornyy-uglovoy-ruchnoy-regulirovki-mvi/",
+      "title": "Вентиль радиаторный угловой ручной регулировки MVI",
+      "source_ref": "turn506278view0",
+      "product_names": [
+        "Вентиль радиаторный угловой ручной регулировки MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.211.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/ventil-radiatornyy-uglovoy-ruchnoy-regulirovki-mvi/",
+      "title": "Вентиль радиаторный угловой ручной регулировки MVI",
+      "source_ref": "turn506278view0",
+      "product_names": [
+        "Вентиль радиаторный угловой ручной регулировки с самоуплотняющимся кольцом 1/2\" MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.210.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/ventil-radiatornyy-uglovoy-ruchnoy-regulirovki-mvi/",
+      "title": "Вентиль радиаторный угловой ручной регулировки MVI",
+      "source_ref": "turn506278view0",
+      "product_names": [
+        "Вентиль радиаторный угловой ручной регулировки MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.312.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-pryamoy-mvi/",
+      "title": "Клапан термостатический прямой MVI",
+      "source_ref": "turn362908view0",
+      "product_names": [
+        "Клапан термостатический прямой MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.312.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-pryamoy-mvi/",
+      "title": "Клапан термостатический прямой MVI",
+      "source_ref": "turn362908view0",
+      "product_names": [
+        "Клапан термостатический прямой MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    }
+  ],
+  "excluded_not_in_enrichment": [],
+  "notes": [
+    "SKU and product title verified against official MVI product listing.",
+    "This addendum does not independently approve photos or specifications beyond the visible listing."
+  ]
+}
