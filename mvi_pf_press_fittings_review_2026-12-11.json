@@ -1,0 +1,96 @@
+{
+  "review_date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "category": "MVI / Система металлопластиковых труб / пресс-фитинги: прямые переходные и прямые равносторонние",
+  "source_catalog": "TECHNODOM_catalog_2.json",
+  "enrichment_file": "MVI_catalog_enrichment.json",
+  "manufacturer_sources": [
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-ravnostoronniy/",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-pryamoy-perekhodnoy/press-fiting-pryamoy-perekhodnoy-mvi-26kh20.html",
+    "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/press-fiting-s-perekhodom-na-vnutrennyuyu-rezbu/press-fiting-s-perekhodom-na-vnutrennyuyu-rezbu-mvi-26kh3-4.html"
+  ],
+  "policy": "Точное совпадение SKU и наименования с исходным каталогом обязательно. Не изменять коммерческие поля. Фотографии допускаются только после проверки, что изображение относится к конкретному артикулу.",
+  "checked_products": [
+    {
+      "sku": "PF.523.0405",
+      "name": "Пресс-фитинг прямой переходной MVI 20х16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.523.0406",
+      "name": "Пресс-фитинг прямой переходной MVI 26х16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.523.0506",
+      "name": "Пресс-фитинг прямой переходной MVI 26х20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.523.0608",
+      "name": "Пресс-фитинг прямой переходной MVI 26х40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.523.0607",
+      "name": "Пресс-фитинг прямой переходной MVI 32х26, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.523.0708",
+      "name": "Пресс-фитинг прямой переходной MVI 32х40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.522.04",
+      "name": "Пресс-фитинг прямой равносторонний MVI 16, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.522.05",
+      "name": "Пресс-фитинг прямой равносторонний MVI 20, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.522.06",
+      "name": "Пресс-фитинг прямой равносторонний MVI 26, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.522.07",
+      "name": "Пресс-фитинг прямой равносторонний MVI 32, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    },
+    {
+      "sku": "PF.522.08",
+      "name": "Пресс-фитинг прямой равносторонний MVI 40, шт",
+      "source_match": "exact SKU + exact name; unique source row",
+      "manufacturer_listing": "SKU and product name confirmed in corresponding official category listing"
+    }
+  ],
+  "manufacturer_verified_description": {
+    "reducer": "Пресс-фитинг прямой переходной предназначен для соединения двух металлопластиковых труб разного диаметра. Для конкретной модели PF.523.0506 производитель указывает корпус из латуни CW617N, уплотнительные кольца EPDM, пресс-гильзы из нержавеющей стали и пресс-инструмент с профилем TH.",
+    "equal": "Название и артикулы прямых равносторонних пресс-фитингов подтверждены в официальном каталоге. Подробные характеристики по каждой размерной позиции требуют сверки с индивидуальными карточками, не переносить параметры с другой размерности без проверки."
+  },
+  "image_status": "На официальных страницах наличие изображения обозначено, однако в текущей проверке не удалось надёжно извлечь и сопоставить отдельный файл фотографии с каждым артикулом. Не считать фото подтверждёнными и не загружать универсальный кадр на все позиции.",
+  "result": {
+    "checked": 11,
+    "exact_source_matches": 11,
+    "missing_or_ambiguous": 0,
+    "images_confirmed": 0,
+    "production_catalog_modified": false,
+    "public_site_modified": false
+  },
+  "next_step": "Продолжить оставшиеся 50 PF пресс-фитингов по категориям производителя; затем отдельным этапом провести точное сопоставление изображений."
+}
