@@ -1,0 +1,77 @@
+{
+  "report": "MVI full-brand structural reconciliation",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "source_files": {
+    "base": "TECHNODOM_catalog_2.json",
+    "enrichment": "MVI_catalog_enrichment.json"
+  },
+  "totals": {
+    "mvi_products": 1089,
+    "base_products": 11931,
+    "unique_sku_matches": 1087,
+    "exact_sku_matches": 1087,
+    "exact_name_matches": 1087,
+    "manufacturer_urls_present": 1089,
+    "descriptions_present": 1089,
+    "nonempty_image_fields": 0
+  },
+  "groups": {
+    "PM": 6,
+    "PF": 61,
+    "BV": 69,
+    "MC": 14,
+    "BF": 202,
+    "CV": 18,
+    "ML": 12,
+    "MM": 9,
+    "MS": 33,
+    "SE": 32,
+    "SP": 1,
+    "MU": 2,
+    "FW": 12,
+    "FF": 6,
+    "TR": 39,
+    "US": 7,
+    "SF": 77,
+    "HTSF": 1,
+    "MTSF": 1,
+    "TS": 1,
+    "PE": 10,
+    "ST": 5,
+    "TF": 2,
+    "BL": 45,
+    "PDR": 1,
+    "PDC": 9,
+    "PFC": 2,
+    "PPF": 3,
+    "PPC": 8,
+    "SS": 401
+  },
+  "reconciliation_issues": [
+    {
+      "sku": "PE.420.04",
+      "name": "Труба PEX-A EVOH MVI 16*2,2 (бухта 20 м) , шт",
+      "match_count": 2,
+      "base_names": [
+        "Труба PEX-A EVOH MVI 16*2,2 (бухта 20 м) , шт",
+        "Труба PEX-A EVOH MVI 16*2,2 (бухта 200 м) (режем кратно 20 м), (200 м)"
+      ]
+    },
+    {
+      "sku": "PE.420.04",
+      "name": "Труба PEX-A EVOH MVI 16*2,2 (бухта 200 м) (режем кратно 20 м), (200 м)",
+      "match_count": 2,
+      "base_names": [
+        "Труба PEX-A EVOH MVI 16*2,2 (бухта 20 м) , шт",
+        "Труба PEX-A EVOH MVI 16*2,2 (бухта 200 м) (режем кратно 20 м), (200 м)"
+      ]
+    }
+  ],
+  "limits": {
+    "official_product_page_verification": "Not certified by this structural comparison alone; manufacturer_url presence is not proof that each SKU was individually checked against the live official product page.",
+    "image_verification": "Nonempty image field does not prove that the image depicts the exact SKU. Individual visual matching remains required.",
+    "technical_specs": "Existing enrichment fields are preserved but not independently revalidated by this comparison."
+  },
+  "recommendation": "Do not publish this report as a completed manufacturer verification. Use it as the full-brand reconciliation baseline; continue SKU-by-SKU official-source and image verification."
+}
