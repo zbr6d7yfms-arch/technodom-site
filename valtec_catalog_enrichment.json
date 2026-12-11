@@ -5940,6 +5940,74 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/komplekt_probok_polipropilenovyh_s_rezboj_vtp792m04r.html",
       "technical_source": "Официальный каталог/карточка VALTEC: точный артикул и размерное исполнение подтверждены. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/komplekt_probok_polipropilenovyh_s_rezboj_vtp792m04r.html"
+    },
+    {
+      "sku": "VTp.776.L.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Обвод полипропиленовый длинный, 20 мм",
+      "description": "Длинный полипропиленовый обвод для создания пересечения трубопроводов. Оснащён двумя раструбными концами для соединения методом сварки.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "type": "длинный обвод",
+        "weight_g": 32,
+        "package_qty": 10,
+        "box_qty": 120
+      },
+      "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf",
+      "technical_source": "Официальный каталог VALTEC: артикул, размер и технические данные подтверждены. https://valtec.ru/document/Catalog_VALTEC.pdf"
+    },
+    {
+      "sku": "VTp.776.L.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Обвод полипропиленовый длинный, 25 мм",
+      "description": "Длинный полипропиленовый обвод для создания пересечения трубопроводов. Оснащён двумя раструбными концами для соединения методом сварки.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "type": "длинный обвод",
+        "weight_g": 61,
+        "package_qty": 10,
+        "box_qty": 70
+      },
+      "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf",
+      "technical_source": "Официальный каталог VALTEC: артикул, размер и технические данные подтверждены. https://valtec.ru/document/Catalog_VALTEC.pdf"
+    },
+    {
+      "sku": "VTp.776.S.020",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Обвод полипропиленовый короткий, 20 мм",
+      "description": "Короткий полипропиленовый обвод для создания пересечения трубопроводов. Оснащён двумя раструбными концами для соединения методом сварки.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "type": "короткий обвод",
+        "weight_g": 24,
+        "package_qty": 10,
+        "box_qty": 210
+      },
+      "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf",
+      "technical_source": "Официальный каталог VALTEC: артикул, размер и технические данные подтверждены. https://valtec.ru/document/Catalog_VALTEC.pdf"
+    },
+    {
+      "sku": "VTp.776.S.025",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Обвод полипропиленовый короткий, 25 мм",
+      "description": "Короткий полипропиленовый обвод для создания пересечения трубопроводов. Оснащён двумя раструбными концами для соединения методом сварки.",
+      "technical_specs": {
+        "diameter_mm": 25,
+        "type": "короткий обвод",
+        "weight_g": 46,
+        "package_qty": 10,
+        "box_qty": 120
+      },
+      "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf",
+      "technical_source": "Официальный каталог VALTEC: артикул, размер и технические данные подтверждены. https://valtec.ru/document/Catalog_VALTEC.pdf"
     }
   ],
   "review_queue": [
