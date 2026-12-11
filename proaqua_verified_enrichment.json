@@ -4310,63 +4310,111 @@
     },
     {
       "sku": "PA19008",
-      "name": "Муфта разъемная 20 PRO AQUA, шт",
+      "name": "PP-R Муфта разъемная пластиковая Белая PN10 20",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Разъемная полипропиленовая муфта PRO AQUA PN10 для создания разъемного соединения между полипропиленовыми трубами в системах холодного и горячего водоснабжения. Не предназначена для систем отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "SDR": "11 (S5)",
+        "nominal_pressure": "PN10",
+        "max_working_temperature": "+70 °C",
+        "working_pressure_cold_water": "10 бар",
+        "working_pressure_hot_water": "+70 °C — 4 бар",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-razemnaya-pp-r61/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: разъемная пластиковая муфта PN10, серия PA19008–PA19018."
     },
     {
       "sku": "PA19010",
-      "name": "Муфта разъемная 25 PRO AQUA, шт",
+      "name": "PP-R Муфта разъемная пластиковая Белая PN10 25",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Разъемная полипропиленовая муфта PRO AQUA PN10 для создания разъемного соединения между полипропиленовыми трубами в системах холодного и горячего водоснабжения. Не предназначена для систем отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "SDR": "11 (S5)",
+        "nominal_pressure": "PN10",
+        "max_working_temperature": "+70 °C",
+        "working_pressure_cold_water": "10 бар",
+        "working_pressure_hot_water": "+70 °C — 4 бар",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-razemnaya-pp-r61/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: разъемная пластиковая муфта PN10, серия PA19008–PA19018."
     },
     {
       "sku": "PA19012",
-      "name": "Муфта разъемная 32 PRO AQUA, шт",
+      "name": "PP-R Муфта разъемная пластиковая Белая PN10 32",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Разъемная полипропиленовая муфта PRO AQUA PN10 для создания разъемного соединения между полипропиленовыми трубами в системах холодного и горячего водоснабжения. Не предназначена для систем отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "SDR": "11 (S5)",
+        "nominal_pressure": "PN10",
+        "max_working_temperature": "+70 °C",
+        "working_pressure_cold_water": "10 бар",
+        "working_pressure_hot_water": "+70 °C — 4 бар",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-razemnaya-pp-r61/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: разъемная пластиковая муфта PN10, серия PA19008–PA19018."
     },
     {
       "sku": "PA19014",
-      "name": "Муфта разъемная 40 PRO AQUA, шт",
+      "name": "PP-R Муфта разъемная пластиковая Белая PN10 40",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Разъемная полипропиленовая муфта PRO AQUA PN10 для создания разъемного соединения между полипропиленовыми трубами в системах холодного и горячего водоснабжения. Не предназначена для систем отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "SDR": "11 (S5)",
+        "nominal_pressure": "PN10",
+        "max_working_temperature": "+70 °C",
+        "working_pressure_cold_water": "10 бар",
+        "working_pressure_hot_water": "+70 °C — 4 бар",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-razemnaya-pp-r61/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: разъемная пластиковая муфта PN10, серия PA19008–PA19018."
     },
     {
       "sku": "PA19016",
-      "name": "Муфта разъемная 50 PRO AQUA, шт",
+      "name": "PP-R Муфта разъемная пластиковая Белая PN10 50",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Разъемная полипропиленовая муфта PRO AQUA PN10 для создания разъемного соединения между полипропиленовыми трубами в системах холодного и горячего водоснабжения. Не предназначена для систем отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "SDR": "11 (S5)",
+        "nominal_pressure": "PN10",
+        "max_working_temperature": "+70 °C",
+        "working_pressure_cold_water": "10 бар",
+        "working_pressure_hot_water": "+70 °C — 4 бар",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-razemnaya-pp-r61/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: разъемная пластиковая муфта PN10, серия PA19008–PA19018."
     },
     {
       "sku": "PA19018",
-      "name": "Муфта разъемная 63 PRO AQUA, шт",
+      "name": "PP-R Муфта разъемная пластиковая Белая PN10 63",
       "brand": "PRO AQUA",
-      "description": "Муфта PRO AQUA PP-R для соединения участков полипропиленового трубопровода или перехода между указанными в наименовании диаметрами и типами соединений.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Разъемная полипропиленовая муфта PRO AQUA PN10 для создания разъемного соединения между полипропиленовыми трубами в системах холодного и горячего водоснабжения. Не предназначена для систем отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "SDR": "11 (S5)",
+        "nominal_pressure": "PN10",
+        "max_working_temperature": "+70 °C",
+        "working_pressure_cold_water": "10 бар",
+        "working_pressure_hot_water": "+70 °C — 4 бар",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/mufta-polipropilenovaya-pro-aqua-razemnaya-pp-r61/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: разъемная пластиковая муфта PN10, серия PA19008–PA19018."
     },
     {
       "sku": "PA16008P",
@@ -5284,113 +5332,190 @@
     },
     {
       "sku": "PA13524",
-      "name": "Уголок 45 град. 110 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 110",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13526P",
-      "name": "Уголок 45 град. 125 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 125",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13528P",
-      "name": "Уголок 45 град. 160 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 160",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13508P",
-      "name": "Уголок 45 град. 20 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 20",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13510P",
-      "name": "Уголок 45 град. 25 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 25",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13512P",
-      "name": "Уголок 45 град. 32 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 32",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13514P",
-      "name": "Уголок 45 град. 40 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 40",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13516P",
-      "name": "Уголок 45 град. 50 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 50",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13518P",
-      "name": "Уголок 45 град. 63 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 63",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13520P",
-      "name": "Уголок 45 град. 75 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 75",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13522P",
-      "name": "Уголок 45 град. 90 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов Белый 90",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13024P",
@@ -5832,93 +5957,156 @@
     },
     {
       "sku": "PA18508P",
-      "name": "Опора двойная d 20mm PRO AQUA, шт",
+      "name": "PP-R Опора двойная Белая 20",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая двойная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "двойная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-dvoynaya-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора двойная, типоразмер 20."
     },
     {
       "sku": "PA18510P",
-      "name": "Опора двойная d 25mm PRO AQUA, шт",
+      "name": "PP-R Опора двойная Белая 25",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая двойная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "двойная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-dvoynaya-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора двойная, типоразмер 25."
     },
     {
       "sku": "PA18006P",
-      "name": "Опора одинарная d 16mm PRO AQUA, шт",
+      "name": "PP-R Опора одинарная Белая 16",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 16."
     },
     {
       "sku": "PA18008P",
-      "name": "Опора одинарная d 20mm PRO AQUA, шт",
+      "name": "PP-R Опора одинарная Белая 20",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 20."
     },
     {
       "sku": "PA18010P",
-      "name": "Опора одинарная d 25mm PRO AQUA, шт",
+      "name": "PP-R Опора одинарная Белая 25",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 25."
     },
     {
       "sku": "PA18012P",
-      "name": "Опора одинарная d 32mm PRO AQUA, шт",
+      "name": "PP-R Опора одинарная Белая 32",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 32."
     },
     {
       "sku": "PA18014P",
-      "name": "Опора одинарная d 40mm PRO AQUA, шт",
+      "name": "PP-R Опора одинарная Белая 40",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 40."
     },
     {
       "sku": "PA18016P",
-      "name": "Опора одинарная d 50mm PRO AQUA, шт",
+      "name": "PP-R Опора одинарная Белая 50",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 50."
     },
     {
       "sku": "PA18018P",
-      "name": "Опора одинарная d 63mm PRO AQUA, шт",
+      "name": "PP-R Опора одинарная Белая 63",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 63."
     },
     {
       "sku": "PA39008",
@@ -8314,73 +8502,122 @@
     },
     {
       "sku": "PA18510PG",
-      "name": "Опора двойная d 25mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора двойная Серая 25",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая двойная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "двойная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-dvoynaya-pp-r53/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора двойная, типоразмер 25."
     },
     {
       "sku": "PA18006PG",
-      "name": "Опора одинарная d 16mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора одинарная Серая 16",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 16."
     },
     {
       "sku": "PA18008PG",
-      "name": "Опора одинарная d 20mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора одинарная Серая 20",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 20."
     },
     {
       "sku": "PA18010PG",
-      "name": "Опора одинарная d 25mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора одинарная Серая 25",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 25."
     },
     {
       "sku": "PA18012PG",
-      "name": "Опора одинарная d 32mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора одинарная Серая 32",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 32."
     },
     {
       "sku": "PA18014PG",
-      "name": "Опора одинарная d 40mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора одинарная Серая 40",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 40."
     },
     {
       "sku": "PA18016PG",
-      "name": "Опора одинарная d 50mm PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Опора одинарная Серая 50",
       "brand": "PRO AQUA",
-      "description": "Монтажная опора PRO AQUA для крепления и фиксации полипропиленового трубопровода. Тип опоры, количество посадочных мест, диаметр и цвет исполнения указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовая одинарная опора PRO AQUA для фиксации трубопроводов систем водоснабжения и отопления на стенах и других строительных основаниях.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "support_type": "одинарная",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/opora-polipropilenovaya-pro-aqua-odinarnaya-pp-r96/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R опора одинарная, типоразмер 50."
     },
     {
       "sku": "PA18916G",
@@ -10240,93 +10477,156 @@
     },
     {
       "sku": "PA13524G",
-      "name": "Уголок 45 град. 110 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 110",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13508PG",
-      "name": "Уголок 45 град. 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 20",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13510PG",
-      "name": "Уголок 45 град. 25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 25",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13512PG",
-      "name": "Уголок 45 град. 32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 32",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13514PG",
-      "name": "Уголок 45 град. 40 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 40",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13516PG",
-      "name": "Уголок 45 град. 50 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 50",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13518PG",
-      "name": "Уголок 45 град. 63 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 63",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13520PG",
-      "name": "Уголок 45 град. 75 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 75",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13522PG",
-      "name": "Уголок 45 град. 90 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов Серый 90",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Полипропиленовый угольник PRO AQUA под углом 45 градусов для изменения направления трубопровода или обхода прямых углов. Подходит для систем холодного и горячего водоснабжения и отопления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-45-gradusov-pp-r47/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник 45 градусов, семейство PA135."
     },
     {
       "sku": "PA13024PG",
