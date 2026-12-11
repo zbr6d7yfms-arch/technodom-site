@@ -5424,7 +5424,7 @@
       "brand": "VALTEC",
       "category": "01. Полипропиленовые трубы и фитинги",
       "unit": "шт",
-      "name": "Коллектор полипропиленовый наборный с шаровым краном, 40 мм × undefined",
+      "name": "Коллектор полипропиленовый наборный с шаровым краном, 40 мм × 1/2″",
       "description": "Полипропиленовый коллекторный тройник с шаровым краном для сборки распределительного коллектора с необходимым количеством выходов. Межцентровое расстояние — 54 мм. Корпус — PPR100; резьбовая закладная деталь — никелированная латунь CW614N; шаровой затвор хромирован по медной подложке и уплотнён тефлоновыми кольцами, шток — двумя кольцами EPDM Sh70.",
       "technical_specs": {
         "pipe_outer_diameter_mm": 40,
@@ -5433,7 +5433,8 @@
         "insert_material": "латунь CW614N, никелированная",
         "ball_seal": "PTFE",
         "stem_seal": "EPDM Sh70",
-        "type": "коллекторный тройник с шаровым краном"
+        "type": "коллекторный тройник с шаровым краном",
+        "thread_size": "1/2″"
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html",
       "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html"
@@ -5443,7 +5444,7 @@
       "brand": "VALTEC",
       "category": "01. Полипропиленовые трубы и фитинги",
       "unit": "шт",
-      "name": "Коллектор полипропиленовый наборный с шаровым краном, 40 мм × undefined",
+      "name": "Коллектор полипропиленовый наборный с шаровым краном, 40 мм × 3/4″",
       "description": "Полипропиленовый коллекторный тройник с шаровым краном для сборки распределительного коллектора с необходимым количеством выходов. Межцентровое расстояние — 54 мм. Корпус — PPR100; резьбовая закладная деталь — никелированная латунь CW614N; шаровой затвор хромирован по медной подложке и уплотнён тефлоновыми кольцами, шток — двумя кольцами EPDM Sh70.",
       "technical_specs": {
         "pipe_outer_diameter_mm": 40,
@@ -5452,7 +5453,8 @@
         "insert_material": "латунь CW614N, никелированная",
         "ball_seal": "PTFE",
         "stem_seal": "EPDM Sh70",
-        "type": "коллекторный тройник с шаровым краном"
+        "type": "коллекторный тройник с шаровым краном",
+        "thread_size": "3/4″"
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html",
       "technical_source": "Официальная карточка VALTEC: артикул и размерное исполнение сверены по таблице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html"
