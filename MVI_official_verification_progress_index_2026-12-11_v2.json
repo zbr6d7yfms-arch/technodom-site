@@ -3,8 +3,8 @@
   "date": "2026-12-11",
   "branch": "catalog-review-dec-2026",
   "total_enrichment_lines": 1089,
-  "unique_skus_with_saved_official_evidence": 344,
-  "evidence_scope": "Union of exact SKU records in PM, PF, BV-GOST and official SKU addenda 1-9. The 45-SKU BV specialized/sanitary reconciliation stage is excluded because it does not establish per-SKU manufacturer confirmation.; includes official MVI collector category listing evidence addendum 10.; includes exact SKU/title evidence from official MVI threaded brass fittings category listing page 1 (addendum 11).; includes exact SKU/title evidence from official MVI check-valve, strainer, safety-armature and pump category listings (addendum 12).",
+  "unique_skus_with_saved_official_evidence": 354,
+  "evidence_scope": "Union of exact SKU records in PM, PF, BV-GOST and official SKU addenda 1-9. The 45-SKU BV specialized/sanitary reconciliation stage is excluded because it does not establish per-SKU manufacturer confirmation.; includes official MVI collector category listing evidence addendum 10.; includes exact SKU/title evidence from official MVI threaded brass fittings category listing page 1 (addendum 11).; includes exact SKU/title evidence from official MVI check-valve, strainer, safety-armature and pump category listings (addendum 12).; includes exact SKU/title evidence from official MVI specialized-valves category listing (addendum 13).",
   "verified_skus": [
     "BF.501.05",
     "BF.501.06",
@@ -118,6 +118,10 @@
     "BV.648.05",
     "BV.649.04",
     "BV.649.05",
+    "BV.650.0403",
+    "BV.650.0404",
+    "BV.660.0403",
+    "BV.660.0404",
     "BV.830.04",
     "BV.830.05",
     "BV.830.06",
@@ -132,6 +136,12 @@
     "BV.848.05",
     "BV.849.04",
     "BV.849.05",
+    "BV.880.04",
+    "BV.880.05",
+    "BV.880.06",
+    "BV.880.07",
+    "BV.880.08",
+    "BV.880.09",
     "BV.911.04",
     "BV.911.05",
     "BV.911.06",
@@ -446,6 +456,11 @@
       "path": "mvi_official_sku_evidence_addendum_12_2026-12-11.json",
       "count": 50,
       "sha": "5289e66f20c861db9e3adf8d73209cf3293953a9"
+    },
+    {
+      "path": "mvi_official_sku_evidence_addendum_13_2026-12-11.json",
+      "count": 10,
+      "sha": "46fbe64ef39f8ceea59bfad900ef4c83bb6449ba"
     }
   ],
   "not_yet_complete": {
