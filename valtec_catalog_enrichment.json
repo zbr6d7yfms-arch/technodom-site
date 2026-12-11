@@ -8044,6 +8044,298 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_metallopolimernyh_i_polimernyh_truboprovodov/metallopolimernye_metalloplastikovye_truby/metalloplastikovaya_metallopolimernaya_truba_valtec_32h30_mm_v3230.html",
       "technical_source": "Официальная карточка VALTEC: точный артикул, наружный диаметр, толщина стенки и длина бухты подтверждены. https://valtec.ru/catalog/sistemy_metallopolimernyh_i_polimernyh_truboprovodov/metallopolimernye_metalloplastikovye_truby/metalloplastikovaya_metallopolimernaya_truba_valtec_32h30_mm_v3230.html"
+    },
+    {
+      "sku": "VTm.293.L.1620",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-клещи ручные малогабаритные VALTEC с комплектом насадок TH, 16–20 мм",
+      "description": "Компактные ручные радиальные пресс-клещи для обжима гильз пресс-фитингов VALTEC при монтаже металлополимерных труб диаметром 16 и 20 мм. Комплектуются пресс-насадками профиля TH.",
+      "technical_specs": {
+        "tool_type": "ручные радиальные пресс-клещи",
+        "pipe_diameters_mm": "16–20",
+        "press_profile": "TH",
+        "included_dies_mm": [
+          16,
+          20
+        ],
+        "mass_kg": "не указана в источнике"
+      },
+      "manufacturer_url": "https://valtec.ru/news/kompaktnee_legche_deshevle_550727.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/news/kompaktnee_legche_deshevle_550727.html"
+    },
+    {
+      "sku": "VTm.293.0.160032",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-клещи ручные VALTEC с комплектом насадок TH, 16–32 мм",
+      "description": "Радиальные клещи для ручного обжатия пресс-фитингов трубопроводных систем из полимерных и металлополимерных труб. Телескопические рукоятки регулируют усилие обжатия; пресс-головка поворачивается на 360°. Комплект включает насадки профиля TH для диаметров 16, 20, 26 и 32 мм.",
+      "technical_specs": {
+        "tool_type": "ручные радиальные пресс-клещи",
+        "pipe_diameters_mm": "16–32",
+        "press_profile": "TH",
+        "included_dies_mm": [
+          16,
+          20,
+          26,
+          32
+        ],
+        "mass_without_dies_kg": 3.1,
+        "head_rotation_deg": 360
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/press_kleshi_s_komplektom_nasadok_vtm2930.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/press_kleshi_s_komplektom_nasadok_vtm2930.html"
+    },
+    {
+      "sku": "VTm.294.0.16",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вкладыш для ручного пресс-инструмента VALTEC, профиль TH, 16 мм",
+      "description": "Сменный пресс-вкладыш профиля TH для обжима пресс-фитингов VALTEC ручным пресс-инструментом. Совместим с пресс-клещами VTm.293.0 (16–32 мм) и VTm.293.L (16–20 мм).",
+      "technical_specs": {
+        "diameter_mm": 16,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VTm.293.0",
+          "VTm.293.L"
+        ],
+        "type": "сменный пресс-вкладыш"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html"
+    },
+    {
+      "sku": "VTm.294.0.20",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вкладыш для ручного пресс-инструмента VALTEC, профиль TH, 20 мм",
+      "description": "Сменный пресс-вкладыш профиля TH для обжима пресс-фитингов VALTEC ручным пресс-инструментом. Совместим с пресс-клещами VTm.293.0 (16–32 мм) и VTm.293.L (16–20 мм).",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VTm.293.0",
+          "VTm.293.L"
+        ],
+        "type": "сменный пресс-вкладыш"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html"
+    },
+    {
+      "sku": "VTm.294.0.26",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вкладыш для ручного пресс-инструмента VALTEC, профиль TH, 26 мм",
+      "description": "Сменный пресс-вкладыш профиля TH для обжима пресс-фитингов VALTEC ручным пресс-инструментом. Совместим с пресс-клещами VTm.293.0 (16–32 мм) и VTm.293.L (16–20 мм).",
+      "technical_specs": {
+        "diameter_mm": 26,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VTm.293.0",
+          "VTm.293.L"
+        ],
+        "type": "сменный пресс-вкладыш"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html"
+    },
+    {
+      "sku": "VTm.294.0.32",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Вкладыш для ручного пресс-инструмента VALTEC, профиль TH, 32 мм",
+      "description": "Сменный пресс-вкладыш профиля TH для обжима пресс-фитингов VALTEC ручным пресс-инструментом. Совместим с пресс-клещами VTm.293.0 (16–32 мм) и VTm.293.L (16–20 мм).",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VTm.293.0",
+          "VTm.293.L"
+        ],
+        "type": "сменный пресс-вкладыш"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/vkladyshi_dlya_press_kleshej_valtec_vtm2940.html"
+    },
+    {
+      "sku": "VT.570115.V.15",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-насадка VALTEC для электрического инструмента, профиль V, 15 мм",
+      "description": "Сменная пресс-насадка профиля V для электрического пресс-инструмента VALTEC Power-Press SE и универсальных инструментов VT.EFP203 и VT.1550.UCZ. Предназначена для обжима пресс-фитингов системы VALTEC INOX-PRESS из нержавеющей стали.",
+      "technical_specs": {
+        "diameter_mm": 15,
+        "press_profile": "V",
+        "compatible_tools": [
+          "VT.572111.PPSE",
+          "VT.EFP203",
+          "VT.1550.UCZ"
+        ],
+        "application": "VALTEC INOX-PRESS"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html"
+    },
+    {
+      "sku": "VTm.295.0.16",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Насадка для электрического пресс-инструмента VALTEC, профиль TH, 16 мм",
+      "description": "Сменная пресс-насадка профиля TH для электрического пресс-инструмента, предназначенная для обжима пресс-фитингов VALTEC. Совместима с электрическими пресс-инструментами VALTEC VT.1550.UCZ, VT.EFP203.0 и VT.572111.PPSE, а также с инструментами REMS и Klauke.",
+      "technical_specs": {
+        "diameter_mm": 16,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VT.1550.UCZ",
+          "VT.EFP203.0",
+          "VT.572111.PPSE",
+          "REMS",
+          "Klauke"
+        ],
+        "type": "сменная пресс-насадка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html"
+    },
+    {
+      "sku": "VTm.295.0.20",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Насадка для электрического пресс-инструмента VALTEC, профиль TH, 20 мм",
+      "description": "Сменная пресс-насадка профиля TH для электрического пресс-инструмента, предназначенная для обжима пресс-фитингов VALTEC. Совместима с электрическими пресс-инструментами VALTEC VT.1550.UCZ, VT.EFP203.0 и VT.572111.PPSE, а также с инструментами REMS и Klauke.",
+      "technical_specs": {
+        "diameter_mm": 20,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VT.1550.UCZ",
+          "VT.EFP203.0",
+          "VT.572111.PPSE",
+          "REMS",
+          "Klauke"
+        ],
+        "type": "сменная пресс-насадка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html"
+    },
+    {
+      "sku": "VTm.295.0.26",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Насадка для электрического пресс-инструмента VALTEC, профиль TH, 26 мм",
+      "description": "Сменная пресс-насадка профиля TH для электрического пресс-инструмента, предназначенная для обжима пресс-фитингов VALTEC. Совместима с электрическими пресс-инструментами VALTEC VT.1550.UCZ, VT.EFP203.0 и VT.572111.PPSE, а также с инструментами REMS и Klauke.",
+      "technical_specs": {
+        "diameter_mm": 26,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VT.1550.UCZ",
+          "VT.EFP203.0",
+          "VT.572111.PPSE",
+          "REMS",
+          "Klauke"
+        ],
+        "type": "сменная пресс-насадка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html"
+    },
+    {
+      "sku": "VTm.295.0.32",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Насадка для электрического пресс-инструмента VALTEC, профиль TH, 32 мм",
+      "description": "Сменная пресс-насадка профиля TH для электрического пресс-инструмента, предназначенная для обжима пресс-фитингов VALTEC. Совместима с электрическими пресс-инструментами VALTEC VT.1550.UCZ, VT.EFP203.0 и VT.572111.PPSE, а также с инструментами REMS и Klauke.",
+      "technical_specs": {
+        "diameter_mm": 32,
+        "press_profile": "TH",
+        "compatible_tools": [
+          "VT.1550.UCZ",
+          "VT.EFP203.0",
+          "VT.572111.PPSE",
+          "REMS",
+          "Klauke"
+        ],
+        "type": "сменная пресс-насадка"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/nasadka_valtec_dlya_lektricheskogo_press_instrumenta_vtm2950.html"
+    },
+    {
+      "sku": "VT.EPL202.0.220",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-инструмент электрический VALTEC EPL202, 12–110 мм, без насадок",
+      "description": "Универсальный электрический радиальный пресс-инструмент для обжатия фитингов металлических труб диаметром 12–54 мм, а также металлополимерных и пластиковых труб диаметром до 110 мм. Оснащён электроприводом мощностью 450 Вт, усилие на поршне — 32 кН, предусмотрен автоматический обратный ход. Поставляется в пластиковом кейсе без пресс-насадок. Модель снята с производства; производитель заменил её на EPL203.",
+      "technical_specs": {
+        "model": "VT.EPL202",
+        "pipe_diameter_range_metal_mm": "12–54",
+        "pipe_diameter_max_polymer_mm": 110,
+        "power_w": 450,
+        "piston_force_kn": 32,
+        "weight_kg": 3.5,
+        "automatic_return": true,
+        "case": "пластиковый",
+        "dies_included": false,
+        "status": "снят с производства",
+        "replacement_model": "VT.EFP203"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/press_instrument_elektricheskij_valtec_epl202.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/instrument/press_instrument/press_instrument_elektricheskij_valtec_epl202.html"
+    },
+    {
+      "sku": "VT.1550.UCZ.220",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-инструмент электрический универсальный VALTEC UCZ, 220 В, без насадок",
+      "description": "Универсальный электрогидравлический радиальный пресс-инструмент для выполнения пресс-соединений металлополимерных, полимерных, PE-RT, медных и нержавеющих труб. Мощность электропривода — 490 Вт, питание — 220–240 В, усилие опрессовки — 3,2 т. Поставляется в металлическом кейсе; пресс-насадки приобретаются отдельно.",
+      "technical_specs": {
+        "model": "VT.1550.UCZ",
+        "pipe_diameter_range_metal_mm": "12–54",
+        "pipe_diameter_max_polymer_mm": 110,
+        "power_w": 490,
+        "supply_voltage_v": "220–240",
+        "pressing_force_t": 3.2,
+        "weight_kg": 4.1,
+        "case": "металлический",
+        "dies_included": false
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_cz_universalnyj.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_cz_universalnyj.html"
+    },
+    {
+      "sku": "VT.1550.UCZ.220",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Пресс-инструмент электрический универсальный VALTEC UCZ, 220 В, без насадок",
+      "description": "Универсальный электрогидравлический радиальный пресс-инструмент для выполнения пресс-соединений металлополимерных, полимерных, PE-RT, медных и нержавеющих труб. Мощность электропривода — 490 Вт, питание — 220–240 В, усилие опрессовки — 3,2 т. Поставляется в металлическом кейсе; пресс-насадки приобретаются отдельно.",
+      "technical_specs": {
+        "model": "VT.1550.UCZ",
+        "pipe_diameter_range_metal_mm": "12–54",
+        "pipe_diameter_max_polymer_mm": 110,
+        "power_w": 490,
+        "supply_voltage_v": "220–240",
+        "pressing_force_t": 3.2,
+        "weight_kg": 4.1,
+        "case": "металлический",
+        "dies_included": false
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_cz_universalnyj.html",
+      "technical_source": "Официальная карточка/документация VALTEC: точный артикул и параметры подтверждены. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_cz_universalnyj.html"
     }
   ],
   "review_queue": [
@@ -8070,6 +8362,42 @@
     {
       "sku": "VTp.799.L.020032",
       "reason": "Официальный технический каталог подтверждает комплект VTp.799.L с насадками 20, 25 и 32 мм, но полный артикул .020032 не указан. До подтверждения точного SKU не обогащать автоматически."
+    },
+    {
+      "sku": "VT.570135.V.22",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VT.570165.V.42",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VT.570175.V.54",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VTm.295.V.12",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VTm.295.V.15",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VTm.295.V.18",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VTm.295.V.22",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VTm.295.V.28",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
+    },
+    {
+      "sku": "VTm.295.V.35",
+      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
     }
   ]
 }
