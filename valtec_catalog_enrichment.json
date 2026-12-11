@@ -1,0 +1,1202 @@
+{
+  "brand": "VALTEC",
+  "source": "Официальный каталог VALTEC",
+  "generated_at": "2026-12-12",
+  "products": [
+    {
+      "sku": "VTp.700.0020.20",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 20 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 20,
+        "wall_thickness_mm": 3.4
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.20.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 20 мм, отрезок 2 м",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 20,
+        "wall_thickness_mm": 3.4,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.25",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 25 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 25,
+        "wall_thickness_mm": 4.2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.25.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 25 мм, отрезок 2 м",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 25,
+        "wall_thickness_mm": 4.2,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.32",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 32 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 32,
+        "wall_thickness_mm": 5.4
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.32.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 32 мм, отрезок 2 м",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 32,
+        "wall_thickness_mm": 5.4,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.40",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 40 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 40,
+        "wall_thickness_mm": 6.7
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.50",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 50 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 50,
+        "wall_thickness_mm": 8.3
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.63",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 63 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 63,
+        "wall_thickness_mm": 10.5
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.75",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 75 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 75,
+        "wall_thickness_mm": 12.5
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.0020.90",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая VALTEC PP-R PN25, 90 мм",
+      "description": "Труба из полипропилена PP-R для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Номинальное давление PN25; максимальная рабочая температура 85 °C, кратковременно допустимая — 95 °C. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R",
+        "pressure_class": "PN25",
+        "nominal_pressure_bar": 25,
+        "max_working_temperature_c": 85,
+        "max_short_term_temperature_c": 95,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 90,
+        "wall_thickness_mm": 15
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html"
+    },
+    {
+      "sku": "VTp.700.FB25.20",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 20 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 20,
+        "wall_thickness_mm": 3.4
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB25.25",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 25 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 25,
+        "wall_thickness_mm": 4.2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB25.32",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 32 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 32,
+        "wall_thickness_mm": 5.4
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB25.40",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 40 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 40,
+        "wall_thickness_mm": 6.7
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB25.50",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 50 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 50,
+        "wall_thickness_mm": 8.3
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB25.63",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 63 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 63,
+        "wall_thickness_mm": 10.5
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB25.75",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 75 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB25.90",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25, 90 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 9 бар, для холодной воды — 25 бар. Для диаметров 20–63 мм армирующий слой серый, 75–90 мм — красный.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN25",
+        "max_working_pressure_at_90c_bar": 9,
+        "max_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 32415-2013",
+        "service_classes": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "ХВ"
+        ],
+        "reinforcement_layer_color_by_diameter_mm": {
+          "20–63": "серый",
+          "75–90": "красный"
+        },
+        "supply_lengths_m": [
+          4
+        ],
+        "outer_diameter_mm": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html"
+    },
+    {
+      "sku": "VTp.700.FB20.110",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 110 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 110,
+        "wall_thickness_mm": 15.1,
+        "diameter_mm": 110
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.20",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 20 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 20,
+        "wall_thickness_mm": 2.8
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.20.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 20 мм, отрезок 2 м",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 20,
+        "wall_thickness_mm": 2.8,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.25",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 25 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 25,
+        "wall_thickness_mm": 3.5
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.25.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 25 мм, отрезок 2 м",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 25,
+        "wall_thickness_mm": 3.5,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.32",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 32 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 32,
+        "wall_thickness_mm": 4.4
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.32.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 32 мм, отрезок 2 м",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 32,
+        "wall_thickness_mm": 4.4,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.40",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 40 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 40,
+        "wall_thickness_mm": 5.5
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.50",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 50 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 50,
+        "wall_thickness_mm": 6.9
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.63",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 63 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 63,
+        "wall_thickness_mm": 8.6
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.75",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 75 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 75,
+        "wall_thickness_mm": 10.3
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.FB20.90",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20, 90 мм",
+      "description": "Труба из полипропилена PP-R 100, армированная стекловолокном, для систем питьевого и хозяйственно-питьевого холодного водоснабжения, горячего водоснабжения, водяного отопления и технологических трубопроводов. Классы эксплуатации по ГОСТ 32415-2013: 1, 2, 4, 5, ХВ. Максимально допустимое рабочее давление при температуре теплоносителя 90 °C — 6 бар, для холодной воды — 20 бар. Монтаж методом полифузионной сварки.",
+      "technical_specs": {
+        "material": "PP-R 100 / стекловолокно",
+        "pressure_class": "PN20",
+        "max_working_pressure_at_90c_bar": 6,
+        "max_pressure_cold_water_bar": 20,
+        "standard": "ГОСТ 32415-2013",
+        "installation": "Полифузионная сварка",
+        "fiber_content_percent": 17,
+        "normalized_series_s": 3.2,
+        "sdr": 7.4,
+        "linear_expansion_coefficient_per_c": "6.2×10⁻⁵",
+        "service_life_years": 50,
+        "warranty_years": 7,
+        "supply_lengths_m": [
+          2,
+          4
+        ],
+        "outer_diameter_mm": 90,
+        "wall_thickness_mm": 12.3
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html"
+    },
+    {
+      "sku": "VTp.700.AL25.20",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 20 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 20
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.20.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 20 мм, отрезок 2 м",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 20,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.25",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 25 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 25
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.25.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 25 мм, отрезок 2 м",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 25,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.32",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 32 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 32
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.32.02",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 32 мм, отрезок 2 м",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 32,
+        "cut_length_m": 2
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.40",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 40 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 40
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.50",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 50 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 50
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.63",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 63 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 63
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.75",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 75 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 75
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    },
+    {
+      "sku": "VTp.700.AL25.90",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "name": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25, 90 мм",
+      "description": "Полипропиленовая труба армированная алюминием PPR-ALUX (PP-R/AL/PP-R), соответствует 5-му классу эксплуатации по ГОСТ 53630-2015. Предназначена для холодного и горячего водоснабжения, низко- и высокотемпературного отопления и технологических установок с рабочей средой, неагрессивной к материалам системы. Неперфорированный алюминиевый слой препятствует проникновению кислорода, снижает температурное удлинение и повышает прочность трубы. Сварка соединений не требует зачистки фольги — достаточно торцевания. Номинальное давление для холодной воды — 25 бар.",
+      "technical_specs": {
+        "material": "PP-R/AL/PP-R",
+        "system": "PPR-ALUX",
+        "pressure_class": "PN25",
+        "nominal_pressure_cold_water_bar": 25,
+        "standard": "ГОСТ 53630-2015",
+        "service_class": 5,
+        "reinforcement": "Неперфорированный алюминиевый слой",
+        "oxygen_diffusion": "Алюминиевый слой препятствует проникновению кислорода",
+        "joining": "Сварка без зачистки фольги; требуется торцевание",
+        "outer_diameter_range_mm": "20–90",
+        "outer_diameter_mm": 90
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "technical_source": "Официальная карточка VALTEC: точная серия и артикул присутствуют в перечне производителя; размер сверён по строке артикула. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html"
+    }
+  ]
+}
