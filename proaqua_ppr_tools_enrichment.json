@@ -1,0 +1,327 @@
+{
+  "products": [
+    {
+      "sku": "PA1261808",
+      "name": "Муфта переходная внутр./внутр.63 - 20 PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Переходная муфта PRO AQUA PP-R с внутренним/внутренним соединением для перехода между полипропиленовыми трубами разных диаметров.",
+      "technical_specs": {
+        "system": "Трубопроводы PRO AQUA PP-R",
+        "product_type": "Муфта переходная",
+        "material": "Полипропилен (PP-R)",
+        "nominal_dimensions": "63–20 мм",
+        "connection": "Внутренняя/внутренняя сварная"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA53026",
+      "name": "Сменные нагреватели (комплект) 125 мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "125",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52018",
+      "name": "Зачистка для армированных труб 110 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для армированных PP-R труб PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для удаления армирующего слоя с полипропиленовой трубы перед сваркой.",
+      "technical_specs": {
+        "product_type": "Зачистка для армированных PP-R труб",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "110",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52008",
+      "name": "Зачистка для армированных труб 20/25 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для армированных PP-R труб PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для удаления армирующего слоя с полипропиленовой трубы перед сваркой.",
+      "technical_specs": {
+        "product_type": "Зачистка для армированных PP-R труб",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "20/25",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52010",
+      "name": "Зачистка для армированных труб 32/40 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для армированных PP-R труб PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для удаления армирующего слоя с полипропиленовой трубы перед сваркой.",
+      "technical_specs": {
+        "product_type": "Зачистка для армированных PP-R труб",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "32/40",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52012",
+      "name": "Зачистка для армированных труб 50/63 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для армированных PP-R труб PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для удаления армирующего слоя с полипропиленовой трубы перед сваркой.",
+      "technical_specs": {
+        "product_type": "Зачистка для армированных PP-R труб",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "50/63",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52014",
+      "name": "Зачистка для армированных труб 75 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для армированных PP-R труб PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для удаления армирующего слоя с полипропиленовой трубы перед сваркой.",
+      "technical_specs": {
+        "product_type": "Зачистка для армированных PP-R труб",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "75",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "РА52016",
+      "name": "Зачистка для армированных труб 90 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для армированных PP-R труб PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для удаления армирующего слоя с полипропиленовой трубы перед сваркой.",
+      "technical_specs": {
+        "product_type": "Зачистка для армированных PP-R труб",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "90",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52507",
+      "name": "Зачистка для перфоратора 20 мм PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для перфоратора PRO AQUA для монтажа полипропиленовых трубопроводов. Инструментальная насадка для зачистки армированных полипропиленовых труб с использованием перфоратора.",
+      "technical_specs": {
+        "product_type": "Зачистка для перфоратора",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "20",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52508",
+      "name": "Зачистка для перфоратора 25 мм PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для перфоратора PRO AQUA для монтажа полипропиленовых трубопроводов. Инструментальная насадка для зачистки армированных полипропиленовых труб с использованием перфоратора.",
+      "technical_specs": {
+        "product_type": "Зачистка для перфоратора",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "25",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA52511",
+      "name": "Зачистка для перфоратора 50 мм PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для перфоратора PRO AQUA для монтажа полипропиленовых трубопроводов. Инструментальная насадка для зачистки армированных полипропиленовых труб с использованием перфоратора.",
+      "technical_specs": {
+        "product_type": "Зачистка для перфоратора",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "50",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA527008",
+      "name": "Зачистка для среднего слоя (торцеватель) 20/25 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для снятия среднего слоя (торцеватель) PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для обработки среднего слоя армированной полипропиленовой трубы.",
+      "technical_specs": {
+        "product_type": "Зачистка для снятия среднего слоя (торцеватель)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "20/25",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA527010",
+      "name": "Зачистка для среднего слоя (торцеватель) 32/40 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для снятия среднего слоя (торцеватель) PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для обработки среднего слоя армированной полипропиленовой трубы.",
+      "technical_specs": {
+        "product_type": "Зачистка для снятия среднего слоя (торцеватель)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "32/40",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA527012",
+      "name": "Зачистка для среднего слоя (торцеватель) 50/63 (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Зачистка для снятия среднего слоя (торцеватель) PRO AQUA для монтажа полипропиленовых трубопроводов. Инструмент для обработки среднего слоя армированной полипропиленовой трубы.",
+      "technical_specs": {
+        "product_type": "Зачистка для снятия среднего слоя (торцеватель)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "50/63",
+        "operation": "Зачистка армирующего слоя"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51008",
+      "name": "Сменные нагреватели (комплект)  20мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "20",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51010",
+      "name": "Сменные нагреватели (комплект)  25мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "25",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51012",
+      "name": "Сменные нагреватели (комплект)  32мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "32",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51014",
+      "name": "Сменные нагреватели (комплект)  40мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "40",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51016",
+      "name": "Сменные нагреватели (комплект)  50мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "50",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51018",
+      "name": "Сменные нагреватели (комплект)  63мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "63",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51020",
+      "name": "Сменные нагреватели (комплект)  75мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "75",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51022",
+      "name": "Сменные нагреватели (комплект)  90мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "90",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    },
+    {
+      "sku": "PA51024",
+      "name": "Сменные нагреватели (комплект) 110мм (Pro Aqua), шт",
+      "brand": "PRO AQUA",
+      "description": "Сменные нагреватели (комплект) PRO AQUA для монтажа полипропиленовых трубопроводов. Комплект сменных нагревательных элементов для сварочного оборудования.",
+      "technical_specs": {
+        "product_type": "Сменные нагреватели (комплект)",
+        "application": "Монтаж полипропиленовых труб PRO AQUA PP-R",
+        "nominal_size_mm": "110",
+        "component": "Сменный нагревательный элемент"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/instrument/dlya-ppr/",
+      "technical_source": "Официальный раздел PRO AQUA: инструмент для PP-R труб, включая зачистки, зачистки для перфоратора и сменные насадки/элементы сварочного оборудования. Размеры сверены по наименованию позиции основного каталога. https://www.proaqua.pro/catalog/instrument/dlya-ppr/ ; для PP-R фитингов: https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/"
+    }
+  ]
+}
