@@ -1,0 +1,359 @@
+{
+  "report": "MVI official SKU evidence addendum 12 — check valves, strainers, safety fittings and pumps",
+  "date": "2026-12-11",
+  "brand": "MVI",
+  "source_type": "Official MVI category listings with visible product titles and exact SKU labels",
+  "scope": "Only SKUs present in TECHNODOM MVI enrichment and visibly listed as MVI products on the manufacturer pages are included. AquaHit items and manufacturer items absent from TECHNODOM assortment are excluded. This confirms SKU/title identity, not individual photo approval.",
+  "items": [
+    {
+      "sku": "CV.630.06",
+      "source_name": "Клапан обратный донный MVI 1\", шт",
+      "official_listing_title": "Клапан обратный донный MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.630.04",
+      "source_name": "Клапан обратный донный MVI 1/2\", шт",
+      "official_listing_title": "Клапан обратный донный MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.630.05",
+      "source_name": "Клапан обратный донный MVI 3/4\", шт",
+      "official_listing_title": "Клапан обратный донный MVI 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.530.08",
+      "source_name": "Горизонтальный обратный клапан MVI 1 1/2\", шт",
+      "official_listing_title": "Горизонтальный обратный клапан MVI 1 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.530.07",
+      "source_name": "Горизонтальный обратный клапан MVI 1 1/4\", шт",
+      "official_listing_title": "Горизонтальный обратный клапан MVI 1 1/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.530.04",
+      "source_name": "Горизонтальный обратный клапан MVI 1/2\", шт",
+      "official_listing_title": "Горизонтальный обратный клапан MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.530.06",
+      "source_name": "Горизонтальный обратный клапан MVI 1\", шт",
+      "official_listing_title": "Горизонтальный обратный клапан MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.530.09",
+      "source_name": "Горизонтальный обратный клапан MVI 2\", шт",
+      "official_listing_title": "Горизонтальный обратный клапан MVI 2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.320.05",
+      "source_name": "Клапан обратный с латунным сердечником MVI 3/4\", шт",
+      "official_listing_title": "Клапан с латунным сердечником MVI 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.320.08",
+      "source_name": "Клапан обратный с латунным сердечником MVI 1 1/2\", шт",
+      "official_listing_title": "Клапан с латунным сердечником MVI 1 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.320.09",
+      "source_name": "Клапан обратный с латунным сердечником MVI 2\", шт",
+      "official_listing_title": "Клапан с латунным сердечником MVI 2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.320.06",
+      "source_name": "Клапан обратный с латунным сердечником MVI 1\", шт",
+      "official_listing_title": "Клапан с латунным сердечником MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.320.07",
+      "source_name": "Клапан обратный с латунным сердечником MVI 1 1/4\", шт",
+      "official_listing_title": "Клапан с латунным сердечником MVI 1 1/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "CV.320.04",
+      "source_name": "Клапан обратный с латунным сердечником MVI 1/2\", шт",
+      "official_listing_title": "Клапан с латунным сердечником MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/obratnye-klapany/"
+    },
+    {
+      "sku": "FW.310.05",
+      "source_name": "Фильтр косой грубой очистки MVI EasyServ c заглушкой 3/4\", шт",
+      "official_listing_title": "Фильтр косой грубой очистки MVI EasyServ c заглушкой 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.310.04",
+      "source_name": "Фильтр косой грубой очистки MVI EasyServ c заглушкой 1/2\", шт",
+      "official_listing_title": "Фильтр косой грубой очистки MVI EasyServ c заглушкой 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.211.06",
+      "source_name": "Фильтр косой грубой очистки MVI вн-нар 1\", шт",
+      "official_listing_title": "Фильтр косой грубой очистки MVI вн-нар 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.211.05",
+      "source_name": "Фильтр косой грубой очистки MVI вн-нар 3/4\", шт",
+      "official_listing_title": "Фильтр косой грубой очистки MVI вн-нар 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.211.04",
+      "source_name": "Фильтр косой грубой очистки MVI вн-нар 1/2\", шт",
+      "official_listing_title": "Фильтр косой грубой очистки MVI вн-нар 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.310.06",
+      "source_name": "Фильтр косой грубой очистки MVI EasyServ c заглушкой 1\", шт",
+      "official_listing_title": "Фильтр косой грубой очистки MVI EasyServ c заглушкой 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.210.09",
+      "source_name": "Фильтр косой MVI 2\", шт",
+      "official_listing_title": "Фильтр косой MVI 2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.210.08",
+      "source_name": "Фильтр косой MVI 1 1/2\", шт",
+      "official_listing_title": "Фильтр косой MVI 1 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.210.04",
+      "source_name": "Фильтр косой  MVI  1/2\", шт",
+      "official_listing_title": "Фильтр косой MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.210.07",
+      "source_name": "Фильтр косой MVI 1 1/4\", шт",
+      "official_listing_title": "Фильтр косой MVI 1 1/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.210.06",
+      "source_name": "Фильтр косой  MVI 1\", шт",
+      "official_listing_title": "Фильтр косой MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "FW.210.05",
+      "source_name": "Фильтр косой  MVI  3/4\", шт",
+      "official_listing_title": "Фильтр косой MVI 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/filtry-kosye/"
+    },
+    {
+      "sku": "SE.755.04",
+      "source_name": "Редуктор давления MVI от 1 до 6 бар  1/2\" PN40, шт",
+      "official_listing_title": "Регулятор давления поршневой MVI с выходом под манометр 1/2\" PN40",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.513.05",
+      "source_name": "Группа безопасности для расширительных баков MVI (Предохранительный клапан 1/2*3/4 на 3 бара), шт",
+      "official_listing_title": "Группа безопасности расширительного бака (Предохранительный клапан 1/2\"x3/4\" с давлением 3 бара)",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.519.06",
+      "source_name": "Группа безопасности для бойлера 1\" MVI, шт",
+      "official_listing_title": "Группа безопасности котла 1\" MVI (Предохранительный клапан 1/2\" с давлением 3 бара)",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.755.09",
+      "source_name": "Редуктор давления MVI от 1 до 6 бар 2\" PN40, шт",
+      "official_listing_title": "Регулятор давления поршневой MVI с выходом под манометр 2\" PN40",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.455.05",
+      "source_name": "Редуктор давления MVI от 1 до 4 бар  3/4\" (Италия), шт",
+      "official_listing_title": "Регулятор давления поршневой MVI с выходом под манометр 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.514.06",
+      "source_name": "Группа безопасности котла в теплоизоляции MVI (Предохранительный клапан 1/2*3/4 с давлением 3 бара), шт",
+      "official_listing_title": "Группа безопасности котла в теплоизоляции MVI",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.755.08",
+      "source_name": "Редуктор давления MVI от 1 до 6 бар 11/2\" PN40, шт",
+      "official_listing_title": "Регулятор давления поршневой MVI с выходом под манометр 1 1/2\" PN40",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.620.04",
+      "source_name": "Клапан предохранительный MVI 1/2\" 2,0 bar, шт",
+      "official_listing_title": "Клапан предохранительный MVI 1/2*2,0 bar",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.560.07",
+      "source_name": "Редуктор давления мембранный MVI от 1 до 6 бар 11/4\", шт",
+      "official_listing_title": "Регулятор давления для воды мембранный MVI 1 1/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.630.04",
+      "source_name": "Клапан предохранительный MVI 1/2\" 3,0 bar, шт",
+      "official_listing_title": "Клапан предохранительный MVI 1/2*3,0 bar",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.560.06",
+      "source_name": "Редуктор давления мембранный MVI от 1 до 6 бар 1\" , шт",
+      "official_listing_title": "Регулятор давления для воды мембранный MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.516.05",
+      "source_name": "Группа безопасности для бойлера MVI, шт",
+      "official_listing_title": "Группа безопасности для бойлера MVI",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.555.05",
+      "source_name": "Редуктор давления мембранный MVI от 1.5 до 6 бар 3/4\", шт",
+      "official_listing_title": "Регулятор давления для воды мембранный MVI 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "SE.755.06",
+      "source_name": "Редуктор давления MVI от 1 до 6 бар 1\" PN40, шт",
+      "official_listing_title": "Регулятор давления поршневой MVI с выходом под манометр 1\" PN40",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "FF.H06.05",
+      "source_name": "Фильтр тонкой очистки для горячей воды с латунной колбой MVI 3/4\" с маном., шт",
+      "official_listing_title": "Фильтр тонкой очистки для горячей воды с латунной колбой MVI 3/4\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "FF.H06.04",
+      "source_name": "Фильтр тонкой очистки для горячей воды с латунной колбой MVI 1/2\" с маном., шт",
+      "official_listing_title": "Фильтр тонкой очистки для горячей воды с латунной колбой MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "FF.H06.06",
+      "source_name": "Фильтр тонкой очистки для горячей воды с латунной колбой MVI 1\" с маном., шт",
+      "official_listing_title": "Фильтр тонкой очистки для горячей воды с латунной колбой MVI 1\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "FF.C06.04",
+      "source_name": "Фильтр тонкой очистки для холодной воды с прозрачной колбой MVI 1/2\" с маном., шт",
+      "official_listing_title": "Фильтр тонкой очистки для холодной воды с прозрачной колбой MVI 1/2\"",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/armatura-bezopasnosti/"
+    },
+    {
+      "sku": "PDC.25-6.180.SS.M",
+      "source_name": "Насос циркуляционный MVI SS25/6-180 (GRS-SS25/6), корпус - нержавеющая сталь, шт",
+      "official_listing_title": "Насос циркуляционный MVI SS25/6-180, корпус — нержавеющая сталь",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/nasosy/"
+    },
+    {
+      "sku": "PDC.25-4.130.M",
+      "source_name": "Насос циркуляционный MVI 25/4-130 (GRS25/4-130), шт",
+      "official_listing_title": "Насос циркуляционный MVI 25/4-130 (GRS25/4-130)",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/nasosy/"
+    },
+    {
+      "sku": "PPC.40F-14.220",
+      "source_name": "Насос циркуляционный, фланцевый MVI 40/14F, питание 1 фаза 220 В (GRS40/14F-М), шт",
+      "official_listing_title": "Насос циркуляционный, фланцевый MVI 40/14F, питание 1 фаза 220 В",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/nasosy/"
+    },
+    {
+      "sku": "PDC.32-4.180",
+      "source_name": "Насос циркуляционный MVI 32/4-180 (GRS32/4), шт",
+      "official_listing_title": "Насос циркуляционный MVI 32/4-180 (GRS32/4)",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/nasosy/"
+    },
+    {
+      "sku": "PPC.40F-10.380",
+      "source_name": "Насос циркуляционный, фланцевый MVI 40/10F, питание 3 фазы 380 В (GRS40/10F), шт",
+      "official_listing_title": "Насос циркуляционный, фланцевый MVI 40/10F, питание 3 фазы 380 В",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/nasosy/"
+    },
+    {
+      "sku": "PDC.25-8.180.M",
+      "source_name": "Насос циркуляционный MVI 25/8-180 (GRS25/8), шт",
+      "official_listing_title": "Насос циркуляционный MVI 25/8-180 (GRS25/8)",
+      "match": "Exact SKU visibly displayed with product title on official MVI category listing and SKU exists in TECHNODOM MVI enrichment",
+      "manufacturer_url": "https://mvi-rus.ru/catalog/nasosy/"
+    }
+  ]
+}
