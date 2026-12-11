@@ -3,8 +3,8 @@
   "date": "2026-12-11",
   "branch": "catalog-review-dec-2026",
   "total_enrichment_lines": 1089,
-  "unique_skus_with_saved_official_evidence": 272,
-  "evidence_scope": "Union of exact SKU records in PM, PF, BV-GOST and official SKU addenda 1-9. The 45-SKU BV specialized/sanitary reconciliation stage is excluded because it does not establish per-SKU manufacturer confirmation.",
+  "unique_skus_with_saved_official_evidence": 283,
+  "evidence_scope": "Union of exact SKU records in PM, PF, BV-GOST and official SKU addenda 1-9. The 45-SKU BV specialized/sanitary reconciliation stage is excluded because it does not establish per-SKU manufacturer confirmation.; includes official MVI collector category listing evidence addendum 10.",
   "verified_skus": [
     "BF.501.05",
     "BF.501.06",
@@ -154,10 +154,21 @@
     "MC.403.05",
     "MC.412.06",
     "MC.422.06",
+    "ML.407.07",
+    "MM.403.0604",
     "MS.504.06",
     "MS.507.06",
     "MS.509.06",
     "MS.511.06",
+    "MS.608.06",
+    "MS.610.06",
+    "MS.611.06",
+    "MS.612.06",
+    "MS.707.06",
+    "MS.709.06",
+    "MS.710.06",
+    "MS.711.06",
+    "MS.712.06",
     "PF.520.0404",
     "PF.520.0504",
     "PF.520.0505",
@@ -359,6 +370,11 @@
       "path": "mvi_official_sku_evidence_addendum_9_2026-12-11.json",
       "count": 37,
       "sha": "62c8a61bc1eb3236b784ec22e131ac15b9e92eb2"
+    },
+    {
+      "path": "mvi_official_sku_evidence_addendum_10_2026-12-11.json",
+      "count": 11,
+      "sha": "1b1ffc57c621a94c658cb95a1497b08362d08734"
     }
   ],
   "not_yet_complete": {
