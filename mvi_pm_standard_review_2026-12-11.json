@@ -1,0 +1,66 @@
+{
+  "review_date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "category": "MVI / Система металлопластиковых труб / Труба металлопластиковая MVI Standard",
+  "source_catalog": "TECHNODOM_catalog_2.json",
+  "enrichment_file": "MVI_catalog_enrichment.json",
+  "manufacturer_category_url": "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/",
+  "manufacturer_product_url": "https://www.mvi-rus.ru/catalog/sistema_metalloplastikovykh_trub/truba-metalloplastikovaya-mvi-standard/",
+  "policy": "Сопоставление только по точному артикулу и точному наименованию. Не добавлять товары, которых нет в исходном прайсе. Цены, единицы и прочие коммерческие поля исходного каталога не менять.",
+  "confirmed_source_matches": [
+    {
+      "sku": "PM.310.04",
+      "name": "Труба металлопластиковая MVI Standard 16×2,0 мм (100 м), м",
+      "manufacturer_listing": "Труба металлопластиковая MVI Standard 16*2,0 mm (бухта 100 м)",
+      "source_match": "exact SKU + exact name"
+    },
+    {
+      "sku": "PM.320.04",
+      "name": "Труба металлопластиковая MVI Standard 16×2,0 мм (200 м), м",
+      "manufacturer_listing": "Труба металлопластиковая MVI Standard 16*2,0 mm (бухта 200 м)",
+      "source_match": "exact SKU + exact name"
+    },
+    {
+      "sku": "PM.310.05",
+      "name": "Труба металлопластиковая MVI Standard 20×2,0 мм (100 м), м",
+      "manufacturer_listing": "Труба металлопластиковая MVI Standard 20*2,0 mm (бухта 100 м)",
+      "source_match": "exact SKU + exact name"
+    },
+    {
+      "sku": "PM.305.06",
+      "name": "Труба металлопластиковая MVI Standard 26×3,0 мм (50 м), м",
+      "manufacturer_listing": "Труба металлопластиковая MVI Standard 26*3,0 mm (бухта 50 м)",
+      "source_match": "exact SKU + exact name"
+    },
+    {
+      "sku": "PM.305.07",
+      "name": "Труба металлопластиковая MVI Standard 32×3,0 мм (50 м), м",
+      "manufacturer_listing": "Труба металлопластиковая MVI Standard 32*3,0 mm (бухта 50 м)",
+      "source_match": "exact SKU + exact name"
+    },
+    {
+      "sku": "PM.304.08",
+      "name": "Труба металлопластиковая MVI Standard 40×3,5 мм (4 м), м",
+      "manufacturer_listing": "Труба металлопластиковая MVI Standard 40*3,5 mm (4 метра)",
+      "source_match": "exact SKU + exact name"
+    }
+  ],
+  "manufacturer_description_confirmed": "Труба металлопластиковая применяется в системах отопления, горячего и холодного водоснабжения. Имеет пятислойную конструкцию. Способ сварки алюминия — встык с помощью TIG-сварки.",
+  "out_of_source_manufacturer_item": {
+    "sku": "PM.330.04",
+    "manufacturer_listing": "Труба металлопластиковая MVI Standard 16*2,0 mm (бухта 300 м)",
+    "source_catalog_match": false,
+    "action": "Не добавлять в TECHNODOM: артикула нет в исходном каталоге/прайсе. Сохранить как справочную находку."
+  },
+  "image_status": "Не подтверждено: текстовая версия страницы производителя не позволяет надёжно сопоставить отдельный файл фотографии с каждым артикулом. Не подставлять общую/похожую фотографию; требуется проверка изображения по карточке или официальным медиа-ресурсам производителя.",
+  "result": {
+    "source_enrichment_products_in_group": 6,
+    "exact_source_matches": 6,
+    "mismatches": 0,
+    "extra_manufacturer_items_not_in_source": 1,
+    "images_confirmed": 0,
+    "production_catalog_modified": false,
+    "public_site_modified": false
+  },
+  "next_step": "Продолжить проверку фотографий для шести подтверждённых артикулов; затем перейти к следующей группе MVI, сохраняя правило точного SKU + наименования."
+}
