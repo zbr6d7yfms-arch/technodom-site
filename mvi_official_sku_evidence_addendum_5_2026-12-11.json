@@ -1,0 +1,469 @@
+{
+  "report": "MVI official SKU evidence addendum 5",
+  "date": "2026-12-11",
+  "branch": "catalog-review-dec-2026",
+  "unique_skus": 41,
+  "evidence": [
+    {
+      "sku": "BF.521.0403",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1/2\"х3/8\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0907",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 2\"х1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0906",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 2\"х1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0807",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1,1/2\"х1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0705",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1,1/4\"х3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0908",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 2\"х1,1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0704",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1,1/4\"х1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0806",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1,1/2\"х1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0706",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1,1/4\"х1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0605",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1\"х3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0604",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 1\"х1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.521.0504",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/mufta-perekhodnaya-mvi/",
+      "title": "Муфта переходная MVI",
+      "source_ref": "turn562934view0",
+      "product_names": [
+        "VT.240 Муфта переходная ВВ 3/4\"х1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.541.09",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-mvi/",
+      "title": "Ниппель MVI",
+      "source_ref": "turn677323view0",
+      "product_names": [
+        "VT.582 Ниппель НН 2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.541.08",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-mvi/",
+      "title": "Ниппель MVI",
+      "source_ref": "turn677323view0",
+      "product_names": [
+        "VT.582 Ниппель НН 1,1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.541.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-mvi/",
+      "title": "Ниппель MVI",
+      "source_ref": "turn677323view0",
+      "product_names": [
+        "VT.582 Ниппель НН 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.542.0704",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-perekhodnoy-mvi/",
+      "title": "Ниппель переходной MVI",
+      "source_ref": "turn677323view1",
+      "product_names": [
+        "VT.580 Ниппель-переходник НН 1,1/4\"x1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.542.0706",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-perekhodnoy-mvi/",
+      "title": "Ниппель переходной MVI",
+      "source_ref": "turn677323view1",
+      "product_names": [
+        "VT.580 Ниппель-переходник НН 1,1/4\"x1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.542.0705",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-perekhodnoy-mvi/",
+      "title": "Ниппель переходной MVI",
+      "source_ref": "turn677323view1",
+      "product_names": [
+        "VT.580 Ниппель-переходник НН 1,1/4\"х3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.542.0907",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-perekhodnoy-mvi/",
+      "title": "Ниппель переходной MVI",
+      "source_ref": "turn677323view1",
+      "product_names": [
+        "VT.580 Ниппель-переходник НН 2\"x1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.542.0504",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/nippel-perekhodnoy-mvi/",
+      "title": "Ниппель переходной MVI",
+      "source_ref": "turn677323view1",
+      "product_names": [
+        "VT.580 Ниппель-переходник НН 3/4\"x1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.501.09",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-pryamoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный прямой (американка) MVI",
+      "source_ref": "turn677323view2",
+      "product_names": [
+        "VT.341 Сгон прямой ВН 2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.501.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-pryamoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный прямой (американка) MVI",
+      "source_ref": "turn677323view2",
+      "product_names": [
+        "VT.341 Сгон прямой ВН 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.501.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-pryamoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный прямой (американка) MVI",
+      "source_ref": "turn677323view2",
+      "product_names": [
+        "VT.341 Сгон прямой ВН  3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.501.08",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-pryamoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный прямой (американка) MVI",
+      "source_ref": "turn677323view2",
+      "product_names": [
+        "VT.341 Сгон прямой ВН 1,1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.502.05",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "source_ref": "turn677323view3",
+      "product_names": [
+        "VT.98  Сгон угловой ВН 3/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.502.07",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "source_ref": "turn677323view3",
+      "product_names": [
+        "VT.98 Сгон угловой ВН 1,1/4\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.502.04",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "source_ref": "turn677323view3",
+      "product_names": [
+        "VT.98  Сгон угловой ВН 1/2\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.502.06",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/sgon-razemnyy-uglovoy-amerikanka-mvi/",
+      "title": "Сгон разъёмный угловой (американка) MVI",
+      "source_ref": "turn677323view3",
+      "product_names": [
+        "VT.98 Сгон угловой ВН 1\" никель MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.512.050405",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-perekhodnoy-s-vnutrenney-rezboy-mvi/",
+      "title": "Тройник переходной с внутренней резьбой MVI",
+      "source_ref": "turn677323view4",
+      "product_names": [
+        "Тройник переходной с внутренней резьбой MVI 3/4\"х1/2\"х3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.512.070507",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-perekhodnoy-s-vnutrenney-rezboy-mvi/",
+      "title": "Тройник переходной с внутренней резьбой MVI",
+      "source_ref": "turn677323view4",
+      "product_names": [
+        "Тройник переходной с внутренней резьбой MVI 11/4\"?3/4\"?11/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.512.060506",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-perekhodnoy-s-vnutrenney-rezboy-mvi/",
+      "title": "Тройник переходной с внутренней резьбой MVI",
+      "source_ref": "turn677323view4",
+      "product_names": [
+        "Тройник переходной с внутренней резьбой MVI 1\"х3/4\"х1, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "BF.512.070407",
+      "url": "https://mvi-rus.ru/catalog/rezbovye-latunnye-fitingi/troynik-perekhodnoy-s-vnutrenney-rezboy-mvi/",
+      "title": "Тройник переходной с внутренней резьбой MVI",
+      "source_ref": "turn677323view4",
+      "product_names": [
+        "Тройник переходной с внутренней резьбой MVI 11/4\"?1/2\"?11/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.212.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/ventil-radiatornyy-pryamoy-ruchnoy-regulirovki-mvi/",
+      "title": "Вентиль радиаторный прямой ручной регулировки MVI",
+      "source_ref": "turn677323view7",
+      "product_names": [
+        "Вентиль радиаторный прямой ручной регулировки MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.213.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/ventil-radiatornyy-pryamoy-ruchnoy-regulirovki-mvi/",
+      "title": "Вентиль радиаторный прямой ручной регулировки MVI",
+      "source_ref": "turn677323view7",
+      "product_names": [
+        "Вентиль радиаторный прямой ручной регулировки с самоуплотняющимся кольцом 1/2\" MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.212.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/ventil-radiatornyy-pryamoy-ruchnoy-regulirovki-mvi/",
+      "title": "Вентиль радиаторный прямой ручной регулировки MVI",
+      "source_ref": "turn677323view7",
+      "product_names": [
+        "Вентиль радиаторный прямой ручной регулировки MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.112.05",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-nastroechnyy-pryamoy-mvi/",
+      "title": "Клапан настроечный прямой MVI",
+      "source_ref": "turn677323view8",
+      "product_names": [
+        "Клапан настроечный прямой MVI 3/4\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.113.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-nastroechnyy-pryamoy-mvi/",
+      "title": "Клапан настроечный прямой MVI",
+      "source_ref": "turn677323view8",
+      "product_names": [
+        "Клапан настроечный прямой с самоуплотняющимся кольцом 1/2\" MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.112.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-nastroechnyy-pryamoy-mvi/",
+      "title": "Клапан настроечный прямой MVI",
+      "source_ref": "turn677323view8",
+      "product_names": [
+        "Клапан настроечный прямой MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.714.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/klapan-termostaticheskiy-osevoy-s-prednastroykoy-mvi/",
+      "title": "Клапан термостатический осевой с преднастройкой MVI",
+      "source_ref": "turn677323view9",
+      "product_names": [
+        "Клапан термостатический осевой с преднастройкой 1/2\" MVI, шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.613.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/komplekt-termoreguliruyushchiy-dlya-podklyucheniya-radiatora-2-v-1-mvi/",
+      "title": "Комплект терморегулирующий для подключения радиатора, 2 в 1 MVI",
+      "source_ref": "turn677323view10",
+      "product_names": [
+        "Комплект терморегулирующий прямой для подключения радиатора, 2 в 1 MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    },
+    {
+      "sku": "TR.611.04",
+      "url": "https://mvi-rus.ru/catalog/radiatornaya-armatura/komplekt-termoreguliruyushchiy-dlya-podklyucheniya-radiatora-2-v-1-mvi/",
+      "title": "Комплект терморегулирующий для подключения радиатора, 2 в 1 MVI",
+      "source_ref": "turn677323view10",
+      "product_names": [
+        "Комплект терморегулирующий угловой для подключения радиатора, 2 в 1 MVI 1/2\", шт"
+      ],
+      "enrichment_matches": 1,
+      "verification": "SKU explicitly displayed on official MVI product listing"
+    }
+  ],
+  "excluded_not_in_enrichment": [
+    "TR.214.04",
+    "TR.114.04",
+    "TR.714.0405"
+  ],
+  "notes": [
+    "Evidence is exact SKU presence on official manufacturer pages.",
+    "Technical characteristics are not extrapolated beyond displayed item name/size.",
+    "Photos are not marked individually approved by this SKU listing crosswalk."
+  ]
+}
