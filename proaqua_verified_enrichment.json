@@ -992,43 +992,79 @@
     },
     {
       "sku": "PA28008P",
-      "name": "Водорозетка d 20-1/2'' PRO AQUA, шт",
+      "name": "PP-R Угольник с креплением комбинированный ВР Белый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для настенного подключения смесителя или другого резьбового элемента к PP-R трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-pp-r9/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник с креплением комбинированный ВР, серия PA280."
     },
     {
       "sku": "PA28108P",
-      "name": "Водорозетка d 20-1/2'' нар. PRO AQUA, шт",
+      "name": "PP-R Угольник с креплением комбинированный НР Белый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированный полипропиленовый угольник PRO AQUA с креплением и наружной резьбой для настенного подключения смесителя или другого резьбового элемента к PP-R трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "наружная резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-s-krepleniem-s-naruzhnoy-rezboy-pp-r38/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник с креплением комбинированный НР, серия PA281."
     },
     {
       "sku": "PA28012P",
-      "name": "Водорозетка d 25-1/2'' PRO AQUA, шт",
+      "name": "PP-R Угольник с креплением комбинированный ВР Белый 25-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для настенного подключения смесителя или другого резьбового элемента к PP-R трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-pp-r9/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник с креплением комбинированный ВР, серия PA280."
     },
     {
       "sku": "PA28112P",
-      "name": "Водорозетка d 25-1/2'' нар. PRO AQUA, шт",
+      "name": "PP-R Угольник с креплением комбинированный НР Белый 25-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированный полипропиленовый угольник PRO AQUA с креплением и наружной резьбой для настенного подключения смесителя или другого резьбового элемента к PP-R трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "наружная резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-s-krepleniem-s-naruzhnoy-rezboy-pp-r38/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник с креплением комбинированный НР, серия PA281."
     },
     {
       "sku": "PA75010P",
@@ -2553,59 +2589,95 @@
     },
     {
       "sku": "PA280008P",
-      "name": "Планка с водорозетками PPR 20*1/2''  PRO AQUA, шт",
+      "name": "PP-R Угольник двойной с креплением комбинированный ВР Белый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
+      "description": "Двойной комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для одновременного настенного подключения двух точек водоразбора.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 1 мм"
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "construction": "двойной с креплением",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-dvoynoy64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: двойной угольник с креплением, внутренняя резьба."
     },
     {
       "sku": "PA280108P",
-      "name": "Планка с водорозетками PPR 20*1/2'' наружняя резьба PRO AQUA, шт",
+      "name": "PP-R Угольник двойной с креплением комбинированный НР Белый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
+      "description": "Двойной комбинированный полипропиленовый угольник PRO AQUA с креплением и наружной резьбой для одновременного настенного подключения двух точек водоразбора.",
       "technical_specs": {
         "dimensions_from_name": [
           "20 × 1 мм"
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "construction": "двойной с креплением",
+        "thread_side": "наружная резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-naruzhnoy-dvoynoy-rezboy42/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: двойной угольник с креплением, наружная резьба."
     },
     {
       "sku": "PA280012P",
-      "name": "Планка с водорозетками PPR 25*1/2''  PRO AQUA, шт",
+      "name": "PP-R Угольник двойной с креплением комбинированный ВР Белый 25-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
+      "description": "Двойной комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для одновременного настенного подключения двух точек водоразбора.",
       "technical_specs": {
         "dimensions_from_name": [
           "25 × 1 мм"
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "construction": "двойной с креплением",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-dvoynoy64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: двойной угольник с креплением, внутренняя резьба."
     },
     {
       "sku": "PA280112P",
-      "name": "Планка с водорозетками PPR 25*1/2'' наружняя резьба PRO AQUA, шт",
+      "name": "PP-R Угольник двойной с креплением комбинированный НР Белый 25-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
+      "description": "Двойной комбинированный полипропиленовый угольник PRO AQUA с креплением и наружной резьбой для одновременного настенного подключения двух точек водоразбора.",
       "technical_specs": {
         "dimensions_from_name": [
           "25 × 1 мм"
-        ]
+        ],
+        "material": "PP-R 100 тип 3",
+        "construction": "двойной с креплением",
+        "thread_side": "наружная резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
       },
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-naruzhnoy-dvoynoy-rezboy42/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: двойной угольник с креплением, наружная резьба."
     },
     {
       "sku": "PA24008P",
@@ -5899,73 +5971,127 @@
     },
     {
       "sku": "PA13808",
-      "name": "Угольник переходной 45 градусов внутр./нар.20 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов переходной Н-В Белый 20",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 45 градусов с внутренним и наружным концами для соединения трубопровода и изменения его направления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-45-gradusov-vnutrenniy-naruzhnyy-pp-r87/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 45 градусов Н-В, семейство PA138."
     },
     {
       "sku": "PA13810",
-      "name": "Угольник переходной 45 градусов внутр./нар.25 PRO AQUA, шт",
+      "name": "PP-R Угольник 45 градусов переходной Н-В Белый 25",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 45 градусов с внутренним и наружным концами для соединения трубопровода и изменения его направления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-45-gradusov-vnutrenniy-naruzhnyy-pp-r87/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 45 градусов Н-В, семейство PA138."
     },
     {
       "sku": "PA1371008",
-      "name": "Угольник переходной 90 градусов внутр./внутр.25 - 20 PRO AQUA, шт",
+      "name": "PP-R Угольник переходной 90 градусов Белый 25-20",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов для соединения труб разных диаметров и изменения направления трубопровода.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-pp-r12/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов, серия PA137."
     },
     {
       "sku": "PA1371210",
-      "name": "Угольник переходной 90 градусов внутр./внутр.32 - 25 PRO AQUA, шт",
+      "name": "PP-R Угольник переходной 90 градусов Белый 32-25",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов для соединения труб разных диаметров и изменения направления трубопровода.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-pp-r12/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов, серия PA137."
     },
     {
       "sku": "PA13608P",
-      "name": "Угольник переходной 90 градусов внутр./нар.20 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов переходной Н-В Белый 20",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов с наружным и внутренним концами для подключения трубопровода разного типа.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-vnutrenniy-naruzhnyy-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов Н-В, серия PA136."
     },
     {
       "sku": "PA13610P",
-      "name": "Угольник переходной 90 градусов внутр./нар.25 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов переходной Н-В Белый 25",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов с наружным и внутренним концами для подключения трубопровода разного типа.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-vnutrenniy-naruzhnyy-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов Н-В, серия PA136."
     },
     {
       "sku": "PA13612P",
-      "name": "Угольник переходной 90 градусов внутр./нар.32 PRO AQUA, шт",
+      "name": "PP-R Угольник 90 градусов переходной Н-В Белый 32",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов с наружным и внутренним концами для подключения трубопровода разного типа.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "белый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-vnutrenniy-naruzhnyy-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов Н-В, серия PA136."
     },
     {
       "sku": "PA42009",
@@ -6918,33 +7044,60 @@
     },
     {
       "sku": "PA28008PG",
-      "name": "Водорозетка d 20-1/2'' PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник с креплением комбинированный ВР Серый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для настенного подключения смесителя или другого резьбового элемента к PP-R трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-pp-r9/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник с креплением комбинированный ВР, серия PA280."
     },
     {
       "sku": "PA28108PG",
-      "name": "Водорозетка d 20-1/2'' нар. PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник с креплением комбинированный НР Серый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированный полипропиленовый угольник PRO AQUA с креплением и наружной резьбой для настенного подключения смесителя или другого резьбового элемента к PP-R трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "наружная резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-s-krepleniem-s-naruzhnoy-rezboy-pp-r38/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник с креплением комбинированный НР, серия PA281."
     },
     {
       "sku": "PA28012PG",
-      "name": "Водорозетка d 25-1/2'' PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник с креплением комбинированный ВР Серый 25-1/2",
       "brand": "PRO AQUA",
-      "description": "Водорозетка PRO AQUA PP-R — настенный фитинг с резьбовым выходом для подключения сантехнического оборудования и арматуры к полипропиленовому трубопроводу. Диаметр под пайку и тип резьбы указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для настенного подключения смесителя или другого резьбового элемента к PP-R трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-pp-r9/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: PP-R угольник с креплением комбинированный ВР, серия PA280."
     },
     {
       "sku": "PA15024G",
@@ -11498,13 +11651,22 @@
     },
     {
       "sku": "PA13912G",
-      "name": "Уголок байпасный для смесителя BP20 - 1/2 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Уголок байпасный для смесителя ВР Серый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Фитинг PRO AQUA для соединения и монтажа полипропиленовых трубопроводов. Тип соединения и присоединительные размеры приведены в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Байпасный полипропиленовый уголок PRO AQUA с внутренней резьбой для подключения смесителя и компактного подключения к трубопроводу.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/pp-r-ugolok-polipropilenovyy-baypasnyy-dlya-smesitelya-s-vnutrenney-rezboy8/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: байпасный уголок для смесителя PA13912, серое исполнение."
     },
     {
       "sku": "PA26008PG",
@@ -11781,93 +11943,167 @@
     },
     {
       "sku": "PA280008PG",
-      "name": "Угольник комбинированный с креплением Двойной BP20 - 1/2 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник двойной с креплением комбинированный ВР Серый 20-1/2",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Двойной комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для одновременного настенного подключения двух точек водоразбора.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "construction": "двойной с креплением",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-dvoynoy64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: двойной угольник с креплением, внутренняя резьба."
     },
     {
       "sku": "PA280012PG",
-      "name": "Угольник комбинированный с креплением Двойной BP25 - 1/2 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник двойной с креплением комбинированный ВР Серый 25-1/2",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Двойной комбинированный полипропиленовый угольник PRO AQUA с креплением и внутренней резьбой для одновременного настенного подключения двух точек водоразбора.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "construction": "двойной с креплением",
+        "thread_side": "внутренняя резьба",
+        "insert_material": "латунь CW617N",
+        "seal_material": "EPDM",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+95 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-kombinirovannyy-s-krepleniem-s-vnutrenney-rezboy-dvoynoy64/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: двойной угольник с креплением, внутренняя резьба."
     },
     {
       "sku": "PA13808G",
-      "name": "Угольник переходной 45 градусов внутр./нар.20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов переходной Н-В Серый 20",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 45 градусов с внутренним и наружным концами для соединения трубопровода и изменения его направления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-45-gradusov-vnutrenniy-naruzhnyy-pp-r87/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 45 градусов Н-В, семейство PA138."
     },
     {
       "sku": "PA13810G",
-      "name": "Угольник переходной 45 градусов внутр./нар.25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 45 градусов переходной Н-В Серый 20",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 45 градусов с внутренним и наружным концами для соединения трубопровода и изменения его направления.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "45°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-45-gradusov-vnutrenniy-naruzhnyy-pp-r87/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 45 градусов Н-В, семейство PA138."
     },
     {
       "sku": "PA1371008G",
-      "name": "Угольник переходной 90 градусов внутр./внутр.25 - 20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник переходной 90 градусов Серый 25-20",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов для соединения труб разных диаметров и изменения направления трубопровода.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-pp-r12/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов, серия PA137."
     },
     {
       "sku": "PA1371210G",
-      "name": "Угольник переходной 90 градусов внутр./внутр.32 - 25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник переходной 90 градусов Серый 32-25",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов для соединения труб разных диаметров и изменения направления трубопровода.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-pp-r12/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов, серия PA137."
     },
     {
       "sku": "PA13608PG",
-      "name": "Угольник переходной 90 градусов внутр./нар.20 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов переходной Н-В Серый 20",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов с наружным и внутренним концами для подключения трубопровода разного типа.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-vnutrenniy-naruzhnyy-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов Н-В, серия PA136."
     },
     {
       "sku": "PA13610PG",
-      "name": "Угольник переходной 90 градусов внутр./нар.25 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов переходной Н-В Серый 25",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов с наружным и внутренним концами для подключения трубопровода разного типа.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-vnutrenniy-naruzhnyy-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов Н-В, серия PA136."
     },
     {
       "sku": "PA13612PG",
-      "name": "Угольник переходной 90 градусов внутр./нар.32 PRO AQUA СЕРЫЙ, шт",
+      "name": "PP-R Угольник 90 градусов переходной Н-В Серый 32",
       "brand": "PRO AQUA",
-      "description": "Угольник PRO AQUA PP-R для изменения направления полипропиленового трубопровода. Угол поворота, диаметры и тип резьбового соединения (если предусмотрено) указаны в наименовании.",
-      "technical_specs": {},
-      "manufacturer_url": "https://www.proaqua.pro/catalog/",
+      "description": "Переходной полипропиленовый угольник PRO AQUA под углом 90 градусов с наружным и внутренним концами для подключения трубопровода разного типа.",
+      "technical_specs": {
+        "material": "PP-R 100 тип 3",
+        "angle": "90°",
+        "connection": "Н-В",
+        "working_pressure": "25 бар",
+        "max_working_temperature": "+90 °C",
+        "color": "серый",
+        "standard": "ГОСТ 32415-2013"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/ugolnik-polipropilenovyy-pro-aqua-perekhodnoy-90-gradusov-vnutrenniy-naruzhnyy-pp-r46/",
       "technical_documentation_url": "https://proaquasystems.com/info",
-      "technical_source": "Бренд PRO AQUA указан непосредственно в наименовании исходного товара и подтверждён официальным каталогом производителя; параметры извлечены из наименования."
+      "technical_source": "Официальная карточка PRO AQUA: переходной угольник 90 градусов Н-В, серия PA136."
     },
     {
       "sku": "PA29208G",
