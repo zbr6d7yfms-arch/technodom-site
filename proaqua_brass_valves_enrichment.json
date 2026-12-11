@@ -1,0 +1,566 @@
+{
+  "products": [
+    {
+      "sku": "EWL55-m15x",
+      "name": "VT.051 Кран водоразборный со штуцером  1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран водоразборный со штуцером PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран водоразборный со штуцером",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "EWL55-m20x",
+      "name": "VT.051 Кран водоразборный со штуцером  3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран водоразборный со штуцером PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран водоразборный со штуцером",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL51-f15-f15s",
+      "name": "VT.214 Кран шаровый вн.-вн.  1/2\" Pro Aqua усиленный новой конструкции, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/ВР",
+        "design": "Усиленная конструкция"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL51-f20-f20x",
+      "name": "VT.214 Кран шаровый вн.-вн.  3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL51-f25-f25x",
+      "name": "VT.214 Кран шаровый вн.-вн. 1\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL51-f40-f40x",
+      "name": "VT.214 Кран шаровый вн.-вн. 11/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 11/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "11/2",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL51-f32-f32x",
+      "name": "VT.214 Кран шаровый вн.-вн. 11/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 11/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "11/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL51-f50-f50x",
+      "name": "VT.214 Кран шаровый вн.-вн. 2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL53-m15-f15s",
+      "name": "VT.215 Кран шаровый вн.-нар.  1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL53-m20-f20x",
+      "name": "VT.215 Кран шаровый вн.-нар.  3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL53-m25-f25x",
+      "name": "VT.215 Кран шаровый вн.-нар. 1\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL53-m40-f40x",
+      "name": "VT.215 Кран шаровый вн.-нар. 11/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 11/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "11/2",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL53-m32-f32x",
+      "name": "VT.215 Кран шаровый вн.-нар. 11/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 11/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "11/4",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL53-m50-f50x",
+      "name": "VT.215 Кран шаровый вн.-нар. 2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB63-f15-f15s",
+      "name": "VT.217 Кран шаровый вн.-вн.  1/2\" Pro Aqua усиленный новой конструкции, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/ВР",
+        "design": "Усиленная конструкция"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB63-f20-f20x",
+      "name": "VT.217 Кран шаровый вн.-вн.  3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB63-f25-f25x",
+      "name": "VT.217 Кран шаровый вн.-вн. 1\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB61-m15-f15s",
+      "name": "VT.218 Кран шаровый вн.-нар.  1/2\" Pro Aqua усиленный новой конструкции, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/НР",
+        "design": "Усиленная конструкция"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB61-m25-f25x",
+      "name": "VT.218 Кран шаровый вн.-нар. 1\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB67-m25-m25x",
+      "name": "VT.219 Кран шаровой нар.-нар. 1\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: НР/НР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "НР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB65-m15-f15s",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар.  1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой со сгоном PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой со сгоном",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB65-m20-f20x",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар.  3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой со сгоном PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой со сгоном",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB65-m25-f25x",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар. 1\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой со сгоном PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой со сгоном",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB65-m32-f32x",
+      "name": "VT.227 Кран шаровый со сг. вн.-нар. 11/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой со сгоном PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 11/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой со сгоном",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "11/4",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "EWB69-m15-f15s",
+      "name": "VT.228 Кран шаровой угл.со сг. вн.-нар.  1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой со сгоном PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой со сгоном",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/НР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL59-f15-f15s",
+      "name": "VT.245 Кран шар. с дренажем и воздух. вн.-вн.  1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой с дренажом и воздухоотводчиком PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой с дренажом и воздухоотводчиком",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL59-F20-F20x",
+      "name": "VT.245 Кран шар. с дренажем и воздух. вн.-вн.  3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой с дренажом и воздухоотводчиком PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой с дренажом и воздухоотводчиком",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL61-f15-f15s",
+      "name": "VT.247 Кран шар. для подкл. датчика темп. вн.-вн.  1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой для подключения датчика температуры PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой для подключения датчика температуры",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL61-f20-f20x",
+      "name": "VT.247 Кран шар. для подкл. датчика темп. вн.-вн.  3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой для подключения датчика температуры PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой для подключения датчика температуры",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL55-F20-F20-F20X",
+      "name": "VT.360 Кран шар. трехходовой Г-обр. вн.-вн. 3/4\" PRO AQUA, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой трёхходовой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой трёхходовой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWL57-F20-F20-F20x",
+      "name": "VT.361 Кран шар. трехходовой Т-обр. вн.-вн. 3/4\"  Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой трёхходовой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой трёхходовой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "ESV-m15-m15",
+      "name": "VT.392 Кран шаровой угловой нар.-нар. 1/2х1/2 для сантехприборов  Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой угловой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: НР/НР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой угловой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "НР/НР",
+        "handle_color": "Флажковая"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "EWL57-m15s",
+      "name": "VT.430 Кран сливной дренажный с патрубком для шланга 1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран сливной дренажный PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран сливной дренажный",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB71-F15-F15X",
+      "name": "VT.807 Кран шаровой для подключения  манометра 1/2\"вн. -1/2\"вн.  Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой для подключения манометра PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой для подключения манометра",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB69-F15-F15s",
+      "name": "Кран шаровой с накидной гайкой, вн.-вн. 1/2\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой с накидной гайкой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой с накидной гайкой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB69-F20-F20x",
+      "name": "Кран шаровой с накидной гайкой, вн.-вн. 3/4\" Pro Aqua, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой с накидной гайкой PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/ВР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой с накидной гайкой",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/ВР"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "MBV-m15-f15",
+      "name": "Кран шаровый мини вн-нар. 1/2  Pro Aqua , шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой мини PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Номинальный размер: 1/2. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой мини",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "1/2"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    },
+    {
+      "sku": "FWB65-m20-f20xw",
+      "name": "Кран шаровый со сг. вн.-нар.  3/4\" Pro Aqua, белая ручка, шт",
+      "brand": "PRO AQUA",
+      "description": "Кран шаровой со сгоном PRO AQUA. Запорная арматура с латунным корпусом и резьбовым присоединением. Исполнение соединений: ВР/НР. Номинальный размер: 3/4. Назначение и комплектация соответствуют наименованию изделия.",
+      "technical_specs": {
+        "product_type": "Кран шаровой со сгоном",
+        "body_material": "Латунь",
+        "connection_type": "Резьбовое",
+        "nominal_size_inch": "3/4",
+        "thread_connection": "ВР/НР",
+        "handle_color": "Белая"
+      },
+      "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/",
+      "technical_source": "Официальный каталог латунной группы PRO AQUA 2025 и карточки шаровых кранов производителя. Материал корпуса — латунь; специальные исполнения и тип резьбовых подключений указаны по официальному ассортименту и точному наименованию SKU. https://www.proaqua.pro/techinformation/catalogs/ ; https://www.proaqua.pro/catalog/armatura/sharovye-krany/"
+    }
+  ]
+}
