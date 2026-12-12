@@ -957,17 +957,131 @@
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer-profi-bm-500-bi5008080150-profi-bm-500-bi5008080150-12-sektsii-radiator-bimetallicheskiy-ral9/",
       "technical_source": "Официальная карточка ROMMER с точным артикулом RBM-1210-050012: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer-profi-bm-500-bi5008080150-profi-bm-500-bi5008080150-12-sektsii-radiator-bimetallicheskiy-ral9/. Для артикула RBM-1210-050008 в исходной очереди также была отдельная строка «УЦЕНКА» с тем же SKU; это не отдельная модель, объединено в одну карточку товара. "
+    },
+    {
+      "sku": "RBM-1210-035012",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор биметаллический ROMMER Profi BM 350, 12 секций, боковое подключение",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 12 секций, боковое подключение. Характеристики приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "биметалл",
+        "series": "PROFI BM",
+        "sections": 12,
+        "length_mm": 960,
+        "height_mm": 418,
+        "depth_mm": 80,
+        "center_distance_mm": 350,
+        "working_pressure_atm": 20,
+        "max_coolant_temperature_c": 110,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "heat_output_w": 1428,
+        "section_volume_l": 0.18,
+        "pressure_test_mpa": 3.6,
+        "color": "белый RAL 9016",
+        "finish": "глянцевое",
+        "recommended_area_m2": 17,
+        "net_weight_kg": 15.6
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-12-sektsiy-radiator-bimetallicheskiy-ral9/",
+      "technical_source": "Официальная карточка ROMMER: точный артикул RBM-1210-035012 и параметры модели."
+    },
+    {
+      "sku": "RRS-2010-113120",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/1200, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 1200 мм, боковое подключение. Характеристики приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 1200,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1015,
+        "pressure_test_mpa": 1.5,
+        "color": "белый",
+        "finish": "глянцевое",
+        "recommended_area_m2": 12,
+        "net_weight_kg": 10.4,
+        "construction": "панельный",
+        "manufacturing_technology": "штамповка"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001200-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "technical_source": "Официальная карточка ROMMER содержит точный артикул RRS-2010-113120 и параметры модели. В прайсе TECHNODOM указана теплоотдача 915 Вт; производитель указывает 1015 Вт. В enrichment сохранено значение производителя, расхождение отмечено."
+    },
+    {
+      "sku": "RRS-2010-113130",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/1300, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 1300 мм, боковое подключение. Характеристики приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 1300,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1099,
+        "color": "белый",
+        "recommended_area_m2": 10,
+        "construction": "панельный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001300-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "technical_source": "Официальная карточка ROMMER содержит точный артикул RRS-2010-113130 и параметры модели. В прайсе TECHNODOM указана теплоотдача 992 Вт; производитель указывает 1099 Вт. В enrichment сохранено значение производителя, расхождение отмечено."
+    },
+    {
+      "sku": "RRS-2010-113140",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/1400, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 1400 мм, боковое подключение. Характеристики приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 1400,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1184,
+        "pressure_test_mpa": 1.5,
+        "color": "белый",
+        "finish": "глянцевое",
+        "recommended_area_m2": 14,
+        "net_weight_kg": 11.9,
+        "construction": "панельный",
+        "manufacturing_technology": "штамповка"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001400-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "technical_source": "Официальная карточка ROMMER содержит точный артикул RRS-2010-113140 и параметры модели. В прайсе TECHNODOM указана теплоотдача 1069 Вт; производитель указывает 1184 Вт. В enrichment сохранено значение производителя, расхождение отмечено."
     }
   ],
   "review_queue": [
     {
       "sku": "RAL-3210-020006",
       "source_name": "Радиатор алюминиевый ROMMER Plus 200/100   6 секций, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RBM-1210-035012",
-      "source_name": "Радиатор биметалл ROMMER Profi BM 350/80 12 секций, шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
@@ -978,21 +1092,6 @@
     {
       "sku": "RRS-2010-113110",
       "source_name": "ROMMER 11/300/1100 радиатор стальной  боковое подкл. Compact 838Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RRS-2010-113120",
-      "source_name": "ROMMER 11/300/1200 радиатор стальной  боковое подкл. Compact 915Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RRS-2010-113130",
-      "source_name": "ROMMER 11/300/1300 радиатор стальной  боковое подкл. Compact 992Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RRS-2010-113140",
-      "source_name": "ROMMER 11/300/1400 радиатор стальной  боковое подкл. Compact 1069Вт, шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
