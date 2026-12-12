@@ -17312,6 +17312,35 @@
       "technical_source": "Официальная карточка ROMMER с точным артикулом RBM-1210-050008: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_500/rommer-profi-bm-500-bi5008080150-profi-bm-500-bi5008080150-8-sektsii-radiator-bimetallicheskiy-ral90/. Для артикула RBM-1210-050008 в исходной очереди также была отдельная строка «УЦЕНКА» с тем же SKU; это не отдельная модель, объединено в одну карточку товара. ",
       "source_name": "Радиатор биметалл ROMMER Profi BM 500/80  8 секций УЦЕНКА!!!, шт",
       "image": "https://www.rommer.ru/upload/iblock/6ae/kio2uuu1yit8sfpcal52fn6nj943cg0l/RG008P0CKOGJKJ.webp"
+    },
+    {
+      "sku": "RRS-2020-223230.-1",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор стальной панельный ROMMER Ventil 22/300/3000, нижнее правое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии VENTIL, тип 22, высота 300 мм, длина 3000 мм, нижнее правое подключение. Артикул производителя RRS-2020-223300. Основные характеристики сверены с официальной карточкой ROMMER.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "VENTIL",
+        "radiator_type": "22 (100 мм)",
+        "height_mm": 300,
+        "length_mm": 3000,
+        "depth_mm": 100,
+        "center_distance_mm": 50,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "нижнее правое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 4631,
+        "color": "белый",
+        "construction": "панельная",
+        "pressure_test_atm": 13.5,
+        "format": "горизонтальный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "technical_source": "Официальная карточка ROMMER для артикула RRS-2020-223300 подтверждает модель Ventil 22/300/3000, стальную панельную конструкцию, нижнее правое подключение, рабочее давление 10 атм, максимальную температуру 120 °C и теплоотдачу 4631 Вт: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "source_name": "ROMMER 22/300/3000 радиатор стальной  нижнее правое подкл. Ventil 4224Вт, шт"
     }
   ],
   "review_queue": []
