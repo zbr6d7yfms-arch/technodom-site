@@ -7638,7 +7638,9 @@
     {
       "sku": "RRS-2010-113300",
       "source_name": "ROMMER 11/300/3000 радиатор стальной  боковое подкл. Compact 2288Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
+      "reason": "Проверена официальная карточка ROMMER для формата 11/300/3000: найден Ventil с нижним правым подключением, но его официальный артикул RRS-2020-113300, а не RRS-2010-113300 из исходного каталога. Теплоотдача на официальной странице — 2537 Вт, тогда как исходное наименование указывает Compact 2288 Вт. Это другая серия и другой артикул; переносить характеристики или фотографию на RRS-2010-113300 нельзя. Требуется отдельное подтверждение точного артикула производителя.",
+      "verification_status": "manual_review_required",
+      "official_reference": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_11_tip/rommer_stalnye_panelnye_radiatory_ventil_11_tip_vysota_300/rommer-113003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/"
     },
     {
       "sku": "RRS-2010-303100",
