@@ -1165,11 +1165,15 @@
         "thread_size_in": 0.5,
         "heat_output_w": 846,
         "color": "белый",
-        "recommended_area_m2": 7.5,
-        "construction": "панельный"
+        "recommended_area_m2": 10,
+        "construction": "панельный",
+        "depth_mm": 65,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "pressure_test_mpa": 1.5
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001000-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
-      "technical_source": "Официальная карточка ROMMER содержит точный артикул RRS-2010-113100, длину 1000 мм, высоту 300 мм, межосевое расстояние 249 мм, тип 11, стальной панельный корпус, боковое подключение и теплоотдачу 846 Вт. В прайсе TECHNODOM указано 761 Вт; расхождение отмечено, внесено значение производителя.",
+      "technical_source": "Официальная карточка ROMMER содержит точный артикул RRS-2010-113100. Подтверждены длина 1000 мм, высота 300 мм, глубина 65 мм, межосевое расстояние 249 мм, рабочее давление 10 атм, максимальная температура 120 °C, опрессовочное давление 1,5 МПа, теплоотдача 846 Вт и рекомендуемая площадь 10 м². В прайсе TECHNODOM указана теплоотдача 761 Вт; производитель указывает 846 Вт.",
       "source_name": "ROMMER 11/300/1000 радиатор стальной  боковое подкл. Compact 761Вт, шт"
     },
     {
