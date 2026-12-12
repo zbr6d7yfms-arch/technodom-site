@@ -10636,6 +10636,45 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_uglovoj.html",
       "technical_source": "Официальная карточка VALTEC: точный артикул VT.502.NA.04 и размер 1/2″ прямо указаны производителем; конструкция и материалы описаны на той же странице. https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_uglovoj.html"
+    },
+    {
+      "sku": "VT.085.N.0507",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления мембранный регулируемый VALTEC VT.085.N, 3/4″",
+      "description": "Мембранный редуктор давления прямого действия для систем водоснабжения и отопления, а также трубопроводов со сжатыми газами и неагрессивными жидкостями. Демпферная камера обеспечивает стабильность выходного давления; конструкция без трущихся деталей менее чувствительна к качеству воды. Диапазон настройки 1–7 бар, заводская настройка 3 бар, номинальное давление 25 бар.",
+      "technical_specs": {
+        "size": "3/4″",
+        "thread_size": "3/4″",
+        "type": "мембранный",
+        "adjustment_range_bar": "1–7",
+        "factory_setting_bar": 3,
+        "nominal_pressure_bar": 25,
+        "damper_chamber": true
+      },
+      "manufacturer_url": "https://www.valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_reguliruemyj_membrannyj_vt085n.html",
+      "technical_source": "Официальная англоязычная карточка производителя VALTEC/Valtec S.r.l. прямо перечисляет точный артикул и размер; технические характеристики приведены в описании серии. https://www.valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_reguliruemyj_membrannyj_vt085n.html"
+    },
+    {
+      "sku": "VT.088.N.0455SM",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC VT.088.N, 1/2″, без манометра",
+      "description": "Поршневой редуктор давления прямого действия для систем холодного и горячего водоснабжения, сжатого воздуха и технологических трубопроводов. Исполнение с присоединительным размером 1/2″ поставляется без манометра. Номинальное давление 16 бар, максимальная температура рабочей среды 130 °C, диапазон регулирования 1–5,5 бар, заводская настройка 3 бар.",
+      "technical_specs": {
+        "size": "1/2″",
+        "thread_size": "1/2″",
+        "type": "поршневой",
+        "pressure_gauge": false,
+        "nominal_pressure_bar": 16,
+        "max_working_temperature_c": 130,
+        "adjustment_range_bar": "1–5.5",
+        "factory_setting_bar": 3
+      },
+      "manufacturer_url": "https://www.valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_s_manometrom_vt088n.html",
+      "technical_source": "Официальная англоязычная карточка производителя VALTEC/Valtec S.r.l. прямо перечисляет точный артикул и размер; технические характеристики приведены в описании серии. https://www.valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_s_manometrom_vt088n.html"
     }
   ],
   "review_queue": [
@@ -10670,14 +10709,6 @@
     {
       "sku": "VT.327.N.06",
       "reason": "Точный артикул серии VT.327 с полусгоном не удалось подтвердить по доступной официальной карточке VALTEC; требуется дополнительная сверка."
-    },
-    {
-      "sku": "VT.085.N.0507",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.088.N.0455SM",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
     }
   ]
 }
