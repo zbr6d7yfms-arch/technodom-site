@@ -10616,6 +10616,26 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_vt502n.html",
       "technical_source": "Официальная карточка VALTEC: точный артикул VT.502.N.04, размер 1/2″ и описание исполнения прямо указаны производителем. https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_vt502n.html"
+    },
+    {
+      "sku": "VT.502.NA.04",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Воздухоотводчик автоматический угловой VALTEC VT.502.NA, 1/2″",
+      "description": "Автоматический угловой поплавковый воздухоотводчик с рычажным исполнительным механизмом для удаления воздуха из систем отопления и водоснабжения. Корпусные детали выполнены из сантехнической латуни с никелевым покрытием. Присоединение — наружная резьба 1/2″; патрубок расположен сбоку, выпускной канал — сверху. Ремонтопригодная конструкция с подпружиненной площадкой золотника.",
+      "technical_specs": {
+        "thread_size": "1/2″",
+        "connection": "наружная резьба",
+        "construction": "угловой, поплавковый",
+        "actuation": "рычажный механизм",
+        "body_material": "латунь с никелевым покрытием",
+        "connection_position": "боковое",
+        "air_outlet_position": "верхнее",
+        "serviceable": true
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_uglovoj.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул VT.502.NA.04 и размер 1/2″ прямо указаны производителем; конструкция и материалы описаны на той же странице. https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_uglovoj.html"
     }
   ],
   "review_queue": [
@@ -10650,10 +10670,6 @@
     {
       "sku": "VT.327.N.06",
       "reason": "Точный артикул серии VT.327 с полусгоном не удалось подтвердить по доступной официальной карточке VALTEC; требуется дополнительная сверка."
-    },
-    {
-      "sku": "VT.502.NA.04",
-      "reason": "Артикул углового воздухоотводчика VT.502.NA.04 не подтвержден официальной карточкой VALTEC. Не подменять его на VT.502.NH.04."
     },
     {
       "sku": "VT.085.N.0507",
