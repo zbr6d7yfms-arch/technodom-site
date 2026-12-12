@@ -7460,6 +7460,108 @@
       "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002100-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
       "source_name": "ROMMER 33/300/2100 радиатор стальной панельный нижнее правое подключение Ventil, шт"
+    },
+    {
+      "sku": "RRS-2020-335040",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор стальной панельный ROMMER Ventil 33/500/400, нижнее правое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии Ventil, тип 33, высота 500 мм, длина 400 мм. Нижнее правое подключение. Предназначен для водяных систем отопления; характеристики указаны по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "VENTIL",
+        "radiator_type": "33 (155 мм)",
+        "height_mm": 500,
+        "length_mm": 400,
+        "depth_mm": 157,
+        "center_distance_mm": 50,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "нижнее правое",
+        "thread_size_in": 0.5,
+        "color": "белый",
+        "construction": "панельная",
+        "manufacturing_technology": "штамповка",
+        "heat_output_w": 1352,
+        "recommended_area_sqm": 16,
+        "pressure_test_mpa": 1.5,
+        "net_weight_kg": 18.15,
+        "format": "вертикальный"
+      },
+      "official_heat_output_w": 1352,
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_500/rommer-33500400-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_500/rommer-33500400-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
+      "source_name": "ROMMER 33/500/400 радиатор стальной панельный нижнее правое подключение Ventil, шт"
+    },
+    {
+      "sku": "RRS-2020-335060",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор стальной панельный ROMMER Ventil 33/500/600, нижнее правое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии Ventil, тип 33, высота 500 мм, длина 600 мм. Нижнее правое подключение. Предназначен для водяных систем отопления; характеристики указаны по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "VENTIL",
+        "radiator_type": "33 (155 мм)",
+        "height_mm": 500,
+        "length_mm": 600,
+        "depth_mm": 157,
+        "center_distance_mm": 50,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "нижнее правое",
+        "thread_size_in": 0.5,
+        "color": "белый",
+        "construction": "панельная",
+        "manufacturing_technology": "штамповка",
+        "heat_output_w": 2027,
+        "recommended_area_sqm": 24,
+        "pressure_test_mpa": 1.5,
+        "net_weight_kg": 26.18,
+        "format": "горизонтальный"
+      },
+      "official_heat_output_w": 2027,
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_500/rommer-33500600-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_500/rommer-33500600-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
+      "source_name": "ROMMER 33/500/600 радиатор стальной панельный нижнее правое подключение Ventil, шт"
+    },
+    {
+      "sku": "RRS-2020-335100",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор стальной панельный ROMMER Ventil 33/500/1000, нижнее правое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии Ventil, тип 33, высота 500 мм, длина 1000 мм. Нижнее правое подключение. Предназначен для водяных систем отопления; характеристики указаны по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "VENTIL",
+        "radiator_type": "33 (155 мм)",
+        "height_mm": 500,
+        "length_mm": 1000,
+        "depth_mm": 157,
+        "center_distance_mm": 50,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "нижнее правое",
+        "thread_size_in": 0.5,
+        "color": "белый",
+        "construction": "панельная",
+        "manufacturing_technology": "штамповка",
+        "heat_output_w": 3379,
+        "recommended_area_sqm": 40,
+        "pressure_test_mpa": 1.5,
+        "net_weight_kg": 42.37,
+        "format": "горизонтальный"
+      },
+      "official_heat_output_w": 3379,
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_500/rommer-335001000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_500/rommer-335001000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
+      "source_name": "ROMMER 33/500/1000 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     }
   ],
   "review_queue": [
@@ -8909,11 +9011,6 @@
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
-      "sku": "RRS-2020-335100",
-      "source_name": "ROMMER 33/500/1000 радиатор стальной панельный нижнее правое подключение Ventil, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
       "sku": "RRS-2020-335110",
       "source_name": "ROMMER 33/500/1100 радиатор стальной панельный нижнее правое подключение Ventil, шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
@@ -9004,18 +9101,8 @@
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
-      "sku": "RRS-2020-335040",
-      "source_name": "ROMMER 33/500/400 радиатор стальной панельный нижнее правое подключение Ventil, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
       "sku": "RRS-2020-335050",
       "source_name": "ROMMER 33/500/500 радиатор стальной панельный нижнее правое подключение Ventil, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RRS-2020-335060",
-      "source_name": "ROMMER 33/500/600 радиатор стальной панельный нижнее правое подключение Ventil, шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
