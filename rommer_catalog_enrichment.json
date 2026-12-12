@@ -15650,12 +15650,12 @@
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1000, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1000 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1000, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1000 мм, боковое универсальное подключение. Номинальная теплоотдача 1413 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1000,
         "depth_mm": 157,
@@ -15666,24 +15666,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1413
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1000 мм; теплоотдача при Δ70 — 1.413 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1000 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303110",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1100, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1100 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1100, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1100 мм, боковое универсальное подключение. Номинальная теплоотдача 1555 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1100,
         "depth_mm": 157,
@@ -15694,24 +15695,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1555
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1100 мм; теплоотдача при Δ70 — 1.555 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1100 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303120",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1200, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1200 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1200, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1200 мм, боковое универсальное подключение. Номинальная теплоотдача 1696 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1200,
         "depth_mm": 157,
@@ -15722,24 +15724,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1696
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1200 мм; теплоотдача при Δ70 — 1.696 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1200 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303130",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1300, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1300 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1300, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1300 мм, боковое универсальное подключение. Номинальная теплоотдача 1837 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1300,
         "depth_mm": 157,
@@ -15750,24 +15753,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1837
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1300 мм; теплоотдача при Δ70 — 1.837 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1300 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303140",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1400, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1400 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1400, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1400 мм, боковое универсальное подключение. Номинальная теплоотдача 1979 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1400,
         "depth_mm": 157,
@@ -15778,24 +15782,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1979
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1400 мм; теплоотдача при Δ70 — 1.979 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1400 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303150",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1500, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1500 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1500, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1500 мм, боковое универсальное подключение. Номинальная теплоотдача 2120 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1500,
         "depth_mm": 157,
@@ -15806,24 +15811,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2120
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1500 мм; теплоотдача при Δ70 — 2.12 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1500 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303160",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1600, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1600 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1600, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1600 мм, боковое универсальное подключение. Номинальная теплоотдача 2261 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1600,
         "depth_mm": 157,
@@ -15834,24 +15840,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2261
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1600 мм; теплоотдача при Δ70 — 2.261 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1600 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303170",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1700, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1700 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1700, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1700 мм, боковое универсальное подключение. Номинальная теплоотдача 2403 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1700,
         "depth_mm": 157,
@@ -15862,24 +15869,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2403
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1700 мм; теплоотдача при Δ70 — 2.403 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1700 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303180",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1800, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1800 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1800, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1800 мм, боковое универсальное подключение. Номинальная теплоотдача 2544 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1800,
         "depth_mm": 157,
@@ -15890,24 +15898,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2544
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1800 мм; теплоотдача при Δ70 — 2.544 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1800 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303190",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/1900, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 1900 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/1900, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 1900 мм, боковое универсальное подключение. Номинальная теплоотдача 2685 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 1900,
         "depth_mm": 157,
@@ -15918,24 +15927,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2685
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 1900 мм; теплоотдача при Δ70 — 2.685 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/1900 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303200",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2000, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2000 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2000, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2000 мм, боковое универсальное подключение. Номинальная теплоотдача 2827 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2000,
         "depth_mm": 157,
@@ -15946,24 +15956,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2827
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2000 мм; теплоотдача при Δ70 — 2.827 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2000 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303210",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2100, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2100 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2100, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2100 мм, боковое универсальное подключение. Номинальная теплоотдача 2968 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2100,
         "depth_mm": 157,
@@ -15974,24 +15985,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2968
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2100 мм; теплоотдача при Δ70 — 2.968 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2100 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303220",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2200, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2200 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2200, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2200 мм, боковое универсальное подключение. Номинальная теплоотдача 3109 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2200,
         "depth_mm": 157,
@@ -16002,24 +16014,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3109
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2200 мм; теплоотдача при Δ70 — 3.109 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2200 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303230",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2300, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2300 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2300, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2300 мм, боковое универсальное подключение. Номинальная теплоотдача 3251 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2300,
         "depth_mm": 157,
@@ -16030,24 +16043,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3251
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2300 мм; теплоотдача при Δ70 — 3.251 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2300 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303240",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2400, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2400 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2400, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2400 мм, боковое универсальное подключение. Номинальная теплоотдача 3392 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2400,
         "depth_mm": 157,
@@ -16058,24 +16072,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3392
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2400 мм; теплоотдача при Δ70 — 3.392 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2400 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303250",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2500, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2500 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2500, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2500 мм, боковое универсальное подключение. Номинальная теплоотдача 3534 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2500,
         "depth_mm": 157,
@@ -16086,24 +16101,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3534
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2500 мм; теплоотдача при Δ70 — 3.534 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2500 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303260",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2600, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2600 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2600, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2600 мм, боковое универсальное подключение. Номинальная теплоотдача 3675 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2600,
         "depth_mm": 157,
@@ -16114,24 +16130,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3675
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2600 мм; теплоотдача при Δ70 — 3.675 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2600 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303280",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/2800, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 2800 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/2800, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 2800 мм, боковое универсальное подключение. Номинальная теплоотдача 3958 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 2800,
         "depth_mm": 157,
@@ -16142,24 +16159,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3958
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 2800 мм; теплоотдача при Δ70 — 3.958 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/2800 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303300",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/3000, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 3000 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/3000, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 3000 мм, боковое универсальное подключение. Номинальная теплоотдача 4240 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 3000,
         "depth_mm": 157,
@@ -16170,24 +16188,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 4240
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 3000 мм; теплоотдача при Δ70 — 4.24 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/3000 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303040",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/400, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 400 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/400, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 400 мм, боковое универсальное подключение. Номинальная теплоотдача 565 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 400,
         "depth_mm": 157,
@@ -16198,24 +16217,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 565
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 400 мм; теплоотдача при Δ70 — 0.565 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/400 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303050",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/500, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 500 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/500, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 500 мм, боковое универсальное подключение. Номинальная теплоотдача 707 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 500,
         "depth_mm": 157,
@@ -16226,24 +16246,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 707
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 500 мм; теплоотдача при Δ70 — 0.707 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/500 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303060",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/600, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 600 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/600, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 600 мм, боковое универсальное подключение. Номинальная теплоотдача 848 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 600,
         "depth_mm": 157,
@@ -16254,24 +16275,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 848
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 600 мм; теплоотдача при Δ70 — 0.848 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/600 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303070",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/700, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 700 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/700, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 700 мм, боковое универсальное подключение. Номинальная теплоотдача 989 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 700,
         "depth_mm": 157,
@@ -16282,24 +16304,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 989
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 700 мм; теплоотдача при Δ70 — 0.989 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/700 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303080",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/800, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 800 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/800, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 800 мм, боковое универсальное подключение. Номинальная теплоотдача 1131 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 800,
         "depth_mm": 157,
@@ -16310,24 +16333,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1131
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 800 мм; теплоотдача при Δ70 — 1.131 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/800 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-303090",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/300/900, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 300 мм, длина 900 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/300/900, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 300 мм, длина 900 мм, боковое универсальное подключение. Номинальная теплоотдача 1272 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 300,
         "length_mm": 900,
         "depth_mm": 157,
@@ -16338,24 +16362,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1272
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 300 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 300 мм, длина 900 мм; теплоотдача при Δ70 — 1.272 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/300/900 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305100",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/1000, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 1000 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/1000, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 1000 мм, боковое универсальное подключение. Номинальная теплоотдача 2028 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 1000,
         "depth_mm": 157,
@@ -16366,24 +16391,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2028
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1000 мм; теплоотдача при Δ70 — 2.028 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/1000 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305110",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/1100, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 1100 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/1100, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 1100 мм, боковое универсальное подключение. Номинальная теплоотдача 2231 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 1100,
         "depth_mm": 157,
@@ -16394,24 +16420,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2231
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1100 мм; теплоотдача при Δ70 — 2.231 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/1100 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305120",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/1200, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 1200 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/1200, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 1200 мм, боковое универсальное подключение. Номинальная теплоотдача 2433 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 1200,
         "depth_mm": 157,
@@ -16422,24 +16449,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 2433
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1200 мм; теплоотдача при Δ70 — 2.433 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/1200 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305160",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/1600, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 1600 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/1600, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 1600 мм, боковое универсальное подключение. Номинальная теплоотдача 3244 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 1600,
         "depth_mm": 157,
@@ -16450,24 +16478,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3244
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1600 мм; теплоотдача при Δ70 — 3.244 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/1600 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305170",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/1700, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 1700 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/1700, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 1700 мм, боковое универсальное подключение. Номинальная теплоотдача 3447 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 1700,
         "depth_mm": 157,
@@ -16478,24 +16507,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3447
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1700 мм; теплоотдача при Δ70 — 3.447 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/1700 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305180",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/1800, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 1800 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/1800, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 1800 мм, боковое универсальное подключение. Номинальная теплоотдача 3650 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 1800,
         "depth_mm": 157,
@@ -16506,24 +16536,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3650
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1800 мм; теплоотдача при Δ70 — 3.65 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/1800 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305190",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/1900, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 1900 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/1900, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 1900 мм, боковое универсальное подключение. Номинальная теплоотдача 3853 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 1900,
         "depth_mm": 157,
@@ -16534,24 +16565,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 3853
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1900 мм; теплоотдача при Δ70 — 3.853 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/1900 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305200",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2000, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2000 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2000, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2000 мм, боковое универсальное подключение. Номинальная теплоотдача 4056 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2000,
         "depth_mm": 157,
@@ -16562,24 +16594,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 4056
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2000 мм; теплоотдача при Δ70 — 4.056 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2000 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305210",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2100, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2100 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2100, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2100 мм, боковое универсальное подключение. Номинальная теплоотдача 4258 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2100,
         "depth_mm": 157,
@@ -16590,24 +16623,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 4258
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2100 мм; теплоотдача при Δ70 — 4.258 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2100 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305220",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2200, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2200 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2200, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2200 мм, боковое универсальное подключение. Номинальная теплоотдача 4461 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2200,
         "depth_mm": 157,
@@ -16618,24 +16652,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 4461
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2200 мм; теплоотдача при Δ70 — 4.461 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2200 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305230",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2300, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2300 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2300, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2300 мм, боковое универсальное подключение. Номинальная теплоотдача 4664 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2300,
         "depth_mm": 157,
@@ -16646,24 +16681,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 4664
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2300 мм; теплоотдача при Δ70 — 4.664 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2300 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305240",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2400, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2400 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2400, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2400 мм, боковое универсальное подключение. Номинальная теплоотдача 4867 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2400,
         "depth_mm": 157,
@@ -16674,24 +16710,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 4867
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2400 мм; теплоотдача при Δ70 — 4.867 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2400 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305250",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2500, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2500 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2500, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2500 мм, боковое универсальное подключение. Номинальная теплоотдача 5069 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2500,
         "depth_mm": 157,
@@ -16702,24 +16739,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 5069
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2500 мм; теплоотдача при Δ70 — 5.069 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2500 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305260",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2600, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2600 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2600, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2600 мм, боковое универсальное подключение. Номинальная теплоотдача 5272 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2600,
         "depth_mm": 157,
@@ -16730,24 +16768,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 5272
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2600 мм; теплоотдача при Δ70 — 5.272 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2600 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305280",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/2800, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 2800 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/2800, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 2800 мм, боковое универсальное подключение. Номинальная теплоотдача 5678 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 2800,
         "depth_mm": 157,
@@ -16758,24 +16797,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 5678
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 2800 мм; теплоотдача при Δ70 — 5.678 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/2800 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305300",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/3000, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 3000 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/3000, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 3000 мм, боковое универсальное подключение. Номинальная теплоотдача 6083 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 3000,
         "depth_mm": 157,
@@ -16786,24 +16826,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 6083
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 3000 мм; теплоотдача при Δ70 — 6.083 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/3000 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305040",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/400, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 400 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/400, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 400 мм, боковое универсальное подключение. Номинальная теплоотдача 811 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 400,
         "depth_mm": 157,
@@ -16814,24 +16855,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 811
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 400 мм; теплоотдача при Δ70 — 0.811 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/400 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305050",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/500, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 500 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/500, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 500 мм, боковое универсальное подключение. Номинальная теплоотдача 1014 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 500,
         "depth_mm": 157,
@@ -16842,24 +16884,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1014
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 500 мм; теплоотдача при Δ70 — 1.014 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/500 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305060",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/600, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 600 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/600, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 600 мм, боковое универсальное подключение. Номинальная теплоотдача 1217 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 600,
         "depth_mm": 157,
@@ -16870,24 +16913,25 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1217
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 600 мм; теплоотдача при Δ70 — 1.217 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/600 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-305080",
       "brand": "ROMMER",
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
-      "name": "Радиатор стальной панельный ROMMER Compact Hygiene 30/500/800, боковое подключение",
-      "description": "Стальной панельный радиатор ROMMER Compact Hygiene тип 30, высота 500 мм, длина 800 мм, боковое универсальное подключение. Базовые характеристики подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "name": "Радиатор стальной панельный ROMMER Compact 30/500/800, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 30, высота 500 мм, длина 800 мм, боковое универсальное подключение. Номинальная теплоотдача 1622 Вт при температурном напоре Δ70 подтверждена официальным паспортом ROMMER.",
       "technical_specs": {
         "material": "сталь",
         "series": "COMPACT",
-        "radiator_type": "30 (Hygiene)",
+        "radiator_type": "30 (155 мм)",
         "height_mm": 500,
         "length_mm": 800,
         "depth_mm": 157,
@@ -16898,12 +16942,13 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "heat_output_w": 1622
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 30 и высоту 500 мм; каталог определяет тип 30 как Hygiene и приводит общие характеристики и присоединительные размеры. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 800 мм; теплоотдача при Δ70 — 1.622 кВт. Код артикула подтверждает исполнение COMPACT с боковым подключением. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf",
       "source_name": "ROMMER 30/500/800 радиатор стальной панельный боковое подключение Compact, шт",
-      "image": null
+      "image": "https://www.rommer.ru/upload/iblock/001/df9el21ug25j2g0uoipjq6rcc8psdg4d/RG008U5OEEK2FB.jpg"
     },
     {
       "sku": "RRS-2010-113300",
