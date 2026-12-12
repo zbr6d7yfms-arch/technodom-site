@@ -2744,10 +2744,11 @@
         "recommended_area_sqm": 9,
         "color": "белый",
         "construction": "панельный",
-        "mounting": "настенный"
+        "mounting": "настенный",
+        "net_weight_kg": 9.5
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_21_tip/rommer_stalnye_panelnye_radiatory_compact_21_tip_vysota_300/rommer-21300600-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
-      "technical_source": "Официальная карточка ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_21_tip/rommer_stalnye_panelnye_radiatory_compact_21_tip_vysota_300/rommer-21300600-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "technical_source": "Официальная карточка ROMMER для артикула RRS-2010-213060: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_21_tip/rommer_stalnye_panelnye_radiatory_compact_21_tip_vysota_300/rommer-21300600-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/. Подтверждены: длина 600 мм, глубина 68 мм, высота 300 мм, межосевое расстояние 249 мм, рабочее давление 10 атм, максимальная температура 120 °C, теплоотдача 699 Вт, рекомендуемая площадь 9 м², масса нетто 9,5 кг, сталь, тип 21 (70 мм), боковое подключение.",
       "image": "https://www.rommer.ru/upload/iblock/0b3/1f80g3lug1sezssqgjus87u3r3ab1647/RG008TBJN0BA87.jpg",
       "official_heat_output_w": 699,
       "source_heat_output_w": 685
