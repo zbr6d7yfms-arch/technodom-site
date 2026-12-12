@@ -14154,7 +14154,7 @@
     {
       "sku": "RRS-2020-303220",
       "source_name": "ROMMER 30/300/2200 радиатор стальной панельный нижнее правое подключение Ventil, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
+      "reason": "Проверена официальная карточка ROMMER для типоразмера Ventil Hygiene 30/300/2200, но найденная карточка относится к левому нижнему подключению и имеет артикул RRS-2021-303220. В исходной позиции указан RRS-2020-303220 — правое нижнее подключение. Совпадает типоразмер, но отличается код артикула/сторона подключения; нельзя переносить фото и индивидуальные характеристики с левой модели. Прямая проверка предполагаемой правой карточки не подтвердила доступность страницы. Официальная карточка аналога (НЕ использовать как источник данных для этой позиции): https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_300/rommer-rrs2021303220-rommer-303002200-l-radiator-stalnoy-panelnyy-nizhnee-levoe-podklyuchenie-ventil/"
     },
     {
       "sku": "RRS-2020-303230",
