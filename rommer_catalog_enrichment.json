@@ -1246,34 +1246,149 @@
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001700-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
       "technical_source": "Официальная карточка ROMMER содержит точный артикул RRS-2010-113170 и параметры модели. В прайсе TECHNODOM указана теплоотдача 1300 Вт; производитель указывает 1437 Вт. В enrichment сохранено значение производителя, расхождение отмечено."
-    }
-  ],
-  "review_queue": [
+    },
     {
       "sku": "RRS-2010-113180",
-      "source_name": "ROMMER 11/300/1800 радиатор стальной  боковое подкл. Compact 1377Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/1800, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 1800 мм, боковое подключение. Теплоотдача и параметры модели приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 1800,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1522,
+        "color": "белый",
+        "recommended_area_m2": 13.6,
+        "construction": "панельный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001800-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "image_url": "https://www.rommer.ru/upload/iblock/e34/2x4a60k4ktps3qfy835tr8deiqp8uvon/RG0090304DAE5C.jpg",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2010-113180, длину 1800 мм, глубину 65 мм, высоту 300 мм, рабочее давление 10 атм, максимальную температуру 120 °C, подключение 1/2\", межосевое расстояние 249 мм, стальную панельную конструкцию типа 11, теплоотдачу 1522 Вт и рекомендуемую площадь 13.6 м². Изображение — официальная фотография ROMMER для линейки стальных панельных радиаторов Compact. Источник: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001800-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/"
     },
     {
       "sku": "RRS-2010-113190",
-      "source_name": "ROMMER 11/300/1900 радиатор стальной  боковое подкл. Compact 1453Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/1900, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 1900 мм, боковое подключение. Теплоотдача и параметры модели приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 1900,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1607,
+        "color": "белый",
+        "recommended_area_m2": 14.4,
+        "construction": "панельный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001900-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "image_url": "https://www.rommer.ru/upload/iblock/e34/2x4a60k4ktps3qfy835tr8deiqp8uvon/RG0090304DAE5C.jpg",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2010-113190, длину 1900 мм, глубину 65 мм, высоту 300 мм, рабочее давление 10 атм, максимальную температуру 120 °C, подключение 1/2\", межосевое расстояние 249 мм, стальную панельную конструкцию типа 11, теплоотдачу 1607 Вт и рекомендуемую площадь 14.4 м². Изображение — официальная фотография ROMMER для линейки стальных панельных радиаторов Compact. Источник: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113001900-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/"
     },
     {
       "sku": "RRS-2010-113200",
-      "source_name": "ROMMER 11/300/2000 радиатор стальной  боковое подкл. Compact 1530Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/2000, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 2000 мм, боковое подключение. Теплоотдача и параметры модели приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 2000,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1691,
+        "color": "белый",
+        "recommended_area_m2": 20,
+        "construction": "панельный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002000-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "image_url": "https://www.rommer.ru/upload/iblock/e34/2x4a60k4ktps3qfy835tr8deiqp8uvon/RG0090304DAE5C.jpg",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2010-113200, длину 2000 мм, глубину 65 мм, высоту 300 мм, рабочее давление 10 атм, максимальную температуру 120 °C, подключение 1/2\", межосевое расстояние 249 мм, стальную панельную конструкцию типа 11, теплоотдачу 1691 Вт и рекомендуемую площадь 20 м². Изображение — официальная фотография ROMMER для линейки стальных панельных радиаторов Compact. Источник: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002000-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/"
     },
     {
       "sku": "RRS-2010-113210",
-      "source_name": "ROMMER 11/300/2100 радиатор стальной  боковое подкл. Compact 1606Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/2100, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 2100 мм, боковое подключение. Теплоотдача и параметры модели приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 2100,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1776,
+        "color": "белый",
+        "recommended_area_m2": 16,
+        "construction": "панельный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002100-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "image_url": "https://www.rommer.ru/upload/iblock/e34/2x4a60k4ktps3qfy835tr8deiqp8uvon/RG0090304DAE5C.jpg",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2010-113210, длину 2100 мм, глубину 65 мм, высоту 300 мм, рабочее давление 10 атм, максимальную температуру 120 °C, подключение 1/2\", межосевое расстояние 249 мм, стальную панельную конструкцию типа 11, теплоотдачу 1776 Вт и рекомендуемую площадь 16 м². Изображение — официальная фотография ROMMER для линейки стальных панельных радиаторов Compact. Источник: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002100-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/"
     },
     {
       "sku": "RRS-2010-113220",
-      "source_name": "ROMMER 11/300/2200 радиатор стальной  боковое подкл. Compact 1682Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/2200, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT, тип 11, высота 300 мм, длина 2200 мм, боковое подключение. Теплоотдача и параметры модели приведены по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "height_mm": 300,
+        "length_mm": 2200,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "heat_output_w": 1860,
+        "color": "белый",
+        "recommended_area_m2": 17,
+        "construction": "панельный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002200-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "image_url": "https://www.rommer.ru/upload/iblock/e34/2x4a60k4ktps3qfy835tr8deiqp8uvon/RG0090304DAE5C.jpg",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2010-113220, длину 2200 мм, глубину 65 мм, высоту 300 мм, рабочее давление 10 атм, максимальную температуру 120 °C, подключение 1/2\", межосевое расстояние 249 мм, стальную панельную конструкцию типа 11, теплоотдачу 1860 Вт и рекомендуемую площадь 17 м². Изображение — официальная фотография ROMMER для линейки стальных панельных радиаторов Compact. Источник: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002200-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/"
+    }
+  ],
+  "review_queue": [
     {
       "sku": "RRS-2010-113230",
       "source_name": "ROMMER 11/300/2300 радиатор стальной  боковое подкл. Compact 1758Вт, шт",
