@@ -14320,7 +14320,7 @@
     {
       "sku": "RRS-2020-333170",
       "source_name": "ROMMER 33/300/1700 радиатор стальной панельный нижнее правое подключение Ventil, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
+      "reason": "Проверена официальная карточка ROMMER для типоразмера 33/300/1700: производитель публикует Compact с боковым подключением, но официальный артикул RRS-2010-333170. В исходной позиции указан RRS-2020-333170 и серия Ventil с нижним правым подключением. Это другой код серии и другое подключение; данные, фото и ссылку с карточки Compact переносить нельзя. Требуется подтверждение точного артикула RRS-2020-333170 от производителя. Найденная официальная карточка с несовпадающим SKU: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_33_tip/rommer_stalnye_panelnye_radiatory_compact_33_tip_vysota_300/rommer-333001700-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/"
     },
     {
       "sku": "RRS-2020-333220",
