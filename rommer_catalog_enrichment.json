@@ -7717,10 +7717,11 @@
         "length_mm": 900,
         "depth_mm": 157,
         "recommended_area_sqm": 19,
-        "radiator_type": "30 (155 мм)"
+        "radiator_type": "30 (155 мм)",
+        "recommended_area_m2": 19
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_30_tip/rommer_stalnye_panelnye_radiatory_compact_30_tip_vysota_500/rommer-30500900-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
-      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_30_tip/rommer_stalnye_panelnye_radiatory_compact_30_tip_vysota_500/rommer-30500900-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "technical_source": "Официальная карточка ROMMER для артикула RRS-2010-305090 подтверждает длину 900 мм, глубину 157 мм, рабочее давление 9 атм, рекомендуемую площадь 19 м², межосевое расстояние 449 мм, боковое подключение, сталь, высоту 500 мм и тип 30 (155 мм): https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_30_tip/rommer_stalnye_panelnye_radiatory_compact_30_tip_vysota_500/rommer-30500900-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/. Теплоотдача и масса нетто в карточке не указаны; не добавлялись.",
       "image": "https://www.rommer.ru/upload/iblock/e34/2x4a60k4ktps3qfy835tr8deiqp8uvon/RG0090304DAE5C.jpg",
       "source_name": "ROMMER 30/500/900 радиатор стальной панельный боковое подключение Compact, шт"
     },
