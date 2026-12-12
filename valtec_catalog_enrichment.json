@@ -10299,6 +10299,132 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_svarochnogo_oborudovaniya_mini.html",
       "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTp.799.L.020032, назначение комплекта, диапазон 20–32 мм, мощность 750 Вт и состав комплекта. https://valtec.ru/catalog/instrument/svarochnye_apparaty/komplekt_svarochnogo_oborudovaniya_mini.html"
+    },
+    {
+      "sku": "VTm.295.V.12",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-насадка VALTEC для электрического пресс-инструмента, профиль V, 12 мм",
+      "description": "Насадка для электрического пресс-инструмента, предназначенная для обжима фитингов из нержавеющей стали системы VALTEC INOX-PRESS. Профиль обжатия — V. Совместима с электроинструментом VALTEC, Rems и Novopress.",
+      "technical_specs": {
+        "model": "VTm.295.V",
+        "crimp_profile": "V",
+        "size_mm": 12,
+        "compatible_tools": [
+          "VALTEC",
+          "Rems",
+          "Novopress"
+        ],
+        "application": "Обжим фитингов из нержавеющей стали VALTEC INOX-PRESS"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTm.295.V.12, размер 12 мм, профиль V и назначение насадки для системы INOX-PRESS. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html"
+    },
+    {
+      "sku": "VTm.295.V.15",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-насадка VALTEC для электрического пресс-инструмента, профиль V, 15 мм",
+      "description": "Насадка для электрического пресс-инструмента, предназначенная для обжима фитингов из нержавеющей стали системы VALTEC INOX-PRESS. Профиль обжатия — V. Совместима с электроинструментом VALTEC, Rems и Novopress.",
+      "technical_specs": {
+        "model": "VTm.295.V",
+        "crimp_profile": "V",
+        "size_mm": 15,
+        "compatible_tools": [
+          "VALTEC",
+          "Rems",
+          "Novopress"
+        ],
+        "application": "Обжим фитингов из нержавеющей стали VALTEC INOX-PRESS"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTm.295.V.15, размер 15 мм, профиль V и назначение насадки для системы INOX-PRESS. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html"
+    },
+    {
+      "sku": "VTm.295.V.18",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-насадка VALTEC для электрического пресс-инструмента, профиль V, 18 мм",
+      "description": "Насадка для электрического пресс-инструмента, предназначенная для обжима фитингов из нержавеющей стали системы VALTEC INOX-PRESS. Профиль обжатия — V. Совместима с электроинструментом VALTEC, Rems и Novopress.",
+      "technical_specs": {
+        "model": "VTm.295.V",
+        "crimp_profile": "V",
+        "size_mm": 18,
+        "compatible_tools": [
+          "VALTEC",
+          "Rems",
+          "Novopress"
+        ],
+        "application": "Обжим фитингов из нержавеющей стали VALTEC INOX-PRESS"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTm.295.V.18, размер 18 мм, профиль V и назначение насадки для системы INOX-PRESS. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html"
+    },
+    {
+      "sku": "VTm.295.V.22",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-насадка VALTEC для электрического пресс-инструмента, профиль V, 22 мм",
+      "description": "Насадка для электрического пресс-инструмента, предназначенная для обжима фитингов из нержавеющей стали системы VALTEC INOX-PRESS. Профиль обжатия — V. Совместима с электроинструментом VALTEC, Rems и Novopress.",
+      "technical_specs": {
+        "model": "VTm.295.V",
+        "crimp_profile": "V",
+        "size_mm": 22,
+        "compatible_tools": [
+          "VALTEC",
+          "Rems",
+          "Novopress"
+        ],
+        "application": "Обжим фитингов из нержавеющей стали VALTEC INOX-PRESS"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTm.295.V.22, размер 22 мм, профиль V и назначение насадки для системы INOX-PRESS. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html"
+    },
+    {
+      "sku": "VTm.295.V.28",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-насадка VALTEC для электрического пресс-инструмента, профиль V, 28 мм",
+      "description": "Насадка для электрического пресс-инструмента, предназначенная для обжима фитингов из нержавеющей стали системы VALTEC INOX-PRESS. Профиль обжатия — V. Совместима с электроинструментом VALTEC, Rems и Novopress.",
+      "technical_specs": {
+        "model": "VTm.295.V",
+        "crimp_profile": "V",
+        "size_mm": 28,
+        "compatible_tools": [
+          "VALTEC",
+          "Rems",
+          "Novopress"
+        ],
+        "application": "Обжим фитингов из нержавеющей стали VALTEC INOX-PRESS"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTm.295.V.28, размер 28 мм, профиль V и назначение насадки для системы INOX-PRESS. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html"
+    },
+    {
+      "sku": "VTm.295.V.35",
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пресс-насадка VALTEC для электрического пресс-инструмента, профиль V, 35 мм",
+      "description": "Насадка для электрического пресс-инструмента, предназначенная для обжима фитингов из нержавеющей стали системы VALTEC INOX-PRESS. Профиль обжатия — V. Совместима с электроинструментом VALTEC, Rems и Novopress.",
+      "technical_specs": {
+        "model": "VTm.295.V",
+        "crimp_profile": "V",
+        "size_mm": 35,
+        "compatible_tools": [
+          "VALTEC",
+          "Rems",
+          "Novopress"
+        ],
+        "application": "Обжим фитингов из нержавеющей стали VALTEC INOX-PRESS"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTm.295.V.35, размер 35 мм, профиль V и назначение насадки для системы INOX-PRESS. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html"
     }
   ],
   "review_queue": [
@@ -10320,30 +10446,6 @@
     },
     {
       "sku": "VT.570175.V.54",
-      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
-    },
-    {
-      "sku": "VTm.295.V.12",
-      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
-    },
-    {
-      "sku": "VTm.295.V.15",
-      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
-    },
-    {
-      "sku": "VTm.295.V.18",
-      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
-    },
-    {
-      "sku": "VTm.295.V.22",
-      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
-    },
-    {
-      "sku": "VTm.295.V.28",
-      "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
-    },
-    {
-      "sku": "VTm.295.V.35",
       "reason": "Точный артикул не найден в доступной официальной карточке VALTEC; требуется дополнительная сверка по каталогу/прайсу производителя."
     },
     {
