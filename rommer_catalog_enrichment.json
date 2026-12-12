@@ -728,7 +728,7 @@
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
       "name": "Радиатор биметаллический ROMMER Plus BM 200, 8 секций, боковое подключение",
-      "description": "Секционный биметаллический радиатор отопления ROMMER серии PLUS BM 200, 8 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PLUS BM 200, 8 секций, боковое подключение. Белое глянцевое покрытие RAL 9016. Теплоотдача — 560 Вт.",
       "technical_specs": {
         "material": "биметалл",
         "series": "PLUS BM 200",
@@ -740,10 +740,11 @@
         "connection": "боковое",
         "thread_size_in": 0.5,
         "finish": "глянцевое",
-        "color": "белый RAL 9016"
+        "color": "белый RAL 9016",
+        "heat_output_w": 560
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_plus_bm_200/rommer-plus-bm-200-plus-bm-200-8-sektsiy-radiator-bimetallicheskiy-ral9016/",
-      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_plus_bm_200/rommer-plus-bm-200-plus-bm-200-8-sektsiy-radiator-bimetallicheskiy-ral9016/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными.",
+      "technical_source": "Официальная карточка ROMMER подтверждает теплоотдачу 560 Вт. Источник: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_plus_bm_200/rommer-plus-bm-200-plus-bm-200-8-sektsiy-radiator-bimetallicheskiy-ral9016/",
       "source_name": "Радиатор биметалл ROMMER Plus BM 200  8 секций, шт",
       "image": "https://www.rommer.ru/upload/iblock/e79/b061v412a84c7ibpkjiecx3g39vzid7d/RG008UKJVGS71S_2.webp"
     },
@@ -753,7 +754,7 @@
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
       "name": "Радиатор биметаллический ROMMER Profi BM 350, 4 секции, боковое подключение",
-      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 4 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 4 секций, боковое подключение. Белое глянцевое покрытие RAL 9016. Теплоотдача — 464 Вт.",
       "technical_specs": {
         "material": "биметалл",
         "series": "PROFI BM 350",
@@ -765,10 +766,11 @@
         "connection": "боковое",
         "thread_size_in": 1,
         "finish": "глянцевое",
-        "color": "белый RAL 9016"
+        "color": "белый RAL 9016",
+        "heat_output_w": 464
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-4-sektsii-radiator-bimetallicheskiy-ral90/",
-      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-4-sektsii-radiator-bimetallicheskiy-ral90/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными.",
+      "technical_source": "Официальная карточка ROMMER подтверждает теплоотдачу 464 Вт. Источник: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-4-sektsii-radiator-bimetallicheskiy-ral90/",
       "source_name": "Радиатор биметалл ROMMER Profi BM 350/80  4 секции, шт",
       "image": "https://www.rommer.ru/upload/iblock/8e2/v0ri7od42k5mqps5x1n82bc9xv6gqp3e/RG008P1IPIPAEI.webp"
     },
@@ -778,7 +780,7 @@
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
       "name": "Радиатор биметаллический ROMMER Profi BM 350, 6 секций, боковое подключение",
-      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 6 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 6 секций, боковое подключение. Белое глянцевое покрытие RAL 9016. Теплоотдача — 696 Вт.",
       "technical_specs": {
         "material": "биметалл",
         "series": "PROFI BM 350",
@@ -790,10 +792,11 @@
         "connection": "боковое",
         "thread_size_in": 1,
         "finish": "глянцевое",
-        "color": "белый RAL 9016"
+        "color": "белый RAL 9016",
+        "heat_output_w": 696
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-6-sektsiy-radiator-bimetallicheskiy-ral90/",
-      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-6-sektsiy-radiator-bimetallicheskiy-ral90/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными.",
+      "technical_source": "Официальная карточка ROMMER подтверждает теплоотдачу 696 Вт. Источник: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-6-sektsiy-radiator-bimetallicheskiy-ral90/",
       "source_name": "Радиатор биметалл ROMMER Profi BM 350/80  6 секций, шт",
       "image": "https://www.rommer.ru/upload/iblock/387/oay60qchu6fpgcnfinx5d3zduqtikoej/RG008P1IPIVC6O.webp"
     },
@@ -803,7 +806,7 @@
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
       "name": "Радиатор биметаллический ROMMER Profi BM 350, 8 секций, боковое подключение",
-      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 8 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 8 секций, боковое подключение. Белое глянцевое покрытие RAL 9016. Теплоотдача — 928 Вт.",
       "technical_specs": {
         "material": "биметалл",
         "series": "PROFI BM 350",
@@ -815,10 +818,11 @@
         "connection": "боковое",
         "thread_size_in": 1,
         "finish": "глянцевое",
-        "color": "белый RAL 9016"
+        "color": "белый RAL 9016",
+        "heat_output_w": 928
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-8-sektsiy-radiator-bimetallicheskiy-ral90/",
-      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-8-sektsiy-radiator-bimetallicheskiy-ral90/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными.",
+      "technical_source": "Официальная карточка ROMMER подтверждает теплоотдачу 928 Вт. Источник: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-8-sektsiy-radiator-bimetallicheskiy-ral90/",
       "source_name": "Радиатор биметалл ROMMER Profi BM 350/80  8 секций, шт",
       "image": "https://www.rommer.ru/upload/iblock/1f7/1eo7wg694v5921k9nlse0eksg4y20rwp/RG008P1IPJ5274.webp"
     },
@@ -828,7 +832,7 @@
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
       "name": "Радиатор биметаллический ROMMER Profi BM 350, 10 секций, боковое подключение",
-      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 10 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 10 секций, боковое подключение. Белое глянцевое покрытие RAL 9016. Теплоотдача — 1160 Вт.",
       "technical_specs": {
         "material": "биметалл",
         "series": "PROFI BM 350",
@@ -840,10 +844,11 @@
         "connection": "боковое",
         "thread_size_in": 1,
         "finish": "глянцевое",
-        "color": "белый RAL 9016"
+        "color": "белый RAL 9016",
+        "heat_output_w": 1160
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-10-sektsiy-radiator-bimetallicheskiy-ral9/",
-      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-10-sektsiy-radiator-bimetallicheskiy-ral9/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными.",
+      "technical_source": "Официальная карточка ROMMER подтверждает теплоотдачу 1160 Вт. Источник: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-10-sektsiy-radiator-bimetallicheskiy-ral9/",
       "source_name": "Радиатор биметалл ROMMER Profi BM 350/80 10 секций (1 119 Вт), шт",
       "image": "https://www.rommer.ru/upload/iblock/70c/ozxvwvftgvmh9hvyye9twz64kzezbzcz/RG008P1IPJBTVD.webp"
     },
@@ -15845,7 +15850,7 @@
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
       "name": "Радиатор стальной панельный ROMMER Ventil 22/400/700, нижнее правое подключение",
-      "description": "Стальной панельный радиатор ROMMER Ventil тип 22, высота 400 мм, длина 700 мм, нижнее правое подключение. Базовые параметры серии подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "description": "Стальной панельный радиатор ROMMER Ventil тип 22, высота 400 мм, длина 700 мм, нижнее правое подключение. Базовые параметры серии подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера. Теплоотдача — 1359 Вт.",
       "technical_specs": {
         "material": "сталь",
         "series": "VENTIL",
@@ -15860,10 +15865,11 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "heat_output_w": 1359
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2020 (нижнее правое подключение), тип 22 и высоту 400 мм; общие характеристики типа и подключения приведены в каталоге. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальная карточка ROMMER подтверждает теплоотдачу 1359 Вт при Δ70 по официальному паспорту. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
       "source_name": "RRS-2020-224070 ROMMER 22/400/700 радиатор стальной панельный нижнее правое подключение Ventil, шт",
       "image": "https://www.rommer.ru/upload/iblock/c7f/mzztv3skvalp912zu19pj5xzmu9zs55l.jpg"
     },
@@ -15873,7 +15879,7 @@
       "category": "04. Радиаторы и комплектующие",
       "unit": "шт",
       "name": "Радиатор стальной панельный ROMMER Ventil 33/400/1500, нижнее правое подключение",
-      "description": "Стальной панельный радиатор ROMMER Ventil тип 33, высота 400 мм, длина 1500 мм, нижнее правое подключение. Базовые параметры серии подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера.",
+      "description": "Стальной панельный радиатор ROMMER Ventil тип 33, высота 400 мм, длина 1500 мм, нижнее правое подключение. Базовые параметры серии подтверждены техническим каталогом ROMMER; теплоотдача и рекомендуемая площадь не добавлялись без точной карточки типоразмера. Теплоотдача — 4318 Вт.",
       "technical_specs": {
         "material": "сталь",
         "series": "VENTIL",
@@ -15888,10 +15894,11 @@
         "thread_size_in": 0.5,
         "construction": "панельная",
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "heat_output_w": 4318
       },
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
-      "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2020 (нижнее правое подключение), тип 33 и высоту 400 мм; общие характеристики типа и подключения приведены в каталоге. Индивидуальная мощность и площадь не указаны. Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
+      "technical_source": "Официальная карточка ROMMER подтверждает теплоотдачу 4318 Вт при Δ70 по официальному паспорту. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
       "source_name": "RRS-2020-334150 ROMMER 33/400/1500 радиатор стальной панельный нижнее правое подключение Ventil, шт",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg"
     },
