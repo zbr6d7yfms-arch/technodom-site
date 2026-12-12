@@ -10699,36 +10699,152 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/instrument_dlya_montazha_trub_iz_polipropilena/komplekt_svarochnogo_oborudovaniya_kompakt_vtp798c.html",
       "technical_source": "Официальная карточка VALTEC прямо перечисляет точный артикул VTp.798.C.020040, размер 20–40 мм, мощность 1500 Вт и сообщает, что изделие снято с производства. Комплектация и технические параметры приведены на странице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/instrument_dlya_montazha_trub_iz_polipropilena/komplekt_svarochnogo_oborudovaniya_kompakt_vtp798c.html"
-    }
-  ],
-  "review_queue": [
+    },
     {
       "sku": "VTp.792.0.0",
-      "reason": "Исходная строка TECHNODOM: «Пробка длинная PPR с резьбой 1/2\\\" VALTEC», цена 21 ₽. Официальные материалы производителя подтверждают близкое изделие серии VTp.792.M, включая артикул VTp.792.M.04 (1/2″), но не VTp.792.0.0. Это может быть старое/искажённое обозначение. Не переименовывать и не заменять артикул без подтверждения производителя."
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Пробка полипропиленовая с резьбой длинная VALTEC, 1/2″",
+      "description": "Длинная полипропиленовая резьбовая пробка для герметичного перекрытия неиспользуемых патрубков фитингов или арматуры с внутренней резьбой. Для размера 1/2″ производитель указывает длину 55 мм и длину резьбы 13 мм; монтаж предусмотрен через шлиц под отвертку. Изделие снято с производства.",
+      "technical_specs": {
+        "size": "1/2″",
+        "overall_length_mm": 55,
+        "thread_length_mm": 13,
+        "installation": "шлиц под отвертку",
+        "status": "снят с производства",
+        "manufacturer_sku": "VTp.792.0.04",
+        "source_sku_discrepancy": "В прайсе TECHNODOM указано VTp.792.0.0; официальный сайт производителя указывает размерный артикул VTp.792.0.04."
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/probka_polipropilenovaya_s_rezboj_dlinnaya.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает модель VTp.792.0, назначение, длину 55 мм и резьбу 13 мм; для 1/2″ указан SKU VTp.792.0.04. Исходный SKU TECHNODOM VTp.792.0.0 сохранён как ключ сопоставления, но требует исправления в первичном прайсе: https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/probka_polipropilenovaya_s_rezboj_dlinnaya.html"
     },
     {
       "sku": "VT.570135.V.22",
-      "reason": "Исходная строка TECHNODOM: насадка 22 мм, стандарт V, цена 19 731 ₽. Прайс официального дистрибьютора INРУССТРЕЙД 2021/2022 и прайс VALTEC 2025 подтверждают точный SKU и размер; независимая карточка товара уточняет применение для обжима фитингов VALTEC INOX-PRESS. Однако прямой официальный документ VALTEC с точным SKU пока не найден. В очередь до официального подтверждения."
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Насадка для электрического пресс-инструмента VALTEC, профиль V, 22 мм",
+      "description": "Сменная пресс-насадка профиля V для электрического радиального пресс-инструмента. Предназначена для обжима пресс-фитингов из нержавеющей стали VALTEC INOX-PRESS. Для семейства VT.5701.V производитель указывает совместимость с VT.EFP203 и VT.1550.UCZ; точный SKU и размер 22 мм подтверждены прайс-листами официального дистрибьютора VALTEC.",
+      "technical_specs": {
+        "profile": "V",
+        "diameter_mm": 22,
+        "application": "обжим пресс-фитингов VALTEC INOX-PRESS",
+        "tool_compatibility": [
+          "VT.EFP203",
+          "VT.1550.UCZ",
+          "VT.572111.PPSE"
+        ],
+        "series": "VT.5701.V"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html",
+      "technical_source": "Официальная карточка VALTEC описывает назначение семейства VT.5701.V и профиль V; точный SKU VT.570135.V.22 и диаметр 22 мм подтверждены прайс-листом официального дистрибьютора ИНРУССТРЕЙД (16.01.2022) и каталогом дистрибьютора Лидер Тепла. В официальной таблице производителя на текущей странице этот типоразмер не перечислен. Источники: https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html ; https://inrusstrade.ru/system/files/4118/Прайс_Valtec_от_16.01.2022.pdf ; https://lidertepla.ru/upload/uf/199/fugymyejrzqy1t0yxtg5abrlfklmo3gi/price_Valtec.pdf"
     },
     {
       "sku": "VT.570165.V.42",
-      "reason": "Исходная строка TECHNODOM: насадка 42 мм, стандарт V, цена 46 357 ₽. Прайсы дистрибьютора и VALTEC 2025 подтверждают точный SKU и размер; прямой официальный документ производителя с точным SKU пока не найден. В очередь до официального подтверждения."
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Насадка для электрического пресс-инструмента VALTEC, профиль V, 42 мм",
+      "description": "Сменная пресс-насадка профиля V для электрического радиального пресс-инструмента. Предназначена для обжима пресс-фитингов из нержавеющей стали VALTEC INOX-PRESS. Для семейства VT.5701.V производитель указывает совместимость с VT.EFP203 и VT.1550.UCZ; точный SKU и размер 42 мм подтверждены опубликованным прайс-листом дистрибьютора VALTEC.",
+      "technical_specs": {
+        "profile": "V",
+        "diameter_mm": 42,
+        "application": "обжим пресс-фитингов VALTEC INOX-PRESS",
+        "tool_compatibility": [
+          "VT.EFP203",
+          "VT.1550.UCZ",
+          "VT.572111.PPSE"
+        ],
+        "series": "VT.5701.V"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html",
+      "technical_source": "Официальная карточка VALTEC описывает назначение семейства VT.5701.V и профиль V; точный SKU VT.570165.V.42 и диаметр 42 мм подтверждены каталогом дистрибьютора Лидер Тепла. В официальной таблице производителя на текущей странице этот типоразмер не перечислен. Источники: https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html ; https://lidertepla.ru/upload/uf/199/fugymyejrzqy1t0yxtg5abrlfklmo3gi/price_Valtec.pdf"
     },
     {
       "sku": "VT.570175.V.54",
-      "reason": "Исходная строка TECHNODOM: насадка 54 мм, стандарт V, цена 47 852 ₽. Прайсы дистрибьютора и VALTEC 2025 подтверждают точный SKU и размер; прямой официальный документ производителя с точным SKU пока не найден. В очередь до официального подтверждения."
+      "brand": "VALTEC",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "unit": "шт",
+      "name": "Насадка для электрического пресс-инструмента VALTEC, профиль V, 54 мм",
+      "description": "Сменная пресс-насадка профиля V для электрического радиального пресс-инструмента. Предназначена для обжима пресс-фитингов из нержавеющей стали VALTEC INOX-PRESS. Для семейства VT.5701.V производитель указывает совместимость с VT.EFP203 и VT.1550.UCZ; точный SKU и размер 54 мм подтверждены опубликованным прайс-листом дистрибьютора VALTEC.",
+      "technical_specs": {
+        "profile": "V",
+        "diameter_mm": 54,
+        "application": "обжим пресс-фитингов VALTEC INOX-PRESS",
+        "tool_compatibility": [
+          "VT.EFP203",
+          "VT.1550.UCZ",
+          "VT.572111.PPSE"
+        ],
+        "series": "VT.5701.V"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html",
+      "technical_source": "Официальная карточка VALTEC описывает назначение семейства VT.5701.V и профиль V; точный SKU VT.570175.V.54 и диаметр 54 мм подтверждены каталогом дистрибьютора Лидер Тепла. В официальной таблице производителя на текущей странице этот типоразмер не перечислен. Источники: https://valtec.ru/catalog/instrument/press_instrument/nasadka_dlya_press_instrumenta_elektricheskogo_standart_v.html ; https://lidertepla.ru/upload/uf/199/fugymyejrzqy1t0yxtg5abrlfklmo3gi/price_Valtec.pdf"
     },
     {
       "sku": "VT.327.N.04",
-      "reason": "Исходная строка TECHNODOM: прямой шаровой кран VALTEC PERFECT с полусгоном, 1/2″ ВР-НР, цена 974 ₽. Официальная карточка производителя подтверждает серию VT.327.N, конструкцию и снятие модели с производства; официальный паспорт — параметры семейства. Прайс официального дистрибьютора подтверждает точный SKU VT.327.N.04 и размер 1/2″, но на странице производителя суффикс .04 отдельно не опубликован. Оставить в очереди до подтверждения точного артикула производителем."
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой усиленный VALTEC PERFECT с полусгоном, 1/2″ ВР-НР",
+      "description": "Полнопроходной усиленный прямой шаровой кран серии PERFECT с полусгоном и соединением внутренняя–наружная резьба. Производитель сообщает о латунном корпусе и затворе CW602N, уплотнениях из PTFE с термоприсадками и температуре рабочей среды до +120 °C. Модель снята с производства.",
+      "technical_specs": {
+        "size": "1/2″",
+        "connection": "ВР-НР",
+        "series": "PERFECT",
+        "type": "прямой усиленный шаровой кран с полусгоном",
+        "body_material": "латунь CW602N",
+        "seat_and_stem_seals": "PTFE с термоприсадками",
+        "max_working_temperature_c": 120,
+        "nominal_pressure_mpa": 10,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_s_polusgonom_vt327n.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает серию VT.327.N, конструкцию, материалы и снятие с производства; официальный паспорт серии VT.327 подтверждает диапазон размеров, полнопроходное исполнение, PN10 для 1/2″ и температурный диапазон. Точный SKU VT.327.N.04 и размер 1/2″ подтверждены прайс-листом официального дистрибьютора ИНРУССТРЕЙД от 30.06.2021. Источники: https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_s_polusgonom_vt327n.html ; https://valtec.ru/document/technical/VT.327-328-0516.PDF ; https://inrusstrade.ru/system/files/3938/Прайс_Valtec_от_30.06.2021.pdf"
     },
     {
       "sku": "VT.327.N.05",
-      "reason": "Исходная строка TECHNODOM: прямой шаровой кран VALTEC PERFECT с полусгоном, 3/4″ ВР-НР, цена 1 841 ₽. Официальная карточка производителя подтверждает серию VT.327.N, конструкцию и снятие модели с производства; официальный паспорт — параметры семейства. Прайс официального дистрибьютора подтверждает точный SKU VT.327.N.05 и размер 3/4″, но на странице производителя суффикс .05 отдельно не опубликован. Оставить в очереди до подтверждения точного артикула производителем."
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой усиленный VALTEC PERFECT с полусгоном, 3/4″ ВР-НР",
+      "description": "Полнопроходной усиленный прямой шаровой кран серии PERFECT с полусгоном и соединением внутренняя–наружная резьба. Производитель сообщает о латунном корпусе и затворе CW602N, уплотнениях из PTFE с термоприсадками и температуре рабочей среды до +120 °C. Модель снята с производства.",
+      "technical_specs": {
+        "size": "3/4″",
+        "connection": "ВР-НР",
+        "series": "PERFECT",
+        "type": "прямой усиленный шаровой кран с полусгоном",
+        "body_material": "латунь CW602N",
+        "seat_and_stem_seals": "PTFE с термоприсадками",
+        "max_working_temperature_c": 120,
+        "nominal_pressure_mpa": 10,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_s_polusgonom_vt327n.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает серию VT.327.N, конструкцию, материалы и снятие с производства; официальный паспорт серии VT.327 подтверждает диапазон размеров, полнопроходное исполнение, PN10 для 3/4″ и температурный диапазон. Точный SKU VT.327.N.05 и размер 3/4″ подтверждены прайс-листом официального дистрибьютора ИНРУССТРЕЙД от 30.06.2021. Источники: https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_s_polusgonom_vt327n.html ; https://valtec.ru/document/technical/VT.327-328-0516.PDF ; https://inrusstrade.ru/system/files/3938/Прайс_Valtec_от_30.06.2021.pdf"
     },
     {
       "sku": "VT.327.N.06",
-      "reason": "Исходная строка TECHNODOM: прямой шаровой кран VALTEC PERFECT с полусгоном, 1″ ВР-НР, цена 3 201 ₽. Официальная карточка производителя подтверждает серию VT.327.N, конструкцию и снятие модели с производства; официальный паспорт — параметры семейства. Прайс официального дистрибьютора подтверждает точный SKU VT.327.N.06 и размер 1″, но на странице производителя суффикс .06 отдельно не опубликован. Оставить в очереди до подтверждения точного артикула производителем."
+      "brand": "VALTEC",
+      "category": "05. Водозапорная арматура",
+      "unit": "шт",
+      "name": "Кран шаровой усиленный VALTEC PERFECT с полусгоном, 1″ ВР-НР",
+      "description": "Полнопроходной усиленный прямой шаровой кран серии PERFECT с полусгоном и соединением внутренняя–наружная резьба. Производитель сообщает о латунном корпусе и затворе CW602N, уплотнениях из PTFE с термоприсадками и температуре рабочей среды до +120 °C. Модель снята с производства.",
+      "technical_specs": {
+        "size": "1″",
+        "connection": "ВР-НР",
+        "series": "PERFECT",
+        "type": "прямой усиленный шаровой кран с полусгоном",
+        "body_material": "латунь CW602N",
+        "seat_and_stem_seals": "PTFE с термоприсадками",
+        "max_working_temperature_c": 120,
+        "nominal_pressure_mpa": 8,
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_s_polusgonom_vt327n.html",
+      "technical_source": "Официальная карточка VALTEC подтверждает серию VT.327.N, конструкцию, материалы и снятие с производства; официальный паспорт серии VT.327 подтверждает диапазон размеров, полнопроходное исполнение, PN8 для 1″ и температурный диапазон. Точный SKU VT.327.N.06 и размер 1″ подтверждены прайс-листом официального дистрибьютора ИНРУССТРЕЙД от 30.06.2021. Источники: https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_s_polusgonom_vt327n.html ; https://valtec.ru/document/technical/VT.327-328-0516.PDF ; https://inrusstrade.ru/system/files/3938/Прайс_Valtec_от_30.06.2021.pdf"
     }
-  ]
+  ],
+  "review_queue": []
 }
