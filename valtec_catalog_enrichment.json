@@ -10425,6 +10425,26 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html",
       "technical_source": "Официальная карточка VALTEC подтверждает точный артикул VTm.295.V.35, размер 35 мм, профиль V и назначение насадки для системы INOX-PRESS. https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/nasadka_dlya_elektricheskogo_press_profil_v.html"
+    },
+    {
+      "sku": "VT.085.N.0407",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления регулируемый мембранный VALTEC VT.085.N",
+      "description": "Мембранный редуктор давления для поддержания заданного давления в системах отопления, водоснабжения и технологических системах с неагрессивными жидкостями. Поставки модели прекращены; производитель рекомендует замену на OR.224.G.",
+      "technical_specs": {
+        "type": "мембранный редуктор давления",
+        "adjustment_range_bar": "1–7",
+        "factory_setting_bar": 3,
+        "max_working_temperature_c": 80,
+        "nominal_inlet_pressure_bar": 25,
+        "diaphragm_material": "армированный EPDM",
+        "supply_status": "поставки прекращены",
+        "manufacturer_recommended_replacement": "OR.224.G"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_reguliruemyj_membrannyj_vt085n.html",
+      "technical_source": "Официальная карточка VALTEC прямо упоминает точный артикул VT.085.N.0407 в инструкции по ремонту, приводит характеристики серии VT.085.N и сообщает о прекращении поставок модели и рекомендуемой замене OR.224.G. Точные присоединительные размеры артикула .0407 в карточке не приведены; не добавлялись. https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_reguliruemyj_membrannyj_vt085n.html"
     }
   ],
   "review_queue": [
@@ -10467,10 +10487,6 @@
     {
       "sku": "VT.502.NA.04",
       "reason": "Артикул углового воздухоотводчика VT.502.NA.04 не подтвержден официальной карточкой VALTEC. Не подменять его на VT.502.NH.04."
-    },
-    {
-      "sku": "VT.085.N.0407",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
     },
     {
       "sku": "VT.085.N.0507",
