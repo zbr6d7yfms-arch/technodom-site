@@ -10675,16 +10675,36 @@
       },
       "manufacturer_url": "https://www.valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_s_manometrom_vt088n.html",
       "technical_source": "Официальная англоязычная карточка производителя VALTEC/Valtec S.r.l. прямо перечисляет точный артикул и размер; технические характеристики приведены в описании серии. https://www.valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_s_manometrom_vt088n.html"
+    },
+    {
+      "sku": "VTp.798.C.020040",
+      "brand": "VALTEC",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "unit": "шт",
+      "name": "Комплект сварочного оборудования VALTEC «Компакт», 20–40 мм, 1500 Вт",
+      "description": "Комплект оборудования для ручной полифузионной сварки напорных полипропиленовых труб диаметром 20–40 мм. Мощность сварочного аппарата — 1500 Вт (два нагревателя по 750 Вт). Температура регулируется в диапазоне 50–320 °C. В комплект входят аппарат, подставка, шестигранный ключ и сменные насадки 20, 25, 32 и 40 мм; поставляется в металлическом ящике. Модель снята производителем с производства.",
+      "technical_specs": {
+        "pipe_diameter_range_mm": "20–40",
+        "power_w": 1500,
+        "heaters": "2 × 750 Вт",
+        "temperature_range_c": "50–320",
+        "included_dies_mm": [
+          20,
+          25,
+          32,
+          40
+        ],
+        "case": "металлический ящик",
+        "status": "снят с производства"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/instrument_dlya_montazha_trub_iz_polipropilena/komplekt_svarochnogo_oborudovaniya_kompakt_vtp798c.html",
+      "technical_source": "Официальная карточка VALTEC прямо перечисляет точный артикул VTp.798.C.020040, размер 20–40 мм, мощность 1500 Вт и сообщает, что изделие снято с производства. Комплектация и технические параметры приведены на странице производителя. https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/instrument_dlya_montazha_trub_iz_polipropilena/komplekt_svarochnogo_oborudovaniya_kompakt_vtp798c.html"
     }
   ],
   "review_queue": [
     {
       "sku": "VTp.792.0.0",
       "reason": "Артикул не найден в официальном каталоге VALTEC. Требуется уточнение по исходному прайсу."
-    },
-    {
-      "sku": "VTp.798.C.020040",
-      "reason": "Артикул сварочного аппарата VTp.798.C.020040 не найден в доступном официальном каталоге VALTEC. Нужна дополнительная сверка модели и комплектации."
     },
     {
       "sku": "VT.570135.V.22",
