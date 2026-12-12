@@ -13778,6 +13778,35 @@
       "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002400-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
       "source_name": "ROMMER 33/300/2400 радиатор стальной панельный нижнее правое подключение Ventil, шт"
+    },
+    {
+      "sku": "RRS-2020-303100",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор стальной панельный ROMMER Ventil Hygiene 30/300/1000, нижнее правое подключение",
+      "description": "Стальной панельный радиатор ROMMER Ventil Hygiene тип 30, высота 300 мм, длина 1000 мм. Нижнее правое подключение, настенный горизонтальный монтаж. Глубина 157 мм, рабочее давление 10 атм, подключение 1/2 дюйма, рекомендуемая площадь 15 м². Параметры и фотография взяты с точной официальной карточки артикула RRS-2020-303100.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "VENTIL",
+        "radiator_type": "30 (155 мм)",
+        "height_mm": 300,
+        "length_mm": 1000,
+        "depth_mm": 157,
+        "center_distance_mm": 50,
+        "working_pressure_atm": 10,
+        "connection": "нижнее правое",
+        "thread_size_in": 0.5,
+        "color": "белый",
+        "construction": "панельная",
+        "recommended_area_m2": 15,
+        "format": "горизонтальный",
+        "mounting": "настенный"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_300/rommer-ventil-hygiene-rrs2020303100-rommer-303001000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyu/",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_300/rommer-ventil-hygiene-rrs2020303100-rommer-303001000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyu/",
+      "image": "https://www.rommer.ru/upload/iblock/3f8/bkfcybux1f6reo4i0oxm00ezse1gklnm/RG0090DJM2T70V.jpg",
+      "source_name": "ROMMER 30/300/1000 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     }
   ],
   "review_queue": [
@@ -14065,11 +14094,6 @@
     {
       "sku": "RRS-2020-223230.-1",
       "source_name": "ROMMER 22/300/3000 радиатор стальной  нижнее правое подкл. Ventil 4224Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RRS-2020-303100",
-      "source_name": "ROMMER 30/300/1000 радиатор стальной панельный нижнее правое подключение Ventil, шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
