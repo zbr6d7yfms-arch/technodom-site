@@ -16379,13 +16379,36 @@
       "manufacturer_url": "https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf",
       "technical_source": "Технический каталог ROMMER: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf. Расшифровка артикула подтверждает исполнение RRS-2010 (боковое подключение), тип 11, высоту 300 мм и длину 3000 мм; общие характеристики и присоединительные размеры приведены в каталоге. Индивидуальная мощность и площадь не добавлялись.",
       "source_name": "ROMMER 11/300/3000 радиатор стальной боковое подключение Compact, шт"
+    },
+    {
+      "sku": "RRS-2020-223300",
+      "source_sku": "RRS-2020-223230.-1",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор стальной панельный ROMMER Ventil 22/300/3000, нижнее правое подключение",
+      "description": "Стальной панельный радиатор ROMMER Ventil тип 22, высота 300 мм, длина 3000 мм. Нижнее правое подключение. В исходной строке каталога был некорректный артикул RRS-2020-223230.-1 и теплоотдача 4224 Вт; точная официальная карточка подтверждает артикул RRS-2020-223300 и теплоотдачу 4631 Вт. В карточке TECHNODOM использованы данные производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "VENTIL",
+        "radiator_type": "22 (100 мм)",
+        "height_mm": 300,
+        "length_mm": 3000,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "нижнее правое",
+        "thread_size_in": 0.5,
+        "color": "белый",
+        "recommended_area_m2": 44,
+        "heat_output_w": 4631,
+        "center_distance_mm": 50,
+        "construction": "панельная"
+      },
+      "source_heat_output_w": 4224,
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2020-223300, типоразмер 22/300/3000, теплоотдачу 4631 Вт, рекомендуемую площадь 44 м², давление 10 атм, максимальную температуру 120 °C и нижнее правое подключение: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
+      "source_name": "ROMMER 22/300/3000 радиатор стальной нижнее правое подключение Ventil 4224Вт, шт"
     }
   ],
-  "review_queue": [
-    {
-      "sku": "RRS-2020-223230.-1",
-      "source_name": "ROMMER 22/300/3000 радиатор стальной  нижнее правое подкл. Ventil 4224Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    }
-  ]
+  "review_queue": []
 }
