@@ -10599,6 +10599,23 @@
       },
       "manufacturer_url": "https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html",
       "technical_source": "Официальный сайт производителя VALTEC s.r.l. перечисляет точный артикул VT.087.N.0945 и размер 2\"; характеристики серии VT.087.N подтверждены на той же странице. https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html"
+    },
+    {
+      "sku": "VT.502.N.04",
+      "brand": "VALTEC",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "unit": "шт",
+      "name": "Воздухоотводчик автоматический VALTEC VT.502.N, 1/2″",
+      "description": "Автоматический поплавковый воздухоотводчик для удаления воздуха и других газов из систем водяного отопления, горячего и холодного водоснабжения. Корпус, крышка корпуса и ниппель выполнены из латуни с никелевым покрытием. Модель VT.502.N.04 оснащена самоуплотняющимся патрубком для присоединения к трубопроводу или коллектору.",
+      "technical_specs": {
+        "thread_size": "1/2″",
+        "connection": "самоуплотняющийся патрубок",
+        "mechanism": "поплавковый автоматический",
+        "body_material": "латунь с никелевым покрытием",
+        "application": "системы отопления, горячего и холодного водоснабжения"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_vt502n.html",
+      "technical_source": "Официальная карточка VALTEC: точный артикул VT.502.N.04, размер 1/2″ и описание исполнения прямо указаны производителем. https://valtec.ru/catalog/armatura_bezopasnosti/vozduhootvodchiki/vozduhootvodchik_avtomaticheskij_vt502n.html"
     }
   ],
   "review_queue": [
@@ -10633,10 +10650,6 @@
     {
       "sku": "VT.327.N.06",
       "reason": "Точный артикул серии VT.327 с полусгоном не удалось подтвердить по доступной официальной карточке VALTEC; требуется дополнительная сверка."
-    },
-    {
-      "sku": "VT.502.N.04",
-      "reason": "Точный артикул VT.502.N.04 не найден в актуальном официальном каталоге VALTEC; требуется выяснить, соответствует ли он снятой с производства модификации или ошибке в прайсе."
     },
     {
       "sku": "VT.502.NA.04",
