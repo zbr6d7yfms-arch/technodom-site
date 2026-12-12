@@ -677,37 +677,127 @@
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_optima_bm_500/rommer-optima-bm-500-optima-bm-500-12-sektsiy-radiator-bimetallicheskiy-ral9016/",
       "technical_source": "Официальная карточка производителя ROMMER с точным артикулом RBM-0210-050012: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_optima_bm_500/rommer-optima-bm-500-optima-bm-500-12-sektsiy-radiator-bimetallicheskiy-ral9016/"
+    },
+    {
+      "sku": "RBM-3210-020008",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор биметаллический ROMMER Plus BM 200, 8 секций, боковое подключение",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PLUS BM 200, 8 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "биметалл",
+        "series": "PLUS BM 200",
+        "sections": 8,
+        "length_mm": 632,
+        "depth_mm": 96,
+        "max_coolant_temperature_c": 110,
+        "working_pressure_atm": 18,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "finish": "глянцевое",
+        "color": "белый RAL 9016"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_plus_bm_200/rommer-plus-bm-200-plus-bm-200-8-sektsiy-radiator-bimetallicheskiy-ral9016/",
+      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_plus_bm_200/rommer-plus-bm-200-plus-bm-200-8-sektsiy-radiator-bimetallicheskiy-ral9016/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными."
+    },
+    {
+      "sku": "RBM-1210-035004",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор биметаллический ROMMER Profi BM 350, 4 секции, боковое подключение",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 4 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "биметалл",
+        "series": "PROFI BM 350",
+        "sections": 4,
+        "length_mm": 320,
+        "depth_mm": 80,
+        "max_coolant_temperature_c": 110,
+        "working_pressure_atm": 20,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "finish": "глянцевое",
+        "color": "белый RAL 9016"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-4-sektsii-radiator-bimetallicheskiy-ral90/",
+      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-4-sektsii-radiator-bimetallicheskiy-ral90/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными."
+    },
+    {
+      "sku": "RBM-1210-035006",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор биметаллический ROMMER Profi BM 350, 6 секций, боковое подключение",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 6 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "биметалл",
+        "series": "PROFI BM 350",
+        "sections": 6,
+        "length_mm": 480,
+        "depth_mm": 80,
+        "max_coolant_temperature_c": 110,
+        "working_pressure_atm": 20,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "finish": "глянцевое",
+        "color": "белый RAL 9016"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-6-sektsiy-radiator-bimetallicheskiy-ral90/",
+      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-6-sektsiy-radiator-bimetallicheskiy-ral90/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными."
+    },
+    {
+      "sku": "RBM-1210-035008",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор биметаллический ROMMER Profi BM 350, 8 секций, боковое подключение",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 8 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "биметалл",
+        "series": "PROFI BM 350",
+        "sections": 8,
+        "length_mm": 640,
+        "depth_mm": 80,
+        "max_coolant_temperature_c": 110,
+        "working_pressure_atm": 20,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "finish": "глянцевое",
+        "color": "белый RAL 9016"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-8-sektsiy-radiator-bimetallicheskiy-ral90/",
+      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-8-sektsiy-radiator-bimetallicheskiy-ral90/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными."
+    },
+    {
+      "sku": "RBM-1210-035010",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор биметаллический ROMMER Profi BM 350, 10 секций, боковое подключение",
+      "description": "Секционный биметаллический радиатор отопления ROMMER серии PROFI BM 350, 10 секций, боковое подключение. Белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "биметалл",
+        "series": "PROFI BM 350",
+        "sections": 10,
+        "length_mm": 800,
+        "depth_mm": 80,
+        "max_coolant_temperature_c": 110,
+        "working_pressure_atm": 20,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "finish": "глянцевое",
+        "color": "белый RAL 9016"
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-10-sektsiy-radiator-bimetallicheskiy-ral9/",
+      "technical_source": "Официальная карточка производителя ROMMER подтверждает точный артикул, серию и внесённые характеристики: https://www.rommer.ru/catalog/radiatory/bimetallicheskie_radiatory_otopleniya/rommer_profi_bm_350/rommer-profi-bm-350-bi3508080130-profi-bm-350-bi3508080130-10-sektsiy-radiator-bimetallicheskiy-ral9/. Неуказанные на карточке в доступном источнике параметры оставлены незаполненными."
     }
   ],
   "review_queue": [
     {
       "sku": "RAL-3210-020006",
       "source_name": "Радиатор алюминиевый ROMMER Plus 200/100   6 секций, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RBM-3210-020008",
-      "source_name": "Радиатор биметалл ROMMER Plus BM 200  8 секций, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RBM-1210-035004",
-      "source_name": "Радиатор биметалл ROMMER Profi BM 350/80  4 секции, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RBM-1210-035006",
-      "source_name": "Радиатор биметалл ROMMER Profi BM 350/80  6 секций, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RBM-1210-035008",
-      "source_name": "Радиатор биметалл ROMMER Profi BM 350/80  8 секций, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RBM-1210-035010",
-      "source_name": "Радиатор биметалл ROMMER Profi BM 350/80 10 секций (1 119 Вт), шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
