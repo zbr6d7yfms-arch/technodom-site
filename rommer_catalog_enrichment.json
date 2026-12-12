@@ -7652,8 +7652,9 @@
     {
       "sku": "RRS-2010-303110",
       "source_name": "ROMMER 30/300/1100 радиатор стальной панельный боковое подключение Compact, шт",
-      "reason": "Отдельная ручная проверка: артикул указан как Compact с боковым подключением, тип 30. В официальной документации ROMMER тип 30 относится к гигиеническому исполнению; подтверждённая карточка Compact для этого сочетания пока не найдена. Не подбирать данные по аналогии и не публиковать до подтверждения производителя.",
-      "verification_status": "manual_review_required"
+      "reason": "Найдена точная официальная карточка ROMMER для формата Compact Modern 30/300/1100 с боковым подключением. Производитель указывает артикул RRS-2210-303110, длину 1100 мм, глубину 157 мм, высоту 300 мм, рабочее давление 10 атм, максимальную температуру 120 °C, подключение 1/2 дюйма, межосевое расстояние 249 мм, рекомендуемую площадь 17 м². В исходном каталоге артикул RRS-2010-303110 — отличается код серии (2010 вместо 2210). Несмотря на совпадение модели и размера, нельзя автоматически присваивать характеристики и фото позиции с другим артикулом. Требуется исправление/подтверждение исходного артикула.",
+      "verification_status": "manual_review_required",
+      "official_reference": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/ploskie_stalnye_panelnye_radiatory_modern/stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact_modern/stalnye_panelnye_radiatory_compact_modern_30_tip_vysota_300/radiator-stalnoy-panelnyy-rommer-compact-modern-303001100-bokovoe-podklyuchenie/"
     },
     {
       "sku": "RRS-2010-303120",
