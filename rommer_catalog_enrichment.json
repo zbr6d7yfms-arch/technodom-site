@@ -3038,18 +3038,41 @@
       "image": "https://www.rommer.ru/upload/iblock/0b3/1f80g3lug1sezssqgjus87u3r3ab1647/RG008TBJN0BA87.jpg",
       "official_heat_output_w": 2097,
       "source_heat_output_w": 2081
-    }
-  ],
-  "review_queue": [
+    },
     {
       "sku": "RRS-2010-113230",
       "source_name": "ROMMER 11/300/2300 радиатор стальной  боковое подкл. Compact 1758Вт, шт",
-      "reason": "Точная карточка ROMMER найдена: Compact 11/300/2300, артикул RRS-2010-113230. Производитель указывает теплоотдачу 1945 Вт, прайс TECHNODOM — 1758 Вт. В карточке TECHNODOM сохранять цену и исходный SKU; техническую теплоотдачу указывать по производителю, расхождение учитывать при проверке исходного прайса.",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Стальной панельный радиатор ROMMER Compact 11/300/2300, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии Compact 11/300/2300 с боковым подключением. Предназначен для систем отопления; корпус из стали, белое глянцевое исполнение. Теплоотдача по официальной карточке производителя — 1945 Вт.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": 11,
+        "length_mm": 2300,
+        "height_mm": 300,
+        "depth_mm": 65,
+        "center_distance_mm": 249,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": "1/2",
+        "heat_output_w": 1945,
+        "recommended_area_sqm": 18,
+        "color": "белый",
+        "finish": "глянцевое",
+        "construction": "панельный",
+        "format": "горизонтальный"
+      },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002300-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
-      "manufacturer_verified": true,
+      "technical_source": "Официальная карточка ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002300-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/ Производитель указывает теплоотдачу 1945 Вт; в исходном прайсе TECHNODOM указано 1758 Вт. В характеристиках карточки используется значение производителя; исходное значение прайса сохранено отдельно для сверки.",
       "official_heat_output_w": 1945,
       "source_heat_output_w": 1758
-    },
+    }
+  ],
+  "review_queue": [
     {
       "sku": "RRS-2010-113240",
       "source_name": "ROMMER 11/300/2400 радиатор стальной  боковое подкл. Compact 1833Вт, шт",
