@@ -115,32 +115,137 @@
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_profi_500/rommer-profi-500-al5008080100-profi-500-al5008080100-4-sektsii-radiator-alyuminievyy-ral9016/",
       "technical_source": "Официальная карточка производителя ROMMER содержит точный артикул RAL-1210-050004 и характеристики модели: https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_profi_500/rommer-profi-500-al5008080100-profi-500-al5008080100-4-sektsii-radiator-alyuminievyy-ral9016/"
+    },
+    {
+      "sku": "RAL-0210-050008",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор алюминиевый ROMMER Optima 500, 8 секций, боковое подключение",
+      "description": "Секционный алюминиевый радиатор отопления ROMMER серии OPTIMA 500, 8 секций, боковое подключение. Изготовлен методом литья под давлением; белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "алюминий",
+        "series": "OPTIMA",
+        "sections": 8,
+        "length_mm": 616,
+        "height_mm": 568,
+        "depth_mm": 78,
+        "center_distance_mm": 500,
+        "working_pressure_atm": 12,
+        "max_coolant_temperature_c": 110,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "heat_output_w": 1040,
+        "section_volume_l": 0.28,
+        "pressure_test_mpa": 2.4,
+        "color": "белый RAL 9016",
+        "finish": "глянцевое",
+        "construction": "секционный",
+        "manufacturing_method": "литьё под давлением",
+        "net_weight_kg": 6.48
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_optima_500/rommer-optima-500-optima-500-8-sektsiy-radiator-alyuminievyy-ral9016/",
+      "technical_source": "Официальная карточка производителя ROMMER с точным артикулом RAL-0210-050008: https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_optima_500/rommer-optima-500-optima-500-8-sektsiy-radiator-alyuminievyy-ral9016/"
+    },
+    {
+      "sku": "RAL-0210-050010",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор алюминиевый ROMMER Optima 500, 10 секций, боковое подключение",
+      "description": "Секционный алюминиевый радиатор отопления ROMMER серии OPTIMA 500, 10 секций, боковое подключение. Изготовлен методом литья под давлением; белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "алюминий",
+        "series": "OPTIMA",
+        "sections": 10,
+        "length_mm": 770,
+        "height_mm": 568,
+        "depth_mm": 78,
+        "center_distance_mm": 500,
+        "working_pressure_atm": 12,
+        "max_coolant_temperature_c": 110,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "heat_output_w": 1300,
+        "section_volume_l": 0.28,
+        "pressure_test_mpa": 2.4,
+        "color": "белый RAL 9016",
+        "finish": "глянцевое",
+        "construction": "секционный",
+        "manufacturing_method": "литьё под давлением",
+        "net_weight_kg": 8.1
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_optima_500/rommer-optima-500-optima-500-10-sektsiy-radiator-alyuminievyy-ral9016-/",
+      "technical_source": "Официальная карточка производителя ROMMER с точным артикулом RAL-0210-050010: https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_optima_500/rommer-optima-500-optima-500-10-sektsiy-radiator-alyuminievyy-ral9016-/ В исходном наименовании прайса указано 1330 Вт; официальная карточка производителя для данного артикула указывает 1300 Вт. В технические характеристики внесено значение производителя."
+    },
+    {
+      "sku": "RAL-0210-050012",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор алюминиевый ROMMER Optima 500, 12 секций, боковое подключение",
+      "description": "Секционный алюминиевый радиатор отопления ROMMER серии OPTIMA 500, 12 секций, боковое подключение. Изготовлен методом литья под давлением; белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "алюминий",
+        "series": "OPTIMA",
+        "sections": 12,
+        "length_mm": 924,
+        "height_mm": 568,
+        "depth_mm": 78,
+        "center_distance_mm": 500,
+        "working_pressure_atm": 12,
+        "max_coolant_temperature_c": 110,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "heat_output_w": 1560,
+        "section_volume_l": 0.28,
+        "pressure_test_mpa": 2.4,
+        "color": "белый RAL 9016",
+        "finish": "глянцевое",
+        "construction": "секционный",
+        "manufacturing_method": "литьё под давлением",
+        "net_weight_kg": 9.75
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_optima_500/rommer-optima-500-optima-500-12-sektsiy-radiator-alyuminievyy-ral9016/",
+      "technical_source": "Официальная карточка производителя ROMMER с точным артикулом RAL-0210-050012: https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_optima_500/rommer-optima-500-optima-500-12-sektsiy-radiator-alyuminievyy-ral9016/"
+    },
+    {
+      "sku": "RAL-3210-020008",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор алюминиевый ROMMER Plus 200, 8 секций, боковое подключение",
+      "description": "Секционный алюминиевый радиатор отопления ROMMER серии PLUS 200, 8 секций, боковое подключение. Изготовлен методом литья под давлением; белое глянцевое покрытие RAL 9016.",
+      "technical_specs": {
+        "material": "алюминий",
+        "series": "PLUS",
+        "sections": 8,
+        "length_mm": 640,
+        "height_mm": 276,
+        "depth_mm": 96,
+        "center_distance_mm": 200,
+        "working_pressure_atm": 14,
+        "max_coolant_temperature_c": 110,
+        "connection": "боковое",
+        "thread_size_in": 1,
+        "heat_output_w": 680,
+        "section_volume_l": 0.25,
+        "pressure_test_mpa": 2.1,
+        "color": "белый RAL 9016",
+        "finish": "глянцевое",
+        "wall_thickness_mm": 1.8,
+        "construction": "секционный",
+        "manufacturing_method": "литьё под давлением",
+        "net_weight_kg": 4.96
+      },
+      "manufacturer_url": "https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_plus_200/rommer-plus-200-plus-200-8-sektsiy-radiator-alyuminievyy-ral9016/",
+      "technical_source": "Официальная карточка производителя ROMMER с точным артикулом RAL-3210-020008: https://www.rommer.ru/catalog/radiatory/alyuminievye_radiatory_otopleniya/rommer_plus_200/rommer-plus-200-plus-200-8-sektsiy-radiator-alyuminievyy-ral9016/"
     }
   ],
   "review_queue": [
     {
-      "sku": "RAL-0210-050008",
-      "source_name": "Радиатор алюминиевый ROMMER Optima 500/80  8 секций , шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RAL-0210-050010",
-      "source_name": "Радиатор алюминиевый ROMMER Optima 500/80 10 секций (1330 Вт), шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RAL-0210-050012",
-      "source_name": "Радиатор алюминиевый ROMMER Optima 500/80 12 секций , шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
       "sku": "RAL-3210-020006",
       "source_name": "Радиатор алюминиевый ROMMER Plus 200/100   6 секций, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RAL-3210-020008",
-      "source_name": "Радиатор алюминиевый ROMMER Plus 200/100   8 секций, шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
