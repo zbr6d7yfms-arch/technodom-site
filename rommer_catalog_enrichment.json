@@ -7659,8 +7659,9 @@
     {
       "sku": "RRS-2010-303120",
       "source_name": "ROMMER 30/300/1200 радиатор стальной панельный боковое подключение Compact, шт",
-      "reason": "Отдельная ручная проверка: артикул указан как Compact с боковым подключением, тип 30. В официальной документации ROMMER тип 30 относится к гигиеническому исполнению; подтверждённая карточка Compact для этого сочетания пока не найдена. Не подбирать данные по аналогии и не публиковать до подтверждения производителя.",
-      "verification_status": "manual_review_required"
+      "reason": "Оставлено на ручной проверке. Для размера 30/300/1200 найдены сторонние карточки с другими артикулами: RRS-2110-303120 (Compact Hygiene) и RRS-2210-303120 (Compact Modern). Официальный каталог ROMMER указывает, что тип 30 относится к исполнению Hygiene; при этом официальная категория Compact 30 существует, но точная карточка производителя с исходным артикулом RRS-2010-303120 и подтверждением серии Compact не найдена. Нельзя переносить характеристики или фото с карточек других артикулов. Требуется подтверждение исходного артикула производителем или первичным прайс-листом.",
+      "verification_status": "manual_review_required",
+      "official_reference": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_30_tip/ ; https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf"
     },
     {
       "sku": "RRS-2010-303130",
