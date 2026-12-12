@@ -6366,6 +6366,42 @@
       "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2010-225090, длину 900 мм, глубину 102 мм, высоту 500 мм, межосевое расстояние 449 мм, рабочее давление 10 атм, максимальную температуру 120 °C, боковое подключение 1/2 дюйма, теплоотдачу 2161 Вт, рекомендуемую площадь 25 м² и массу 26 кг.",
       "image": "https://www.rommer.ru/upload/resize_cache/iblock/fbd/80_80_1/sy6qxzm76yn9vvrvpbt7dsvv55c69h5g.jpg",
       "source_name": "ROMMER 22/500/900 радиатор стальной  боковое подкл. Compact 1956Вт, шт"
+    },
+    {
+      "sku": "RRS-2010-225050",
+      "brand": "ROMMER",
+      "category": "04. Радиаторы  и комплектующие",
+      "unit": "шт",
+      "name": "Радиатор стальной панельный ROMMER Compact 22/500/500, боковое подключение",
+      "description": "Стальной панельный радиатор ROMMER серии COMPACT тип 22 высотой 500 мм и длиной 500 мм. Предназначен для систем водяного отопления; боковое подключение 1/2 дюйма. Технические параметры указаны по официальной карточке производителя.",
+      "technical_specs": {
+        "material": "сталь",
+        "series": "COMPACT",
+        "radiator_type": "22 (100 мм)",
+        "height_mm": 500,
+        "length_mm": 500,
+        "depth_mm": 102,
+        "center_distance_mm": 449,
+        "working_pressure_atm": 10,
+        "max_coolant_temperature_c": 120,
+        "connection": "боковое",
+        "thread_size_in": 0.5,
+        "color": "белый",
+        "finish": "глянцевое",
+        "construction": "панельная",
+        "manufacturing_technology": "штамповка",
+        "heat_output_w": 1201,
+        "recommended_area_sqm": 14,
+        "pressure_test_mpa": 1.5,
+        "net_weight_kg": 15,
+        "format": "горизонтальный"
+      },
+      "official_heat_output_w": 1201,
+      "source_heat_output_w": 1069,
+      "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_22_tip/rommer_stalnye_panelnye_radiatory_compact_22_tip_vysota_500/rommer-22500500-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2010-225050, длину 500 мм, глубину 102 мм, высоту 500 мм, межосевое расстояние 449 мм, рабочее давление 10 атм, максимальную температуру 120 °C, боковое подключение 1/2 дюйма, теплоотдачу 1201 Вт, рекомендуемую площадь 14 м² и массу 15 кг.",
+      "image": "https://www.rommer.ru/upload/resize_cache/iblock/fbd/80_80_1/sy6qxzm76yn9vvrvpbt7dsvv55c69h5g.jpg",
+      "source_name": "ROMMER 22/500/500 радиатор стальной  боковое подкл. Compact 1069Вт, шт"
     }
   ],
   "review_queue": [
@@ -6432,11 +6468,6 @@
     {
       "sku": "RRS-2010-223040",
       "source_name": "ROMMER 22/300/400 радиатор стальной  боковое подкл. Compact 540Вт, шт",
-      "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
-    },
-    {
-      "sku": "RRS-2010-225050",
-      "source_name": "ROMMER 22/500/500 радиатор стальной  боковое подкл. Compact 1069Вт, шт",
       "reason": "Требуется сверка точного артикула с официальной карточкой или техническим документом ROMMER; не заполнять характеристики по аналогии."
     },
     {
