@@ -3267,10 +3267,11 @@
         "construction": "панельный",
         "format": "горизонтальный",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "depth_mm": 65
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002400-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
-      "technical_source": "Официальная карточка ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002400-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/ Производитель указывает теплоотдачу 2029 Вт; в исходном прайсе TECHNODOM указано 1833 Вт. В характеристиках карточки используется значение производителя; исходное значение прайса сохранено отдельно для сверки. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "Официальная карточка ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002400-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/ Производитель указывает теплоотдачу 2029 Вт; в исходном прайсе TECHNODOM указано 1833 Вт. В характеристиках карточки используется значение производителя; исходное значение прайса сохранено отдельно для сверки. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002400-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
       "image": "https://www.rommer.ru/upload/iblock/c7f/mzztv3skvalp912zu19pj5xzmu9zs55l.jpg",
       "official_heat_output_w": 2029,
       "source_heat_output_w": 1833
@@ -3368,10 +3369,11 @@
         "construction": "панельный",
         "format": "горизонтальный",
         "finish": "эпоксиполиэфирное покрытие",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "depth_mm": 65
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002800-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
-      "technical_source": "Официальная карточка ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002800-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/ Производитель указывает теплоотдачу 2368 Вт; в исходном прайсе TECHNODOM указано 2136 Вт. В характеристиках карточки используется значение производителя; исходное значение прайса сохранено отдельно для сверки. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "Официальная карточка ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002800-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/ Производитель указывает теплоотдачу 2368 Вт; в исходном прайсе TECHNODOM указано 2136 Вт. В характеристиках карточки используется значение производителя; исходное значение прайса сохранено отдельно для сверки. Официальный технический каталог ROMMER (разделы общих характеристик): испытательное давление 15 атм (1,5 МПа); эпоксиполиэфирное покрытие. Значение испытательного давления для RRS-2010-113130 не заполнено из-за противоречивого значения в индивидуальной карточке производителя. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_bokovym_podklyucheniem_compact/stalnye_panelnye_radiatory_compact_11_tip/rommer_stalnye_panelnye_radiatory_compact_11_tip_vysota_300/rommer-113002800-radiator-stalnoy-panelnyy-bokovoe-podklyuchenie-compact/",
       "image": "https://www.rommer.ru/upload/iblock/c7f/mzztv3skvalp912zu19pj5xzmu9zs55l.jpg",
       "official_heat_output_w": 2368,
       "source_heat_output_w": 2136
@@ -7448,11 +7450,12 @@
         "format": "горизонтальный",
         "center_distance_mm": 300,
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "depth_mm": 157
       },
       "official_heat_output_w": 3351,
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333001500-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
-      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333001500-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333001500-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333001500-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
       "source_name": "ROMMER 33/300/1500 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     },
@@ -7547,11 +7550,12 @@
         "format": "горизонтальный",
         "center_distance_mm": 300,
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "depth_mm": 157
       },
       "official_heat_output_w": 5138,
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002300-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
-      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002300-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002300-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002300-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
       "source_name": "ROMMER 33/300/2300 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     },
@@ -7579,11 +7583,12 @@
         "format": "горизонтальный",
         "center_distance_mm": 300,
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "depth_mm": 157
       },
       "official_heat_output_w": 5808,
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002600-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
-      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002600-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002600-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002600-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
       "source_name": "ROMMER 33/300/2600 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     },
@@ -7611,11 +7616,12 @@
         "format": "горизонтальный",
         "center_distance_mm": 300,
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "depth_mm": 157
       },
       "official_heat_output_w": 6255,
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002800-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
-      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002800-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002800-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333002800-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
       "source_name": "ROMMER 33/300/2800 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     },
@@ -7643,11 +7649,12 @@
         "format": "горизонтальный",
         "center_distance_mm": 300,
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "depth_mm": 157
       },
       "official_heat_output_w": 6701,
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
-      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_33_tip/rommer_stalnye_panelnye_radiatory_ventil_33_tip_vysota_300/rommer-333003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/117/tvqs76sb3si0kk0kxgeq860z955zz7zw/RG008VF4QFRSP8.jpg",
       "source_name": "ROMMER 33/300/3000 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     },
@@ -14388,10 +14395,12 @@
         "working_pressure_atm": 10,
         "pressure_test_mpa": 1.5,
         "finish": "эпоксиполиэфирное покрытие",
-        "heat_output_w": 3853
+        "heat_output_w": 3853,
+        "depth_mm": 157,
+        "center_distance_mm": 50
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_500/rommer-ventil-hygiene-rommer-305001900-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
-      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1900 мм; номинальный тепловой поток при Δ70 — 3.853 кВт. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "Официальный паспорт ROMMER: тип 30, высота 500 мм, длина 1900 мм; номинальный тепловой поток при Δ70 — 3.853 кВт. https://www.rommer.ru/upload/iblock/31b/epslbcuevsxxti4vyyuv85m22u3xalsx/pasport_radiatora.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_500/rommer-ventil-hygiene-rommer-305001900-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Межосевое расстояние 50 мм подтверждено официальной карточкой ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_500/rommer-ventil-hygiene-rommer-305001900-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "image": "https://www.rommer.ru/upload/iblock/3f8/bkfcybux1f6reo4i0oxm00ezse1gklnm/RG0090DJM2T70V.jpg",
       "source_name": "ROMMER 30/500/1900 радиатор стальной панельный нижнее правое подключение Ventil, шт"
     },
@@ -17260,11 +17269,12 @@
         "center_distance_mm": 50,
         "construction": "панельная",
         "pressure_test_mpa": 1.5,
-        "finish": "эпоксиполиэфирное покрытие"
+        "finish": "эпоксиполиэфирное покрытие",
+        "depth_mm": 102
       },
       "source_heat_output_w": 4224,
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
-      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2020-223300, типоразмер 22/300/3000, теплоотдачу 4631 Вт, рекомендуемую площадь 44 м², давление 10 атм, максимальную температуру 120 °C и нижнее правое подключение: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf",
+      "technical_source": "Официальная карточка ROMMER подтверждает артикул RRS-2020-223300, типоразмер 22/300/3000, теплоотдачу 4631 Вт, рекомендуемую площадь 44 м², давление 10 атм, максимальную температуру 120 °C и нижнее правое подключение: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/ Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов испытательное давление 15 атм (1,5 МПа) и эпоксиполиэфирное покрытие. Источник: https://www.rommer.ru/upload/iblock/42b/x18hstw27p5czrnah9nfv02danpiaxu1/Rommer-stalnye-panelnye.pdf Условия и таблица теплового потока Δ70/Δ60/Δ50 подтверждены паспортом и инструкцией ROMMER: https://thermomir.ru/files/it/2887_9393.pdf Глубина подтверждена типоразмером в официальной карточке ROMMER: https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_22_tip/rommer_stalnye_panelnye_radiatory_ventil_22_tip_vysota_300/rommer-223003000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil/",
       "source_name": "ROMMER 22/300/3000 радиатор стальной нижнее правое подключение Ventil 4224Вт, шт",
       "image": "https://www.rommer.ru/upload/iblock/c7f/mzztv3skvalp912zu19pj5xzmu9zs55l.jpg"
     }
