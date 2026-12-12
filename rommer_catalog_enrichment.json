@@ -13843,7 +13843,8 @@
         "recommended_area_m2": 15,
         "format": "горизонтальный",
         "mounting": "настенный",
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "max_coolant_temperature_c": 120
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_300/rommer-ventil-hygiene-rrs2020303100-rommer-303001000-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyu/",
       "technical_source": "Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов VENTIL Hygiene типа 30: код серии RRS-2020 — нижнее правое подключение; высота 300 мм; глубина 157 мм; межосевое расстояние 50 мм; резьба 1/2; рабочее давление 10 атм; испытательное давление 15 атм (1,5 МПа); максимальная температура теплоносителя 120 °C. Индивидуальная теплоотдача, площадь обогрева и масса конкретной длины в использованном каталоге не приведены и не заполнены.",
@@ -14191,7 +14192,9 @@
         "color": "белый",
         "construction": "панельная",
         "recommended_area_m2": 23,
-        "pressure_test_mpa": 1.5
+        "pressure_test_mpa": 1.5,
+        "max_coolant_temperature_c": 120,
+        "depth_mm": 157
       },
       "manufacturer_url": "https://www.rommer.ru/catalog/stalnye_panelnye_radiatory_otopleniya/rommer_stalnye_panelnye_radiatory_s_nizhnim_podklyucheniem_ventil/rommer_stalnye_panelnye_radiatory_ventil_30_tip/rommer_stalnye_panelnye_radiatory_ventil_tip_30_vysota_300/rommer-rrs2020303160-rommer-303001600-radiator-stalnoy-panelnyy-nizhnee-pravoe-podklyuchenie-ventil-/",
       "technical_source": "Официальный технический каталог ROMMER подтверждает для стальных панельных радиаторов VENTIL Hygiene типа 30: код серии RRS-2020 — нижнее правое подключение; высота 300 мм; глубина 157 мм; межосевое расстояние 50 мм; резьба 1/2; рабочее давление 10 атм; испытательное давление 15 атм (1,5 МПа); максимальная температура теплоносителя 120 °C. Индивидуальная теплоотдача, площадь обогрева и масса конкретной длины в использованном каталоге не приведены и не заполнены.",
