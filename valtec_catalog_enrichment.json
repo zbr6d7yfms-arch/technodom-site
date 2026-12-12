@@ -10445,6 +10445,160 @@
       },
       "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_reguliruemyj_membrannyj_vt085n.html",
       "technical_source": "Официальная карточка VALTEC прямо упоминает точный артикул VT.085.N.0407 в инструкции по ремонту, приводит характеристики серии VT.085.N и сообщает о прекращении поставок модели и рекомендуемой замене OR.224.G. Точные присоединительные размеры артикула .0407 в карточке не приведены; не добавлялись. https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_reguliruemyj_membrannyj_vt085n.html"
+    },
+    {
+      "sku": "VT.086.N.04",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 1/2\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления в системах холодного и горячего водоснабжения, пневмопроводах и технологических трубопроводах. Поддерживает давление после себя на уровне не выше заданного.",
+      "technical_specs": {
+        "model": "VT.086.N",
+        "connection_size": "1/2\"",
+        "nominal_diameter_mm": 15,
+        "pressure_regulation_range_bar": "1–5.5",
+        "factory_setting_bar": 3,
+        "working_pressure_max_bar": 16,
+        "working_temperature_c": "+5…+130",
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt086n.html",
+      "technical_source": "Официальная карточка VALTEC перечисляет точный артикул VT.086.N.04 и размер 1/2\"; характеристики взяты из этой карточки. https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt086n.html"
+    },
+    {
+      "sku": "VT.086.N.05",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 3/4\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления в системах холодного и горячего водоснабжения, пневмопроводах и технологических трубопроводах. Поддерживает давление после себя на уровне не выше заданного.",
+      "technical_specs": {
+        "model": "VT.086.N",
+        "connection_size": "3/4\"",
+        "nominal_diameter_mm": 20,
+        "pressure_regulation_range_bar": "1–5.5",
+        "factory_setting_bar": 3,
+        "working_pressure_max_bar": 16,
+        "working_temperature_c": "+5…+130",
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt086n.html",
+      "technical_source": "Официальная карточка VALTEC перечисляет точный артикул VT.086.N.05 и размер 3/4\"; характеристики взяты из этой карточки. https://valtec.ru/catalog/reguliruyuschaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt086n.html"
+    },
+    {
+      "sku": "VT.087.N.0445",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 1/2\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления воды, незамерзающих теплоносителей на основе гликолей, сжатого воздуха и других неагрессивных сред.",
+      "technical_specs": {
+        "model": "VT.087.N",
+        "connection_size": "1/2\"",
+        "nominal_diameter_mm": 15,
+        "pressure_regulation_range_bar": "1–4.5",
+        "factory_setting_bar": 2,
+        "working_temperature_max_c": 80,
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html",
+      "technical_source": "Официальный сайт производителя VALTEC s.r.l. перечисляет точный артикул VT.087.N.0445 и размер 1/2\"; характеристики серии VT.087.N подтверждены на той же странице. https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html"
+    },
+    {
+      "sku": "VT.087.N.0545",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 3/4\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления воды, незамерзающих теплоносителей на основе гликолей, сжатого воздуха и других неагрессивных сред.",
+      "technical_specs": {
+        "model": "VT.087.N",
+        "connection_size": "3/4\"",
+        "nominal_diameter_mm": 20,
+        "pressure_regulation_range_bar": "1–4.5",
+        "factory_setting_bar": 2,
+        "working_temperature_max_c": 80,
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html",
+      "technical_source": "Официальный сайт производителя VALTEC s.r.l. перечисляет точный артикул VT.087.N.0545 и размер 3/4\"; характеристики серии VT.087.N подтверждены на той же странице. https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html"
+    },
+    {
+      "sku": "VT.087.N.0645",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 1\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления воды, незамерзающих теплоносителей на основе гликолей, сжатого воздуха и других неагрессивных сред.",
+      "technical_specs": {
+        "model": "VT.087.N",
+        "connection_size": "1\"",
+        "nominal_diameter_mm": 25,
+        "pressure_regulation_range_bar": "1–4.5",
+        "factory_setting_bar": 2,
+        "working_temperature_max_c": 80,
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html",
+      "technical_source": "Официальный сайт производителя VALTEC s.r.l. перечисляет точный артикул VT.087.N.0645 и размер 1\"; характеристики серии VT.087.N подтверждены на той же странице. https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html"
+    },
+    {
+      "sku": "VT.087.N.0745",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 1 1/4\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления воды, незамерзающих теплоносителей на основе гликолей, сжатого воздуха и других неагрессивных сред.",
+      "technical_specs": {
+        "model": "VT.087.N",
+        "connection_size": "1 1/4\"",
+        "nominal_diameter_mm": 32,
+        "pressure_regulation_range_bar": "1–4.5",
+        "factory_setting_bar": 2,
+        "working_temperature_max_c": 80,
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html",
+      "technical_source": "Официальный сайт производителя VALTEC s.r.l. перечисляет точный артикул VT.087.N.0745 и размер 1 1/4\"; характеристики серии VT.087.N подтверждены на той же странице. https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html"
+    },
+    {
+      "sku": "VT.087.N.0845",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 1 1/2\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления воды, незамерзающих теплоносителей на основе гликолей, сжатого воздуха и других неагрессивных сред.",
+      "technical_specs": {
+        "model": "VT.087.N",
+        "connection_size": "1 1/2\"",
+        "nominal_diameter_mm": 40,
+        "pressure_regulation_range_bar": "1–4.5",
+        "factory_setting_bar": 2,
+        "working_temperature_max_c": 80,
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html",
+      "technical_source": "Официальный сайт производителя VALTEC s.r.l. перечисляет точный артикул VT.087.N.0845 и размер 1 1/2\"; характеристики серии VT.087.N подтверждены на той же странице. https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html"
+    },
+    {
+      "sku": "VT.087.N.0945",
+      "brand": "VALTEC",
+      "category": "07. Регулировочная арматура и арматура безопасности",
+      "unit": "шт",
+      "name": "Редуктор давления поршневой VALTEC, 2\"",
+      "description": "Поршневой редуктор давления прямого действия для регулируемого снижения давления воды, незамерзающих теплоносителей на основе гликолей, сжатого воздуха и других неагрессивных сред.",
+      "technical_specs": {
+        "model": "VT.087.N",
+        "connection_size": "2\"",
+        "nominal_diameter_mm": 50,
+        "pressure_regulation_range_bar": "1–4.5",
+        "factory_setting_bar": 2,
+        "working_temperature_max_c": 80,
+        "type": "поршневой"
+      },
+      "manufacturer_url": "https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html",
+      "technical_source": "Официальный сайт производителя VALTEC s.r.l. перечисляет точный артикул VT.087.N.0945 и размер 2\"; характеристики серии VT.087.N подтверждены на той же странице. https://valtecsrl.com/eng/catalog/reguliruyushaya_armatura/reduktory_davleniya_dlya_vody/reduktor_davleniya_porshnevoj_vt087n.html"
     }
   ],
   "review_queue": [
@@ -10490,38 +10644,6 @@
     },
     {
       "sku": "VT.085.N.0507",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.086.N.04",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.086.N.05",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.087.N.0445",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.087.N.0545",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.087.N.0645",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.087.N.0745",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.087.N.0845",
-      "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
-    },
-    {
-      "sku": "VT.087.N.0945",
       "reason": "Серия присутствует в техническом перечне VALTEC, но точный артикул/исполнение из прайса не удалось подтвердить по доступной официальной товарной карточке и размерной таблице. Требуется сверка по паспорту или архивному каталогу."
     },
     {
