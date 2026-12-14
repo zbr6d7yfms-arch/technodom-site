@@ -1,12 +1,13 @@
 (()=>{
 const detailPage=!!document.querySelector('[data-product]');
 const params=new URLSearchParams(location.search);
-const requestedSku=params.get('sku')||'';
+const requestedSku=document.querySelector('[data-product]')?.dataset.sku||params.get('sku')||'';
 const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
+const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
-const fetchPatches=names=>Promise.all(names.map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
+const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
 const c=String(value||'').trim();
 if(c.startsWith('03.')||c.startsWith('03 '))return'waste';
@@ -22,12 +23,32 @@ if(c.startsWith('36.'))return'other';
 if(c.startsWith('14.')||c.startsWith('15.'))return'tools';
 return'other';
 };
-const mergeProducts=(base,patches)=>{
+const mergeProducts=(base,patches,official)=>{
 const byKey=new Map(),bySku=new Map(),patchSkuCounts=new Map(),imageBySku=new Map(),skuCounts=new Map();
 (base.products||[]).forEach(p=>{const k=String(p.sku||'');skuCounts.set(k,(skuCounts.get(k)||0)+1)});
 patches.flatMap(x=>x.products||[]).forEach(p=>{const sku=String(p.sku||'');byKey.set((p.sku||'')+'::'+(p.name||''),p);bySku.set(sku,p);patchSkuCounts.set(sku,(patchSkuCounts.get(sku)||0)+1);if(p.image)imageBySku.set(sku,p.image)});
 return (base.products||[]).filter(p=>p.published!==false).map(p=>{
-const sku=String(p.sku||'');const exactPatch=byKey.get((p.sku||'')+'::'+(p.name||''));const uniqueSkuPatch=skuCounts.get(sku)===1&&patchSkuCounts.get(sku)===1?bySku.get(sku):null;const product={...p,...(exactPatch||uniqueSkuPatch||{})};
+const sku=String(p.sku||'');const exactPatch=byKey.get((p.sku||'')+'::'+(p.name||''));const uniqueSkuPatch=skuCounts.get(sku)===1&&patchSkuCounts.get(sku)===1?bySku.get(sku):null;const patch=exactPatch||uniqueSkuPatch||{};
+const product={...p,catalog_category:p.category};
+if(patch.name&&patch.name!==p.name) product.legacy_name=patch.name;
+for(const key of ['brand','description','image','manufacturer_url','technical_documentation_url','technical_source','technical_specs']){
+if(patch[key]!==undefined&&patch[key]!==null&&patch[key]!=='')product[key]=patch[key];
+}
+if(sku&&skuCounts.get(sku)===1&&p.brand==='MVI'&&Object.hasOwn(official,sku.toUpperCase())){
+const item=official[sku.toUpperCase()];
+product.official_name=item.official_name;
+product.image=item.image;
+product.manufacturer_url=item.manufacturer_url;
+}
+if(sku==='61072'&&skuCounts.get(sku)===1){
+product.brand='AQUAFLAX CLASSIC';
+product.official_name='Уплотнительная паста для льна AQUAFLAX CLASSIC 80 г';
+product.description='Графитовая паста для герметизации резьбовых соединений при монтаже трубопроводов холодной и горячей воды. Применяется вместе с сантехническим льном.';
+product.technical_specs={package_mass_g:80,type:'графитовая уплотнительная паста'};
+product.manufacturer_url='https://re-st.ru/catalog/water-and-gas/aquaflax-classic-tuba-80g/';
+product.technical_documentation_url='';
+product.technical_source='Официальная карточка СантехМастер Групп: AQUAFLAX CLASSIC, туба 80 г.';
+}
 if(!product.image&&skuCounts.get(sku)===1)product.image=imageBySku.get(sku)||'';
 if(product.brand==='MVI'&&String(product.sku||'').toUpperCase().startsWith('SS.'))product.category='21. Системы из нержавеющей стали';
 return product;
@@ -37,7 +58,7 @@ if(detailPage){
 window.TD_PRODUCTS_PROMISE=basePromise.then(base=>
 fetch('/enrichment-index.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({})).then(index=>{
 const names=[...new Set(index[requestedSku]||[])];
-return fetchPatches(names).then(patches=>mergeProducts(base,patches));
+return Promise.all([fetchPatches(names),officialPromise]).then(([patches,official])=>mergeProducts(base,patches,official));
 })
 );
 }else{
@@ -47,7 +68,7 @@ fetch('/enrichment-index.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})
 ]).then(([base,index])=>{
 const relevant=(base.products||[]).filter(p=>p.published!==false&&(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group)));
 const names=[...new Set(relevant.flatMap(p=>index[String(p.sku||'')]||[]))];
-return fetchPatches(names).then(patches=>mergeProducts(base,patches));
+return Promise.all([fetchPatches(names),officialPromise]).then(([patches,official])=>mergeProducts(base,patches,official));
 });
 }
 })();
