@@ -11,6 +11,10 @@ Open `http://localhost:8765/catalog/`. Choose a fresh directory for each build. 
 
 The draft branch serves existing URLs unless the generated build is deployed explicitly. This command does not deploy or change the current site.
 
+To stage files for GitHub Pages, add `--stage-release` and use a new output directory. That mode preserves the repository's CNAME, writes `.nojekyll`, a sitemap and canonical URLs, and omits unpublished products from the public catalog JSON. The separate JSON produced by `--json-output` remains a complete, unmodified copy except for the added `seo_url` field. Do not replace the live site until the release conditions are met.
+
 `mvi-stainless-official.json` contains official titles, product pages and photos from the MVI manufacturer’s public AISI 304 catalog, matched by exact unique SKU. Prices and stock are not imported from the manufacturer. Unmatched or conflicting variants are not assigned images.
 
 For form verification use a mocked response in the browser; confirmation of actual mail delivery requires a separate labeled test of the receiving inbox.
+
+`manufacturer-photos.json` contains official catalog photos matched by explicit SKU. The image and manufacturer product page are preserved in each record. Where the source displays one gallery for multiple models, the site labels the image as a series photo; it does not claim variant-specific photography. Source product prices, stock, and names are not imported from this manifest.

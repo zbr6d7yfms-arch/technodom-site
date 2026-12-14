@@ -6,6 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
+const photoPromise=fetch('/manufacturer-photos.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -23,7 +24,7 @@ if(c.startsWith('36.'))return'other';
 if(c.startsWith('14.')||c.startsWith('15.'))return'tools';
 return'other';
 };
-const mergeProducts=(base,patches,official)=>{
+const mergeProducts=(base,patches,official,photos)=>{
 const byKey=new Map(),bySku=new Map(),patchSkuCounts=new Map(),imageBySku=new Map(),skuCounts=new Map();
 (base.products||[]).forEach(p=>{const k=String(p.sku||'');skuCounts.set(k,(skuCounts.get(k)||0)+1)});
 patches.flatMap(x=>x.products||[]).forEach(p=>{const sku=String(p.sku||'');byKey.set((p.sku||'')+'::'+(p.name||''),p);bySku.set(sku,p);patchSkuCounts.set(sku,(patchSkuCounts.get(sku)||0)+1);if(p.image)imageBySku.set(sku,p.image)});
@@ -50,6 +51,25 @@ product.technical_documentation_url='';
 product.technical_source='Официальная карточка СантехМастер Групп: AQUAFLAX CLASSIC, туба 80 г.';
 }
 if(!product.image&&skuCounts.get(sku)===1)product.image=imageBySku.get(sku)||'';
+if(sku&&!product.image){
+const originalBrand=p.brand;
+const code=sku.trim().toUpperCase();
+for(const brand of ['VALTEC','MVI','ROMMER','РТП','SLT AQUA']){
+if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!==brand)continue;
+const pack=photos[brand];
+if(!pack?.skus||!Object.hasOwn(pack.skus,code))continue;
+const item=pack.photos?.[pack.skus[code]];
+if(!Array.isArray(item))continue;
+const [image,source,scope]=item;
+if(typeof image!=='string'||!image.startsWith('https://')||typeof source!=='string'||!source.startsWith('https://'))continue;
+product.image=image;
+product.manufacturer_url=source;
+product.image_scope=scope;
+product.brand=brand;
+break;
+}
+}
+
 if(product.brand==='MVI'&&String(product.sku||'').toUpperCase().startsWith('SS.'))product.category='21. Системы из нержавеющей стали';
 return product;
 });
@@ -58,7 +78,7 @@ if(detailPage){
 window.TD_PRODUCTS_PROMISE=basePromise.then(base=>
 fetch('/enrichment-index.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({})).then(index=>{
 const names=[...new Set(index[requestedSku]||[])];
-return Promise.all([fetchPatches(names),officialPromise]).then(([patches,official])=>mergeProducts(base,patches,official));
+return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([patches,official,photos])=>mergeProducts(base,patches,official,photos));
 })
 );
 }else{
@@ -68,7 +88,7 @@ fetch('/enrichment-index.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})
 ]).then(([base,index])=>{
 const relevant=(base.products||[]).filter(p=>p.published!==false&&(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group)));
 const names=[...new Set(relevant.flatMap(p=>index[String(p.sku||'')]||[]))];
-return Promise.all([fetchPatches(names),officialPromise]).then(([patches,official])=>mergeProducts(base,patches,official));
+return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([patches,official,photos])=>mergeProducts(base,patches,official,photos));
 });
 }
 })();

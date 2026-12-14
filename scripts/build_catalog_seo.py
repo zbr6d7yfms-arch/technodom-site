@@ -40,14 +40,14 @@ def add_urls(data):
         product["seo_url"] = url
     return data
 
-def build_preview(root, out, products):
+def build_preview(root, out, products, release_host=None):
     if out.exists() or out.resolve() == root.resolve():
         raise ValueError("Choose a new, empty preview destination")
     out.mkdir(parents=True)
     for name in ("assets", "about", "brands", "catalog", "contacts", "library", "product", "request", "solutions"):
         shutil.copytree(root / name, out / name)
     for file in ("index.html", "favicon.ico", "favicon.svg", "TECHNODOM_catalog_2.json",
-                 "enrichment-index.json", "mvi-stainless-official.json"):
+                 "enrichment-index.json", "mvi-stainless-official.json", "manufacturer-photos.json"):
         if (root / file).is_file():
             shutil.copy2(root / file, out)
     for file in root.glob("*_enrichment.json"):
@@ -70,6 +70,9 @@ def build_preview(root, out, products):
         template = re.sub(r"\bdata-product\b", lambda _: "data-product" + attrs, product_template, count=1)
         title = html.escape(str(item.get("name") or "Товар") + " — TECHNODOM")
         template = re.sub(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", template, count=1)
+        if release_host:
+            canonical = html.escape(f'https://{release_host}{item["seo_url"]}', quote=True)
+            template = template.replace("</head>", f'<link rel="canonical" href="{canonical}"></head>', 1)
         dest = out / item["seo_url"].strip("/") / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(template, encoding="utf-8")
@@ -81,12 +84,23 @@ def build_preview(root, out, products):
         marker = '<script src="/assets/catalog.js">'
         if marker in markup:
             path.write_text(markup.replace(marker, '<script src="/assets/seo-routes.js"></script>' + marker, 1), encoding="utf-8")
+    if release_host:
+        out.joinpath(".nojekyll").touch()
+        shutil.copy2(root / "CNAME", out)
+        # Keep the source JSON intact, but do not ship unpublished products.
+        public = json.loads((root / "TECHNODOM_catalog_2.json").read_text(encoding="utf-8"))
+        public["products"] = [product for product in products if product.get("published") is not False]
+        (out / "TECHNODOM_catalog_2.json").write_text(json.dumps(public, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8")
+        locs = "\n".join(f'<url><loc>https://{release_host}{html.escape(product["seo_url"])}</loc></url>' for product in public["products"])
+        (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+locs+'\n</urlset>\n', encoding="utf-8")
+        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{release_host}/sitemap.xml\n", encoding="utf-8")
     return sum(count - 1 for count in seen.values() if count > 1)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json-output", type=Path, required=True)
     parser.add_argument("--preview-directory", type=Path)
+    parser.add_argument("--stage-release", action="store_true", help="Prepare release files locally; never publishes")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     source = root / "TECHNODOM_catalog_2.json"
@@ -95,8 +109,15 @@ def main():
     data = add_urls(json.loads(source.read_text(encoding="utf-8")))
     args.json_output.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f'{len(data["products"])} unique seo_url values')
+    if args.stage_release and not args.preview_directory:
+        parser.error("--stage-release requires --preview-directory")
     if args.preview_directory:
-        duplicates = build_preview(root, args.preview_directory, data["products"])
+        host = None
+        if args.stage_release:
+            host = (root / "CNAME").read_text(encoding="utf-8").strip()
+            if not re.fullmatch(r"[a-z0-9]+(?:[.-][a-z0-9]+)+", host):
+                parser.error("Expected an existing DNS hostname in CNAME")
+        duplicates = build_preview(root, args.preview_directory, data["products"], host)
         print(f"Preview built. Indistinguishable extra catalog rows: {duplicates}")
 
 if __name__ == "__main__":
