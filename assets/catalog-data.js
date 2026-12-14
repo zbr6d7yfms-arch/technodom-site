@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -54,7 +54,7 @@ if(!product.image&&skuCounts.get(sku)===1)product.image=imageBySku.get(sku)||'';
 if(sku&&!product.image){
 const originalBrand=p.brand;
 const code=sku.trim().toUpperCase();
-for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA']){
+for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD']){
 if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!==brand)continue;
 const pack=photos.map(table=>table?.[brand]).find(record=>record?.skus&&Object.hasOwn(record.skus,code));
 if(!pack?.skus||!Object.hasOwn(pack.skus,code))continue;
@@ -63,7 +63,12 @@ if(!Array.isArray(item))continue;
 const [image,source,scope]=item;
 if(typeof image!=='string'||!image.startsWith('https://')||typeof source!=='string'||!source.startsWith('https://'))continue;
 product.image=image;
+if(source.startsWith('https://tmb-spb.ru/')){
+product.image_source_url=source;
+product.image_caption='Фото серии';
+}else{
 product.manufacturer_url=source;
+}
 product.image_scope=scope;
 product.brand=brand;
 break;

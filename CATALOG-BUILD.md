@@ -20,3 +20,5 @@ For form verification use a mocked response in the browser; confirmation of actu
 `manufacturer-photos.json` contains official catalog photos matched by explicit SKU. The image and manufacturer product page are preserved in each record. Where the source displays one gallery for multiple models, the site labels the image as a series photo; it does not claim variant-specific photography. Source product prices, stock, and names are not imported from this manifest.
 
 `manufacturer-photos-batch-2.json` supplies additional manufacturer matches without replacing earlier photo records. The public listing or product page must show the exact article and a compatible title; ambiguous variants are not assigned images.
+
+`manufacturer-photos-batch-3.json` adds further data checked against articles and names on manufacturer pages or a distributor’s exact catalogue table. Distributor links appear as photo sources, not manufacturer pages. The loader keeps existing images before looking up new batches.
