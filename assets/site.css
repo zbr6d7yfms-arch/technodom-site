@@ -26,3 +26,20 @@
 #bulk textarea{width:100%}
 #bulk button{margin:5px}
 #checkRows,#review button{background:#164875;color:white}
+.td-shortcuts{background:#edf5fa;border-bottom:1px solid #d6e5f0}
+.td-shortcuts .wrap,.td-guide nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+.td-shortcuts a,.td-guide a{color:#145691;font-weight:650;font-size:14px;padding:10px 0}
+.td-shortcuts a:hover,.td-guide a:hover{text-decoration:underline}
+#tasks>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.td-guide{padding:22px;border-radius:12px;background:white;border:1px solid var(--line);margin:10px 0}
+.td-guide h3{margin:0;color:var(--navy);font-size:20px}
+.td-guide p{line-height:1.55;color:#425b72}
+#tasks .td-guide a{flex:none;padding:9px;font-size:14px}
+#tasks .td-guide nav{gap:6px}
+#catalogSearch,#tasks,#bulk,#requestCount,#bulk details{scroll-margin-top:185px}
+#estimate{background:var(--navy);color:white;padding:24px;border-radius:14px;margin:20px 0}
+#estimate h2{color:white;font-size:clamp(20px,3vw,30px);margin:12px 0}
+#estimate small,#estimate p{color:#cce5f6}
+#estimate button{background:white;color:var(--navy);padding:12px 16px;border:0;border-radius:7px;cursor:pointer;margin:6px 10px 6px 0;font-weight:bold}
+.td-line{display:block;color:#115e85;margin-top:12px}
+@media(max-width:720px){#tasks>div{grid-template-columns:1fr}.td-shortcuts .wrap{gap:0 12px}.td-shortcuts a{font-size:13px;padding:7px 0}.td-guide{padding:14px;margin:0}}
