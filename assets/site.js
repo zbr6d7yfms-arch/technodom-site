@@ -1,12 +1,70 @@
-(()=>{const btn=document.querySelector('.menu-btn'),nav=document.querySelector('.main-nav');if(btn&&nav)btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});document.querySelectorAll('[data-search-link]').forEach(el=>el.addEventListener('click',()=>{location.href='/catalog/?q='+encodeURIComponent(document.querySelector('[data-global-search]')?.value||'');}));const search=document.querySelector('[data-global-search]');if(search)search.addEventListener('keydown',e=>{if(e.key==='Enter')location.href='/catalog/?q='+encodeURIComponent(search.value)});})();
+(()=>{
+ const header=document.querySelector('.site-header');
+ if(!header)return;
+ const icons={
+  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
+  menu:'M3 5H21M3 12H21M3 19H21',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+  favorites:'M12 21 3 12C-2 5 7 0 12 7 17 0 26 5 21 12Z',
+  compare:'M5 20V10M12 20V4M19 20V13',
+  cart:'M2 3H5L8 16H19L22 7H6M10 20a1 1 0 1 1-2 0 1 1 0 1 1 2 0M20 20a1 1 0 1 1-2 0 1 1 0 1 1 2 0',
+  close:'M5 5L19 19M19 5L5 19'
+ };
+ const icon=k=>'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[k]+'"/></svg>';
+ const links=[['favorites','Избранное','/catalog/?view=favorites#selection'],['compare','Сравнение','/catalog/?view=compare#selection'],['cart','Заявка','/request/']];
+ const actions=links.map(([k,label,url])=>'<a href="'+url+'">'+icon(k)+label+'<small data-count="'+k+'"></small></a>').join('');
+ const catalog='<button type="button" class="mp-open" aria-haspopup="dialog">'+icon('menu')+'Каталог</button>';
+ header.classList.add('mp');
+ header.innerHTML=`<div class="wrap mp-row"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png" alt="TECHNODOM — главная"></a>${catalog}
+ <form action="/catalog/" role="search"><input aria-label="Поиск по каталогу" type="search" name="q" required placeholder="Товар, бренд или артикул"><button aria-label="Найти">${icon('search')}</button></form>
+ <nav class="mp-actions">${actions}</nav></div>
+ <nav class="wrap mp-bar"><a href="/request/#bulk">Заказ по списку и Excel</a><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
+ <nav class="mp-bottom" aria-label="Основное меню"><a href="/">${icon('home')}Главная</a>${catalog}${actions}</nav>`;
+ const params=new URLSearchParams(location.search);
+ header.querySelector('input').value=params.get('q')||'';
+ const local=document.getElementById('catalogSearch');
+ if(local&&location.pathname==='/catalog/'&&!params.has('view')){
+  local.parentElement.classList.add('mp-filters');
+  const input=header.querySelector('input');
+  input.addEventListener('input',()=>{
+   local.value=input.value;
+   local.dispatchEvent(new Event('input'));
+   document.body.classList.toggle('mp-results',!!input.value);
+  });
+  local.addEventListener('input',()=>{input.value=local.value});
+ }else if(local)local.placeholder='Искать в этом разделе';
+ const hero=document.querySelector('.hero .wrap');
+ if(hero){
+  const shortcuts=document.createElement('nav');
+  shortcuts.className='mp-quick';
+  shortcuts.innerHTML='<strong>Быстрый доступ</strong><a href="/catalog/">Весь каталог →</a><a href="/request/#bulk">Загрузить спецификацию →</a><a href="/request/#projects">Мои объекты →</a>';
+  hero.append(shortcuts);
+ }
+ const menu=document.createElement('dialog');
+ menu.className='mp-dialog';
+ menu.setAttribute('aria-label','Разделы каталога');
+ const sections=[['pipes','Трубы и фитинги'],['heating','Отопление'],['water','Водоснабжение'],['valves','Арматура и соединения'],['pumps','Насосы'],['tools','Монтаж и инструмент'],['waste','Канализация'],['collectors','Коллекторы'],['other','Прочие товары']];
+ menu.innerHTML=`<div><a href="/catalog/">Весь каталог →</a><button aria-label="Закрыть">${icon('close')}</button></div>
+ <nav>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
+ <footer><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
+ document.body.append(menu);
+ header.querySelectorAll('.mp-open').forEach(b=>b.onclick=()=>menu.showModal());
+ menu.onclick=e=>{if(e.target===menu||e.target.closest('button,a'))menu.close()};
+ function update(){
+  header.querySelectorAll('[data-count]').forEach(el=>{
+   const n=JSON.parse(localStorage.getItem('td-'+el.dataset.count)||'[]').length;
+   el.textContent=n||'';
+  });
+ }
+ for(const event of ['storage','pageshow','td-update'])window.addEventListener(event,update);
+ document.addEventListener('click',()=>queueMicrotask(update));
+ update();
+ document.body.classList.add('mp-ready');
+ if(params.get('q')||params.get('view'))document.body.classList.add('mp-results');
+})();
 (()=>{
  const main=document.querySelector('main');
  if(!main)return;
- const bar=document.createElement('nav');
- bar.className='td-shortcuts';
- bar.setAttribute('aria-label','Быстрый доступ');
- bar.innerHTML='<div class="wrap"><a href="/#tasks">Для дома</a><a href="/request/#bulk">Заказ по списку</a><a href="/catalog/?view=favorites#selection">Избранное</a><a href="/catalog/?view=compare#selection">Сравнение</a><a href="/request/#projects">Мои объекты</a></div>';
- main.before(bar);
  const plans=[
  ['04','Заменить радиатор','Уточните тепловую мощность, межосевое расстояние, тип подключения и рабочее давление. Проверьте, есть ли крепления в комплекте.',['heating','Радиаторы','радиатор'],['heating','Крепления','кронштейн'],['valves','Регулировка','термостат']],
  ['01','Провести воду в доме','Для полипропиленовой системы сверьте диаметр, серию труб и допустимую температуру. Посчитайте повороты и точки подключения.',['pipes','Трубы','труба полипропилен'],['pipes','Муфты','муфта полипропилен'],['pipes','Угольники','угольник полипропилен']],

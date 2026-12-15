@@ -4,7 +4,7 @@ tools.innerHTML='<a href="/catalog/?view=favorites#selection">Избранное
 const selection=document.createElement('section');
 selection.id='selection';
 selection.style.scrollMarginTop='110px';
-(root.querySelector('.page-intro')||q.parentElement).after(tools,selection);
+(root.querySelector('.page-intro')||q.parentElement).after(selection);
 const view=new URLSearchParams(location.search).get('view');
 function drawSelection(){
  if(!['favorites','compare'].includes(view))return;
@@ -117,7 +117,7 @@ function suggest(term){
  button.type='button';
  button.className='btn';
  button.textContent='Искать «'+fixed+'»?';
- button.onclick=()=>{q.value=fixed;apply();q.focus()};
+ button.onclick=()=>{q.value=fixed;q.dispatchEvent(new Event('input'));(q.offsetWidth?q:document.querySelector('.mp input')).focus()};
  hint.append(button);
 }
 function apply(){const term=(q.value||'').toLocaleLowerCase('ru-RU').trim();const terms=normalize(term).split(/\s+/).filter(t=>t!=='для').map(t=>/^\d+(\/\d+)?$/.test(t)?new RegExp('(^|[^0-9/])'+t+'(?![0-9/])'):t);
