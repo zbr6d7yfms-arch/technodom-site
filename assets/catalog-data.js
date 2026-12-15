@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json', '/manufacturer-photos-batch-12.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -64,9 +64,10 @@ if(!product.image&&skuCounts.get(sku)===1&&!isCatalogCover(imageBySku.get(sku)))
 if(sku&&!product.image){
 const originalBrand=p.brand;
 const code=sku.trim().toUpperCase();
-for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE','GEBO','JEMIX','BAXI','INDIGO','ALCADRAIN','Shinhoo','АНИ','THERMEX']){
+for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE','GEBO','JEMIX','BAXI','INDIGO','ALCADRAIN','Shinhoo','АНИ','THERMEX','DENDOR']){
 if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!==brand)continue;
-const item=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus&&Object.hasOwn(pack.skus,code)).map(pack=>pack.photos?.[pack.skus[code]]).find(entry=>Array.isArray(entry)&&!isCatalogCover(entry[0]));
+const photoKey=brand==='DENDOR'?code+'\u001f'+product.name:code;
+const item=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus&&Object.hasOwn(pack.skus,photoKey)).map(pack=>pack.photos?.[pack.skus[photoKey]]).find(entry=>Array.isArray(entry)&&!isCatalogCover(entry[0]));
 if(!item)continue;
 const [image,source,scope]=item;
 const isKaldeAsset=brand==='KALDE'&&typeof image==='string'&&/^\/assets\/catalog-kalde\/kalde-\d+\.(jpg|png)$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/kalde\/kalde-katalog-truby\.pdf#page=\d+$/.test(source);
@@ -74,11 +75,12 @@ const isRommerAsset=brand==='ROMMER'&&typeof image==='string'&&/^\/assets\/catal
 const isRtpAsset=brand==='РТП'&&typeof image==='string'&&/^\/assets\/catalog-rtp\/rtp-\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/rtp\/fitingi\/cat-rtp-2025\.pdf#page=\d+$/.test(source);
 const isMviAsset=brand==='MVI'&&typeof image==='string'&&/^\/assets\/catalog-mvi\/mvi-\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/www\.mvi-rus\.ru\/upload\/MVI_technical_catalog_2025\.pdf#page=\d+$/.test(source);
 const isValtecAsset=brand==='VALTEC'&&typeof image==='string'&&/^\/assets\/catalog-valtec\/valtec-(?:tech-)?\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/valtec\.ru\/document\/(?:Catalog_VALTEC|TechCat_compressed)\.pdf#page=\d+$/.test(source);
-const isProaquaAsset=brand==='PRO AQUA'&&typeof image==='string'&&/^\/assets\/catalog-proaqua\/proaqua-\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/www\.c-o-k\.ru\/library\/catalogs\/egoplast\/37360\/136365\.pdf\?download#page=\d+$/.test(source);
-if(typeof image!=='string'||(!image.startsWith('https://')&&!isKaldeAsset&&!isRommerAsset&&!isRtpAsset&&!isMviAsset&&!isValtecAsset&&!isProaquaAsset)||typeof source!=='string'||!source.startsWith('https://'))continue;
-if((isRommerAsset||isRtpAsset||isMviAsset||isValtecAsset||isProaquaAsset)&&product.brand!==brand)continue;
+const isProaquaAsset=brand==='PRO AQUA'&&typeof image==='string'&&/^\/assets\/catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/www\.c-o-k\.ru\/library\/catalogs\/egoplast\/(?:37360\/136365\.pdf\?download|35609\/130264\.pdf|35610\/130265\.pdf)#page=\d+$/.test(source);
+const isDendorAsset=brand==='DENDOR'&&typeof image==='string'&&/^\/assets\/catalog-dendor\/dendor-(47gv|017w|010c|012f|kms|021y)\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/dendor\/klapany\/catalog\.pdf#page=(24|68|142|146|168|200)$/.test(source);
+if(typeof image!=='string'||(!image.startsWith('https://')&&!isKaldeAsset&&!isRommerAsset&&!isRtpAsset&&!isMviAsset&&!isValtecAsset&&!isProaquaAsset&&!isDendorAsset)||typeof source!=='string'||!source.startsWith('https://'))continue;
+if((isRommerAsset||isRtpAsset||isMviAsset||isValtecAsset||isProaquaAsset||isDendorAsset)&&product.brand!==brand)continue;
 product.image=image;
-if(isKaldeAsset||isRommerAsset||isRtpAsset||isMviAsset||isValtecAsset||isProaquaAsset){
+if(isKaldeAsset||isRommerAsset||isRtpAsset||isMviAsset||isValtecAsset||isProaquaAsset||isDendorAsset){
 product.image_source_url=source;
 product.image_caption='Фото серии из каталога '+(isKaldeAsset?'Kalde':brand);
 }else if(['tmb-spb.ru','www.fwater.ru','fwater.ru','inrusstrade.ru','kranikoff.ru','lunda.ru','sanriks.ru','www.santehgud.ru','santehgud.ru','santex-house.ru','www.santex-house.ru'].includes(new URL(source).hostname)){

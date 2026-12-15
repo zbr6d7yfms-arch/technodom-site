@@ -47,7 +47,7 @@ def build_preview(root, out, products, release_host=None):
     for name in ("assets", "about", "brands", "catalog", "contacts", "library", "product", "request", "solutions"):
         shutil.copytree(root / name, out / name)
     for file in ("index.html", "favicon.ico", "favicon.svg", "TECHNODOM_catalog_2.json",
-                 "enrichment-index.json", "mvi-stainless-official.json", "manufacturer-photos.json", "manufacturer-photos-batch-2.json", "manufacturer-photos-batch-3.json", "manufacturer-photos-batch-4.json", "manufacturer-photos-batch-5.json", "manufacturer-photos-batch-6.json", "manufacturer-photos-batch-7.json", "manufacturer-photos-batch-8.json", "manufacturer-photos-batch-9.json", "manufacturer-photos-batch-10.json", "manufacturer-photos-batch-11.json"):
+                 "enrichment-index.json", "mvi-stainless-official.json", "manufacturer-photos.json", "manufacturer-photos-batch-2.json", "manufacturer-photos-batch-3.json", "manufacturer-photos-batch-4.json", "manufacturer-photos-batch-5.json", "manufacturer-photos-batch-6.json", "manufacturer-photos-batch-7.json", "manufacturer-photos-batch-8.json", "manufacturer-photos-batch-9.json", "manufacturer-photos-batch-10.json", "manufacturer-photos-batch-11.json", "manufacturer-photos-batch-12.json"):
         if (root / file).is_file():
             shutil.copy2(root / file, out)
     for file in root.glob("*_enrichment.json"):
