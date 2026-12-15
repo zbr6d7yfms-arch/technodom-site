@@ -13,3 +13,16 @@
 .td-tasks div a:hover,.td-options button:hover{background:#123652;color:white}
 .td-tasks p a,.td-order a{color:#075ca1;text-decoration:underline}
 .td-tasks{scroll-margin-top:100px}
+.td-picks{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.td-picks>*{font:inherit;font-weight:600;font-size:14px;padding:10px;border:1px solid #bdcfdf;background:#fff;color:#164875;cursor:pointer;border-radius:8px}
+.td-picks :is(:hover,[aria-pressed=true]){background:#164875;color:white}
+#selection table{border-collapse:collapse;width:100%}
+#selection td{min-width:135px;padding:12px;border:1px solid #ccdce8;vertical-align:top}
+#selection td:first-child{background:#edf5fa;font-weight:bold}
+#selection a{color:#145691}
+#bulk{scroll-margin-top:100px;overflow-wrap:anywhere}
+#bulk details{padding:10px 0}
+#bulk textarea,#bulk input{padding:12px;max-width:100%;border:1px solid #bdcfdf;border-radius:8px;font:inherit;margin:8px 0}
+#bulk textarea{width:100%}
+#bulk button{margin:5px}
+#checkRows,#review button{background:#164875;color:white}

@@ -189,3 +189,31 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
  return data.rows.map(row=>Object.fromEntries(data.keys.map((key,i)=>[key,row[i]])));
 }).catch(()=>originalData());
 })();
+window.tdPick=(host,p,url)=>{
+ const key=JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
+ const row=document.createElement('div');
+ row.className='td-picks';
+ for(const [id,title] of [['favorites','Избранное'],['compare','Сравнение']]){
+  const button=document.createElement('button');
+  button.type='button';
+  const read=()=>JSON.parse(localStorage.getItem('td-'+id)||'[]');
+  function refresh(){
+   const active=read().some(x=>x.key===key);
+   button.textContent=(active?'✓ ':'+ ')+title;
+   button.setAttribute('aria-pressed',active);
+  }
+  button.onclick=()=>{
+   let list=read();
+   if(list.some(x=>x.key===key))list=list.filter(x=>x.key!==key);
+   else {
+    if(id==='compare'&&list.length>=4)return alert('Можно сравнить до четырёх товаров. Уберите один из списка.');
+    list.push({key,url});
+   }
+   localStorage.setItem('td-'+id,JSON.stringify(list));
+   refresh();
+  };
+  refresh();
+  row.append(button);
+ }
+ host.append(row);
+};
