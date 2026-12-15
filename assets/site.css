@@ -2,3 +2,14 @@
 /* Manufacturer galleries may supply one image for several sizes. */
 .product-detail-media:has(.product-photo-caption){position:relative;}
 .product-photo-caption{position:absolute;bottom:.4rem;left:.4rem;max-width:calc(100% - .8rem);padding:.25rem .4rem;border-radius:.25rem;background:#fff;color:#344054;font-size:.75rem;line-height:1.2;}
+
+.td-options,.td-tasks{padding:20px;background:#eff5fa;color:#123652;border-radius:16px;margin:16px auto;max-width:1200px}
+.td-options summary{font-weight:700;cursor:pointer}
+.td-options div,.td-order,.td-tasks div{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}
+.td-options select,.td-options button,.td-order input,.td-tasks div a{padding:12px;border:1px solid #cadbe7;border-radius:10px;background:white;color:#123652;font:inherit;max-width:100%;min-width:0}
+.td-options button,.td-options select{cursor:pointer}
+.td-order input{width:85px}
+.td-tasks div a{flex:1 1 210px;font-weight:600}
+.td-tasks div a:hover,.td-options button:hover{background:#123652;color:white}
+.td-tasks p a,.td-order a{color:#075ca1;text-decoration:underline}
+.td-tasks{scroll-margin-top:100px}

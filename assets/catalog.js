@@ -13,5 +13,69 @@ function matches(product,terms){
  }
  return terms.every(t=>typeof t==='string'?value.includes(t):t.test(value));
 }
+const panel=document.createElement('details');
+panel.className='td-options';
+panel.innerHTML='<summary>Технические фильтры</summary><div></div><small>При выборе параметра показываем только товары с указанной характеристикой.</small>';
+const fields=panel.querySelector('div');
+const hint=document.createElement('div');
+hint.setAttribute('aria-live','polite');
+status.parentElement.before(panel,hint);
+const controls=['Материал','Диаметр, мм','Давление PN','Присоединительный размер'].map(label=>{
+ const field=document.createElement('select');
+ field.add(new Option(label,''));
+ field.setAttribute('aria-label',label);
+ field.onchange=apply;
+ fields.append(field);
+ return field;
+});
+const clear=document.createElement('button');
+clear.textContent='Сбросить параметры';
+clear.type='button';
+clear.onclick=()=>{controls.forEach(c=>c.value='');apply()};
+fields.append(clear);
+function values(p,i){
+ return [].concat(p.filters?.[i]??p.technical_specs?.[['material','diameter_mm','pressure_class','connection_sizes'][i]]??[]).map(String);
+}
+function refine(rows){
+ const selected=controls.filter(c=>c.value).length;
+ panel.querySelector('summary').textContent='Технические фильтры'+(selected?' · '+selected:'');
+ const accepts=(p,skip)=>controls.every((c,i)=>i===skip||!c.value||values(p,i).includes(c.value));
+ controls.forEach((c,i)=>{
+  const choices=new Set(rows.filter(p=>accepts(p,i)).flatMap(p=>values(p,i)));
+  const current=c.value;
+  if(current)choices.add(current);
+  c.hidden=!choices.size;
+  c.length=1;
+  for(const v of [...choices].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true})))c.add(new Option(v,v));
+  c.value=current;
+ });
+ panel.hidden=!selected&&controls.every(c=>c.hidden);
+ return selected?rows.filter(p=>accepts(p,-1)):rows;
+}
+function near(a,b){
+ if(Math.abs(a.length-b.length)>1)return false;
+ let i=0;
+ while(i<a.length&&a[i]===b[i])i++;
+ return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i)||
+ (a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
+}
+let dictionary;
+function suggest(term){
+ hint.replaceChildren();
+ if(filtered.length||!term)return;
+ if(!dictionary){
+  const freq=new Map();
+  for(const p of all)for(const w of p.name.toLowerCase().match(/[а-яё]{4,}/g)||[])freq.set(w,(freq.get(w)||0)+1);
+  dictionary=[...freq.keys()].sort((a,b)=>freq.get(b)-freq.get(a));
+ }
+ const fixed=term.replace(/[а-яё]{4,}/g,w=>dictionary.includes(w)?w:dictionary.find(v=>near(w,v))||w);
+ if(fixed===term)return;
+ const button=document.createElement('button');
+ button.type='button';
+ button.className='btn';
+ button.textContent='Искать «'+fixed+'»?';
+ button.onclick=()=>{q.value=fixed;apply();q.focus()};
+ hint.append(button);
+}
 function apply(){const term=(q.value||'').toLocaleLowerCase('ru-RU').trim();const terms=normalize(term).split(/\s+/).filter(t=>t!=='для').map(t=>/^\d+(\/\d+)?$/.test(t)?new RegExp('(^|[^0-9/])'+t+'(?![0-9/])'):t);
-const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));filtered=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&(!brand.value||p.brand===brand.value)&&(!term||matches(p,terms)));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});apply()}).catch(()=>{grid.innerHTML='<div class="empty">Не удалось загрузить каталог. Обновите страницу позднее.</div>';status.textContent='Каталог временно недоступен'});})();
+const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));filtered=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&(!brand.value||p.brand===brand.value)&&(!term||matches(p,terms)));suggest(term);filtered=refine(filtered);if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});apply()}).catch(()=>{grid.innerHTML='<div class="empty">Не удалось загрузить каталог. Обновите страницу позднее.</div>';status.textContent='Каталог временно недоступен'});})();
