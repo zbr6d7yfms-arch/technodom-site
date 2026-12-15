@@ -144,3 +144,20 @@
  }
 })();
 window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEach(el=>el.sync?.()));
+
+(()=>{
+ const hero=document.querySelector('main .hero');
+ if(!hero)return;
+ const ribbon=document.createElement('div');
+ ribbon.className='winter';
+ ribbon.innerHTML='<strong>С Новым годом!</strong><span>Тепла и уюта вашему дому</span>';
+ for(let n=0;n<40;n++){
+  if(n>=10&&n<=30)continue;
+  const flake=document.createElement('i');
+  flake.setAttribute('aria-hidden','true');
+  flake.textContent=n%4?'•':'❄';
+  flake.style.cssText='left:'+n*2.5+'%;top:'+(n*31%100)+'%;animation-delay:-'+(n%9)+'s;font-size:'+(9+n%5*3)+'px';
+  ribbon.append(flake);
+ }
+ hero.before(ribbon);
+})();

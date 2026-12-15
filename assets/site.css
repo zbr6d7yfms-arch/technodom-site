@@ -168,3 +168,20 @@ body{background:var(--ice);color:var(--ink)}
 .product-media{color:#476487}
 
 .site-header .logo{filter:brightness(0)}
+
+.winter{position:relative;isolation:isolate;overflow:hidden;text-align:center;background:radial-gradient(ellipse at bottom,#1355a5,#08214d);color:white;padding:25px 0;pointer-events:none}
+.winter:before,.winter:after{content:"";position:absolute;top:0;left:0;width:min(34%,350px);height:100%;background:url(/assets/winter.svg) left top/contain no-repeat;z-index:-1}
+.winter:after{left:auto;right:0;transform:scaleX(-1)}
+.winter strong{display:block;font-size:clamp(24px,3.2vw,42px);line-height:1.2;letter-spacing:-.03em}
+.winter span{display:block;color:#ffdf98;font-size:16px;margin-top:4px}
+.winter i{position:absolute;color:#fff;opacity:.5;font-style:normal;z-index:-2}
+@media(prefers-reduced-motion:no-preference){
+ .winter i{animation:winter-drift 9s linear infinite}
+ @keyframes winter-drift{from{transform:translate(-5px,-145px) rotate(0)}to{transform:translate(12px,145px) rotate(120deg)}}
+}
+@media(max-width:700px){
+ .winter{padding:18px 0}
+ .winter strong{font-size:clamp(18px,5vw,25px)}
+ .winter span{font-size:clamp(11px,3vw,14px)}
+ .winter:before,.winter:after{width:26%;background-size:165% auto;background-position:85% top}
+}
