@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -69,9 +69,13 @@ if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!
 const item=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus&&Object.hasOwn(pack.skus,code)).map(pack=>pack.photos?.[pack.skus[code]]).find(entry=>Array.isArray(entry)&&!isCatalogCover(entry[0]));
 if(!item)continue;
 const [image,source,scope]=item;
-if(typeof image!=='string'||!image.startsWith('https://')||typeof source!=='string'||!source.startsWith('https://'))continue;
+const isKaldeAsset=brand==='KALDE'&&typeof image==='string'&&/^\/assets\/catalog-kalde\/kalde-\d+\.(jpg|png)$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/kalde\/kalde-katalog-truby\.pdf#page=\d+$/.test(source);
+if(typeof image!=='string'||(!image.startsWith('https://')&&!isKaldeAsset)||typeof source!=='string'||!source.startsWith('https://'))continue;
 product.image=image;
-if(['tmb-spb.ru','www.fwater.ru','fwater.ru','inrusstrade.ru','kranikoff.ru','lunda.ru','sanriks.ru','www.santehgud.ru','santehgud.ru','santex-house.ru','www.santex-house.ru'].includes(new URL(source).hostname)){
+if(isKaldeAsset){
+product.image_source_url=source;
+product.image_caption='Фото серии из каталога Kalde';
+}else if(['tmb-spb.ru','www.fwater.ru','fwater.ru','inrusstrade.ru','kranikoff.ru','lunda.ru','sanriks.ru','www.santehgud.ru','santehgud.ru','santex-house.ru','www.santex-house.ru'].includes(new URL(source).hostname)){
 product.image_source_url=source;
 product.image_caption='Фото серии';
 }else{
