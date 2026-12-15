@@ -167,6 +167,18 @@ function suggest(term){
  button.onclick=()=>{q.value=fixed;q.dispatchEvent(new Event('input'));(q.offsetWidth?q:document.querySelector('.mp input')).focus()};
  hint.append(button);
 }
+const collection=root.dataset.collection||'';
+const flexible=(code,n)=>code==='17'&&/^(?:подводка|г\/п для воды|комплект г\/п для смесителя)/.test(n);
+const defineCollection={
+ 'boiler-equipment':(c,n)=>c==='23'&&/(?:^|[^а-я])(?:котел|дымоход[а-я]*|котл(?:а|у|е|ом|ов|ами|ы))(?:$|[^а-я])/.test(n)&&!/^водонагреватель/.test(n),
+ 'water-heaters':(c,n)=>c==='23'&&/^водонагреватель/.test(n),
+ 'water-filters':(c,n)=>c==='08'&&!/дешламатор|шламо|отоплен|инвертор/.test(n),
+ 'flexible-connectors':flexible,
+ 'pipe-clamps':(c,n)=>['01','02','03','06','16','17','21','27','29'].includes(c)&&/^хомут/.test(n)&&!/врезн/.test(n),
+ 'mounting-tools':(c,n)=>((c==='17'&&!flexible(c,n)&&!/кольцо уплотнит|^заглушка|^плита|^скоб|^дюбель|^подложка|^шина|^фиксатор/.test(n))||
+  (['01','02','21','27'].includes(c)&&/сварочн|зачистк|резак|ножниц|труборез|трубогиб|пресс-инструм/.test(n))),
+};
+const collectionMatch=p=>!collection||!!defineCollection[collection]?.(p.category.slice(0,2),p.name.toLowerCase().replaceAll('ё','е'));
 const types=new WeakMap();
 function classify(p){
  if(types.has(p))return types.get(p);
@@ -176,7 +188,7 @@ function classify(p){
  else if(code==='07')type=/коллектор(?![а-я])|коллекторн(?:ый блок|ая группа)/.test(name)?'Коллекторы':'Комплектующие коллекторов';
  else if(code==='23'){
   if(/котел/.test(name)){
-   type='Котлы';
+   type='Котельное оборудование';
    detail=/газов/.test(name)?'Газовые':/электр/.test(name)?'Электрические':'Другие';
   }else type=/водонагревател/.test(name)?'Водонагреватели':'Прочее оборудование';
  }else if(['01','02','03','21','22','27','29'].includes(code)){
@@ -208,7 +220,7 @@ if(oldLinks){
 }
 toolbar.before(filters);
 const queryParams=new URLSearchParams(location.search);
-let chosen=[queryParams.get('type')||'',queryParams.get('kind')||''];
+let chosen=[queryParams.get('type')==='Котлы'?'Котельное оборудование':queryParams.get('type')||'',queryParams.get('kind')||''];
 function remember(){
  const u=new URL(location.href);
  for(const [key,value] of Object.entries({type:chosen[0],kind:chosen[1],q:q.value.trim(),brand:brand.value,sort:sort.value==='default'?'':sort.value})){
@@ -260,12 +272,12 @@ function apply(){const term=(q.value||'').toLocaleLowerCase('ru-RU').trim();
 const code=/\d/.test(term)&&/^[\p{L}\p{N}\s._\/\-]+$/u.test(term)?skuKey(term):'';
 const exact=p=>!!code&&skuKey(p.sku)===code;
 const terms=normalize(term).split(/\s+/).filter(t=>t&&t!=='для').map(t=>/^\d+(\/\d+)?$/.test(t)?new RegExp('(^|[^0-9/])'+t+'(?![0-9/])'):t);
-const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));filtered=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&(!brand.value||p.brand===brand.value)&&(!term||exact(p)||(matches(p,terms)&&(!guided||term!==initialQuery||normalize(p.name).includes(String(terms[0]))))));const generic={'котлы':'Котлы','котел':'Котлы','котёл':'Котлы','трубы':'Трубы','фитинги':'Фитинги'}[term];
+const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));filtered=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&collectionMatch(p)&&(!brand.value||p.brand===brand.value)&&(!term||exact(p)||(matches(p,terms)&&(!guided||term!==initialQuery||normalize(p.name).includes(String(terms[0]))))));const generic={'котлы':'Котельное оборудование','котел':'Котельное оборудование','котёл':'Котельное оборудование','трубы':'Трубы','фитинги':'Фитинги'}[term];
 if(generic&&(group==='pipes'||group==='all'||group==='heating'||group==='waste')){
  const direct=filtered.filter(p=>classify(p)[0]===generic);
  if(direct.length)filtered=direct;
 }
-suggest(term);filtered=refine(pick(filtered));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));else if(code)filtered.sort((a,b)=>Number(exact(b))-Number(exact(a)));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));sort.addEventListener('input',remember);window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});if(brands.includes(queryParams.get("brand"))){
+suggest(term);filtered=refine(pick(filtered));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));else if(code)filtered.sort((a,b)=>Number(exact(b))-Number(exact(a)));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));sort.addEventListener('input',remember);window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&collectionMatch(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});if(brands.includes(queryParams.get("brand"))){
  brand.value=queryParams.get("brand");
  document.body.classList.add('mp-results');
 }
