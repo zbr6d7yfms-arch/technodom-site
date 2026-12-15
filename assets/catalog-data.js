@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -23,6 +23,15 @@ if(c.startsWith('30.'))return'sanitary';
 if(c.startsWith('36.'))return'other';
 if(c.startsWith('14.')||c.startsWith('15.'))return'tools';
 return'other';
+};
+const isCatalogCover=src=>{
+if(!src||typeof src!=='string')return false;
+try{
+const u=new URL(src,'https://technodom.pro/');
+if(!['www.proaqua.pro','proaqua.pro'].includes(u.hostname))return false;
+const name=decodeURIComponent(u.pathname.split('/').pop()).toLowerCase();
+return u.pathname.includes('/350_320_2/')||['pp_r.jpg','prokan.jpg','stilte-plus.jpg','системы-канализации_!.jpg','латунная-группа.jpg','втп.jpg'].includes(name);
+}catch{return false;}
 };
 const mergeProducts=(base,patches,official,photos)=>{
 const byKey=new Map(),bySku=new Map(),patchSkuCounts=new Map(),imageBySku=new Map(),skuCounts=new Map();
@@ -50,20 +59,19 @@ product.manufacturer_url='https://re-st.ru/catalog/water-and-gas/aquaflax-classi
 product.technical_documentation_url='';
 product.technical_source='Официальная карточка СантехМастер Групп: AQUAFLAX CLASSIC, туба 80 г.';
 }
-if(!product.image&&skuCounts.get(sku)===1)product.image=imageBySku.get(sku)||'';
+if(isCatalogCover(product.image))product.image='';
+if(!product.image&&skuCounts.get(sku)===1&&!isCatalogCover(imageBySku.get(sku)))product.image=imageBySku.get(sku)||'';
 if(sku&&!product.image){
 const originalBrand=p.brand;
 const code=sku.trim().toUpperCase();
-for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD']){
+for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE']){
 if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!==brand)continue;
-const pack=photos.map(table=>table?.[brand]).find(record=>record?.skus&&Object.hasOwn(record.skus,code));
-if(!pack?.skus||!Object.hasOwn(pack.skus,code))continue;
-const item=pack.photos?.[pack.skus[code]];
-if(!Array.isArray(item))continue;
+const item=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus&&Object.hasOwn(pack.skus,code)).map(pack=>pack.photos?.[pack.skus[code]]).find(entry=>Array.isArray(entry)&&!isCatalogCover(entry[0]));
+if(!item)continue;
 const [image,source,scope]=item;
 if(typeof image!=='string'||!image.startsWith('https://')||typeof source!=='string'||!source.startsWith('https://'))continue;
 product.image=image;
-if(source.startsWith('https://tmb-spb.ru/')){
+if(['tmb-spb.ru','www.fwater.ru','fwater.ru'].includes(new URL(source).hostname)){
 product.image_source_url=source;
 product.image_caption='Фото серии';
 }else{
