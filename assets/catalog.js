@@ -39,7 +39,27 @@ function drawSelection(){
  const scroll=document.createElement('div');
  scroll.style.overflowX='auto';scroll.append(table);selection.append(scroll);
 }
-function makeCard(p){const card=document.createElement('article');card.className='product-card';const media=document.createElement('a');media.className='product-media';media.href=productUrl(p);if(p.image&&(p.image.startsWith('https://')||p.image.startsWith('http://')||/^\/assets\/(?:catalog-kalde\/kalde-\d+\.(?:jpg|png)|catalog-rommer\/(?:compact|ventil)\.png|catalog-rtp\/rtp-\d+\.jpg|catalog-mvi\/mvi-\d+\.jpg|catalog-valtec\/valtec-(?:tech-)?\d+\.jpg|catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg|catalog-dendor\/dendor-(?:47gv|017w|010c|012f|kms|021y)\.jpg|catalog-aq\/aq-\d+(?:-\d+){1,4}\.jpg|catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg|catalog-al\/al-\d+(?:-\d+){1,4}\.jpg|catalog-en\/en-\d+(?:-\d+){1,4}\.jpg|catalog-unio\/unio-\d+-\d+\.jpg|catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg|catalog-stil\/stil-[67]-\d+\.jpg|catalog-je(?:price)?\/je(?:price)?-\d+-\d+\.jpg|catalog-westp?\/westp?-\d+-\d+\.jpg|catalog-vprice\/vp-\d+-\d+\.jpg|catalog-rtpweb\/rtp-\d+\.jpg|catalog-mviweb\/mvi-[a-z0-9-]+\.jpg|catalog-verified\/[a-f0-9]{24}\.jpg|catalog-decast\/decast-\d+-\d+\.jpg)$/.test(p.image))){const img=document.createElement('img');img.src=p.image;img.alt=p.image_scope==='series'?(p.image_caption||'Фото серии производителя')+': '+title(p):title(p);img.loading='lazy';img.decoding='async';img.onerror=()=>{media.textContent=p.brand&&p.brand!=='Бренд не указан'?p.brand:'TECHNODOM'};media.append(img)}else{media.textContent='TECHNODOM'}const b=document.createElement('div');b.className='product-brand';b.textContent=p.brand||'Бренд не указан';const h=document.createElement('h3'),link=document.createElement('a');link.href=productUrl(p);link.textContent=title(p);h.append(link);const sku=document.createElement('div');sku.className='product-sku';sku.textContent='Артикул: '+(p.sku||'—');const cat=document.createElement('div');cat.className='product-category';cat.textContent=p.category||'';const foot=document.createElement('div');foot.className='product-foot';const price=document.createElement('div');price.className='product-price';const val=Number(p.price);price.textContent=Number.isFinite(val)&&val>0?new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2}).format(val)+' ₽':'Цена по запросу';const unit=document.createElement('small');unit.textContent=val>0?'за '+(p.unit||'ед.'):'уточняйте у менеджера';price.append(unit);const add=document.createElement('button');add.className='product-add';add.textContent='В заявку +';add.addEventListener('click',()=>{const cart=JSON.parse(localStorage.getItem('td-cart')||'[]');const key=JSON.stringify([p.sku||'',p.name||'',p.catalog_category||p.category||'']);const old=cart.find(x=>x.key===key);if(old)old.quantity++;else cart.push({key,sku:p.sku||'',name:title(p),unit:p.unit||'шт.',category:p.category||'',quantity:1});localStorage.setItem('td-cart',JSON.stringify(cart));add.textContent='Добавлено ✓';setTimeout(()=>add.textContent='В заявку +',1100)});foot.append(price,add);card.append(media,b,h,sku,cat,foot);window.tdPick(card,p,productUrl(p));return card}
+function makeCard(p){const card=document.createElement('article');card.className='product-card';const media=document.createElement('a');media.className='product-media';media.href=productUrl(p);if(p.image&&(p.image.startsWith('https://')||p.image.startsWith('http://')||/^\/assets\/(?:catalog-kalde\/kalde-\d+\.(?:jpg|png)|catalog-rommer\/(?:compact|ventil)\.png|catalog-rtp\/rtp-\d+\.jpg|catalog-mvi\/mvi-\d+\.jpg|catalog-valtec\/valtec-(?:tech-)?\d+\.jpg|catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg|catalog-dendor\/dendor-(?:47gv|017w|010c|012f|kms|021y)\.jpg|catalog-aq\/aq-\d+(?:-\d+){1,4}\.jpg|catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg|catalog-al\/al-\d+(?:-\d+){1,4}\.jpg|catalog-en\/en-\d+(?:-\d+){1,4}\.jpg|catalog-unio\/unio-\d+-\d+\.jpg|catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg|catalog-stil\/stil-[67]-\d+\.jpg|catalog-je(?:price)?\/je(?:price)?-\d+-\d+\.jpg|catalog-westp?\/westp?-\d+-\d+\.jpg|catalog-vprice\/vp-\d+-\d+\.jpg|catalog-rtpweb\/rtp-\d+\.jpg|catalog-mviweb\/mvi-[a-z0-9-]+\.jpg|catalog-verified\/[a-f0-9]{24}\.jpg|catalog-decast\/decast-\d+-\d+\.jpg)$/.test(p.image))){const img=document.createElement('img');img.src=p.image;img.alt=p.image_scope==='series'?(p.image_caption||'Фото серии производителя')+': '+title(p):title(p);img.loading='lazy';img.decoding='async';img.onerror=()=>{media.textContent=p.brand&&p.brand!=='Бренд не указан'?p.brand:'TECHNODOM'};media.append(img)}else{media.textContent='TECHNODOM'}const b=document.createElement('div');b.className='product-brand';b.textContent=p.brand||'Бренд не указан';const h=document.createElement('h3'),link=document.createElement('a');link.href=productUrl(p);link.textContent=title(p);h.append(link);const sku=document.createElement('div');sku.className='product-sku';sku.textContent='Артикул: '+(p.sku||'—');const cat=document.createElement('div');cat.className='product-category';cat.textContent=p.category||'';const foot=document.createElement('div');foot.className='product-foot';const price=document.createElement('div');price.className='product-price';const val=Number(p.price);price.textContent=Number.isFinite(val)&&val>0?new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2}).format(val)+' ₽':'Цена по запросу';const unit=document.createElement('small');unit.textContent=val>0?'за '+(p.unit||'ед.'):'уточняйте у менеджера';price.append(unit);const add=document.createElement('button');add.className='product-add';const key=JSON.stringify([p.sku||'',p.name||'',p.catalog_category||p.category||'']);
+const step=document.createElement('div');
+step.className='step';
+step.innerHTML='<button aria-label="Уменьшить количество">−</button><output></output><button aria-label="Увеличить количество">+</button>';
+function sync(){
+ const entry=JSON.parse(localStorage.getItem('td-cart')||'[]').find(x=>x.key===key);
+ add.hidden=!!entry;step.hidden=!entry;
+ step.querySelector('output').value=entry?.quantity||0;
+}
+function change(delta){
+ const cart=JSON.parse(localStorage.getItem('td-cart')||'[]');
+ const old=cart.find(x=>x.key===key);
+ if(old)old.quantity=Number(old.quantity)+delta;
+ else if(delta>0)cart.push({key,sku:p.sku||'',name:title(p),unit:p.unit||'шт.',category:p.category||'',quantity:1});
+ localStorage.setItem('td-cart',JSON.stringify(cart.filter(x=>x.quantity>0)));
+ document.querySelectorAll('.step').forEach(el=>{if(el.cartKey===key)el.sync()});
+}
+step.cartKey=key;step.sync=sync;
+step.firstChild.onclick=()=>change(-1);step.lastChild.onclick=()=>change(1);
+add.textContent='В заявку +';add.onclick=()=>change(1);
+sync();foot.append(price,add,step);card.append(media,b,h,sku,cat,foot);window.tdPick(card,p,productUrl(p));return card}
 function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=shown;i<end;i++){grid.append(makeCard(filtered[i]))}shown=end;status.textContent='Найдено: '+filtered.length.toLocaleString('ru-RU')+' · Показано: '+shown.toLocaleString('ru-RU');more.hidden=shown>=filtered.length;if(!filtered.length){const e=document.createElement('div');e.className='empty';e.textContent='По вашему запросу ничего не найдено. Измените параметры поиска.';grid.append(e)}}
 const guided=new URLSearchParams(location.search).get('guide')==='1';
 const searchIndex=new WeakMap();
@@ -76,6 +96,20 @@ clear.textContent='Сбросить параметры';
 clear.type='button';
 clear.onclick=()=>{controls.forEach(c=>c.value='');apply()};
 fields.append(clear);
+const drawer=document.createElement('dialog');
+drawer.className='mp-filter-panel';
+drawer.innerHTML='<h2>Технические фильтры</h2>';
+const done=document.createElement('button');
+done.className='btn';done.type='button';done.textContent='Показать товары';
+document.body.append(drawer);
+panel.querySelector('summary').onclick=e=>{
+ e.preventDefault();
+ drawer.append(fields,panel.querySelector('small'),done);
+ drawer.showModal();
+};
+done.onclick=()=>drawer.close();
+drawer.onclick=e=>{if(e.target===drawer)drawer.close()};
+
 function values(p,i){
  return [].concat(p.filters?.[i]??p.technical_specs?.[['material','diameter_mm','pressure_class','connection_sizes'][i]]??[]).map(String);
 }

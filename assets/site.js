@@ -101,3 +101,46 @@
   details.open=true;details.scrollIntoView();
  }
 })();
+
+(()=>{
+ const input=document.querySelector('.mp input');
+ if(!input)return;
+ const list=document.createElement('datalist');
+ list.id='mp-hints';input.after(list);input.setAttribute('list',list.id);
+ let source;
+ input.addEventListener('input',async()=>{
+  list.replaceChildren();
+  if(input.value.trim().length<2)return;
+  try{
+   source??=document.querySelector('[data-catalog]')?window.TD_PRODUCTS_PROMISE:
+    fetch('/assets/fast/list.json').then(r=>r.json()).then(({rows,keys})=>rows.map(row=>({name:row[keys.indexOf('name')],sku:row[keys.indexOf('sku')]})));
+   const products=await source;
+   const term=input.value.trim().toLowerCase();
+   if(term.length<2)return;
+   list.replaceChildren();
+   const seen=new Set();
+   for(const p of products){
+    const sku=String(p.sku||'');
+    const value=sku.toLowerCase().startsWith(term)?sku:p.name;
+    if(!value||seen.has(value)||!value.toLowerCase().includes(term))continue;
+    seen.add(value);list.append(new Option(value===sku?p.name:sku,value));
+    if(seen.size===6)break;
+   }
+  }catch{source=null}
+ });
+ const recent=document.querySelector('.shop');
+ if(recent){
+  const entries=JSON.parse(localStorage.getItem('td-recent')||'[]');
+  if(!entries.length)return;
+  const section=document.createElement('section');
+  section.className='wrap shop';
+  section.innerHTML='<div><h2>Недавно просмотренные</h2></div><nav></nav>';
+  for(const entry of entries){
+   if(!entry.path.startsWith('/catalog/'))continue;
+   const a=document.createElement('a');a.href=entry.path;a.textContent=entry.name;
+   section.querySelector('nav').append(a);
+  }
+  recent.after(section);
+ }
+})();
+window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEach(el=>el.sync?.()));
