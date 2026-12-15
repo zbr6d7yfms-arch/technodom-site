@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json', '/manufacturer-photos-batch-12.json', '/manufacturer-photos-batch-13.json', '/manufacturer-photos-batch-14.json', '/manufacturer-photos-batch-15.json', '/manufacturer-photos-batch-16.json', '/manufacturer-photos-batch-17.json','/manufacturer-photos-batch-18.json','/manufacturer-photos-batch-19.json','/manufacturer-photos-batch-20.json','/manufacturer-photos-batch-21.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json', '/manufacturer-photos-batch-12.json', '/manufacturer-photos-batch-13.json', '/manufacturer-photos-batch-14.json', '/manufacturer-photos-batch-15.json', '/manufacturer-photos-batch-16.json', '/manufacturer-photos-batch-17.json','/manufacturer-photos-batch-18.json','/manufacturer-photos-batch-19.json','/manufacturer-photos-batch-20.json','/manufacturer-photos-batch-21.json','/manufacturer-photos-batch-22.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -64,7 +64,7 @@ if(!product.image&&skuCounts.get(sku)===1&&!isCatalogCover(imageBySku.get(sku)))
 if(sku&&!product.image){
 const originalBrand=p.brand;
 const code=sku.trim().toUpperCase();
-for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE','GEBO','JEMIX','BAXI','INDIGO','ALCADRAIN','Shinhoo','АНИ','THERMEX','DENDOR','АКВАБРАЙТ','ENOLGAS','REON','ДЖИЛЕКС','WESTER','ДЕКАСТ']){
+for(const brand of ['AQUALINE','AQUALINK','PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE','GEBO','JEMIX','BAXI','INDIGO','ALCADRAIN','Shinhoo','АНИ','THERMEX','DENDOR','АКВАБРАЙТ','ENOLGAS','REON','ДЖИЛЕКС','WESTER','ДЕКАСТ']){
 if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!==brand)continue;
 const identityKey=code+'\u001f'+product.name;
 const photoKey=brand==='DENDOR'?identityKey:code;
@@ -75,7 +75,7 @@ if(!item)continue;
 const [image,source,scope]=item;
 const isKaldeAsset=brand==='KALDE'&&typeof image==='string'&&/^\/assets\/catalog-kalde\/kalde-\d+\.(jpg|png)$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/kalde\/kalde-katalog-truby\.pdf#page=\d+$/.test(source);
 const isRommerAsset=brand==='ROMMER'&&typeof image==='string'&&/^\/assets\/catalog-rommer\/(compact|ventil)\.png$/.test(image)&&typeof source==='string'&&/^https:\/\/www\.rommer\.ru\/upload\/iblock\/42b\/x18hstw27p5czrnah9nfv02danpiaxu1\/Rommer-stalnye-panelnye\.pdf#page=(5|10)$/.test(source);
-const isVerifiedWeb=!!exact&&/^\/assets\/catalog-verified\/[a-f0-9]{24}\.jpg$/.test(image)&&/^https:\/\/(?:www\.proaqua\.pro)\//.test(source);
+const isVerifiedWeb=!!exact&&/^\/assets\/catalog-verified\/[a-f0-9]{24}\.jpg$/.test(image)&&/^https:\/\/(?:santehstandart\.com|www\.proaqua\.pro)\//.test(source);
 const isRtpWeb=brand==='РТП'&&!!exact&&/^\d+$/.test(code)&&image==='/assets/catalog-rtpweb/rtp-'+code+'.jpg'&&/^https:\/\/rtp\.ru\/product\/[a-z0-9_-]+\/$/.test(source);
 const isRtpAsset=brand==='РТП'&&typeof image==='string'&&/^\/assets\/catalog-rtp\/rtp-\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/rtp\/fitingi\/cat-rtp-2025\.pdf#page=\d+$/.test(source);
 const isMviWeb=brand==='MVI'&&product.brand===brand&&!!exact&&/^[A-Z0-9.-]+$/.test(code)&&image==='/assets/catalog-mviweb/mvi-'+code.toLowerCase().replaceAll('.','-')+'.jpg'&&/^https:\/\/mvi-rus\.ru\/catalog\/[a-zA-Z0-9_/-]+\.html$/.test(source);
