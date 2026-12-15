@@ -23,7 +23,7 @@ function drawSelection(){
   return;
  }
  const table=document.createElement('table');
- const specs=['Материал','Диаметр, мм','Давление','Соединение'];
+ const specs=labels;
  for(const [i,label] of ['Товар','Артикул','Категория','Цена',...specs,''].entries()){
   const row=table.insertRow();
   row.insertCell().textContent=label;
@@ -32,7 +32,7 @@ function drawSelection(){
    if(i===0){
     const link=document.createElement('a');
     link.href=productUrl(p);link.textContent=title(p);cell.append(link);
-   }else if(i===8)window.tdPick(cell,p,productUrl(p));
+   }else if(i===4+specs.length)window.tdPick(cell,p,productUrl(p));
    else cell.textContent=[null,p.sku,p.category,p.price!=null?p.price+' ₽ / '+p.unit:'По запросу',...(p.filters||[])][i]||'—';
   }
  }
@@ -83,18 +83,22 @@ const fields=panel.querySelector('div');
 const hint=document.createElement('div');
 hint.setAttribute('aria-live','polite');
 status.parentElement.before(panel,hint);
-const controls=['Материал','Диаметр, мм','Давление PN','Присоединительный размер'].map(label=>{
+const labels=['Материал','Диаметр, мм','Номинальное давление PN','Присоединительный размер','Мощность, кВт','Количество контуров','Установка котла','Армирование'];
+const keys=['material','diameter','pn','connection','kw','circuits','mount','reinforcement'];
+const controls=labels.map((label,i)=>{
+ const wrap=document.createElement('label');
+ wrap.textContent=label;
  const field=document.createElement('select');
- field.add(new Option(label,''));
+ field.add(new Option('Все варианты',''));
  field.setAttribute('aria-label',label);
- field.onchange=apply;
- fields.append(field);
+ field.onchange=()=>{apply();remember()};
+ wrap.append(field);fields.append(wrap);
  return field;
 });
 const clear=document.createElement('button');
 clear.textContent='Сбросить параметры';
 clear.type='button';
-clear.onclick=()=>{controls.forEach(c=>c.value='');apply()};
+clear.onclick=()=>{controls.forEach(c=>c.value='');apply();remember()};
 fields.append(clear);
 const drawer=document.createElement('dialog');
 drawer.className='mp-filter-panel';
@@ -104,7 +108,7 @@ done.className='btn';done.type='button';done.textContent='Показать то�
 document.body.append(drawer);
 panel.querySelector('summary').onclick=e=>{
  e.preventDefault();
- drawer.append(fields,panel.querySelector('small'),done);
+ if(!drawer.contains(fields))drawer.append(fields,panel.querySelector('small'),done);
  drawer.showModal();
 };
 done.onclick=()=>drawer.close();
@@ -121,13 +125,16 @@ function refine(rows){
   const choices=new Set(rows.filter(p=>accepts(p,i)).flatMap(p=>values(p,i)));
   const current=c.value;
   if(current)choices.add(current);
-  c.hidden=!choices.size;
+  c.parentElement.hidden=!choices.size;
   c.length=1;
   for(const v of [...choices].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true})))c.add(new Option(v,v));
   c.value=current;
  });
- panel.hidden=!selected&&controls.every(c=>c.hidden);
- return selected?rows.filter(p=>accepts(p,-1)):rows;
+ panel.hidden=!selected&&controls.every(c=>c.parentElement.hidden);
+ const result=selected?rows.filter(p=>accepts(p,-1)):rows;
+ done.textContent='Показать товары · '+result.length;
+ if(selected)panel.querySelector('summary').textContent='Фильтры · '+controls.map((c,i)=>c.value?labels[i]+' — '+c.value:'').filter(Boolean).join(' · ');
+ return result;
 }
 function near(a,b){
  if(Math.abs(a.length-b.length)>1)return false;
@@ -199,6 +206,7 @@ function remember(){
  for(const [key,value] of Object.entries({type:chosen[0],kind:chosen[1],q:q.value,brand:brand.value})){
   if(value)u.searchParams.set(key,value);else u.searchParams.delete(key);
  }
+ controls.forEach((c,i)=>c.value?u.searchParams.set(keys[i],c.value):u.searchParams.delete(keys[i]));
  history.replaceState(null,'',u);
 }
 function pick(rows){
@@ -242,7 +250,10 @@ if(generic&&(group==='pipes'||group==='all'||group==='heating'||group==='waste')
  const direct=filtered.filter(p=>classify(p)[0]===generic);
  if(direct.length)filtered=direct;
 }
-suggest(term);filtered=refine(pick(filtered));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});if(brands.includes(queryParams.get("brand")))brand.value=queryParams.get("brand");apply();drawSelection();
+suggest(term);filtered=refine(pick(filtered));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});if(brands.includes(queryParams.get("brand")))brand.value=queryParams.get("brand");apply();
+controls.forEach((c,i)=>{const v=queryParams.get(keys[i]);if(v&&Array.from(c.options).some(o=>o.value===v))c.value=v});
+if(controls.some(c=>c.value))apply();
+drawSelection();
 if(location.hash==='#catalogSearch')q.scrollIntoView();if(location.hash==='#selection')selection.scrollIntoView();
 root.addEventListener('click',e=>{
  if(e.target.matches('.td-picks button')&&['favorites','compare'].includes(view)){drawSelection();apply()}
