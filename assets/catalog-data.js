@@ -5,6 +5,8 @@ const requestedSku=document.querySelector('[data-product]')?.dataset.sku||params
 const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
+window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0);
+function originalData(){
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
 const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json', '/manufacturer-photos-batch-12.json', '/manufacturer-photos-batch-13.json', '/manufacturer-photos-batch-14.json', '/manufacturer-photos-batch-15.json', '/manufacturer-photos-batch-16.json', '/manufacturer-photos-batch-17.json','/manufacturer-photos-batch-18.json','/manufacturer-photos-batch-19.json','/manufacturer-photos-batch-20.json','/manufacturer-photos-batch-21.json','/manufacturer-photos-batch-22.json','/manufacturer-photos-batch-23.json','/manufacturer-photos-batch-24.json','/manufacturer-photos-batch-25.json','/manufacturer-photos-batch-26.json','/manufacturer-photos-batch-27.json','/manufacturer-photos-batch-28.json','/manufacturer-photos-batch-29.json','/manufacturer-photos-batch-30.json','/manufacturer-photos-batch-31.json','/manufacturer-photos-batch-32.json','/manufacturer-photos-batch-33.json','/manufacturer-photos-batch-34.json','/manufacturer-photos-batch-35.json','/manufacturer-photos-batch-36.json','/manufacturer-photos-batch-37.json','/manufacturer-photos-batch-38.json','/manufacturer-photos-batch-39.json','/manufacturer-photos-batch-40.json','/manufacturer-photos-batch-41.json','/manufacturer-photos-batch-42.json','/manufacturer-photos-batch-43.json','/manufacturer-photos-batch-44.json','/manufacturer-photos-batch-45.json','/manufacturer-photos-batch-46.json','/manufacturer-photos-batch-47.json','/manufacturer-photos-batch-48.json','/manufacturer-photos-batch-49.json','/manufacturer-photos-batch-50.json','/manufacturer-photos-batch-51.json','/manufacturer-photos-batch-52.json','/manufacturer-photos-batch-53.json','/manufacturer-photos-batch-54.json','/manufacturer-photos-batch-55.json','/manufacturer-photos-batch-56.json','/manufacturer-photos-batch-57.json','/manufacturer-photos-batch-58.json','/manufacturer-photos-batch-59.json','/manufacturer-photos-batch-60.json','/manufacturer-photos-batch-61.json','/manufacturer-photos-batch-62.json','/manufacturer-photos-batch-63.json','/manufacturer-photos-batch-64.json','/manufacturer-photos-batch-65.json','/manufacturer-photos-batch-66.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
@@ -175,4 +177,15 @@ const names=[...new Set(relevant.flatMap(p=>index[String(p.sku||'')]||[]))];
 return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([patches,official,photos])=>mergeProducts(base,patches,official,photos));
 });
 }
+
+return window.TD_PRODUCTS_PROMISE;
+}
+if(!detailPage&&!root){originalData();return}
+const file=detailPage?window.tdBucket(requestedSku):'list';
+window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async response=>{
+ if(!response.ok)throw Error('Missing catalog index');
+ const data=await response.json();
+ if(detailPage)return data;
+ return data.rows.map(row=>Object.fromEntries(data.keys.map((key,i)=>[key,row[i]])));
+}).catch(()=>originalData());
 })();
