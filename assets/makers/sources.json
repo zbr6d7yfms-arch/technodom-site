@@ -1,0 +1,152 @@
+{
+  "VALTEC": {
+    "src": "/assets/makers/maker-0.svg",
+    "source": "https://valtec.ru/images/top-logo-valtec.svg"
+  },
+  "PRO AQUA": {
+    "src": "/assets/makers/maker-1.svg",
+    "source": "https://www.proaqua.pro/local/templates/egoing/logo.svg"
+  },
+  "РТП": {
+    "src": "/assets/makers/maker-2.png",
+    "source": "https://rtp.ru/_nuxt/logo-slogan-main.D13iMLSY.png"
+  },
+  "MVI": {
+    "src": "/assets/makers/maker-4.png",
+    "source": "https://www.mvi-rus.ru/local/templates/dresscodeV2/rework/555716/img/logo@2x.png"
+  },
+  "ROMMER": {
+    "src": "/assets/makers/maker-5.svg",
+    "source": "https://www.rommer.ru/img/logo_big.svg"
+  },
+  "SLT AQUA": {
+    "src": "/assets/makers/maker-6.png",
+    "source": "https://slt-aqua.ru/local/templates/main/assets/images/logo-schema.png"
+  },
+  "KALDE": {
+    "src": "/assets/makers/maker-7.png",
+    "source": "https://kalde.com/images/logo/kalde.png"
+  },
+  "AQUALINK": {
+    "src": "/assets/makers/maker-8.jpg",
+    "source": "https://santehstandart.com/upload/iblock/9c4/qi9aiaqflo49d4iq3kw58h0rpl1rhx2q.jpg"
+  },
+  "LD": {
+    "src": "/assets/makers/maker-9.svg",
+    "source": "https://ld-global.com/upload/settings/images/LD_logo.svg"
+  },
+  "INDIGO": {
+    "src": "/assets/makers/maker-10.png",
+    "source": "https://indigorus.ru/upload/CMax/025/sh1gnunrlwzqih52w50cm6kymhpa8w8v.png"
+  },
+  "REON": {
+    "src": "/assets/makers/maker-11.png",
+    "source": "https://reon-armatura.ru/upload/CNext/efb/wcrvif0mjkwpzg4zn0ajewa9fcak6bsx.png"
+  },
+  "АНИ": {
+    "src": "/assets/makers/maker-12.png",
+    "source": "https://www.aniplast.ru/local/templates/main/img/logo-ani.png"
+  },
+  "JEMIX": {
+    "src": "/assets/makers/maker-13.png",
+    "source": "https://jemix.ru/images/2020/11/02/logo.png"
+  },
+  "АКВАБРАЙТ": {
+    "src": "/assets/makers/maker-14.png",
+    "source": "https://aquabright.ru/images/aquabright-logo.png"
+  },
+  "GEBO": {
+    "src": "/assets/makers/maker-15.svg",
+    "source": "https://www.gebo.group/bundles/twocreamgeboextension/assets/logo/logo-subline.svg"
+  },
+  "DENDOR": {
+    "src": "/assets/makers/maker-16.png",
+    "source": "https://dendor.ru/wp-content/uploads/2026/09/Dendor_logo_2x.png"
+  },
+  "BAXI": {
+    "src": "/assets/makers/maker-18.svg",
+    "source": "https://baxi.ru/local/templates/main0119_adaptive/img/logo.svg"
+  },
+  "AQUALINE": {
+    "src": "/assets/makers/maker-19.jpg",
+    "source": "https://santehstandart.com/upload/iblock/27f/tnaolk5ndnag72o12wugmrn2j2ew2vd1.jpg"
+  },
+  "THERMEX": {
+    "src": "/assets/makers/maker-20.svg",
+    "source": "https://thermex.ru/bitrix/templates/thermex-custom/images/system/header-logo.svg?v=2"
+  },
+  "ALCADRAIN": {
+    "src": "/assets/makers/maker-21.svg",
+    "source": "https://www.alcadrain.com/img/icon/logo.svg"
+  },
+  "TENRAD": {
+    "src": "/assets/makers/maker-22.png",
+    "source": "https://tenrad.ru/images/logo.png"
+  },
+  "Shinhoo": {
+    "src": "/assets/makers/maker-23.png",
+    "source": "https://shinhoopump.ru/upload/CAllcorp2/fe2/cmd4z651wilkxexjar99gmhxmrgvfwnt.png"
+  },
+  "ДЖИЛЕКС": {
+    "src": "/assets/makers/maker-25.svg",
+    "source": "https://jeelex.ru/local/templates/jeelex_v2/images/logo-blue.svg"
+  },
+  "ENOLGAS": {
+    "src": "/assets/makers/maker-26.svg",
+    "source": "https://www.enolgas.com/sites/default/files/enolgas-logo.svg"
+  },
+  "ПЕНОФОЛ": {
+    "src": "/assets/makers/maker-27.png",
+    "source": "https://www.penofol.com/netcat_files/cs/logo_2.png"
+  },
+  "ДЕКАСТ": {
+    "src": "/assets/makers/maker-28.svg",
+    "source": "https://decast.com/local/templates/decast/html/build/assets/img/logo.svg"
+  },
+  "ХЕМКОР": {
+    "src": "/assets/makers/maker-29.svg",
+    "source": "https://chemkor.ru/wp-content/uploads/chemkor-logo-ru.svg"
+  },
+  "AQUAFLAX NANO": {
+    "src": "/assets/makers/maker-32.png",
+    "source": "https://re-st.ru/site/assets/files/20091/aquaflax_nano_pasta_i_nabory_polnaia.pdf"
+  },
+  "FIT": {
+    "src": "/assets/makers/maker-33.gif",
+    "source": "https://www.fit-instrument.ru/img/logo.gif"
+  },
+  "СантехМастер": {
+    "src": "/assets/makers/maker-34.png",
+    "source": "https://re-st.ru/wc/dist/images/sprite/logo.png"
+  },
+  "UNIPAK": {
+    "src": "/assets/makers/maker-36.png",
+    "source": "https://unipak.dk/application/files/4817/6467/1611/Unipak_Original_logo.png"
+  },
+  "Ostendorf": {
+    "src": "/assets/makers/maker-37.webp",
+    "source": "https://ostendorf.ru/local/templates/ostendorf/assets/img/header/logo.webp"
+  },
+  "AQUAFLAX CLASSIC": {
+    "src": "/assets/makers/maker-38.png",
+    "source": "https://re-st.ru/site/assets/files/43512/instruktciia_aquaflax_classic_pasta.pdf"
+  },
+  "LUBRIUM": {
+    "src": "/assets/makers/maker-39.png",
+    "source": "https://re-st.ru/site/assets/files/23749/instruktciia_po_primeneniiu_lubrium_tuba-web-1.pdf"
+  },
+  "TIM": {
+    "src": "/assets/makers/maker-40.png",
+    "source": "https://timsantehnika.com/upload/CPremier/de9/d3l5mmmgou8bdb49fgt9wy3xrnrcfsmg.png"
+  },
+  "WATERGATE": {
+    "src": "/assets/makers/maker-26.svg",
+    "source": "https://www.enolgas.com/sites/default/files/enolgas-logo.svg",
+    "manufacturer": "ENOLGAS",
+    "evidence": "https://valtec.ru/document/technical/H.012-1020.pdf#page=1"
+  },
+  "ROYAL THERMO": {
+    "source": "https://www.rusklimat.ru/brands/royal-thermo",
+    "remote": "https://rkcdn.ru/rusklimat.ru/royal-logo.jpg?p=best"
+  }
+}

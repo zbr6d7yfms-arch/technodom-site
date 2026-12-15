@@ -195,3 +195,16 @@ body{background:var(--ice);color:var(--ink)}
 .more-groups{margin:12px 0;color:#005aba}
 .more-groups summary{cursor:pointer;padding:8px 0}
 @media(max-width:600px){.type-picker{padding:9px}.type-picker button{font-size:13px;padding:10px 8px}}
+
+.makers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:14px;margin:20px 0}
+.maker{display:grid;justify-items:center;align-content:center;gap:6px;min-height:145px;background:white;border:1px solid #dce5ec;border-radius:14px;color:#172b42;padding:14px;text-align:center}
+.maker:hover,.maker:focus-visible{border-color:#0066d6;box-shadow:0 6px 16px #172b4214}
+.maker span:not(:empty){display:flex;align-items:center;justify-content:center;height:62px;width:100%;margin-bottom:6px}
+.maker img{width:100%;height:100%;object-fit:contain;max-width:146px}
+.maker b{font-size:14px;overflow-wrap:anywhere}
+.maker small{color:#005aba;font-size:13px}
+.maker span:empty+b{font-size:18px}
+.makers-home .makers{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 0 16px}
+.makers-home .maker{flex:0 0 184px;scroll-snap-align:start}
+@media(max-width:600px){.makers{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.maker{padding:10px;min-height:124px}.maker img{max-width:115px}.makers-home .maker{flex-basis:152px}}
+.maker em{font-size:11px;color:#425b72;font-style:normal}

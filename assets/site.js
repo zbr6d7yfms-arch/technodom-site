@@ -29,7 +29,7 @@
   input.addEventListener('input',()=>{
    local.value=input.value;
    local.dispatchEvent(new Event('input'));
-   document.body.classList.toggle('mp-results',!!input.value);
+   document.body.classList.toggle('mp-results',!!(input.value||document.querySelector('#brandFilter')?.value));
   });
   local.addEventListener('input',()=>{input.value=local.value});
  }else if(local)local.placeholder='Искать в этом разделе';
@@ -161,3 +161,11 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
  }
  hero.before(ribbon);
 })();
+
+document.querySelectorAll('[data-maker-src]').forEach(holder=>{
+ const logo=new Image();
+ logo.alt='';
+ logo.referrerPolicy='no-referrer';
+ logo.onload=()=>holder.append(logo);
+ logo.src=holder.dataset.makerSrc;
+});
