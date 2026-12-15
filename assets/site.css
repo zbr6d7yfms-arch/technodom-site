@@ -185,3 +185,13 @@ body{background:var(--ice);color:var(--ink)}
  .winter span{font-size:clamp(11px,3vw,14px)}
  .winter:before,.winter:after{width:26%;background-size:165% auto;background-position:85% top}
 }
+.type-picker{background:white;border:1px solid #dce5ec;padding:14px;border-radius:14px;margin:12px 0 16px}
+.type-picker div{display:flex;flex-wrap:wrap;gap:7px}
+.type-picker div+div{margin-top:12px;border-top:1px solid #e4ecf7;padding-top:12px}
+.type-picker button{border:0;background:#eef4fc;color:#163d67;border-radius:10px;padding:11px 13px;font:600 14px/1.3 system-ui;cursor:pointer}
+.type-picker span{margin-left:7px;font-size:12px;font-weight:400}
+.type-picker button:hover{background:#d7eaff}
+.type-picker button[aria-pressed=true]{background:#0066d6;color:white}
+.more-groups{margin:12px 0;color:#005aba}
+.more-groups summary{cursor:pointer;padding:8px 0}
+@media(max-width:600px){.type-picker{padding:9px}.type-picker button{font-size:13px;padding:10px 8px}}

@@ -45,7 +45,7 @@
  menu.setAttribute('aria-label','Разделы каталога');
  const sections=[['pipes','Трубы и фитинги'],['heating','Отопление'],['water','Водоснабжение'],['valves','Арматура и соединения'],['pumps','Насосы'],['tools','Монтаж и инструмент'],['waste','Канализация'],['collectors','Коллекторы'],['other','Прочие товары']];
  menu.innerHTML=`<div><a href="/catalog/">Весь каталог →</a><button aria-label="Закрыть">${icon('close')}</button></div>
- <nav>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
+ <nav><a href="/catalog/heating/?type=Котлы">Котлы</a>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
  <footer><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
  document.body.append(menu);
  header.querySelectorAll('.mp-open').forEach(b=>b.onclick=()=>menu.showModal());
