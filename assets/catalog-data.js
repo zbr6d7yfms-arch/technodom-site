@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -64,14 +64,14 @@ if(!product.image&&skuCounts.get(sku)===1&&!isCatalogCover(imageBySku.get(sku)))
 if(sku&&!product.image){
 const originalBrand=p.brand;
 const code=sku.trim().toUpperCase();
-for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE']){
+for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE','GEBO','JEMIX','BAXI']){
 if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!==brand)continue;
 const item=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus&&Object.hasOwn(pack.skus,code)).map(pack=>pack.photos?.[pack.skus[code]]).find(entry=>Array.isArray(entry)&&!isCatalogCover(entry[0]));
 if(!item)continue;
 const [image,source,scope]=item;
 if(typeof image!=='string'||!image.startsWith('https://')||typeof source!=='string'||!source.startsWith('https://'))continue;
 product.image=image;
-if(['tmb-spb.ru','www.fwater.ru','fwater.ru'].includes(new URL(source).hostname)){
+if(['tmb-spb.ru','www.fwater.ru','fwater.ru','inrusstrade.ru','kranikoff.ru','lunda.ru'].includes(new URL(source).hostname)){
 product.image_source_url=source;
 product.image_caption='Фото серии';
 }else{
