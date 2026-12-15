@@ -150,7 +150,7 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
  if(!hero)return;
  const ribbon=document.createElement('div');
  ribbon.className='winter';
- ribbon.innerHTML='<strong>С Новым годом!</strong><span>Тепла и уюта вашему дому</span>';
+ ribbon.innerHTML='<strong>С наступающим Новым годом и Рождеством!</strong><span>Тепла и уюта вашему дому</span>';
  for(let n=0;n<40;n++){
   if(n>=10&&n<=30)continue;
   const flake=document.createElement('i');
