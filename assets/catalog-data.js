@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json', '/manufacturer-photos-batch-12.json', '/manufacturer-photos-batch-13.json', '/manufacturer-photos-batch-14.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json', '/manufacturer-photos-batch-12.json', '/manufacturer-photos-batch-13.json', '/manufacturer-photos-batch-14.json', '/manufacturer-photos-batch-15.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -64,10 +64,13 @@ if(!product.image&&skuCounts.get(sku)===1&&!isCatalogCover(imageBySku.get(sku)))
 if(sku&&!product.image){
 const originalBrand=p.brand;
 const code=sku.trim().toUpperCase();
-for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE','GEBO','JEMIX','BAXI','INDIGO','ALCADRAIN','Shinhoo','АНИ','THERMEX','DENDOR','АКВАБРАЙТ','ENOLGAS']){
+for(const brand of ['PRO AQUA','VALTEC','MVI','ROMMER','РТП','SLT AQUA','LD','KALDE','GEBO','JEMIX','BAXI','INDIGO','ALCADRAIN','Shinhoo','АНИ','THERMEX','DENDOR','АКВАБРАЙТ','ENOLGAS','REON']){
 if(originalBrand&&originalBrand!=='Бренд не указан'&&originalBrand!==brand)continue;
-const photoKey=brand==='DENDOR'?code+'\u001f'+product.name:code;
-const item=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus&&Object.hasOwn(pack.skus,photoKey)).map(pack=>pack.photos?.[pack.skus[photoKey]]).find(entry=>Array.isArray(entry)&&!isCatalogCover(entry[0]));
+const identityKey=code+'\u001f'+product.name;
+const photoKey=brand==='DENDOR'?identityKey:code;
+const options=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus);
+const exact=options.find(pack=>Object.hasOwn(pack.skus,identityKey));
+const item=exact?.photos?.[exact.skus[identityKey]]??options.filter(pack=>Object.hasOwn(pack.skus,photoKey)).map(pack=>pack.photos?.[pack.skus[photoKey]]).find(entry=>Array.isArray(entry)&&!isCatalogCover(entry[0]));
 if(!item)continue;
 const [image,source,scope]=item;
 const isKaldeAsset=brand==='KALDE'&&typeof image==='string'&&/^\/assets\/catalog-kalde\/kalde-\d+\.(jpg|png)$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/kalde\/kalde-katalog-truby\.pdf#page=\d+$/.test(source);
@@ -81,10 +84,13 @@ const isAquabrightAsset=brand==='АКВАБРАЙТ'&&typeof image==='string'&&/
 const isJemixAsset=brand==='JEMIX'&&typeof image==='string'&&/^\/assets\/catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/jemix\/nasosy\/katalog-nasosy-jemix\.pdf#page=\d+$/.test(source);
 const isAlcadrainAsset=brand==='ALCADRAIN'&&typeof image==='string'&&/^\/assets\/catalog-al\/al-\d+(?:-\d+){1,4}\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/www\.domotex\.ru\/upload\/docs\/Alca-catalog-2023\.pdf#page=\d+$/.test(source);
 const isEnolgasAsset=brand==='ENOLGAS'&&typeof image==='string'&&/^\/assets\/catalog-en\/en-\d+(?:-\d+){1,4}\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/valtec\.ru\/document\/TechCat_compressed\.pdf#page=\d+$/.test(source);
-if(typeof image!=='string'||(!image.startsWith('https://')&&!isKaldeAsset&&!isRommerAsset&&!isRtpAsset&&!isMviAsset&&!isValtecAsset&&!isProaquaAsset&&!isDendorAsset&&!isAquabrightAsset&&!isJemixAsset&&!isAlcadrainAsset&&!isEnolgasAsset)||typeof source!=='string'||!source.startsWith('https://'))continue;
+const isUnioAsset=brand==='PRO AQUA'&&!!exact&&/^UNIO\s/i.test(product.name)&&typeof image==='string'&&/^\/assets\/catalog-unio\/unio-\d+-\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/www\.c-o-k\.ru\/library\/catalogs\/egoplast\/36688\/133967\.pdf#page=(12|13|14|15)$/.test(source);
+const isReonAsset=brand==='REON'&&!!exact&&/\bREON\b/i.test(product.name)&&typeof image==='string'&&/^\/assets\/catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/reon-armatura\.ru\/upload\/iblock\/(?:cbe\/tavnw4kysmq5l1t1lpboiuck91hs3icz\/REON_KATALOG_2026-23\.06\.2026\.pdf|df1\/nkr0hx1xgx7a3ab20g2aotretzybzjls\/Prays_REON_01\.12\.26\.pdf)#page=\d+$/.test(source);
+if((isUnioAsset||isReonAsset)&&product.brand&&product.brand!=='Бренд не указан'&&product.brand!==brand)continue;
+if(typeof image!=='string'||(!image.startsWith('https://')&&!isKaldeAsset&&!isRommerAsset&&!isRtpAsset&&!isMviAsset&&!isValtecAsset&&!isProaquaAsset&&!isDendorAsset&&!isAquabrightAsset&&!isJemixAsset&&!isAlcadrainAsset&&!isEnolgasAsset&&!isUnioAsset&&!isReonAsset)||typeof source!=='string'||!source.startsWith('https://'))continue;
 if((isRommerAsset||isRtpAsset||isMviAsset||isValtecAsset||isProaquaAsset||isDendorAsset||isAquabrightAsset||isJemixAsset||isAlcadrainAsset||isEnolgasAsset)&&product.brand!==brand)continue;
 product.image=image;
-if(isKaldeAsset||isRommerAsset||isRtpAsset||isMviAsset||isValtecAsset||isProaquaAsset||isDendorAsset||isAquabrightAsset||isJemixAsset||isAlcadrainAsset||isEnolgasAsset){
+if(isKaldeAsset||isRommerAsset||isRtpAsset||isMviAsset||isValtecAsset||isProaquaAsset||isDendorAsset||isAquabrightAsset||isJemixAsset||isAlcadrainAsset||isEnolgasAsset||isUnioAsset||isReonAsset){
 product.image_source_url=source;
 product.image_caption=isAlcadrainAsset&&scope==='exact'?'Фото модели из каталога ALCADRAIN':isAlcadrainAsset&&/^APZ(?:10|18)-/.test(code)?'Фото желоба ALCADRAIN. Решётка входит в комплект.':'Фото серии из каталога '+(isKaldeAsset?'Kalde':brand);
 }else if(['tmb-spb.ru','www.fwater.ru','fwater.ru','inrusstrade.ru','kranikoff.ru','lunda.ru','sanriks.ru','www.santehgud.ru','santehgud.ru','santex-house.ru','www.santex-house.ru'].includes(new URL(source).hostname)){
