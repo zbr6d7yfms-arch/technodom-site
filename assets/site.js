@@ -161,11 +161,3 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
  }
  hero.before(ribbon);
 })();
-
-document.querySelectorAll('[data-maker-src]').forEach(holder=>{
- const logo=new Image();
- logo.alt='';
- logo.referrerPolicy='no-referrer';
- logo.onload=()=>holder.append(logo);
- logo.src=holder.dataset.makerSrc;
-});

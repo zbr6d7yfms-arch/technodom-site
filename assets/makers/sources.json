@@ -146,7 +146,13 @@
     "evidence": "https://valtec.ru/document/technical/H.012-1020.pdf#page=1"
   },
   "ROYAL THERMO": {
-    "source": "https://www.rusklimat.ru/brands/royal-thermo",
-    "remote": "https://rkcdn.ru/rusklimat.ru/royal-logo.jpg?p=best"
+    "src": "/assets/makers/maker-17.svg",
+    "source": "https://royalthermo.by/logo.svg",
+    "site": "Официальный дилер в Беларуси"
+  },
+  "WESTER": {
+    "src": "/assets/makers/maker-24.png",
+    "source": "https://cdn.wester-russia.ru/image/banners/logo.png",
+    "site": "Фирменный магазин WESTER"
   }
 }
