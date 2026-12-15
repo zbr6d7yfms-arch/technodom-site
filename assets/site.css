@@ -166,3 +166,5 @@ body{background:var(--ice);color:var(--ink)}
 .mp-filter-panel small{color:#405571}
 .mp-ready .hero .hero-actions .btn.secondary{background:white;color:#005aba;border:1px solid #bad2f0}
 .product-media{color:#476487}
+
+.site-header .logo{filter:brightness(0)}
