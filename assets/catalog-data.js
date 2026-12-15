@@ -187,7 +187,15 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
  const data=await response.json();
  if(detailPage)return data;
  return data.rows.map(row=>Object.fromEntries(data.keys.map((key,i)=>[key,row[i]])));
-}).catch(()=>originalData());
+}).catch(()=>originalData()).then(async products=>{
+ if(!products.some(p=>p.brand==='KALDE'))return products;
+ const names=await fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+ return products.map(p=>{
+  const entry=Object.hasOwn(names,p.sku)?names[p.sku]:null;
+  return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
+   ? {...p,official_name:entry[1],official_name_source:entry[2]}:p;
+ });
+});
 })();
 window.tdPick=(host,p,url)=>{
  const key=JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);

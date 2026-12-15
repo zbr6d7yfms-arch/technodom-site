@@ -65,10 +65,13 @@ function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=s
 const guided=new URLSearchParams(location.search).get('guide')==='1';
 const searchIndex=new WeakMap();
 function normalize(value){
- return value.toLowerCase().replace(/котлы|котёл/g,'котел').replace(/газовы[ей]/g,'газов').replace(/электрически[ей]/g,'электрич').replace(/фитинги/g,'фитинг').replaceAll('ё','е').replaceAll('½','1/2')
+ return value.normalize('NFKC').toLowerCase()
+  .replace(/(?:про[\s-]*аква|pro[\s-]*aqua)/g,'pro aqua').replace(/валтек/g,'valtec')
+  .replace(/(\d)\s*[xх×]\s*(?=\d)/g,'$1x').replace(/(\d),(?=\d)/g,'$1.').replace(/котлы|котёл/g,'котел').replace(/газовы[ей]/g,'газов').replace(/электрически[ей]/g,'электрич').replace(/фитинги/g,'фитинг').replaceAll('ё','е').replaceAll('½','1/2')
   .replace(/шаров(ой|ый)/g,'шаров').replace(/холодн(ая|ой|ого)/g,'холодн')
   .replace(/вод(а|ы|оснабжени[ея])/g,'вод').replace(/(^|[^а-я])трубы(?=$|[^а-я])/g,'$1труба');
 }
+const skuKey=s=>String(s??'').toLowerCase().replace(/[аеорсухкмтвн]/g,c=>({'а':'a','е':'e','о':'o','р':'p','с':'c','у':'y','х':'x','к':'k','м':'m','т':'t','в':'b','н':'h'})[c]).replace(/[^\p{L}\p{N}]+/gu,'');
 function matches(product,terms){
  let value=searchIndex.get(product);
  if(!value){
@@ -208,11 +211,11 @@ const queryParams=new URLSearchParams(location.search);
 let chosen=[queryParams.get('type')||'',queryParams.get('kind')||''];
 function remember(){
  const u=new URL(location.href);
- for(const [key,value] of Object.entries({type:chosen[0],kind:chosen[1],q:q.value,brand:brand.value})){
+ for(const [key,value] of Object.entries({type:chosen[0],kind:chosen[1],q:q.value.trim(),brand:brand.value,sort:sort.value==='default'?'':sort.value})){
   if(value)u.searchParams.set(key,value);else u.searchParams.delete(key);
  }
  controls.forEach((c,i)=>c.value?u.searchParams.set(keys[i],c.value):u.searchParams.delete(keys[i]));
- history.replaceState(null,'',u);
+ if(u.href!==location.href)history.replaceState(null,'',u);
 }
 function pick(rows){
  filters.replaceChildren();
@@ -253,16 +256,20 @@ brand.addEventListener('input',()=>{
  document.body.classList.toggle('mp-results',!!(brand.value||q.value||view));
  remember();
 });
-function apply(){const term=(q.value||'').toLocaleLowerCase('ru-RU').trim();const terms=normalize(term).split(/\s+/).filter(t=>t!=='для').map(t=>/^\d+(\/\d+)?$/.test(t)?new RegExp('(^|[^0-9/])'+t+'(?![0-9/])'):t);
-const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));filtered=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&(!brand.value||p.brand===brand.value)&&(!term||matches(p,terms)&&(!guided||term!==initialQuery||normalize(p.name).includes(terms[0]))));const generic={'котлы':'Котлы','котел':'Котлы','котёл':'Котлы','трубы':'Трубы','фитинги':'Фитинги'}[term];
+function apply(){const term=(q.value||'').toLocaleLowerCase('ru-RU').trim();
+const code=/\d/.test(term)&&/^[\p{L}\p{N}\s._\/\-]+$/u.test(term)?skuKey(term):'';
+const exact=p=>!!code&&skuKey(p.sku)===code;
+const terms=normalize(term).split(/\s+/).filter(t=>t&&t!=='для').map(t=>/^\d+(\/\d+)?$/.test(t)?new RegExp('(^|[^0-9/])'+t+'(?![0-9/])'):t);
+const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));filtered=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&(!brand.value||p.brand===brand.value)&&(!term||exact(p)||(matches(p,terms)&&(!guided||term!==initialQuery||normalize(p.name).includes(String(terms[0]))))));const generic={'котлы':'Котлы','котел':'Котлы','котёл':'Котлы','трубы':'Трубы','фитинги':'Фитинги'}[term];
 if(generic&&(group==='pipes'||group==='all'||group==='heating'||group==='waste')){
  const direct=filtered.filter(p=>classify(p)[0]===generic);
  if(direct.length)filtered=direct;
 }
-suggest(term);filtered=refine(pick(filtered));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});if(brands.includes(queryParams.get("brand"))){
+suggest(term);filtered=refine(pick(filtered));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));else if(code)filtered.sort((a,b)=>Number(exact(b))-Number(exact(a)));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));sort.addEventListener('input',remember);window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});if(brands.includes(queryParams.get("brand"))){
  brand.value=queryParams.get("brand");
  document.body.classList.add('mp-results');
 }
+if(['name','price'].includes(queryParams.get('sort')))sort.value=queryParams.get('sort');
 apply();
 controls.forEach((c,i)=>{const v=queryParams.get(keys[i]);if(v&&Array.from(c.options).some(o=>o.value===v))c.value=v});
 if(controls.some(c=>c.value))apply();
