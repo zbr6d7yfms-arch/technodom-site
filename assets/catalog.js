@@ -25,6 +25,7 @@ function drawSelection(){
  const table=document.createElement('table');
  const specs=labels;
  for(const [i,label] of ['Товар','Артикул','Категория','Цена',...specs,''].entries()){
+  if(i>=4&&i<4+specs.length&&!items.some(p=>p.filters?.[i-4]!=null))continue;
   const row=table.insertRow();
   row.insertCell().textContent=label;
   for(const p of items){
@@ -83,8 +84,8 @@ const fields=panel.querySelector('div');
 const hint=document.createElement('div');
 hint.setAttribute('aria-live','polite');
 status.parentElement.before(panel,hint);
-const labels=['Материал','Диаметр, мм','Номинальное давление PN','Присоединительный размер','Мощность, кВт','Количество контуров','Установка котла','Армирование'];
-const keys=['material','diameter','pn','connection','kw','circuits','mount','reinforcement'];
+const labels=['Материал','Диаметр, мм','Номинальное давление PN','Присоединительный размер','Мощность, кВт','Количество контуров','Установка котла','Армирование','Тип панели','Высота радиатора, мм','Длина радиатора, мм','Количество секций','Подключение радиатора','Напор, м','Расход, л/мин','Исполнение насоса','Резьба крана','Рукоятка','Форма крана','Количество выходов','Оснащение коллектора','Вход коллектора','Система труб','Соединение фитинга','Резьба фитинга','Первый размер фитинга, мм'];
+const keys=['material','diameter','pn','connection','kw','circuits','mount','reinforcement','panel','height','length','sections','feed','head','flow','pump','ends','handle','shape','outlets','equipment','inlet','system','joint','thread','size'];
 const controls=labels.map((label,i)=>{
  const wrap=document.createElement('label');
  wrap.textContent=label;
@@ -120,9 +121,11 @@ function values(p,i){
 function refine(rows){
  const selected=controls.filter(c=>c.value).length;
  panel.querySelector('summary').textContent='Технические фильтры'+(selected?' · '+selected:'');
- const accepts=(p,skip)=>controls.every((c,i)=>i===skip||!c.value||values(p,i).includes(c.value));
+ const active=controls.flatMap((c,i)=>c.value?[i]:[]);
+ const accepts=(p,skip)=>active.every(i=>i===skip||values(p,i).includes(controls[i].value));
  controls.forEach((c,i)=>{
-  const choices=new Set(rows.filter(p=>accepts(p,i)).flatMap(p=>values(p,i)));
+  const choices=new Set();
+  for(const p of rows)if((p.filters?.[i]!=null||!p.filters)&&accepts(p,i))for(const value of values(p,i))choices.add(value);
   const current=c.value;
   if(current)choices.add(current);
   c.parentElement.hidden=!choices.size;
@@ -166,7 +169,9 @@ function classify(p){
  if(types.has(p))return types.get(p);
  const code=p.category.slice(0,2),name=p.name.toLowerCase().replaceAll('ё','е');
  let type=p.category.slice(4).trim(),detail='';
- if(code==='23'){
+ if(code==='05'&&/кран шаров/.test(name))type='Шаровые краны';
+ else if(code==='07')type=/коллектор(?![а-я])|коллекторн(?:ый блок|ая группа)/.test(name)?'Коллекторы':'Комплектующие коллекторов';
+ else if(code==='23'){
   if(/котел/.test(name)){
    type='Котлы';
    detail=/газов/.test(name)?'Газовые':/электр/.test(name)?'Электрические':'Другие';
@@ -184,7 +189,7 @@ function classify(p){
  }else if(code==='19'){
   type='Насосы и комплектующие';
   detail=[['Циркуляционные',/циркуляц/],['Скважинные',/скважинн/],['Дренажные',/дренаж/],['Насосные станции',/насосная станция/],['Поверхностные',/поверхностн/]].find(([,re])=>re.test(name))?.[0]||'Другие';
- }else if(code==='04')type=/^[^а-я]*радиатор/.test(name)?'Радиаторы':'Комплектующие радиаторов';
+ }else if(code==='04')type=/радиатор(?![а-я])/.test(name)?'Радиаторы':'Комплектующие радиаторов';
  const path=[type,detail];types.set(p,path);return path;
 }
 const filters=document.createElement('section');
