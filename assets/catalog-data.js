@@ -6,7 +6,7 @@ const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
-const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
+const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
 const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
@@ -70,11 +70,14 @@ const item=photos.map(table=>table?.[brand]).filter(pack=>pack?.skus&&Object.has
 if(!item)continue;
 const [image,source,scope]=item;
 const isKaldeAsset=brand==='KALDE'&&typeof image==='string'&&/^\/assets\/catalog-kalde\/kalde-\d+\.(jpg|png)$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/kalde\/kalde-katalog-truby\.pdf#page=\d+$/.test(source);
-if(typeof image!=='string'||(!image.startsWith('https://')&&!isKaldeAsset)||typeof source!=='string'||!source.startsWith('https://'))continue;
+const isRommerAsset=brand==='ROMMER'&&typeof image==='string'&&/^\/assets\/catalog-rommer\/(compact|ventil)\.png$/.test(image)&&typeof source==='string'&&/^https:\/\/www\.rommer\.ru\/upload\/iblock\/42b\/x18hstw27p5czrnah9nfv02danpiaxu1\/Rommer-stalnye-panelnye\.pdf#page=(5|10)$/.test(source);
+const isRtpAsset=brand==='РТП'&&typeof image==='string'&&/^\/assets\/catalog-rtp\/rtp-\d+\.jpg$/.test(image)&&typeof source==='string'&&/^https:\/\/dn\.ru\/storage\/certificates\/rtp\/fitingi\/cat-rtp-2025\.pdf#page=\d+$/.test(source);
+if(typeof image!=='string'||(!image.startsWith('https://')&&!isKaldeAsset&&!isRommerAsset&&!isRtpAsset)||typeof source!=='string'||!source.startsWith('https://'))continue;
+if((isRommerAsset||isRtpAsset)&&product.brand!==brand)continue;
 product.image=image;
-if(isKaldeAsset){
+if(isKaldeAsset||isRommerAsset||isRtpAsset){
 product.image_source_url=source;
-product.image_caption='Фото серии из каталога Kalde';
+product.image_caption='Фото серии из каталога '+(isKaldeAsset?'Kalde':isRommerAsset?'ROMMER':'РТП');
 }else if(['tmb-spb.ru','www.fwater.ru','fwater.ru','inrusstrade.ru','kranikoff.ru','lunda.ru','sanriks.ru','www.santehgud.ru','santehgud.ru','santex-house.ru','www.santex-house.ru'].includes(new URL(source).hostname)){
 product.image_source_url=source;
 product.image_caption='Фото серии';
