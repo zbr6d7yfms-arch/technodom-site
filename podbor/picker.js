@@ -222,9 +222,11 @@ function find(input,manual=false){
  return products.filter(a=>a.code===s||a.text===s||(rule?rule.every(([negative,re])=>re.test(a.text)!==negative):words.every(w=>a.text.includes(w)||a.code.includes(w)||a.brand.toLowerCase()===w)));
 }
 const status=$('status');
-fetch('retail.json').then(r=>r.json()).then(list=>{
- products=list.map(([sku,name,price,brand],id)=>({sku,name,brand:brand||'',id,cost:Math.round(price*100),text:norm(name),code:norm(sku),pack:/,\s*(\(|м2|уп|бух)/i.test(name)})).sort((a,b)=>a.cost-b.cost);
- status.textContent=products.length.toLocaleString('ru-RU')+' товаров · розничные цены';$('run').disabled=false;
+window.sitePrices().then(({byKey})=>{
+ products=[...byKey.values()].filter(a=>a.cost>0).map(a=>({
+  ...a,text:norm(a.name),code:norm(a.sku),pack:/,\s*(\(|м2|уп|бух)/i.test(a.name)
+ })).sort((a,b)=>a.cost-b.cost);
+ status.textContent=products.length.toLocaleString('ru-RU')+' товаров · цены сайта';$('run').disabled=false;
 }).catch(()=>status.textContent='Не удалось загрузить каталог. Обновите страницу.');
 function reset(){version++;rows=[];backup=null;$('results').hidden=true;$('file').value='';status.textContent=''}
 $('lines').oninput=reset;
@@ -302,7 +304,7 @@ function draw(open){
    function more(){
     for(const a of r.options.slice(offset,offset+30)){
      const active=r.pick?.a===a,line=add(d,'div','');line.className='row'+(active?' picked':'');
-     const desc=add(line,'div','');add(desc,'b',a.name);add(desc,'div',[a.brand,a.sku,money(a.cost)].filter(Boolean).join(' · '));
+     const desc=add(line,'div','');add(desc,'b',a.name);add(desc,'div',[a.brand,a.sku,money(a.cost)+" / "+a.unit].filter(Boolean).join(' · '));
      const qty=add(line,'input','');qty.type='number';qty.min=1;qty.max=1000000;qty.required=true;qty.placeholder='Кол-во';qty.setAttribute('aria-label','Количество в единицах продажи');qty.value=active?r.pick.n:a.pack?'':r.n;
      const button=add(line,'button',active?'Обновить':'Выбрать',()=>{if(!qty.reportValidity())return;r.pick={a,n:+qty.value};backup=null;draw(i)});
      button.className='btn';
@@ -315,7 +317,7 @@ function draw(open){
  if(!list.children.length)add(list,'p','Нет строк по выбранному фильтру.');
 }
 $('excel').onclick=()=>{
- const sheet=[['TECHNODOM','Предварительный расчёт','Розница'],['№','Запрос','Артикул','Предложение','Кол-во','Цена, ₽','Сумма, ₽']];
+ const sheet=[['TECHNODOM','Предварительный расчёт','Цены сайта'],['№','Запрос','Артикул','Предложение','Кол-во','Цена, ₽','Сумма, ₽']];
  let total=0;
  rows.forEach(({name,pick},i)=>{if(pick){const {a,n}=pick;total+=a.cost*n;sheet.push([i+1,name,a.sku,a.name,n,a.cost/100,a.cost*n/100])}});
  sheet.push(['','Итого без доставки','','','','',total/100],['','Наличие и совместимость подтверждает менеджер.']);
@@ -328,9 +330,9 @@ $('next').onclick=()=>{
  try{
   const cart=JSON.parse(localStorage.getItem('td-cart')||'[]');
   for(const {pick:{a,n}} of picked){
-   const key=JSON.stringify(['retail',a.id,a.sku,a.name]),old=cart.find(x=>x.key===key);
+   const key=a.key,old=cart.find(x=>x.key===key);
    if(old)old.quantity+=n;
-   else cart.push({key,retail:true,sku:a.sku,name:a.name,unit:a.name.split(',').pop().trim().slice(0,20)||'шт.',category:'Подбор · розница · '+money(a.cost),quantity:n});
+   else cart.push({key,sku:a.sku,name:a.official||a.name,unit:a.unit,category:a.category,quantity:n});
   }
   localStorage.setItem('td-cart',JSON.stringify(cart));location.assign('/request/?added=1#requestCount');
  }catch{alert('Не удалось сохранить заявку. Разрешите хранение данных сайта или скачайте Excel.')}

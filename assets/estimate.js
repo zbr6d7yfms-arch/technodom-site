@@ -11,39 +11,22 @@
   }));
   return scripts.get(src);
  }
- let retail,prices,version=0;
- async function retailPrices(){
-  const rows=await (await fetch('/podbor/retail.json')).json();
-  return new Map(rows.map(([sku,name,price],i)=>[JSON.stringify(['retail',i,sku,name]),Math.round(price*100)]));
- }
- async function catalog(){
-  const {keys,rows}=await (await fetch('/assets/fast/list.json')).json();
-  const map=new Map();
-  for(const row of rows){
-   const get=k=>row[keys.indexOf(k)];
-   const key=JSON.stringify([get('sku')||'',get('name')||'',get('catalog_category')||get('category')||'']);
-   const price=get('price');
-   const cents=Number.isFinite(price)&&price>0?Math.round(price*100):null;
-   map.set(key,map.has(key)&&map.get(key)!==cents?null:cents);
-  }
-  return map;
- }
+ let version=0;
  window.showEstimate=async cart=>{
   const id=++version;
   box.hidden=!cart.length;
   box.replaceChildren();
   if(!cart.length)return;
   box.textContent='Рассчитываем стоимость…';
-  let map,shop;
-  try{
-   if(cart.some(a=>a.retail))shop=await (retail??=retailPrices());
-   if(cart.some(a=>!a.retail))map=await (prices??=catalog())
-  }
-  catch{retail=null;prices=null;if(id===version)box.textContent='Не удалось получить цены. Обновите страницу для расчёта.';return}
+  let prices;
+  try{prices=await window.sitePrices()}
+  catch{if(id===version)box.textContent='Не удалось получить цены. Обновите страницу для расчёта.';return}
   if(id!==version)return;
   let sum=0,missing=0;
   const rows=cart.map((p,i)=>{
-   const cost=(p.retail?shop:map).get(p.key);
+   const cost=p.retail
+    ? prices.legacy.get(JSON.stringify([String(p.sku||'').trim(),String(p.name||'').trim()]))
+    : prices.byKey.get(p.key)?.cost;
    const line=Math.round(cost*p.quantity);
    const valid=cost&&Number.isSafeInteger(line)&&line>0;
    const el=document.createElement('strong');
