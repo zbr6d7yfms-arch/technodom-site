@@ -212,7 +212,7 @@ function spec(s){
 let catalog=[];
 function exact(a,s){
  const v=norm(s);
- return a.code===v||a.text===v||a.official===v;
+ return a.code===v||a.alias===v||a.text===v||a.official===v;
 }
 function pump(text){
  if(!/насос|циркул/.test(text)||/скваж|дренаж|повыш|канализац/.test(text))return '';
@@ -231,7 +231,7 @@ function prepare(byKey){
  catalog=[...byKey.values()].filter(a=>a.cost>0);
  p=catalog.map((item,i)=>{
   const a=[i+1,item.brand,item.sku,item.name,item.cost/100];
-  a.code=norm(item.sku);a.text=norm(item.name);a.official=norm(item.official);
+  a.alias=norm(item.alias);a.code=norm(item.sku);a.text=norm(item.name);a.official=norm(item.official);
   a.signature=signature(a.text,item.brand);a.pump=pump(a.text);a.site=item;
   return a;
  });
@@ -240,7 +240,7 @@ function prepare(byKey){
 function options(input){
  const s=norm(input),words=s.split(' ').filter(Boolean);
  if(!words.length)return [];
- const originals=p.filter(a=>a.code===s||a.text===s||a.official===s);
+ const originals=p.filter(a=>a.code===s||a.alias===s||a.text===s||a.official===s);
  const groups=new Set(originals.filter(a=>a.signature).map(a=>JSON.stringify([a.signature,a.site.unit])));
  const model=pump(s)||originals.find(a=>a.pump)?.pump;
  const length=(s+' '+(originals[0]?.text||'')).match(/\b(130|180)\b/)?.[1];
@@ -255,7 +255,7 @@ function options(input){
   if(groups.size&&a.signature&&groups.has(JSON.stringify([a.signature,a.site.unit])))return true;
   if(originals.length)return families.length===1&&a.site.unit===originals[0].site.unit&&families[0].every(([neg,re])=>re.test(a.text)!==neg);
   if(rule)return rule.every(([neg,re])=>re.test(a.text)!==neg);
-  return words.every(w=>a.text.includes(w)||a.code.includes(w)||a.official.includes(w)||norm(a[1])===w);
+  return words.every(w=>a.text.includes(w)||a.code.includes(w)||a.alias.includes(w)||a.official.includes(w)||norm(a[1])===w);
  });
 }
 function match(products,requests){return requests.map(r=>[r,options(r[3])])}
