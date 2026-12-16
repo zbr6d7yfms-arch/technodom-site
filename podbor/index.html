@@ -1,0 +1,18 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Подбор по заявке — TECHNODOM</title>
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="picker.css"></head><body>
+<header><a href="/"><img src="/assets/brand/technodom-logo.png" alt="TECHNODOM" width="180"></a><a href="/catalog/">Каталог</a><a href="/request/">Моя заявка →</a></header>
+<main><small>КОМПЛЕКТАЦИЯ ОБЪЕКТОВ　 /　 РОЗНИЦА</small>
+<h1>Подбор по заявке</h1>
+<p>Загрузите Excel или вставьте список. Сравните варианты и передайте выбранные товары менеджеру.</p>
+<section><div class="row"><b>Ваш список</b><label class="btn">Загрузить Excel<input hidden type="file" id="file" accept=".xlsx,.xls"></label></div>
+<p>Наименование или артикул и количество в двух столбцах. Допускается номер перед названием. До 500 строк, XLS или XLSX до 3 МБ.</p>
+<textarea id="lines" aria-label="Список товаров" placeholder="PA11008; 20&#10;Насос 25/40; 2"></textarea>
+<div class="row"><button id="run" class="btn" disabled>Найти варианты</button><button id="example">Заполнить пример</button><span id="status" role="status">Загружаем каталог…</span></div></section>
+<div id="results" hidden>
+<div class="bar"><div><div id="count"></div><b id="total"></b></div><button id="next" class="btn">Перейти к отправке →</button></div>
+<section><div class="row"><button id="auto">Автозаполнить по цене</button><select id="brand" aria-label="Бренд"></select><button id="single">Собрать одним брендом</button><button id="undo" hidden>Отменить</button></div>
+<p>Автоподбор выбирает самый дешёвый вариант. Для одного бренда заполняются только его позиции. Ручной выбор сохраняется. Проверьте размеры, совместимость и фасовку. Цены предварительные, наличие уточнит менеджер.</p>
+<div class="row"><select id="filter"><option>Все позиции</option><option>Без выбора</option><option>Выбранные</option></select><button id="excel">Скачать КП в Excel ↓</button></div>
+<div id="list"></div></section></div>
+<p>Excel обрабатывается в вашем браузере. На следующем шаге укажите имя и телефон. Заявка уйдёт менеджеру только после нажатия «Отправить заявку».</p>
+</main><script src="/assets/xlsx-0.20.3.min.js"></script><script src="picker.js"></script></body></html>
