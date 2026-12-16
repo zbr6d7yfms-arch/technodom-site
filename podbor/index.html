@@ -1,25 +1,3 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Подбор аналогов</title>
-
-<link rel="stylesheet" href="picker.css?v=kit4">
-<header><small><a href="/">▦　ТЕХНОДОМ</a>　 /　 ПОДБОР</small><a href="/request/">Моя заявка →</a></header>
-<h1>Комплектация заявки</h1>
-<p id="source">Цены каталога technodom.pro</p>
-<header><div><a href="/catalog/" class="light">Каталог</a> <label>Загрузить заявку ↑<input hidden type=file id="file" accept=".xls,.xlsx"></label></div>
-<input id="client" placeholder="Клиент или объект" aria-label="Клиент или объект" oninput="if(q.length)persist()">
-<select id="tier" aria-label="Цены" disabled><option>Цены сайта</option></select>
-<button class="light" onclick="saveBook()" id="all">Все варианты · Excel</button></header>
-<article id="entry"><textarea id="lines" aria-label="Заявка" placeholder="Вставьте список из Excel или укажите артикул и количество&#10;PA11008 20&#10;Насос 25/40; 2"></textarea>
-<header><button id="run">Подобрать аналоги</button><button class="light" id="example">Заполнить пример</button><span id="status" role="status">Загружаем каталог…</span></header>
-<p>Ищем оригинал и возможные аналоги по характеристикам. Для загрузки XLS или XLSX нажмите «Загрузить заявку ↑». До 500 строк, 3 МБ.</p></article>
-<div id="results" hidden><article style="margin-top:16px;padding:15px"><header><b>Для покупателя</b><label><input id="onlyPicked" type="checkbox"> Только товары из КП</label><div><button class="light" onclick="customer(true)">Предпросмотр</button> <button onclick="customer(false)">Скачать для покупателя</button></div></header><p style="margin:8px 0 0">В HTML попадут строки заявки и варианты по выбранной цене. В режиме «Только товары из КП» передаются выбранные строки и количества. Снимите отметку «Показать клиенту» у неподходящих товаров. Без цены или с неясной фасовкой — только запрос консультации. Отправьте покупателю только файл «Выбор оборудования.html».</p></article>
-<dialog id="viewer" style="width:95vw;height:93vh;padding:8px;border:0;border-radius:12px"><header>Предпросмотр · выбор не сохраняется<button onclick="$('viewer').close()">Закрыть</button></header><iframe title="Предложение" id="sample" sandbox="allow-scripts allow-downloads" style="width:100%;height:91%;border:none"></iframe></dialog><div style="margin-top:16px"><button onclick="fillMissing()">Автозаполнить КП</button> <button class="light" onclick="suggest()">Собрать одним брендом</button> <button hidden id="undoBrand" onclick="undoBrand()">Отменить автоподбор</button></div>
-<dialog id="brandDlg" style="border:0;border-radius:16px;max-width:min(92vw,540px);color:#153343;padding:24px"><b>Максимум позиций одного бренда</b><p>Первым идёт бренд с наибольшим покрытием по названиям товаров. В каждой строке выбирается самый дешёвый доступный вариант этого бренда. Ручной выбор сохраняется.</p>
-<select id="maker" onchange="describe()"></select><p><label><input id="fill" type="checkbox" checked onchange="describe()"> Заполнить пробелы самыми дешёвыми вариантами других или неизвестных брендов</label></p>
-<strong id="estimate"></strong><p>Это черновик КП. Проверьте совместимость и кратность. Товары без цены, со сложной фасовкой или скрытые от клиента автоматически не добавляются. Для передачи комплекта отметьте «Только товары из КП».</p>
-<header><button onclick="applyBrand()">Применить к КП</button><button class="light" onclick="$('brandDlg').close()">Закрыть</button></header></dialog><p>Автозаполнение добавит в пустые строки самые дешёвые варианты с ценой и понятной фасовкой. Проверьте совместимость перед отправкой. В конце КП будут перечислены все позиции без предложения.</p><section id="bar"><div><small id="count"></small><br><b id="total"></b></div><button id="next">Перейти к отправке →</button><button id="offer" onclick="offerBook()">Скачать КП · Excel ↓</button></section>
-<main><header><b id="stats"></b><select id="filter" onchange="draw()"><option>Все позиции</option><option>Без вариантов</option><option>Есть аналоги</option><option>Один вариант</option><option>В предложении</option><option>Ещё не выбраны</option></select></header>
-<input id="find" placeholder="Поиск по заявке" oninput="draw()">
-<p>Раскройте позицию и выберите один товар для КП. Сначала идут распознанные бренды из запроса, затем остальные по цене. Проверьте совместимость, упаковку и единицы. Остатки неизвестны.</p>
-<div id="list"></div></main>
-<p id="memory"></p></div>
-<script src="/assets/xlsx-0.20.3.min.js"></script><script src="exceljs.min.js"></script><script src="/assets/site-prices.js?v=sr2"></script><script src="input.js?v=quick2"></script><script src="picker.js?v=sr1"></script></html>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0;url=/catalog/"><title>Каталог TECHNODOM</title></head>
+<body><p><a href="/catalog/">Перейти в каталог TECHNODOM</a></p></body></html>
