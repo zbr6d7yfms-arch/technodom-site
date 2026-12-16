@@ -217,54 +217,50 @@ function spec(s){
 function find(input,manual=false){
  const s=norm(input),rule=manual?null:rules[spec(s)],words=s.split(' ').filter(Boolean);
  if(!words.length)return [];
- const exact=products.filter(a=>a.code===s||a.text===s);
+ const exact=products.filter(a=>a.code===s||a.text===s||a.officialText===s);
  if(!manual&&!rule&&exact.length)return exact;
  return products.filter(a=>a.code===s||a.text===s||(rule?rule.every(([negative,re])=>re.test(a.text)!==negative):words.every(w=>a.text.includes(w)||a.code.includes(w)||a.brand.toLowerCase()===w)));
 }
 const status=$('status');
-window.sitePrices().then(({byKey})=>{
+let queued=false,failed=false;
+function loadPrices(){failed=false;window.sitePrices().then(({byKey})=>{
  products=[...byKey.values()].filter(a=>a.cost>0).map(a=>({
-  ...a,text:norm(a.name),code:norm(a.sku),pack:/,\s*(\(|м2|уп|бух)/i.test(a.name)
+  ...a,officialText:norm(a.official),text:norm(a.name),code:norm(a.sku),pack:/,\s*(\(|м2|уп|бух)/i.test(a.name)
  })).sort((a,b)=>a.cost-b.cost);
- status.textContent=products.length.toLocaleString('ru-RU')+' товаров · цены сайта';$('run').disabled=false;
-}).catch(()=>status.textContent='Не удалось загрузить каталог. Обновите страницу.');
-function reset(){version++;rows=[];backup=null;$('results').hidden=true;$('file').value='';status.textContent=''}
+ status.textContent=products.length.toLocaleString('ru-RU')+' товаров · цены сайта';if(queued){queued=false;run()}
+}).catch(()=>{failed=true;status.textContent='Каталог не загрузился. ';add(status,'button','Повторить',()=>{status.textContent='Загружаем каталог…';loadPrices()})});
+}
+loadPrices();
+function reset(){queued=false;version++;rows=[];backup=null;$('results').hidden=true;$('file').value='';status.textContent=''}
 $('lines').oninput=reset;
-$('example').onclick=()=>{reset();$('lines').value='PA11008; 20\nНасос 25/40; 2\nТруба нержавейка 28 мм; 8';run()};
+$('example').onclick=()=>{reset();$('lines').value='PA11008; 20\nPA11010; 2\nТруба нержавейка 28 мм; 8';run()};
 $('file').onchange=async e=>{
  const file=e.target.files[0];if(!file)return;
  reset();let id=version;status.textContent='Читаем таблицу…';
  try{
-  if(file.size>3000000)throw Error();
-  const book=XLSX.read(await file.arrayBuffer(),{sheetRows:510}),lines=[];
-  for(const name of book.SheetNames){
-   const sheet=book.Sheets[name];if(!sheet['!ref'])continue;
-   if(XLSX.utils.decode_range(sheet['!fullref']||sheet['!ref']).e.r>=510)throw Error();
-   const table=XLSX.utils.sheet_to_json(sheet,{header:1,range:'A1:C510',blankrows:false,defval:''});
-   for(const [a,b,c] of table){
-    const [label,qty]=c!==''?[b,c]:[a,b];
-    if(!label||qty===''||/^(кол|шт|qty|quantity)/i.test(String(qty).trim()))continue;
-    lines.push(String(label).replace(/[\r\n\t]/g,' ')+'\t'+qty);
-   }
-  }
+  const input=await window.tdReadList(file);
   if(id!==version)return;
-  if(!lines.length||lines.length>500)throw Error();
-  $('lines').value=lines.join('\n');run();
- }catch{if(id===version)status.textContent='Проверьте размер и столбцы файла. Можно вставить две колонки из Excel.'}
+  $('lines').value=input;run();
+ }catch(e){if(id===version)status.textContent=e.message||'Не удалось прочитать таблицу.'}
 };
 $('run').onclick=run;
 function run(){
- if(!products.length){status.textContent='Дождитесь загрузки каталога и нажмите «Найти варианты».';return}
+ if(!products.length){queued=true;if(failed)loadPrices();if(!status.querySelector('button'))status.textContent='Ищем товары после загрузки каталога…';return}
  const lines=$('lines').value.trim().split(/\r?\n/).filter(s=>s.trim());
  if(!lines.length||lines.length>500){status.textContent='Введите от 1 до 500 строк.';return}
  const next=[];
  for(const text of lines){
-  const m=text.trim().match(/^(.+)[;\t]\s*(\d+)$/);
-  if(!m||!m[1].trim()||+m[2]<1||+m[2]>1000000||m[1].length>350){status.textContent='Проверьте строку '+(next.length+1)+'. Укажите название и целое количество через точку с запятой.';return}
-  const name=m[1].trim();next.push({name,n:+m[2],options:find(name)});
+  const values=window.tdParseLine(text);
+  if(!values.length)continue;
+  const [label,qty]=values;
+  if(values.length!==2||!/^\d+$/.test(qty)||!label||+qty<1||+qty>1000000||label.length>350){status.textContent='Проверьте строку '+(next.length+1)+'. Укажите название и целое количество через точку с запятой.';return}
+  next.push({name:label,n:+qty,options:find(label)});
  }
+ if(!next.length){status.textContent='Добавьте хотя бы один товар.';return}
  rows=next;backup=null;$('results').hidden=false;$('filter').selectedIndex=0;
  status.textContent='Загружено позиций — '+rows.length;draw();
+ $('results').scrollIntoView({block:'start'});
+ if(rows.length===1)$('list').querySelector('details').open=true;
 }
 function choose(brand){
  backup=rows.map(r=>r.pick);
@@ -286,6 +282,7 @@ function draw(open){
  for(const [b,n] of [...counts].sort((a,b)=>b[1]-a[1]))select.add(new Option(b+' · '+n+' поз.',b));
  if(counts.has(prior))select.value=prior;
  $('single').disabled=!counts.size;$('undo').hidden=!backup;$('next').disabled=!chosen.length;
+ $('hint').textContent=chosen.length?'В заявку перейдут только выбранные товары.':rows.some(r=>r.options.length)?'Раскройте строку и выберите товар или нажмите «Автозаполнить по цене».':'Совпадений нет. Раскройте строку и уточните название или артикул.';
  $('count').textContent='Выбрано '+chosen.length+' из '+rows.length+' · Без предложения '+(rows.length-chosen.length);
  $('total').textContent=money(chosen.reduce((t,r)=>t+r.pick.a.cost*r.pick.n,0));
  const list=$('list');list.replaceChildren();
@@ -337,4 +334,9 @@ $('next').onclick=()=>{
   localStorage.setItem('td-cart',JSON.stringify(cart));location.assign('/request/?added=1#requestCount');
  }catch{alert('Не удалось сохранить заявку. Разрешите хранение данных сайта или скачайте Excel.')}
 };
+try{
+ const input=sessionStorage.getItem('td-picker-input');
+ sessionStorage.removeItem('td-picker-input');
+ if(input){$('lines').value=input;run()}
+}catch{}
 })();

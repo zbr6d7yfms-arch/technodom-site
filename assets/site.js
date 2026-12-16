@@ -18,7 +18,7 @@
  header.innerHTML=`<div class="wrap mp-row"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png" alt="TECHNODOM — главная"></a>${catalog}
  <form action="/catalog/" role="search"><input aria-label="Поиск по каталогу" type="search" name="q" required placeholder="Товар, бренд или артикул"><button aria-label="Найти">${icon('search')}</button></form>
  <nav class="mp-actions">${actions}</nav></div>
- <nav class="wrap mp-bar"><a href="/request/#bulk">Заказ по списку и Excel</a><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
+ <nav class="wrap mp-bar"><a href="/podbor/">Подбор по заявке и Excel</a><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
  <nav class="mp-bottom" aria-label="Основное меню"><a href="/">${icon('home')}Главная</a>${catalog}${actions}</nav>`;
  const params=new URLSearchParams(location.search);
  header.querySelector('input').value=params.get('q')||'';
@@ -37,7 +37,7 @@
  if(hero){
   const shortcuts=document.createElement('nav');
   shortcuts.className='mp-quick';
-  shortcuts.innerHTML='<strong>Быстрый доступ</strong><a href="/catalog/">Весь каталог →</a><a href="/request/#bulk">Загрузить спецификацию →</a><a href="/request/#projects">Мои объекты →</a>';
+  shortcuts.innerHTML='<strong>Быстрый доступ</strong><a href="/catalog/">Весь каталог →</a><a href="/podbor/">Загрузить спецификацию →</a><a href="/request/#projects">Мои объекты →</a>';
   hero.append(shortcuts);
  }
  const menu=document.createElement('dialog');
@@ -46,7 +46,7 @@
  const sections=[['pipes','Трубы и фитинги'],['heating','Отопление'],['water','Водоснабжение'],['valves','Арматура и соединения'],['pumps','Насосы'],['tools','Монтаж и инструмент'],['waste','Канализация'],['collectors','Коллекторы'],['other','Прочие товары']];
  menu.innerHTML=`<div><a href="/catalog/">Весь каталог →</a><button aria-label="Закрыть">${icon('close')}</button></div>
  <nav><a href="/catalog/heating/?type=Котлы">Котлы</a>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
- <footer><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
+ <footer><a href="/podbor/">Подбор по заявке</a><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
  document.body.append(menu);
  header.querySelectorAll('.mp-open').forEach(b=>b.onclick=()=>menu.showModal());
  menu.onclick=e=>{if(e.target===menu||e.target.closest('button,a'))menu.close()};
