@@ -16,7 +16,7 @@
    const id=JSON.stringify([sku.trim(),name.trim()]);
    legacy.set(id,legacy.has(id)&&legacy.get(id)!==item.cost?null:item.cost);
   }
-  const extra=await fetch('/assets/selection.json?v=1');
+  const extra=await fetch('/assets/selection.json?v=2');
   if(!extra.ok)throw Error('selection');
   for(const [sku,name,cost,unit,brand,category,alias] of await extra.json()){
    const key=JSON.stringify([sku,name,category]);
