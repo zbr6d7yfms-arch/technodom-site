@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="653" viewBox="0 0 900 653" role="img" aria-labelledby="title description">
+<title id="title">Схема проезда на склад ТЕХНОДОМ, Якорная улица, 14А</title>
+<desc id="description">Въезжайте с Якорной улицы и двигайтесь прямо. Склад находится слева от проезда. Чтобы попасть в офис номер 4, проедьте дальше и поверните налево.</desc>
+<defs>
+ <clipPath id="frame"><rect x="28" y="126" width="844" height="411" rx="18"/></clipPath>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 0 L12 6 L1 12 Z" fill="#ca3b1a"/></marker>
+ <style>
+ text{font-family:DejaVu Sans,Arial,sans-serif;fill:#162841}
+ .tag{font-weight:bold;font-size:15px;letter-spacing:1.55px}
+ .title{font-weight:bold;font-size:36px}
+ .label{font-weight:bold;font-size:22px}
+ .detail{font-size:15px;fill:#465e75}
+ .roadlabel{font-weight:bold;font-size:19px;fill:#3a4b60;letter-spacing:.35px}
+ .num{fill:#fff;font-size:20px;font-weight:bold;text-anchor:middle}
+ .route{fill:none;stroke:#e4512a;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+ .building{fill:#dce4ed;stroke:#c6d2de;stroke-width:2}
+ </style>
+</defs>
+<rect width="900" height="653" rx="24" fill="#f3f7fc"/>
+<text x="30" y="38" class="tag" fill="#9b361e">ТЕХНОДОМ  /  САМОВЫВОЗ</text>
+<text x="28" y="81" class="title">Как проехать на склад</text>
+<text x="30" y="108" class="detail">Санкт-Петербург, Якорная улица, 14А · территория «ТЕКС-НЕВА»</text>
+<g clip-path="url(#frame)">
+ <rect x="28" y="126" width="844" height="411" fill="#f8fafc"/>
+ <path d="M64 173h200v80H117v160H63z M301 194h127v93H301z M657 142h74v285h-74z" fill="#e1eddc"/>
+ <rect class="building" x="107" y="152" width="155" height="82" rx="5"/>
+ <rect class="building" x="263" y="211" width="95" height="53" rx="5"/>
+ <rect class="building" x="116" y="268" width="77" height="146" rx="5"/>
+ <rect class="building" x="209" y="277" width="170" height="129" rx="5"/>
+ <path d="M504 242 626 268 598 376 505 356z" class="building"/>
+ <rect class="building" x="574" y="153" width="99" height="69" rx="5"/>
+ <rect class="building" x="643" y="358" width="77" height="83" rx="5"/>
+ <path d="M26 486H785Q801 486 801 464V119" fill="none" stroke="#adbdcf" stroke-width="46"/>
+ <path d="M26 486H900 M801 115V545" fill="none" stroke="#cdd8e4" stroke-width="34"/>
+ <path d="M26 486H900 M801 115V545" fill="none" stroke="#f8fafc" stroke-width="2" stroke-dasharray="9 10"/>
+ <path d="M445 487V193Q445 180 431 180H264 M445 405H218 M156 407V482" fill="none" stroke="#b8c5d4" stroke-width="16" stroke-linecap="round"/>
+ <path d="M445 487V193Q445 180 431 180H264 M445 405H218 M156 407V482" fill="none" stroke="#f6f8fb" stroke-width="9" stroke-linecap="round"/>
+ <text x="54" y="493" class="roadlabel">Якорная улица</text>
+ <text x="808" y="414" class="roadlabel" transform="rotate(-90 808 414)">проспект Энергетиков</text>
+ <path class="route" d="M445 478V339"/>
+ <path class="route" d="M445 336V306" marker-end="url(#arrow)"/>
+ <path class="route" d="M438 318H390" marker-end="url(#arrow)"/>
+ <path class="route" d="M445 298V193Q445 180 431 180H320" stroke-dasharray="10 11" marker-end="url(#arrow)"/>
+ <path class="route" d="M315 186V206" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+ <g>
+  <rect x="467" y="426" rx="10" width="245" height="40" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+  <text x="482" y="453" class="label">Въезд с Якорной</text>
+  <circle cx="445" cy="454" r="15" fill="#c33d1f" stroke="#fff" stroke-width="3"/><text x="445" y="461" class="num">1</text>
+ </g>
+ <g>
+  <rect x="205" y="295" rx="10" width="167" height="51" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+  <text x="220" y="322" class="label">Склад</text><text x="220" y="339" class="detail">слева от проезда</text>
+  <circle cx="390" cy="319" r="15" fill="#c33d1f" stroke="#fff" stroke-width="3"/><text x="390" y="326" class="num">2</text>
+ </g>
+ <g>
+  <rect x="106" y="190" rx="10" width="155" height="42" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+  <text x="119" y="218" class="label">Офис № 4</text>
+  <circle cx="282" cy="216" r="15" fill="#c33d1f" stroke="#fff" stroke-width="3"/><text x="282" y="223" class="num">3</text>
+ </g>
+</g>
+<rect x="28" y="126" width="844" height="411" rx="18" fill="none" stroke="#d7e1eb" stroke-width="2"/>
+<path class="route" d="M33 563H60"/><text x="73" y="569" class="detail">К складу</text>
+<path class="route" d="M223 563H252" stroke-dasharray="6 8"/><text x="264" y="569" class="detail">Дальше к офису № 4</text>
+<text x="872" y="569" text-anchor="end" class="detail">Схема не в масштабе</text>
+<rect x="28" y="590" width="844" height="43" rx="10" fill="#162841"/>
+<text x="45" y="617" style="fill:#fff;font-size:17px;font-weight:bold">Перед выездом уточните готовность заказа: +7 (911) 151-74-74</text>
+</svg>
