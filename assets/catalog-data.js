@@ -193,7 +193,10 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
 }).catch(()=>originalData()).then(async products=>{
  const extra=await fetch('/assets/catalog-photo-additions-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
  const [guides,photos]=await Promise.all([notes,replacements]);
+ const aquaNames={"ПП-10 М":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-10 М, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-10М"],"ПП-10 М-10 ББ":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-10 М-10 ББ, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-10М-10ББ"],"ПП-10 М-20 ББ":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-10 М-20 ББ, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-10М-20ББ"],"ПП-20 М":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-20 М, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-20М"],"ПП-20 М-10 ББ":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-20 М-10 ББ, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-20М-10ББ"],"ПП-20 М-20 ББ":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-20 М-20 ББ, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-20М-20ББ"],"ПП-5 М":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-5 М, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-5М"],"ПП-5 М-10 ББ":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-5 М-10 ББ, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-5М-10ББ"],"ПП-5 М-20 ББ":["Полипропиленовый Картридж АКВАБРАЙТ для механической очистки воды ПП-5 М-20 ББ, шт","Картридж из спеченного полипропилена АКВАБРАЙТ ПП-5М-20ББ"]};
  products=products.map(p=>{
+  const aquaName=p.brand==='АКВАБРАЙТ'&&Object.hasOwn(aquaNames,p.sku)?aquaNames[p.sku]:null;
+  if(aquaName&&p.name===aquaName[0])p={...p,official_name:aquaName[1],official_name_source:'https://aquabright.ru/ru/produktsiya/kartridzhi/pp'};
   const guide=Object.hasOwn(guides,p.sku)?guides[p.sku]:null;
   if(guide&&p.name===guide.source&&p.unit===guide.unit&&p.brand===guide.brand)p={...p,guide};
   // A SKU may represent several sizes, even within a brand.
@@ -382,3 +385,4 @@ window.tdPick=(host,p,url)=>{
  }
  window.tdGoods={key,element,titles,facts,money,cost,read,adjust,quantity,stockBadge,balances,ready,photo,demo};
 })();
+

@@ -225,6 +225,16 @@ function suggest(term){
  hint.append(button);
 }
 const collection=root.dataset.collection||'';
+const treatmentBrand=p=>/^(?:аквабрайт|гидротек)$/iu.test(String(p.brand||'').trim());
+function treatmentType(p){
+ if(!treatmentBrand(p)||!p.category.startsWith('08.'))return '';
+ const n=p.name.toLowerCase().replaceAll('ё','е').replace(/^[\s\u00a0]+/,'');
+ if(/кронштейн крепления|уплотнительн|прокладок|кран для питьев/.test(n)&&!/^(?:абф-нер[жш]|фильтр|магистральный)/.test(n))return '';
+ if(/картридж|карбон блок|пост.?фильтр/.test(n)&&!/корпус|\bфильтр-?дозатор/.test(n))return 'Картриджи';
+ if(/корпус|фильтр|система обратного осмоса|трехступенчатая система/.test(n))return 'Фильтры и корпуса';
+ return '';
+}
+
 const flexible=(code,n)=>code==='17'&&/^(?:подводка|г\/п для воды|комплект г\/п для смесителя)/.test(n);
 const defineCollection={
  'boiler-equipment':(c,n)=>c==='23'&&/(?:^|[^а-я])(?:котел|дымоход[а-я]*|котл(?:а|у|е|ом|ов|ами|ы))(?:$|[^а-я])/.test(n)&&!/^водонагреватель/.test(n),
@@ -235,13 +245,14 @@ const defineCollection={
  'mounting-tools':(c,n)=>((c==='17'&&!flexible(c,n)&&!/кольцо уплотнит|^заглушка|^плита|^скоб|^дюбель|^подложка|^шина|^фиксатор/.test(n))||
   (['01','02','21','27'].includes(c)&&/сварочн|зачистк|резак|ножниц|труборез|трубогиб|пресс-инструм/.test(n))),
 };
-const collectionMatch=p=>!collection||!!defineCollection[collection]?.(p.category.slice(0,2),p.name.toLowerCase().replaceAll('ё','е'));
+const collectionMatch=p=>collection==='water-treatment'?!!treatmentType(p):!collection||!!defineCollection[collection]?.(p.category.slice(0,2),p.name.toLowerCase().replaceAll('ё','е'));
 const types=new WeakMap();
 function classify(p){
  if(types.has(p))return types.get(p);
  const code=p.category.slice(0,2),name=p.name.toLowerCase().replaceAll('ё','е');
  let type=p.category.slice(4).trim(),detail='';
- if(code==='05'&&/кран шаров/.test(name))type='Шаровые краны';
+ if(treatmentType(p))type=treatmentType(p);
+ else if(code==='05'&&/кран шаров/.test(name))type='Шаровые краны';
  else if(code==='07')type=/коллектор(?![а-я])|коллекторн(?:ый блок|ая группа)/.test(name)?'Коллекторы':'Комплектующие коллекторов';
  else if(code==='23'){
   if(/котел/.test(name)){
@@ -367,6 +378,11 @@ function apply(){
  const term=q.value.trim();
  const rows=brand.value?available.filter(p=>p.brand===brand.value):available;
  filtered=find(rows,term,{classify,guided:guided&&term===initialQuery});
+ const brandCartridges=/^(?:картридж(?:и|ей)?\s+(?:гидротек|аквабрайт)|(?:гидротек|аквабрайт)\s+картридж(?:и|ей)?)(?:\s|$)/iu.test(term);
+ if(brandCartridges||(collection==='water-treatment'&&/^картридж(?:и|ей)?(?:\s|$)/iu.test(term))){
+   filtered=filtered.filter(p=>treatmentType(p)==='Картриджи');
+ }
+
  const type={'котлы':'Котельное оборудование','котел':'Котельное оборудование','котёл':'Котельное оборудование',
   'трубы':'Трубы','фитинги':'Фитинги','радиатор':'Радиаторы','батарея отопления':'Радиаторы',
   'бойлер':'Водонагреватели','бойлеры':'Водонагреватели'}[term.toLowerCase()];
@@ -439,3 +455,4 @@ if(location.hash==='#catalogSearch')q.scrollIntoView();if(location.hash==='#sele
 root.addEventListener('click',e=>{
  if(e.target.matches('.td-picks button')&&['favorites','compare'].includes(view)){drawSelection();apply()}
 })}).catch(()=>{grid.innerHTML='<div class="empty">Не удалось загрузить каталог. Обновите страницу позднее.</div>';status.textContent='Каталог временно недоступен'});})();
+

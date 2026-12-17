@@ -424,7 +424,7 @@ function render(p,data){
   const section=el('section','detail-section product-docs');
   section.append(el('h2','','Смотрите в каталоге'),...Array.from(related.children));secondary.append(section);
  }
- const docs=documentation(p);if(docs)secondary.append(docs);
+ // Source fields are retained for internal verification, not displayed to shoppers.
  below.append(primary,secondary);
  box.replaceChildren(hero,below);
  const path=location.pathname+location.search;
@@ -448,3 +448,4 @@ Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready]).then(([products,data])=>
  box.innerHTML='<div class="empty">Не удалось загрузить данные товара. <a href="/catalog/">Вернуться в каталог →</a></div>';
 });
 })();
+
