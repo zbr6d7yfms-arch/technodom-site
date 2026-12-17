@@ -1,1 +1,363 @@
-(()=>{const cartEl=document.querySelector('#requestItems'),total=document.querySelector('#requestCount'),form=document.querySelector('#requestForm'),status=document.querySelector('#requestStatus');if(!cartEl)return;let cart=JSON.parse(localStorage.getItem('td-cart')||'[]');function save(){localStorage.setItem('td-cart',JSON.stringify(cart));draw()}function draw(){window.dispatchEvent(new Event("td-update"));window.showEstimate(cart);cartEl.innerHTML='';if(!cart.length){cartEl.innerHTML='<div class="empty">Заявка пока пуста. Добавьте товары из каталога.</div>';total.textContent='0 позиций';return}let count=0;cart.forEach((p,i)=>{if(p.retail)p.category="Подбор по заявке";count+=Number(p.quantity)||0;const row=document.createElement('div');row.className='contact-card';const name=document.createElement('b');name.textContent=p.name;const meta=document.createElement('p');meta.textContent='Артикул: '+(p.sku||'—')+' · '+(p.unit||'шт.')+(p.category?' · '+p.category:'');const qty=document.createElement('input');qty.type='number';qty.min='1';qty.value=p.quantity;qty.setAttribute('aria-label','Количество');qty.addEventListener('change',()=>{p.quantity=Math.max(1,Number(qty.value)||1);save()});const remove=document.createElement('button');remove.className='product-add';remove.textContent='Убрать';remove.onclick=()=>{cart.splice(i,1);save()};row.append(name,meta,qty,remove);cartEl.append(row)});total.textContent='Позиций в заявке — '+cart.length}form.addEventListener('submit',async e=>{e.preventDefault();if(!cart.length){status.textContent='Добавьте товары в заявку.';return}const button=form.querySelector('button[type=submit]');button.disabled=true;button.textContent='Отправляем…';status.textContent='';const f=new FormData(form);try{const r=await fetch('https://technodom-order-form.r6v5v62m2h.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.get('name'),phone:f.get('phone'),email:f.get('email'),comment:f.get('comment'),items:cart.map(x=>({sku:x.sku,name:x.name,unit:x.unit,quantity:x.quantity,...(x.category?{category:x.category}:{})}))})});let data={};try{data=await r.json()}catch(_){}if(!r.ok||!data.success)throw Error(data.error||'Не удалось отправить заявку. Попробуйте ещё раз.');cart=[];save();form.reset();status.textContent='Заявка успешно отправлена. Мы свяжемся с вами.'}catch(err){status.textContent=err.message||'Ошибка отправки. Позвоните +7 (911) 151-74-74.'}finally{button.disabled=false;button.textContent='Отправить заявку'}});draw()})();
+(()=>{
+ const get=id=>document.getElementById(id);
+ const demo=document.body.hasAttribute('data-stock-demo');
+ const items=get('requestItems'), form=get('requestForm'), status=get('requestStatus');
+ const ways=get('ways'),pay=get('payPanel'),reserve=get('reserve'),modal=get('payment');
+ const read=()=>JSON.parse(localStorage.getItem('td-cart')||'[]');
+ const money=cents=>(cents/100).toLocaleString('ru-RU',{style:'currency',currency:'RUB'});
+ let cart=read(),version=0,expected=null,token=null,mode='site';
+ const create=(tag,text,cls)=>{
+  const el=document.createElement(tag);
+  if(text)el.textContent=text;
+  if(cls)el.className=cls;
+  return el;
+ };
+ const recovery=get('orderRecovery'),manual=get('manualCopy'),copyStatus=get('copyStatus');
+ const live=['https://www.technodom.pro','https://technodom.pro'].includes(location.origin)&&!demo;
+ let sending=false;
+ function resetRecovery(){
+  recovery.hidden=true;copyStatus.textContent='';manual.hidden=true;manual.querySelector('textarea').value='';
+ }
+ function reveal(el){
+  el.focus({preventScroll:true});
+  el.scrollIntoView({block:'center',behavior:'instant'});
+ }
+ function recover(simulated=false){
+  resetRecovery();
+  get('recoveryTitle').textContent=simulated?'Пример сбоя отправки':'Отправка не подтверждена';
+  get('recoveryNote').textContent=simulated
+   ?'Тестовая страница. Заявка не отправлена. Список товаров можно скопировать или скачать.'
+   :'Корзина сохранена. Уточните у менеджера, дошла ли заявка, прежде чем отправлять её повторно.';
+  recovery.hidden=false;
+  reveal(recovery);
+ }
+ function orderText(){
+  const description=mode==='trade'?'Запрос оптового расчёта':'Запрос по ценам сайта';
+  return ['Технодом · '+description,methods[method()],'',
+   ...cart.map((p,i)=>(i+1)+'. Арт. '+(p.sku||'—')+' · '+p.name+' — '+p.quantity+' '+(p.unit||'шт.'))].join('\n');
+ }
+ get('copyOrder').onclick=async()=>{
+  const text=orderText();
+  manual.hidden=true;
+  try{
+   await navigator.clipboard.writeText(text);
+   copyStatus.textContent='Список скопирован. Вставьте его в письмо и добавьте свои контакты.';
+  }catch{
+   copyStatus.textContent='';
+   manual.hidden=false;
+   const field=manual.querySelector('textarea');
+   field.value=text;field.focus();field.select();
+  }
+ };
+ get('downloadOrder').onclick=()=>{
+  const file=new Blob(['\uFEFF',orderText()],{type:'text/plain;charset=utf-8'});
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(file);
+  link.download='Technodom-list.txt';link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+ };
+ get('tryFailure').onclick=()=>recover(true);
+ const save=()=>{
+  localStorage.setItem('td-cart',JSON.stringify(cart));
+  window.dispatchEvent(new Event('td-update'));
+  draw();
+ };
+ async function stock(action,body){
+  if(!demo)throw Error('Проверка отключена');
+  const response=await fetch('/demo/'+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(!response.ok)throw Error('Остатки недоступны');
+  const data=await response.json();
+  if(!data.demo)throw Error('Ожидался тестовый ответ');
+  return data;
+ }
+ const lines=()=>cart.map(({key,quantity})=>({key,quantity:Number(quantity)}));
+ const shipping=get('shippingFields'),address=get('address'),district=get('district');
+ const methods={pickup:'Самовывоз',city:'Доставка по Санкт-Петербургу',region:'Доставка по Ленинградской области'};
+ const method=()=>shipping.hidden?'pickup':district.value;
+ function describe(includeAddress=false){
+  if(method()==='pickup')return 'Самовывоз со склада. Санкт-Петербург, ул. Якорная, 14А.';
+  return methods[method()]+'. '+(includeAddress?address.value.trim()+'. ':'')+'Стоимость доставки менеджер рассчитает отдельно.';
+ }
+ function checkAddress(){
+  if(shipping.hidden)return true;
+  address.setCustomValidity(address.value.trim()?'':'Укажите адрес объекта');
+  return address.reportValidity();
+ }
+ address.oninput=()=>{address.setCustomValidity('');status.textContent=''};
+ if(!live){
+  get('demoAddress').hidden=false;
+  address.autocomplete='off';
+  address.placeholder='Например, Тестовая улица, 1';
+ }
+ get('fulfil').onchange=e=>{
+  if(e.target===address)return;
+  const delivery=document.querySelector('[name=receive]:checked').value==='delivery';
+  get('pickupNote').hidden=delivery;
+  shipping.hidden=!delivery;
+  address.required=delivery;
+  status.textContent='';
+  draw();
+ };
+
+ const installer=get('installer'),memberAlert=get('memberAlert');
+ function renderMember(profile){
+  get('memberIntro').hidden=profile.registered;
+  get('memberPanel').hidden=!profile.registered;
+  if(!profile.registered)return;
+  get('volume').textContent=money(profile.volume);
+  const pending=get('pendingOrders');
+  pending.replaceChildren();
+  for(const order of profile.pending){
+   const line=create('article');
+   line.append(create('strong','Ожидает получения · '+money(order.goods)),create('small',methods[order.method]+' · Тестовый заказ № '+order.id));
+   for(const [event,label] of [['receive','Подтвердить получение'],['cancel','Отменить заказ']]){
+    const button=create('button',label,'text-action');
+    button.type='button';
+    button.onclick=async()=>{
+     for(const el of line.querySelectorAll('button'))el.disabled=true;
+     try{
+      const data=await stock(event,{order:order.id});
+      renderMember(data.profile);
+      memberAlert.textContent=!data.changed?'Заказ уже обработан.':event==='receive'?'Заказ учтён в сумме покупок.':'Заказ отменён. Накопления не изменились.';
+     }catch{
+      memberAlert.textContent='Не удалось обновить заказ. Повторите попытку.';
+      for(const el of line.querySelectorAll('button'))el.disabled=false;
+     }
+    };
+    line.append(button);
+   }
+   pending.append(line);
+  }
+ }
+ async function loadMember(action='profile'){
+  if(!demo)return;
+  try{
+   const data=await stock(action,{});
+   renderMember(data.profile);
+   memberAlert.textContent=action==='register'?'Тестовый профиль создан. Можно проверить заказ.':'';
+  }catch{memberAlert.textContent='Кабинет временно недоступен. Обновите страницу.'}
+ }
+ if(demo){
+  get('installerTitle').textContent='Кабинет монтажника';
+  get('memberBadge').hidden=false;
+  get('memberTools').hidden=true;
+  get('memberIntro').hidden=false;
+ }
+ get('join').onclick=async()=>{
+  get('join').disabled=true;
+  await loadMember('register');
+  get('join').disabled=false;
+ };
+ loadMember();
+ function switchWay(next){
+  resetRecovery();
+  mode=next;
+  const online=demo&&mode==='site';
+  pay.hidden=!online;
+  form.hidden=online;
+  for(const input of ways.querySelectorAll('input'))input.checked=input.value===mode;
+  if(!demo&&!live){
+   get('formHelp').textContent='Тестовая страница. Можно проверить оформление без передачи контактов в магазин.';
+   form.querySelectorAll('label').forEach(el=>{el.hidden=true;el.querySelector('input,textarea').disabled=true});
+   form.querySelector('button').textContent='Проверить оформление';
+  }else if(!demo){
+   get('formHelp').textContent=mode==='trade'
+    ?'Менеджер проверит наличие и подготовит оптовое предложение по всему списку.'
+    :'Онлайн-оплата пока не подключена. Менеджер подтвердит наличие, сумму и способ оплаты.';
+   form.querySelector('button').textContent=mode==='trade'?'Запросить оптовый расчёт':'Отправить заявку';
+  }else{
+   get('formHelp').textContent=mode==='trade'
+    ?'Менеджер проверит наличие и подготовит оптовое предложение по всему списку. Предоплата не требуется.'
+    :'Менеджер уточнит остатки и сроки по всему списку. Предоплата не требуется.';
+   form.querySelector('button').textContent=mode==='trade'?'Проверить оптовый запрос':'Проверить запрос';
+   form.querySelectorAll('input,textarea').forEach(el=>el.disabled=true);
+   get('formHelp').textContent+=' В демоверсии контакты не нужны.';
+  }
+  status.textContent='';
+ }
+ function row(p,i){
+  const block=create('article',null,'cart-line');
+  const main=create('div');
+  main.append(create('small','Артикул '+(p.sku||'—')),create('strong',p.name),create('span',demo?'Проверка…':'Наличие уточнит менеджер','availability'));
+  const controls=create('div',null,'quantity');
+  const qty=create('input');
+  qty.type='number';qty.min='1';qty.step='1';qty.max='2147483647';qty.required=true;
+  qty.value=p.quantity;qty.setAttribute('aria-label','Количество '+p.sku);
+  qty.onchange=()=>{
+   if(!qty.checkValidity()){qty.reportValidity();qty.value=p.quantity;return}
+   p.quantity=qty.valueAsNumber;save();
+  };
+  controls.append(qty,create('span',p.unit||'шт.'));
+  const remove=create('button','Убрать','text-action');
+  remove.setAttribute('aria-label','Убрать '+p.sku);
+  remove.onclick=()=>{cart.splice(i,1);save()};
+  block.append(main,controls,create('div',null,'line-price'),remove);
+  return block;
+ }
+ function unavailable(message){
+  reserve.disabled=true;
+  reserve.textContent='Онлайн-оплата недоступна';
+  get('stockSummary').textContent=message;
+ }
+ async function draw(){
+  resetRecovery();
+  get('tryFailure').hidden=!demo||!cart.length;
+  const stamp=++version;
+  expected=null;
+  get('checkout').hidden=!cart.length;
+  get('requestCount').textContent=cart.length?'Позиций в корзине — '+cart.length:'Корзина пуста';
+  items.replaceChildren(...cart.map(row));
+  if(!cart.length)items.append(create('p','Добавьте товары из каталога, вставьте список артикулов или откройте сохранённый объект.','empty'));
+  const total=window.showEstimate(cart,describe());
+  if(!cart.length||!demo)return;
+  reserve.disabled=true;reserve.textContent='Проверяем остатки…';
+  get('stockSummary').textContent='';
+  try{
+   const [amount,quote]=await Promise.all([total,stock('quote',{lines:lines()})]);
+   if(stamp!==version)return;
+   const labels={unknown:'Наличие уточняется',out:'Нет в наличии',short:'Недостаточно на складе',ok:'Есть на складе'};
+   quote.status.forEach((value,i)=>{
+    const el=items.children[i].querySelector('.availability');
+    el.dataset.state=value;
+    el.textContent=labels[value]||labels.unknown;
+   });
+   if(!quote.total||quote.status.some(v=>v!=='ok')){
+    unavailable('Не все позиции доступны. Измените количество, уберите недоступные товары или уточните поставку у менеджера.');return;
+   }
+   if(!amount||quote.total!==amount){
+    unavailable('Сумму нужно перепроверить. Обновите страницу.');return;
+   }
+   expected=amount;
+   get('stockSummary').textContent='Все позиции доступны по данным тестового склада.';
+   reserve.disabled=false;
+   reserve.textContent='Оплатить '+money(expected)+' · тест';
+  }catch{
+   if(stamp!==version)return;
+   items.querySelectorAll('.availability').forEach(el=>el.textContent='Наличие уточняется');
+   unavailable('Не удалось проверить склад. Обновите страницу или запросите расчёт.');
+  }
+ }
+ get('demoInfo').hidden=!demo;
+ ways.hidden=false;
+ ways.onchange=e=>switchWay(e.target.value);
+ get('ask').onclick=()=>switchWay('inquiry');
+ get('sampleCart').onclick=()=>{
+  const area=get('quick').querySelector('textarea');
+  if(area.value&&!confirm('Заменить введённый список примером? Товары в корзине останутся.'))return;
+  get('quick').open=true;
+  area.value='PA11008 10\nHC-1057260 2';
+  area.dispatchEvent(new Event('input'));
+  get('checkRows').click();
+  get('quick').scrollIntoView();
+ };
+ reserve.onclick=async()=>{
+  if(!demo||!expected||token||reserve.disabled||!checkAddress())return;
+  const stamp=version;
+  reserve.disabled=true;
+  try{
+   const result=await stock('hold',{lines:lines(),expected,method:method()});
+   if(!result.token||result.total!==expected||stamp!==version||mode!=='site'){
+    if(result.token)await stock('release',{token:result.token});
+    if(stamp===version){await draw();status.textContent='Состав или наличие изменились. Проверьте корзину ещё раз.'}
+    return;
+   }
+   token=result.token;
+   get('payTitle').textContent='Тестовая оплата';
+   get('paymentAmount').textContent='За товары '+money(result.total);
+   get('paymentMethod').textContent=describe(true);
+   get('paymentNote').textContent='Тестовый резерв действует 2 минуты. Карта не нужна, деньги не спишутся.';
+   get('finishPayment').hidden=false;
+   get('finishPayment').disabled=false;
+   get('cancelPayment').disabled=false;
+   modal.showModal();
+  }catch{unavailable('Склад не подтвердил резерв. Обновите корзину.')}
+ };
+ async function release(complete=false){
+  const current=token;token=null;
+  if(!current)return false;
+  try{return await stock(complete?'complete':'release',{token:current})}catch{return null}
+ }
+ get('finishPayment').onclick=async()=>{
+  get('finishPayment').disabled=true;
+  get('cancelPayment').disabled=true;
+  const result=await release(true);
+  const ok=result?.released;
+  get('finishPayment').hidden=true;
+  get('cancelPayment').disabled=false;
+  get('payTitle').textContent=ok?'Проверка завершена':'Резерв не подтверждён';
+  get('paymentNote').textContent=ok?'Тестовый резерв снят. Реального заказа и списания не было. Корзина сохранена.':'Деньги не списаны. Закройте окно и проверьте наличие ещё раз.';
+  if(result?.recorded){
+   get('paymentNote').textContent='Тестовый заказ ждёт получения в кабинете монтажника. Подтвердите получение, чтобы увидеть сумму покупок. Реального заказа и списания не было.';
+   get('cancelPayment').textContent='Перейти в кабинет';
+   modal.dataset.member='yes';
+   await loadMember();
+  }
+ };
+ get('cancelPayment').onclick=()=>modal.close();
+ modal.onclose=async()=>{
+  await release();
+  draw();
+  if(modal.dataset.member){
+   delete modal.dataset.member;
+   get('cancelPayment').textContent='Вернуться в корзину';
+   installer.scrollIntoView({block:'center'});
+  }
+ };
+ form.onsubmit=async e=>{
+  e.preventDefault();
+  if(sending||!cart.length||!checkAddress())return;
+  if(!demo&&!live){recover(true);return}
+  if(demo){
+   status.textContent=(mode==='trade'?'Оптовый запрос':'Запрос наличия')+' · позиций — '+cart.length+'. '+describe(true)+' Это пример. Данные не отправлены.';
+   status.scrollIntoView({block:'nearest'});return;
+  }
+  const button=form.querySelector('button[type=submit]');
+  const submitted=JSON.stringify(cart);
+  const trade=mode==='trade';
+  const f=new FormData(form);
+  const channel=method(),priceMode=trade?'trade':'site';
+  // Keep the outcome tied to this submission and this consent, even across a settings change.
+  const tracker=window.tdStats;
+  const track=outcome=>{
+   if(tracker&&tracker===window.tdStats)try{tracker.order?.(outcome,priceMode,channel)}catch{}
+  };
+  const fields=[...form.querySelectorAll('input,textarea'),...ways.querySelectorAll('input'),get('fulfil')];
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),15000);
+  resetRecovery();
+  sending=true;
+  fields.forEach(el=>el.disabled=true);
+  button.disabled=true;button.textContent='Отправляем…';status.textContent='';
+  let confirmed=false;
+  track('start');
+  try{
+   const response=await fetch('https://technodom-order-form.r6v5v62m2h.workers.dev/',{
+    method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,referrerPolicy:'no-referrer',
+    body:JSON.stringify({name:f.get('name'),phone:f.get('phone'),email:f.get('email'),comment:[trade?'Запрос оптового расчёта.':'',describe(true),f.get('comment')].filter(Boolean).join('\n'),
+     items:cart.map(x=>({sku:x.sku,name:x.name,unit:x.unit,quantity:x.quantity,category:x.retail?'Подбор по заявке':x.category}))})
+   });
+   const data=await response.json().catch(()=>({}));
+   confirmed=response.ok&&data?.success===true;
+  }catch{
+   // A network timeout can occur after acceptance. Never retry automatically.
+  }finally{
+   clearTimeout(timeout);
+   sending=false;
+   fields.forEach(el=>el.disabled=false);
+   button.disabled=false;button.textContent=trade?'Запросить оптовый расчёт':'Отправить заявку';
+  }
+  track(confirmed?'confirmed':'unconfirmed');
+  if(!confirmed){recover();return}
+  // A cart changed in a different tab while waiting belongs to the customer.
+  const same=JSON.stringify(read())===submitted;
+  if(same){cart=[];save()}
+  form.reset();address.value='';
+  status.textContent=(trade?'Запрос оптового расчёта отправлен.':'Заявка отправлена.')+' Мы свяжемся с вами.'+
+    (same?'':' Изменения в корзине сохранены отдельно.');
+  reveal(status);
+ };
+ window.addEventListener('storage',e=>{
+  if(e.key==='td-cart'){if(modal.open)modal.close();cart=read();draw()}
+ });
+ switchWay('site');draw();
+})();

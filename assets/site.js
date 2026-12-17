@@ -11,14 +11,14 @@
   close:'M5 5L19 19M19 5L5 19'
  };
  const icon=k=>'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[k]+'"/></svg>';
- const links=[['favorites','Избранное','/catalog/?view=favorites#selection'],['compare','Сравнение','/catalog/?view=compare#selection'],['cart','Заявка','/request/']];
+ const links=[['favorites','Избранное','/catalog/?view=favorites#selection'],['compare','Сравнение','/catalog/?view=compare#selection'],['cart','Корзина','/request/']];
  const actions=links.map(([k,label,url])=>'<a href="'+url+'">'+icon(k)+label+'<small data-count="'+k+'"></small></a>').join('');
  const catalog='<button type="button" class="mp-open" aria-haspopup="dialog">'+icon('menu')+'Каталог</button>';
  header.classList.add('mp');
  header.innerHTML=`<div class="wrap mp-row"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png" alt="TECHNODOM — главная"></a>${catalog}
  <form action="/catalog/" role="search"><input aria-label="Поиск по каталогу" type="search" name="q" required placeholder="Товар, бренд или артикул"><button aria-label="Найти">${icon('search')}</button></form>
  <nav class="mp-actions">${actions}</nav></div>
- <nav class="wrap mp-bar"><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
+ <nav class="wrap mp-bar"><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
  <nav class="mp-bottom" aria-label="Основное меню"><a href="/">${icon('home')}Главная</a>${catalog}${actions}</nav>`;
  const params=new URLSearchParams(location.search);
  header.querySelector('input').value=params.get('q')||'';
@@ -33,20 +33,13 @@
   });
   local.addEventListener('input',()=>{input.value=local.value});
  }else if(local)local.placeholder='Искать в этом разделе';
- const hero=document.querySelector('.hero .wrap');
- if(hero){
-  const shortcuts=document.createElement('nav');
-  shortcuts.className='mp-quick';
-  shortcuts.innerHTML='<strong>Быстрый доступ</strong><a href="/catalog/">Весь каталог →</a><a href="/request/#projects">Мои объекты →</a>';
-  hero.append(shortcuts);
- }
  const menu=document.createElement('dialog');
  menu.className='mp-dialog';
  menu.setAttribute('aria-label','Разделы каталога');
  const sections=[['pipes','Трубы и фитинги'],['heating','Отопление'],['water','Водоснабжение'],['valves','Арматура и соединения'],['pumps','Насосы'],['tools','Монтаж и инструмент'],['waste','Канализация'],['collectors','Коллекторы'],['other','Прочие товары']];
  menu.innerHTML=`<div><a href="/catalog/">Весь каталог →</a><button aria-label="Закрыть">${icon('close')}</button></div>
  <nav><a href="/catalog/heating/?type=Котлы">Котлы</a>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
- <footer><a href="/request/#projects">Мои объекты</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
+ <footer><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
  document.body.append(menu);
  header.querySelectorAll('.mp-open').forEach(b=>b.onclick=()=>menu.showModal());
  menu.onclick=e=>{if(e.target===menu||e.target.closest('button,a'))menu.close()};
@@ -86,8 +79,10 @@
   }
   return card;
  }
- const home=document.querySelector('#tasks>div');
- if(home)home.replaceChildren(...plans.map(guide));
+ window.tdTaskLinks=code=>{
+  const plan=plans.find(plan=>plan[0]===code);
+  return plan?guide(plan).querySelector('nav'):null;
+ };
  window.tdGuide=(product,box)=>{
   const plan=plans.find(([code])=>product.category?.startsWith(code+'.'));
   if(!plan)return;
@@ -96,38 +91,119 @@
   card.querySelector('p').append(' Ссылки ведут в каталог. Совместимость конкретных моделей уточните у менеджера.');
   box.append(card);
  };
- if(location.hash==='#projects'&&document.getElementById('projects')){
-  const details=document.getElementById('projects').closest('details');
-  details.open=true;details.scrollIntoView();
- }
+
 })();
 
 (()=>{
  const input=document.querySelector('.mp input');
  if(!input)return;
- const list=document.createElement('datalist');
- list.id='mp-hints';input.after(list);input.setAttribute('list',list.id);
- let source;
- input.addEventListener('input',async()=>{
-  list.replaceChildren();
-  if(input.value.trim().length<2)return;
-  try{
-   source??=document.querySelector('[data-catalog]')?window.TD_PRODUCTS_PROMISE:
-    fetch('/assets/fast/list.json').then(r=>r.json()).then(({rows,keys})=>rows.map(row=>({name:row[keys.indexOf('name')],sku:row[keys.indexOf('sku')]})));
-   const products=await source;
-   const term=input.value.trim().toLowerCase();
-   if(term.length<2)return;
-   list.replaceChildren();
-   const seen=new Set();
-   for(const p of products){
-    const sku=String(p.sku||'');
-    const value=sku.toLowerCase().startsWith(term)?sku:p.name;
-    if(!value||seen.has(value)||!value.toLowerCase().includes(term))continue;
-    seen.add(value);list.append(new Option(value===sku?p.name:sku,value));
-    if(seen.size===6)break;
+ const form=input.form;
+ const live=document.querySelector('.mp-filters #catalogSearch');
+ if(live){
+  // The main catalogue already shows live results below this same field.
+  form.addEventListener('submit',e=>{
+   e.preventDefault();
+   input.blur();
+   document.getElementById('resultsCount')?.scrollIntoView({block:'start'});
+  });
+  input.addEventListener('input',()=>{
+   if(scrollY>100)window.scrollTo({top:0,behavior:'instant'});
+  });
+ }else{
+  const list=document.createElement('div');
+  list.id='mp-hints';list.hidden=true;
+  list.setAttribute('role','listbox');list.setAttribute('aria-label','Подходящие товары');
+  form.append(list);
+  input.autocomplete='off';
+  for(const [key,val] of Object.entries({role:'combobox','aria-controls':list.id,'aria-autocomplete':'list','aria-expanded':'false'}))input.setAttribute(key,val);
+  let generation=0,source,timer,chosen=-1;
+  function close(){
+   generation++;clearTimeout(timer);chosen=-1;
+   list.hidden=true;input.setAttribute('aria-expanded','false');
+   input.removeAttribute('aria-activedescendant');
+  }
+  function select(index){
+   chosen=index;
+   for(const [i,opt] of Array.from(list.children).entries())opt.setAttribute('aria-selected',String(i===index));
+   const opt=list.children[index];
+   if(!opt)return;
+   input.setAttribute('aria-activedescendant',opt.id);
+   if(opt.offsetTop<list.scrollTop)list.scrollTop=opt.offsetTop;
+   if(opt.offsetTop+opt.offsetHeight>list.scrollTop+list.clientHeight)list.scrollTop=opt.offsetTop+opt.offsetHeight-list.clientHeight;
+  }
+  function node(tag,cls,text){
+   const el=document.createElement(tag);el.className=cls;
+   if(text)el.textContent=text;
+   return el;
+  }
+  const money=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
+  function option(path,item){
+   const opt=node('a',item?'hint-item':'hint-more');
+   opt.href=path;opt.role='option';opt.tabIndex=-1;
+   opt.id='hint-option-'+list.childElementCount;
+   opt.setAttribute('aria-selected','false');
+   if(item){
+    const pic=node('span','hint-preview');
+    if(item.image?.startsWith('/assets/')){
+     const img=node('img','');
+     img.alt='';img.onerror=()=>img.remove();img.src=item.image;
+     pic.append(img);
+    }
+    const detail=node('span','hint-product');
+    detail.append(node('span','hint-sku','Арт. '+item.sku),node('span','hint-text',item.official_name||item.name));
+    const price=item.price>0?money.format(item.price)+' ₽':'По запросу';
+    const value=node('span','hint-value',price);
+    if(item.price>0)value.append(node('span','','за '+item.unit));
+    opt.append(pic,detail,value);
    }
-  }catch{source=null}
- });
+   list.append(opt);
+   return opt;
+  }
+  async function suggest(stamp,term){
+   try{
+    source??=Promise.all([import('/assets/find.mjs'),fetch('/assets/fast/hints.json')
+     .then(r=>{if(!r.ok)throw Error('catalog');return r.json()})
+     .then(rows=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>
+      ({sku,name,official_name,brand,category,price,unit,filters,url,image})))]);
+    const [{search},items]=await source;
+    if(stamp!==generation||document.activeElement!==input)return;
+    const matches=search(items,term).slice(0,4);
+    list.replaceChildren();
+    for(const p of matches)if(p.url?.startsWith('/catalog/')){
+     const choice=option(p.url,p);
+     choice.addEventListener('click',()=>window.tdStats?.search(term,false,false,true));
+    }
+    const all=option('/catalog/?q='+encodeURIComponent(term)+(window.tdStats?'#td-search':''));
+    all.textContent=matches.length?'Все результаты в каталоге →':'Искать по всему каталогу →';
+    if(!matches.length)option('/contacts/').textContent='Уточнить артикул у менеджера →';
+    list.hidden=false;list.scrollTop=0;input.setAttribute('aria-expanded','true');
+   }catch{source=null;close()}
+  }
+  function queue(){
+   close();
+   const term=input.value.trim();
+   if(term.length>=2)timer=setTimeout(suggest,125,generation,term);
+  }
+  input.addEventListener('input',queue);
+  input.addEventListener('focus',queue);
+  input.addEventListener('keydown',e=>{
+   if(e.isComposing)return;
+   if(e.key==='Escape'&&!list.hidden){e.preventDefault();close();return}
+   if(list.hidden)return;
+   if(e.key==='Enter'&&chosen>=0){e.preventDefault();list.children[chosen].click();return}
+   if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    e.preventDefault();
+    const n=list.childElementCount;
+    select(chosen<0?(e.key==='ArrowDown'?0:n-1):(chosen+(e.key==='ArrowDown'?1:-1)+n)%n);
+   }
+  });
+  list.addEventListener('mousedown',e=>e.preventDefault());
+  list.addEventListener('click',close);
+  form.addEventListener('submit',close);
+  form.addEventListener('focusout',e=>{if(!form.contains(e.relatedTarget))close()});
+  document.addEventListener('pointerdown',e=>{if(!form.contains(e.target))close()});
+  window.addEventListener('pagehide',close);
+ }
  const recent=document.querySelector('.shop');
  if(recent){
   const entries=JSON.parse(localStorage.getItem('td-recent')||'[]');
@@ -219,9 +295,9 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
     document.body.matches('[data-owner-preview],[data-stock-demo]')||
     document.querySelector('script[data-counter]'))return;
  const sheet=document.createElement('link');
- sheet.rel='stylesheet';sheet.href='/assets/metrika.css?v=10';
+ sheet.rel='stylesheet';sheet.href='/assets/metrika.css?v=12';
  const script=document.createElement('script');
  script.dataset.counter='115157489';
- script.src='/assets/measure.js?v=10';
+ script.src='/assets/measure.js?v=12';
  document.head.append(sheet,script);
 })();

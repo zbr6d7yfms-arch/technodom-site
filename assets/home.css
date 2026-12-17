@@ -1,0 +1,84 @@
+.hero{background:linear-gradient(108deg,#f1f7ff 15%,#dfedff 90%)}
+.hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(#146ccd12 1px,transparent 1px),linear-gradient(90deg,#146ccd12 1px,transparent 1px);background-size:30px 30px;mask-image:linear-gradient(90deg,transparent 35%,#000)}
+.mp-ready .hero>.wrap,.hero>.wrap{padding:42px min(36vw,440px) 42px 0}
+.mp-ready .hero h1,.hero h1{font-size:clamp(34px,4vw,54px);letter-spacing:-.04em;margin:15px 0}
+.hero p{font-size:clamp(16px,1.45vw,18px);max-width:575px;line-height:1.5}
+.hero .hero-actions .btn{transition:transform .18s;font-size:15px;min-height:50px;border-radius:10px;padding:12px 20px;width:auto}
+.hero .hero-actions span{font-size:19px;line-height:1}
+.valve{position:absolute;right:6%;top:50%;width:min(30%,274px);transform:translateY(-50%);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:#fff;box-shadow:0 12px 50px #326eb91a}
+.valve::before,.valve::after{content:'';position:absolute;inset:-9%;border:1px dashed #7caee7;border-radius:50%}
+.valve::after{inset:-23%;border:1px solid #99bff060}
+.valve img{width:78%;border-radius:16%;height:auto;position:relative;z-index:1}
+#tasks{padding:30px 0 4px;scroll-margin-top:125px}
+.task-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.task-heading h2{margin:0;font-size:26px}
+.task-heading a{color:#005aba;font-weight:600}
+#tasks .task-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.task-grid a{display:flex;align-items:center;gap:12px;background:white;border-radius:14px;padding:19px 15px;line-height:1.3;font-size:16px;font-weight:600;border:1px solid #dfe7f3}
+.task-grid a::after{content:'›';font:23px/1 Arial;color:#1266c5;margin-left:auto}
+.task-grid svg{flex:none;width:36px;height:36px;stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.task-grid a:hover,.task-grid a:focus-visible{border-color:#579be8;color:#005aba;background:#f8fbff}
+#taskPicker{border:0;border-radius:20px;padding:28px;width:min(560px,94vw);max-height:90dvh;color:var(--ink);box-shadow:0 12px 64px #162a4944}
+#taskPicker::backdrop{background:#12254499}
+body:has(#taskPicker[open]){overflow:hidden}
+#taskPicker form{float:right}
+#taskPicker button{background:var(--ice);width:38px;height:38px;border:0;border-radius:50%;font-size:26px;cursor:pointer;line-height:1;color:inherit}
+#taskPicker h2{font-size:24px;margin:0 40px 18px 0;line-height:1.4}
+#taskPicker fieldset{margin:0;padding:0;border:0;min-width:0}
+#taskPicker legend{font-weight:bold;font-size:17px;padding:0}
+.answers,.task-contact,#taskPicker nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+.answers label{cursor:pointer;display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 12px;border:1px solid #cad7e7;border-radius:10px}
+.answers input{margin:0;accent-color:var(--blue);width:16px;height:16px}
+.answers label:hover,.answers label:has(:checked){background:#e8f3ff;border-color:#1a75d9;color:#004eaa}
+.advice{background:#f0f6ff;padding:18px;border-radius:12px;margin:20px 0 12px}
+.advice p{margin:6px 0 14px;line-height:1.45}
+.advice a.btn{font-size:15px;border-radius:9px}
+.advice small{display:block;color:#435875;margin-top:10px;line-height:1.45;font-size:13px}
+.task-contact{justify-content:space-between;gap:0 10px}
+.task-contact a,#taskPicker nav a{color:#005aba;font-weight:600;padding:8px 0}
+#taskPicker nav{font-size:13px;gap:0 14px;border-top:1px solid var(--line);padding-top:10px}
+#taskPicker a:hover:not(.btn),.task-heading a:hover{text-decoration:underline}
+@media(max-width:1050px){
+ .task-grid a{font-size:15px;gap:8px;padding:14px 10px}
+ .task-grid svg{width:30px}
+ .hero .hero-actions .btn{font-size:14px;padding:10px 12px}
+}
+@media(max-width:940px){
+ #tasks .task-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .mp-ready .hero>.wrap,.hero>.wrap{padding:30px 31% 30px 0}
+ .valve{right:0;width:28%}
+}
+@media(max-width:740px){
+ .mp-ready .hero>.wrap,.hero>.wrap{padding:24px 0}
+ .mp-ready .hero h1,.hero h1{max-width:65%;font-size:clamp(27px,6.6vw,36px);margin:14px 0}
+ .valve{right:3%;top:82px;width:min(28%,103px)}
+ .hero .eyebrow{font-size:10px;letter-spacing:1.2px}
+ .hero p{margin:24px 0 16px;font-size:15px}
+ .mp-ready .hero .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .mp-ready .hero .hero-actions .btn{font-size:14px;padding:10px 6px;line-height:1.3;gap:4px;text-align:center;min-height:52px}
+ .hero-actions svg,.hero-actions span{display:none}
+ #tasks{padding-top:20px;scroll-margin-top:120px}
+ .shop{padding:18px 0}
+ .shop h2,.task-heading h2{font-size:21px}
+ .shop>div,.task-heading{margin-bottom:10px}
+ .shop>div a,.task-heading a{font-size:13px}
+ .task-heading{align-items:flex-start;flex-direction:column}
+ .task-grid a{font-size:14px;padding:10px;gap:8px;min-height:68px}
+ .task-grid a::after{display:none}
+ .task-grid svg{width:26px}
+ #taskPicker{padding:18px}
+ #taskPicker h2{font-size:21px}
+ .answers label,.task-contact a{font-size:14px}
+ .advice{padding:14px;margin-top:14px}
+}
+@media(max-width:380px){
+ .hero .eyebrow{font-size:9px;letter-spacing:.7px}
+ .task-grid a{padding:9px 6px;gap:6px;font-size:13px}
+ .task-grid svg{width:23px}
+ .mp-ready .hero .hero-actions .btn{font-size:13px}
+}
+
+.shipping-link{display:inline-flex;align-items:center;gap:8px;color:#0758a7;font-weight:600;margin-top:18px;font-size:14px;line-height:1.45}
+.shipping-link svg{width:21px;height:21px;flex-shrink:0}
+.shipping-link:hover{text-decoration:underline}
+@media(max-width:600px){.hero .shipping-link{font-size:13px;margin-top:14px}}

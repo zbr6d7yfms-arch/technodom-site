@@ -1,4 +1,4 @@
-(()=>{const root=document.querySelector('[data-catalog]');if(!root)return;const grid=document.querySelector('#products'),status=document.querySelector('#resultsCount'),q=document.querySelector('#catalogSearch'),brand=document.querySelector('#brandFilter'),sort=document.querySelector('#sortFilter'),more=document.querySelector('#loadMore');const group=root.dataset.group||'all';const exactCategory=root.dataset.category||'';const initialQuery=new URLSearchParams(location.search).get('q')||'';if(initialQuery)q.value=initialQuery;let all=[],filtered=[],shown=0;const pageSize=24;const groupFor=value=>{const c=String(value||'').trim();if(c.startsWith('03.')||c.startsWith('03 '))return'waste';if(['01','02','21','22','24','27','29'].some(x=>c.startsWith(x+'.')))return'pipes';if(c.startsWith('07.'))return'collectors';if(c.startsWith('12.'))return'water';if(c.startsWith('19.'))return'pumps';if(['11','17'].some(x=>c.startsWith(x+'.')))return'tools';if(c.startsWith('18.')||c.startsWith('20.')||['05','06','08','09','10','25'].some(x=>c.startsWith(x+'.')))return'valves';if(['04','13','16','23','26'].some(x=>c.startsWith(x+'.')))return'heating';if(c.startsWith('30.'))return'sanitary';if(c.startsWith('36.'))return'other';if(c.startsWith('14.')||c.startsWith('15.'))return'tools';return'other'};const title=p=>p.official_name||p.name||'Товар без названия';const productUrl=p=>window.TD_SEO_ROUTES?.[JSON.stringify([String(p.sku||''),String(p.name||''),String(p.catalog_category||p.category||'')])]||'/product/?sku='+encodeURIComponent(p.sku||'')+'&name='+encodeURIComponent(p.name||'')+'&category='+encodeURIComponent(p.category||'');const tools=document.createElement('div');
+(()=>{const root=document.querySelector('[data-catalog]');if(!root)return;const grid=document.querySelector('#products'),status=document.querySelector('#resultsCount'),q=document.querySelector('#catalogSearch'),brand=document.querySelector('#brandFilter'),sort=document.querySelector('#sortFilter'),more=document.querySelector('#loadMore');const group=root.dataset.group||'all';const exactCategory=root.dataset.category||'';const initialQuery=new URLSearchParams(location.search).get('q')||'';if(initialQuery)q.value=initialQuery;let all=[],filtered=[],shown=0;const pageSize=24;const groupFor=value=>{const c=String(value||'').trim();if(c.startsWith('03.')||c.startsWith('03 '))return'waste';if(['01','02','21','22','24','27','29'].some(x=>c.startsWith(x+'.')))return'pipes';if(c.startsWith('07.'))return'collectors';if(c.startsWith('12.'))return'water';if(c.startsWith('19.'))return'pumps';if(['11','17'].some(x=>c.startsWith(x+'.')))return'tools';if(c.startsWith('18.')||c.startsWith('20.')||['05','06','08','09','10','25'].some(x=>c.startsWith(x+'.')))return'valves';if(['04','13','16','23','26'].some(x=>c.startsWith(x+'.')))return'heating';if(c.startsWith('30.'))return'sanitary';if(c.startsWith('36.'))return'other';if(c.startsWith('14.')||c.startsWith('15.'))return'tools';return'other'};const title=p=>p.guide?.title||p.official_name||p.name||'Товар без названия';const productUrl=p=>window.TD_SEO_ROUTES?.[JSON.stringify([String(p.sku||''),String(p.name||''),String(p.catalog_category||p.category||'')])]||'/product/?sku='+encodeURIComponent(p.sku||'')+'&name='+encodeURIComponent(p.name||'')+'&category='+encodeURIComponent(p.category||'');const tools=document.createElement('div');
 tools.className='td-picks';
 tools.innerHTML='<a href="/catalog/?view=favorites#selection">Избранное</a><a href="/catalog/?view=compare#selection">Сравнение</a><a href="/request/#bulk">Заказ по списку или Excel</a>';
 const selection=document.createElement('section');
@@ -40,46 +40,102 @@ function drawSelection(){
  const scroll=document.createElement('div');
  scroll.style.overflowX='auto';scroll.append(table);selection.append(scroll);
 }
-function makeCard(p){const card=document.createElement('article');card.className='product-card';const media=document.createElement('a');media.className='product-media';media.href=productUrl(p);if(p.image&&(p.image.startsWith('https://')||p.image.startsWith('http://')||/^\/assets\/(?:catalog-kalde\/kalde-\d+\.(?:jpg|png)|catalog-rommer\/(?:compact|ventil)\.png|catalog-rtp\/rtp-\d+\.jpg|catalog-mvi\/mvi-\d+\.jpg|catalog-valtec\/valtec-(?:tech-)?\d+\.jpg|catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg|catalog-dendor\/dendor-(?:47gv|017w|010c|012f|kms|021y)\.jpg|catalog-aq\/aq-\d+(?:-\d+){1,4}\.jpg|catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg|catalog-al\/al-\d+(?:-\d+){1,4}\.jpg|catalog-en\/en-\d+(?:-\d+){1,4}\.jpg|catalog-unio\/unio-\d+-\d+\.jpg|catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg|catalog-stil\/stil-[67]-\d+\.jpg|catalog-je(?:price)?\/je(?:price)?-\d+-\d+\.jpg|catalog-westp?\/westp?-\d+-\d+\.jpg|catalog-vprice\/vp-\d+-\d+\.jpg|catalog-rtpweb\/rtp-\d+\.jpg|catalog-mviweb\/mvi-[a-z0-9-]+\.jpg|catalog-verified\/[a-f0-9]{24}\.jpg|catalog-decast\/decast-\d+-\d+\.jpg)$/.test(p.image))){const img=document.createElement('img');img.src=p.image;img.alt=p.image_scope==='series'?(p.image_caption||'Фото серии производителя')+': '+title(p):title(p);img.loading='lazy';img.decoding='async';img.onerror=()=>{media.textContent=p.brand&&p.brand!=='Бренд не указан'?p.brand:'TECHNODOM'};media.append(img)}else{media.textContent='TECHNODOM'}const b=document.createElement('div');b.className='product-brand';b.textContent=p.brand||'Бренд не указан';const h=document.createElement('h3'),link=document.createElement('a');link.href=productUrl(p);link.textContent=title(p);h.append(link);const sku=document.createElement('div');sku.className='product-sku';sku.textContent='Артикул: '+(p.sku||'—');const cat=document.createElement('div');cat.className='product-category';cat.textContent=classify(p)[0]==='Котлы'?classify(p).join(' · '):p.category||'';const foot=document.createElement('div');foot.className='product-foot';const price=document.createElement('div');price.className='product-price';const val=Number(p.price);price.textContent=Number.isFinite(val)&&val>0?new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2}).format(val)+' ₽':'Цена по запросу';const unit=document.createElement('small');unit.textContent=val>0?'за '+(p.unit||'ед.'):'уточняйте у менеджера';price.append(unit);const add=document.createElement('button');add.className='product-add';const key=JSON.stringify([p.sku||'',p.name||'',p.catalog_category||p.category||'']);
-const step=document.createElement('div');
-step.className='step';
-step.innerHTML='<button aria-label="Уменьшить количество">−</button><output></output><button aria-label="Увеличить количество">+</button>';
-function sync(){
- const entry=JSON.parse(localStorage.getItem('td-cart')||'[]').find(x=>x.key===key);
- add.hidden=!!entry;step.hidden=!entry;
- step.querySelector('output').value=entry?.quantity||0;
+const {key:productKey,element,facts,stockBadge,balances,quantity,adjust,read,photo}=window.tdGoods;
+const modes=element('div','catalog-modes');
+const stockOnly=element('input');
+stockOnly.type='checkbox';
+const inStock=element('label');
+inStock.append(stockOnly,'В наличии · демо');
+inStock.hidden=true;
+const switcher=element('div','layout-toggle');
+switcher.setAttribute('role','group');switcher.setAttribute('aria-label','Отображение товаров');
+function layout(value){
+ root.classList.toggle('as-list',value==='list');
+ for(const b of switcher.children)b.setAttribute('aria-pressed',String(b.value===value));
 }
-function change(delta){
- const cart=JSON.parse(localStorage.getItem('td-cart')||'[]');
- const old=cart.find(x=>x.key===key);
- if(old)old.quantity=Number(old.quantity)+delta;
- else if(delta>0)cart.push({key,sku:p.sku||'',name:title(p),unit:p.unit||'шт.',category:p.category||'',quantity:1});
- localStorage.setItem('td-cart',JSON.stringify(cart.filter(x=>x.quantity>0)));
- document.querySelectorAll('.step').forEach(el=>{if(el.cartKey===key)el.sync()});
+for(const [id,text] of [['cards','Карточки'],['list','Список']]){
+ const b=element('button','',text);
+ b.type='button';b.value=id;
+ b.onclick=()=>{layout(id);localStorage.setItem('td-layout',id)};
+ switcher.append(b);
 }
-step.cartKey=key;step.sync=sync;
-step.firstChild.onclick=()=>change(-1);step.lastChild.onclick=()=>change(1);
-add.textContent='В заявку +';add.onclick=()=>change(1);
-sync();foot.append(price,add,step);card.append(media,b,h,sku,cat,foot);window.tdPick(card,p,productUrl(p));return card}
-function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=shown;i<end;i++){grid.append(makeCard(filtered[i]))}shown=end;status.textContent='Найдено: '+filtered.length.toLocaleString('ru-RU')+' · Показано: '+shown.toLocaleString('ru-RU');more.hidden=shown>=filtered.length;if(!filtered.length){const e=document.createElement('div');e.className='empty';e.textContent='По вашему запросу ничего не найдено. Измените параметры поиска.';grid.append(e)}}
-const guided=new URLSearchParams(location.search).get('guide')==='1';
-const searchIndex=new WeakMap();
-function normalize(value){
- return value.normalize('NFKC').toLowerCase()
-  .replace(/(?:про[\s-]*аква|pro[\s-]*aqua)/g,'pro aqua').replace(/валтек/g,'valtec')
-  .replace(/(\d)\s*[xх×]\s*(?=\d)/g,'$1x').replace(/(\d),(?=\d)/g,'$1.').replace(/котлы|котёл/g,'котел').replace(/газовы[ей]/g,'газов').replace(/электрически[ей]/g,'электрич').replace(/фитинги/g,'фитинг').replaceAll('ё','е').replaceAll('½','1/2')
-  .replace(/шаров(ой|ый)/g,'шаров').replace(/холодн(ая|ой|ого)/g,'холодн')
-  .replace(/вод(а|ы|оснабжени[ея])/g,'вод').replace(/(^|[^а-я])трубы(?=$|[^а-я])/g,'$1труба');
-}
-const skuKey=s=>String(s??'').toLowerCase().replace(/[аеорсухкмтвн]/g,c=>({'а':'a','е':'e','о':'o','р':'p','с':'c','у':'y','х':'x','к':'k','м':'m','т':'t','в':'b','н':'h'})[c]).replace(/[^\p{L}\p{N}]+/gu,'');
-function matches(product,terms){
- let value=searchIndex.get(product);
- if(!value){
-  value=normalize([product.sku,product.name,product.official_name,product.category.startsWith('23.')?'':product.category,...classify(product),product.brand,product.description].join(' '));
-  searchIndex.set(product,value);
+layout(localStorage.getItem('td-layout')==='list'?'list':'cards');
+modes.append(inStock,switcher);
+const note=status.nextElementSibling;
+if(note)note.textContent=window.tdGoods.demo?'Остатки условные':'Наличие уточнит менеджер';
+status.parentElement.append(modes);
+stockOnly.onchange=()=>{apply();remember()};
+function makeCard(p){
+ const card=element('article','product-card');
+ const url=productUrl(p);
+ const media=element('a','product-media');
+ media.href=url;media.setAttribute('aria-label',title(p));
+ photo(p,media);
+ const info=element('div','card-info');
+ const brandLine=element('div','card-brand-line');
+ const sku=element('span','product-sku','Арт. '+p.sku);
+ if(p.brand&&p.brand!=='Бренд не указан')brandLine.append(element('span','product-brand',p.brand));
+ brandLine.append(sku);
+ const name=element('h3');
+ const link=element('a','',title(p));
+ link.href=url;name.append(link);
+ const specification=element('div','card-facts');
+ for(const f of facts(p).slice(0,3)){
+  const mark=element('span','',f.text);
+  mark.title=f.label;specification.append(mark);
  }
- return terms.every(t=>typeof t==='string'?value.includes(t):t.test(value));
+ if(!specification.children.length)specification.append(element('small','',p.category.replace(/^\d+\.\s*/,'')));
+ info.append(brandLine,name,specification,stockBadge(p));
+ const foot=element('div','product-foot');
+ const price=element('div','product-price',p.price>0?window.tdGoods.money(window.tdGoods.cost(p)):'Цена по запросу');
+ price.append(element('small','',p.price>0?'за '+(p.unit||'ед.'):'уточните у менеджера'));
+ const add=element('button','product-add','В корзину +');
+ add.type='button';
+ const step=element('div','step');
+ const field=quantity(p);
+ const minus=element('button','','−'),plus=element('button','','+');
+ minus.setAttribute('aria-label','Уменьшить количество '+p.sku);
+ plus.setAttribute('aria-label','Увеличить количество '+p.sku);
+ step.append(minus,field,plus);
+ const id=productKey(p);
+ step.sync=cart=>{
+  const old=(cart||read()).find(x=>x.key===id);
+  add.hidden=!!old;step.hidden=!old;
+  field.value=old?.quantity||1;
+  info.querySelector('.td-balance').update(Number(field.value));
+ };
+ const change=(n,source)=>{if(!adjust([[p,n]],source))step.sync()};
+ field.min='0';
+ field.onchange=()=>{
+  if(!field.checkValidity()){step.sync();return}
+  const current=Number(read().find(x=>x.key===id)?.quantity||0);
+  change(field.valueAsNumber-current);
+ };
+ minus.onclick=()=>change(-1);plus.onclick=()=>change(1);
+ add.onclick=()=>change(1,'catalog');
+ step.sync();
+ foot.append(price,add,step);
+ card.append(media,info,foot);
+ window.tdPick(card,p,url);
+ return card;
 }
+function syncCards(){
+ const cart=read();
+ root.querySelectorAll('.step').forEach(el=>el.sync(cart));
+}
+window.addEventListener('td-update',syncCards);
+window.addEventListener('storage',syncCards);
+function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=shown;i<end;i++){grid.append(makeCard(filtered[i]))}shown=end;status.textContent='Найдено: '+filtered.length.toLocaleString('ru-RU')+' · Показано: '+shown.toLocaleString('ru-RU');more.hidden=shown>=filtered.length;if(!filtered.length){const e=document.createElement('div');e.className='empty';e.textContent=stockOnly.checked?'По этим параметрам нет товаров с подтверждённым тестовым остатком. ':'По вашему запросу ничего не найдено. ';
+ const reset=element('button','reset-results',stockOnly.checked?'Показать без ограничения по наличию':'Сбросить поиск и фильтры');
+ reset.type='button';reset.onclick=()=>{
+  if(stockOnly.checked){stockOnly.checked=false;stockOnly.onchange();return}
+  brand.value='';q.value='';q.dispatchEvent(new Event('input'));
+  document.body.classList.toggle('mp-results',!!view);
+ };
+ e.append(reset);grid.append(e)}}
+const guided=new URLSearchParams(location.search).get('guide')==='1';
+const engine=import('/assets/find.mjs');
+let find,available=[];
 const panel=document.createElement('details');
 panel.className='td-options';
 panel.innerHTML='<summary>Технические фильтры</summary><div></div><small>При выборе параметра показываем только товары с указанной характеристикой.</small>';
@@ -87,7 +143,7 @@ const fields=panel.querySelector('div');
 const hint=document.createElement('div');
 hint.setAttribute('aria-live','polite');
 status.parentElement.before(panel,hint);
-const labels=['Материал','Диаметр, мм','Номинальное давление PN','Присоединительный размер','Мощность, кВт','Количество контуров','Установка котла','Армирование','Тип панели','Высота радиатора, мм','Длина радиатора, мм','Количество секций','Подключение радиатора','Напор, м','Расход, л/мин','Исполнение насоса','Резьба крана','Рукоятка','Форма крана','Количество выходов','Оснащение коллектора','Вход коллектора','Система труб','Соединение фитинга','Резьба фитинга','Первый размер фитинга, мм'];
+const labels=window.tdGoods.titles;
 const keys=['material','diameter','pn','connection','kw','circuits','mount','reinforcement','panel','height','length','sections','feed','head','flow','pump','ends','handle','shape','outlets','equipment','inlet','system','joint','thread','size'];
 const controls=labels.map((label,i)=>{
  const wrap=document.createElement('label');
@@ -106,7 +162,8 @@ clear.onclick=()=>{controls.forEach(c=>c.value='');apply();remember()};
 fields.append(clear);
 const drawer=document.createElement('dialog');
 drawer.className='mp-filter-panel';
-drawer.innerHTML='<h2>Технические фильтры</h2>';
+drawer.innerHTML='<div class="filter-heading"><h2>Технические фильтры</h2><button type="button" aria-label="Закрыть фильтры">×</button></div>';
+drawer.querySelector('button').onclick=()=>drawer.close();
 const done=document.createElement('button');
 done.className='btn';done.type='button';done.textContent='Показать товары';
 document.body.append(drawer);
@@ -196,14 +253,14 @@ function classify(p){
   const fittings=[['Тройники',/тройник/],['Уголки и отводы',/угол|отвод/],['Муфты',/муфт/],['Заглушки',/заглуш/],['Крестовины',/крестовин/],['Переходники',/переход/],['Водорозетки',/водорозет/],['Соединители',/соединит|фитинг|седло|обвод|штуцер|ниппель|американк|патрубок|вварное|фланец/]];
   const kind=fittings.find(([,re])=>re.test(name));
   if(/сварочн|зачистк|резак|ножниц|труборез|инструмент|трубогиб/.test(name))type='Инструмент';
-  else if(/^[^а-я]*(труба|трубка|трубы)(?![а-я])/.test(name)){type='Трубы';detail=material[code]||''}
+  else if(/^[^а-я]*(труба|трубка|трубы)(?:вк|мк|нк)?(?![а-я])/.test(name)){type='Трубы';detail=material[code]||''}
   else if(/кран|клапан|вентиль/.test(name))type='Краны и клапаны';
   else if(kind){type='Фитинги';detail=kind[0]}
   else type='Другие комплектующие';
   if(code==='03'&&group==='all'&&type==='Фитинги')detail='Канализация'
  }else if(code==='19'){
   type='Насосы и комплектующие';
-  detail=[['Циркуляционные',/циркуляц/],['Скважинные',/скважинн/],['Дренажные',/дренаж/],['Насосные станции',/насосная станция/],['Поверхностные',/поверхностн/]].find(([,re])=>re.test(name))?.[0]||'Другие';
+  detail=[['Циркуляционные',/цирк(?:уляц|[. ])/],['Скважинные',/скважинн/],['Дренажные',/дренаж/],['Насосные станции',/насосная станция/],['Поверхностные',/поверхностн/]].find(([,re])=>re.test(name))?.[0]||'Другие';
  }else if(code==='04')type=/радиатор(?![а-я])/.test(name)?'Радиаторы':'Комплектующие радиаторов';
  const path=[type,detail];types.set(p,path);return path;
 }
@@ -221,8 +278,40 @@ if(oldLinks){
 toolbar.before(filters);
 const queryParams=new URLSearchParams(location.search);
 let chosen=[queryParams.get('type')==='Котлы'?'Котельное оборудование':queryParams.get('type')||'',queryParams.get('kind')||''];
+// Task links land on the selection, below the category menu.
+const summary=document.createElement('section');
+if(location.hash==='#matches'){
+ summary.id='matches';
+ summary.innerHTML='<a href="/#tasks">← К выбору задачи</a><h2></h2>';
+ panel.before(summary);
+}
+function showSummary(){
+ if(!summary.id)return;
+ const title=summary.querySelector('h2');
+ title.textContent=[chosen[0],chosen[1],q.value.trim(),brand.value].filter(Boolean).join(' · ')||'Товары';
+ // Use the same available values as the technical filter drawer.
+ summary.querySelectorAll('label').forEach(el=>el.remove());
+ if(chosen[0]!=='Радиаторы')return;
+ for(const key of ['height','length','sections']){
+  const control=controls[keys.indexOf(key)];
+  if(control.parentElement.hidden||control.options.length<2)continue;
+  const label=document.createElement('label');
+  label.textContent={height:'Высота, мм',length:'Длина, мм',sections:'Число секций'}[key];
+  const field=control.cloneNode(true);
+  field.removeAttribute('aria-label');
+  field.value=control.value;
+  field.onchange=()=>{
+   control.value=field.value;
+   control.dispatchEvent(new Event('change'));
+   summary.querySelector('[data-size="'+key+'"]')?.focus({preventScroll:true});
+  };
+  field.dataset.size=key;
+  label.append(field);summary.append(label);
+ }
+}
 function remember(){
  const u=new URL(location.href);
+ if(stockOnly.checked)u.searchParams.set('stock','1');else u.searchParams.delete('stock');
  for(const [key,value] of Object.entries({type:chosen[0],kind:chosen[1],q:q.value.trim(),brand:brand.value,sort:sort.value==='default'?'':sort.value})){
   if(value)u.searchParams.set(key,value);else u.searchParams.delete(key);
  }
@@ -262,22 +351,58 @@ function pick(rows){
  filters.hidden=!filters.children.length;
  return rows;
 }
-q.addEventListener('input',()=>{chosen=['',''];controls.forEach(c=>c.value='');remember()});
+// Only a submitted search or a deliberate edit can start an event. Page views,
+ // sorting, filter changes and history navigation must never replay it.
+let landing=location.hash==='#td-search'&&!!initialQuery;
+if(landing)history.replaceState(history.state,'',location.pathname+location.search);
+let typed=false;
+q.addEventListener('input',()=>{typed=true;landing=false;chosen=['',''];controls.forEach(c=>c.value='');remember()});
 brand.addEventListener('input',()=>{
  chosen=['',''];controls.forEach(c=>c.value='');
  document.body.classList.toggle('mp-results',!!(brand.value||q.value||view));
  remember();
 });
-function apply(){const term=(q.value||'').toLocaleLowerCase('ru-RU').trim();
-const code=/\d/.test(term)&&/^[\p{L}\p{N}\s._\/\-]+$/u.test(term)?skuKey(term):'';
-const exact=p=>!!code&&skuKey(p.sku)===code;
-const terms=normalize(term).split(/\s+/).filter(t=>t&&t!=='для').map(t=>/^\d+(\/\d+)?$/.test(t)?new RegExp('(^|[^0-9/])'+t+'(?![0-9/])'):t);
-const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));filtered=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&collectionMatch(p)&&(!brand.value||p.brand===brand.value)&&(!term||exact(p)||(matches(p,terms)&&(!guided||term!==initialQuery||normalize(p.name).includes(String(terms[0]))))));const generic={'котлы':'Котельное оборудование','котел':'Котельное оборудование','котёл':'Котельное оборудование','трубы':'Трубы','фитинги':'Фитинги'}[term];
-if(generic&&(group==='pipes'||group==='all'||group==='heating'||group==='waste')){
- const direct=filtered.filter(p=>classify(p)[0]===generic);
- if(direct.length)filtered=direct;
+function apply(){
+ if(!find)return;
+ const term=q.value.trim();
+ const rows=brand.value?available.filter(p=>p.brand===brand.value):available;
+ filtered=find(rows,term,{classify,guided:guided&&term===initialQuery});
+ const type={'котлы':'Котельное оборудование','котел':'Котельное оборудование','котёл':'Котельное оборудование',
+  'трубы':'Трубы','фитинги':'Фитинги','радиатор':'Радиаторы','батарея отопления':'Радиаторы',
+  'бойлер':'Водонагреватели','бойлеры':'Водонагреватели'}[term.toLowerCase()];
+ if(type){
+  const direct=filtered.filter(p=>classify(p)[0]===type);
+  if(direct.length)filtered=direct;
+ }
+ if(stockOnly.checked)filtered=filtered.filter(p=>balances.get(productKey(p))>0);
+ suggest(term.toLowerCase());
+ filtered=refine(pick(filtered));showSummary();
+ if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));
+ if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));
+ root.classList.toggle('one-result',filtered.length===1);
+ shown=0;grid.replaceChildren();render();
+ if(landing||typed){
+  const limited=group!=='all'||!!(exactCategory||collection||root.dataset.subtype||brand.value||stockOnly.checked||chosen.some(Boolean)||controls.some(c=>c.value));
+  window.tdStats?.search(term,filtered.length===0,limited,landing);
+  typed=false;landing=false;
+ }
 }
-suggest(term);filtered=refine(pick(filtered));if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));else if(code)filtered.sort((a,b)=>Number(exact(b))-Number(exact(a)));shown=0;grid.innerHTML='';render()}more.addEventListener('click',render);[q,brand,sort].forEach(el=>el.addEventListener('input',apply));sort.addEventListener('input',remember);window.TD_PRODUCTS_PROMISE.then(products=>{all=products;const subtype=root.dataset.subtype||'';const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?=$|[\s,])/i.test(String(p.name||''));const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));const brands=[...new Set(all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&collectionMatch(p)).map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));brands.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;brand.append(o)});if(brands.includes(queryParams.get("brand"))){
+more.addEventListener('click',render);
+[q,brand,sort].forEach(el=>el.addEventListener('input',apply));
+sort.addEventListener('input',remember);
+Promise.all([window.TD_PRODUCTS_PROMISE, window.tdGoods.ready,engine]).then(([products,,searchModule])=>{
+ find=searchModule.search;
+ all=products;
+ inStock.hidden=!balances.size;
+ stockOnly.checked=balances.size>0&&queryParams.get('stock')==='1';
+ const subtype=root.dataset.subtype||'';
+ const isPipe=p=>/(^|[\s,])(?:труба|трубы|трубка|трубопровод)(?:вк|мк|нк)?(?=$|[\s,])/i.test(String(p.name||''));
+ const isTool=p=>/сварочн|нагревател|зачистк|насос ручной|ремонтный комплект|резак для|ножниц.*труб/i.test(String(p.name||''));
+ const matchesSubtype=p=>!subtype||(subtype==='pipes'?isPipe(p)&&!isTool(p):subtype==='tools'?isTool(p):!isPipe(p)&&!isTool(p));
+ available=all.filter(p=>(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group))&&matchesSubtype(p)&&collectionMatch(p));
+ const brands=[...new Set(available.map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));
+ brands.forEach(x=>brand.add(new Option(x,x)));
+ if(brands.includes(queryParams.get("brand"))){
  brand.value=queryParams.get("brand");
  document.body.classList.add('mp-results');
 }
@@ -285,7 +410,31 @@ if(['name','price'].includes(queryParams.get('sort')))sort.value=queryParams.get
 apply();
 controls.forEach((c,i)=>{const v=queryParams.get(keys[i]);if(v&&Array.from(c.options).some(o=>o.value===v))c.value=v});
 if(controls.some(c=>c.value))apply();
+// Prices come from this catalogue, not from stale prices saved by the browser.
+const prices=new Map(all.map(p=>[productKey(p),window.tdGoods.cost(p)]));
+const mini=element('a','estimate-jump');
+mini.href='/request/#estimate';
+const label=element('span'),amount=element('strong');
+mini.append(label,amount,element('b','','К смете →'));
+document.body.append(mini);
+function updateMini(){
+ const cart=read();
+ mini.hidden=cart.length===0;
+ document.body.classList.toggle('has-estimate',!mini.hidden);
+ if(mini.hidden)return;
+ let total=0;
+ for(const item of cart){
+  const cents=prices.get(item.key);
+  if(!cents||!Number.isSafeInteger(item.quantity)||item.quantity<1){total=null;break}
+  total+=cents*item.quantity;
+ }
+ label.textContent='В корзине · '+cart.length+' поз.';
+ amount.textContent=Number.isSafeInteger(total)?window.tdGoods.money(total):'Уточнить цены';
+}
+for(const event of ['td-update','storage','pageshow'])window.addEventListener(event,updateMini);
+updateMini();
 drawSelection();
+if(summary.id)summary.scrollIntoView({behavior:'instant'});
 if(location.hash==='#catalogSearch')q.scrollIntoView();if(location.hash==='#selection')selection.scrollIntoView();
 root.addEventListener('click',e=>{
  if(e.target.matches('.td-picks button')&&['favorites','compare'].includes(view)){drawSelection();apply()}

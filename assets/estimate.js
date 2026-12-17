@@ -12,7 +12,7 @@
   return scripts.get(src);
  }
  let version=0;
- window.showEstimate=async cart=>{
+ window.showEstimate=async (cart,fulfilment)=>{
   const id=++version;
   box.hidden=!cart.length;
   box.replaceChildren();
@@ -32,12 +32,12 @@
    const el=document.createElement('strong');
    el.className='td-line';
    el.textContent=valid?money(cost)+' × '+p.quantity+' '+p.unit+' = '+money(line):'Цена по запросу';
-   document.querySelector('#requestItems').children[i].append(el);
+   document.querySelector('#requestItems').children[i].querySelector('.line-price').append(el);
    if(valid)sum+=line;else missing++;
    return [String(p.sku||'—'),Number(p.quantity),p.unit||'шт.',p.name,p.category||'—',valid?cost/100:'Уточнить',valid?line/100:'—'];
   });
-  const title=missing?'Сумма по известным ценам':'Предварительная стоимость';
-  const note=(missing?'Без цены — '+missing+' поз. Они исключены из суммы. ':'')+'Доставка не включена. Цены и наличие подтвердит менеджер.';
+  const title=missing?'По известным ценам':'По ценам сайта';
+  const note=(missing?'Без цены — '+missing+' поз. Они исключены из суммы. ':'')+fulfilment+' Для оптовой цены запросите расчёт.';
   const date=new Date().toLocaleDateString('ru-RU');
   const headers=['Артикул','Кол-во','Ед.','Наименование','Категория','Цена, ₽','Сумма, ₽'];
   box.innerHTML='<small>TECHNODOM · СМЕТА</small><h2></h2><p></p><div></div><span role="status"></span>';
@@ -73,5 +73,6 @@
     finally{button.disabled=false}
    };
   }
+  return !missing && Number.isSafeInteger(sum) ? sum : null;
  };
 })();

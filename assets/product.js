@@ -1,61 +1,450 @@
-(()=>{const labels={
-  "type": "Тип",
-  "nominal_pressure": "Номинальное давление",
-  "diameter_mm": "Диаметр, мм",
-  "wall_thickness_mm": "Толщина стенки, мм",
-  "thread_sizes_from_name": "Размеры резьбы",
-  "dimensions_from_name": "Размеры",
-  "material": "Материал",
-  "color": "Цвет",
-  "standard": "Стандарт",
-  "pressure_class": "Класс давления",
-  "connection_sizes": "Присоединительные размеры",
-  "product_type": "Тип изделия",
-  "working_pressure": "Рабочее давление",
-  "material_family": "Группа материалов",
-  "max_working_temperature": "Максимальная рабочая температура",
-  "application": "Назначение",
-  "system": "Система",
-  "nominal_dimensions": "Номинальные размеры",
-  "body_material": "Материал корпуса",
-  "seal_material": "Материал уплотнения",
-  "insert_material": "Материал вставки",
-  "connection_type": "Тип соединения",
-  "thread_side": "Сторона резьбы",
-  "short_term_temperature": "Кратковременная температура",
-  "dimensions_as_marked": "Маркировка размеров",
-  "nominal_diameter_mm": "Номинальный диаметр, мм",
-  "continuous_flow_temperature": "Температура при постоянной подаче",
-  "maximum_working_temperature": "Максимальная рабочая температура",
-  "service_life": "Срок службы",
-  "ring_stiffness": "Кольцевая жёсткость",
-  "finish": "Отделка",
-  "dimensions_cm": "Размеры, см",
-  "nominal_pressure_class": "Класс номинального давления",
-  "coating": "Покрытие"
+(()=>{
+const labels={
+ "type": "Тип",
+ "nominal_pressure": "Номинальное давление",
+ "diameter_mm": "Диаметр, мм",
+ "wall_thickness_mm": "Толщина стенки, мм",
+ "thread_sizes_from_name": "Размеры резьбы",
+ "dimensions_from_name": "Размеры",
+ "material": "Материал",
+ "color": "Цвет",
+ "standard": "Стандарт",
+ "pressure_class": "Класс давления",
+ "connection_sizes": "Присоединительные размеры",
+ "product_type": "Тип изделия",
+ "working_pressure": "Рабочее давление",
+ "material_family": "Группа материалов",
+ "max_working_temperature": "Максимальная рабочая температура",
+ "application": "Назначение",
+ "system": "Система",
+ "nominal_dimensions": "Номинальные размеры",
+ "body_material": "Материал корпуса",
+ "seal_material": "Материал уплотнения",
+ "insert_material": "Материал вставки",
+ "connection_type": "Тип соединения",
+ "thread_side": "Сторона резьбы",
+ "short_term_temperature": "Кратковременная температура",
+ "dimensions_as_marked": "Маркировка размеров",
+ "nominal_diameter_mm": "Номинальный диаметр, мм",
+ "continuous_flow_temperature": "Температура при постоянной подаче",
+ "maximum_working_temperature": "Максимальная рабочая температура",
+ "service_life": "Срок службы",
+ "ring_stiffness": "Кольцевая жёсткость",
+ "finish": "Отделка",
+ "dimensions_cm": "Размеры, см",
+ "nominal_pressure_class": "Класс номинального давления",
+ "coating": "Покрытие",
+ "surface_finish": "Обработка поверхности",
+ "nominal_diameter_mm_from_name": "Диаметр по названию, мм",
+ "length_mm": "Длина, мм",
+ "sections": "Количество секций",
+ "nominal_diameter_dn": "Условный проход DN",
+ "connection_thread": "Присоединительная резьба",
+ "thread_connection": "Резьбовое соединение",
+ "reinforcement": "Армирование",
+ "connection": "Подключение",
+ "thread_configuration": "Вид резьбы",
+ "outlets": "Количество выходов",
+ "dimension_series": "Размерная серия",
+ "maximum_working_pressure_bar": "Максимальное рабочее давление, бар",
+ "maximum_working_temperature_c": "Максимальная рабочая температура, °C",
+ "volume_l": "Объём, л",
+ "linear_expansion_coefficient": "Коэффициент линейного расширения",
+ "fitting_type": "Тип фитинга",
+ "connection_method": "Способ соединения",
+ "pipe_dimensions_mm": "Размеры трубы, мм",
+ "compatible_pipe": "Подходящие трубы",
+ "connection_size": "Размер соединения",
+ "angle": "Угол",
+ "seal": "Уплотнение",
+ "compatible_pipe_materials": "Материалы подходящих труб",
+ "pipe_series": "Серия труб",
+ "service_life_years": "Срок службы, лет",
+ "warranty_years": "Гарантия, лет",
+ "angle_degrees": "Угол, °",
+ "reinforced": "Армирование",
+ "nominal_size_inch": "Номинальный размер, дюймы",
+ "length_m": "Длина, м",
+ "construction": "Конструкция",
+ "pressure_bar": "Давление, бар",
+ "length_cm": "Длина, см",
+ "braid_material": "Материал оплётки",
+ "series": "Серия",
+ "main_connection": "Основное подключение",
+ "outlet_connection": "Подключение выхода",
+ "continuous_effluent_temperature": "Постоянная температура стоков",
+ "short_term_effluent_temperature": "Кратковременная температура стоков",
+ "valve_type": "Тип клапана",
+ "max_working_pressure": "Максимальное рабочее давление",
+ "nominal_diameter_from_name": "Номинальный диаметр по названию",
+ "classes": "Классы",
+ "center_distance_mm": "Межосевое расстояние, мм",
+ "source_name_exact": "Название в каталоге",
+ "source": "Источник",
+ "verification_required": "Нужна проверка",
+ "nominal_size_mm": "Номинальный размер, мм",
+ "mesh_material": "Материал сетки",
+ "filtration": "Фильтрация",
+ "heat_output_w": "Тепловая мощность, Вт",
+ "outlet_spacing_mm": "Расстояние между выходами, мм",
+ "filter_size": "Размер фильтра",
+ "housing_format": "Формат корпуса",
+ "flowmeter_adjustment": "Регулировка расходомера",
+ "support_type": "Тип опоры",
+ "compatible_ring_stiffness": "Совместимая кольцевая жёсткость",
+ "temperature_range": "Диапазон температур",
+ "coil_length_from_name": "Длина бухты по названию",
+ "cartridge_series": "Серия картриджа",
+ "package_mass_g": "Масса упаковки, г",
+ "operation": "Принцип действия",
+ "oxygen_barrier": "Кислородный барьер",
+ "manufacturer_status": "Данные производителя",
+ "pipe_size": "Размер трубы",
+ "working_pressure_cold_water": "Рабочее давление холодной воды",
+ "working_pressure_hot_water": "Рабочее давление горячей воды",
+ "thread_size": "Размер резьбы",
+ "model": "Модель",
+ "side_connection": "Боковое подключение",
+ "disc_material": "Материал диска",
+ "thickness_from_name": "Толщина по названию",
+ "component": "Компонент",
+ "overall_length_mm": "Габаритная длина, мм",
+ "coil_length_m": "Длина бухты, м",
+ "function": "Функция",
+ "adjustment_range": "Диапазон регулировки",
+ "application_detail": "Область применения",
+ "flax_mass_g": "Масса льна, г",
+ "package_length_from_name": "Длина по маркировке",
+ "sensor_type": "Тип датчика",
+ "temperature_setting_range_c": "Диапазон настройки, °C",
+ "remote_sensor": "Выносной датчик",
+ "shutoff_valves": "Запорная арматура",
+ "power_w": "Мощность, Вт",
+ "working_temperature_c": "Рабочая температура, °C",
+ "pipe_diameter_range_mm": "Диапазон диаметров труб, мм",
+ "source_model": "Модель по источнику",
+ "nominal_flow_m3_h": "Номинальный расход, м³/ч",
+ "maximum_flow_m3_h": "Максимальный расход, м³/ч",
+ "maximum_head_m": "Максимальный напор, м",
+ "nominal_head_m": "Номинальный напор, м",
+ "voltage_v": "Напряжение, В",
+ "suction_connection": "Всасывающий патрубок",
+ "discharge_connection": "Напорный патрубок",
+ "noise_db_max": "Максимальный уровень шума, дБ",
+ "protection_class": "Класс защиты",
+ "insulation_class": "Класс изоляции",
+ "measuring_range_l_min": "Диапазон измерения, л/мин",
+ "phase_count": "Число фаз",
+ "bend_radius": "Радиус изгиба",
+ "bend_angles": "Углы изгиба",
+ "maximum_working_pressure_mpa": "Максимальное рабочее давление, МПа",
+ "design": "Исполнение",
+ "dimensions_mm": "Размеры, мм",
+ "working_pressure_bar": "Рабочее давление, бар",
+ "length_mm_from_name": "Длина по названию, мм",
+ "main_diameter_mm": "Основной диаметр, мм",
+ "transition_diameter_mm": "Диаметр перехода, мм",
+ "thread_size_from_name": "Резьба по названию",
+ "design_feature": "Особенности конструкции",
+ "nominal_diameter": "Номинальный диаметр",
+ "dimension_mm": "Размер, мм",
+ "size_designation": "Обозначение размера",
+ "aluminum_weld": "Сварка алюминия",
+ "outer_diameter_mm": "Наружный диаметр, мм",
+ "coil_length": "Длина бухты",
+ "applications": "Применение",
+ "included_control": "Управление в комплекте",
+ "pump_included": "Насос в комплекте",
+ "handle_color": "Цвет рукоятки",
+ "size": "Размер",
+ "tube_size_mm": "Размер трубки, мм",
+ "thread_size_inch": "Резьба, дюймы",
+ "float_material": "Материал поплавка",
+ "heating_elements": "Нагревательные элементы"
 };
-const root=document.querySelector('[data-product]');if(!root)return;const params=new URLSearchParams(location.search);const sku=root.dataset.sku||params.get('sku')||'';const name=root.dataset.name||params.get('name')||'';const category=root.dataset.category||params.get('category')||'';const box=document.querySelector('#productDetail');try{
-const previous=new URL(document.referrer);
-if(previous.origin===location.origin&&/^\/catalog\/(?:[a-z0-9-]+\/){0,2}$/.test(previous.pathname)){
-const link=root.querySelector('p > a.more[href="/catalog/"]');
-if(link){link.href=previous.pathname+previous.search;link.textContent=previous.searchParams.has('q')?'← К результатам поиска':'← К разделу каталога';}
+const root=document.querySelector('[data-product]');
+if(!root)return;
+const box=document.querySelector('#productDetail');
+const {key,element:el,facts,money,cost,quantity,adjust,read,stockBadge,balances,photo,ready}=window.tdGoods;
+const params=new URLSearchParams(location.search);
+const sku=root.dataset.sku||params.get('sku')||'';
+const name=root.dataset.name||params.get('name')||'';
+const category=root.dataset.category||params.get('category')||'';
+const choices=fetch('/assets/fast/choices.json').then(r=>r.ok?r.json():null).catch(()=>null);
+const link=(text,url,cls)=>{
+ const a=el('a',cls,text);a.href=url;return a;
+};
+const button=(text,cls)=>{
+ const b=el('button',cls,text);b.type='button';return b;
+};
+const valueText=v=>{
+ if(v==null)return '';
+ if(typeof v==='boolean')return v?'Да':'Нет';
+ if(Array.isArray(v))return v.map(x=>Array.isArray(x)?x.join(' × '):valueText(x)).filter(Boolean).join(', ');
+ return String(v);
+};
+const back=root.querySelector('p > a.more[href="/catalog/"]');
+try{
+ const previous=new URL(document.referrer);
+ if(back&&previous.origin===location.origin&&/^\/catalog\/(?:[a-z0-9-]+\/){0,2}$/.test(previous.pathname)){
+  back.href=previous.pathname+previous.search;
+  back.textContent=previous.searchParams.has('q')?'← К результатам поиска':'← К разделу каталога';
+ }
+}catch{}
+if(back)box.before(back.parentElement);
+function specifications(p){
+ const list=el('dl','detail-specs');
+ const shown=new Set();
+ const row=(title,value)=>{
+  if(value===''||shown.has(title+value))return;
+  shown.add(title+value);
+  const pair=el('div');
+  pair.append(el('dt','',title),el('dd','',value));list.append(pair);
+ };
+ const curated=p.guide?.fields;
+ if(curated)for(const [label,value] of Object.entries(curated))row(label,value);
+ const specs=curated?{}:(p.technical_specs||{});
+ if(!curated&&!Object.keys(specs).length){
+  row('Раздел',p.category.replace(/^\d+\.\s*/,'').replace(/\s+/g,' '));
+  if(p.brand&&p.brand!=='Бренд не указан')row('Бренд',p.brand);
+  if(p.unit)row('Единица продажи',p.unit);
+ }
+ for(const [code,value] of Object.entries(specs)){
+  if(code==='source_name_exact'&&value===p.name)continue;
+  const title=labels[code]||code;
+  row(title,valueText(value));
+ }
+ for(const f of curated?[]:facts(p)){
+  if((f.i===0&&specs.material)||(f.i===2&&(specs.pressure_class||specs.nominal_pressure))||
+     (f.i===3&&specs.connection_sizes)||(f.i===16&&specs.thread_configuration))continue;
+  row(f.label,f.value);
+ }
+ if(!list.children.length)return null;
+ const section=el('section','detail-section');
+ section.append(el('h2','','Характеристики'),list);
+ return section;
 }
-}catch{}window.TD_PRODUCTS_PROMISE.then(products=>{const p=products.find(x=>String(x.sku||'')===sku&&(!name||[x.name,x.official_name,x.legacy_name].includes(name))&&(!category||[x.category,x.catalog_category].includes(category)));if(!p){box.innerHTML='<div class="empty">Товар не найден. Вернитесь в каталог и выберите другую позицию.</div>';return}const title=p.official_name||p.name||'Товар';document.title=title+' — TECHNODOM';const brand=document.createElement('div');brand.className='eyebrow';brand.textContent=p.brand||'Бренд не указан';const h=document.createElement('h1');h.textContent=title;const skuEl=document.createElement('p');skuEl.className='product-sku';skuEl.textContent='Артикул: '+(p.sku||'—');const desc=document.createElement('p');desc.className='lead';desc.textContent=p.description||'Подробное описание уточняйте у менеджера TECHNODOM.';const price=document.createElement('h2');price.textContent=Number(p.price)>0?new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2}).format(Number(p.price))+' ₽ / '+(p.unit||'ед.'):'Цена по запросу';const add=document.createElement('button');add.className='btn';add.textContent='Добавить в заявку';add.onclick=()=>{if(!qty.reportValidity())return;const cart=JSON.parse(localStorage.getItem('td-cart')||'[]'),key=JSON.stringify([p.sku||'',p.name||'',p.catalog_category||p.category||'']);const old=cart.find(x=>x.key===key);if(old)old.quantity=Number(old.quantity)+qty.valueAsNumber;else cart.push({key,sku:p.sku||'',name:title,unit:p.unit||'шт.',category:p.category||'',quantity:qty.valueAsNumber});localStorage.setItem('td-cart',JSON.stringify(cart));checkout.hidden=false;add.textContent='Добавлено в заявку ✓'};const media=document.createElement('div');media.className='product-detail-media';if(p.image&&(p.image.startsWith('https://')||p.image.startsWith('http://')||/^\/assets\/(?:catalog-kalde\/kalde-\d+\.(?:jpg|png)|catalog-rommer\/(?:compact|ventil)\.png|catalog-rtp\/rtp-\d+\.jpg|catalog-mvi\/mvi-\d+\.jpg|catalog-valtec\/valtec-(?:tech-)?\d+\.jpg|catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg|catalog-dendor\/dendor-(?:47gv|017w|010c|012f|kms|021y)\.jpg|catalog-aq\/aq-\d+(?:-\d+){1,4}\.jpg|catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg|catalog-al\/al-\d+(?:-\d+){1,4}\.jpg|catalog-en\/en-\d+(?:-\d+){1,4}\.jpg|catalog-unio\/unio-\d+-\d+\.jpg|catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg|catalog-stil\/stil-[67]-\d+\.jpg|catalog-je(?:price)?\/je(?:price)?-\d+-\d+\.jpg|catalog-westp?\/westp?-\d+-\d+\.jpg|catalog-vprice\/vp-\d+-\d+\.jpg|catalog-rtpweb\/rtp-\d+\.jpg|catalog-mviweb\/mvi-[a-z0-9-]+\.jpg|catalog-verified\/[a-f0-9]{24}\.jpg|catalog-decast\/decast-\d+-\d+\.jpg)$/.test(p.image))){const img=document.createElement('img');img.src=p.image;img.alt=p.image_scope==='series'?(p.image_caption||'Фото серии производителя')+': '+title:title;img.loading='eager';img.decoding='async';img.onerror=()=>{media.textContent='Фотография уточняется'};media.append(img);if(p.image_scope==='series'){const caption=document.createElement('small');caption.className='product-photo-caption';caption.textContent=p.image_caption||'Фото серии производителя';media.append(caption)}}else{media.textContent='Фотография уточняется'}const actions=document.createElement('div');
-actions.className='td-order';
-const qty=document.createElement('input');
-qty.type='number';qty.min='1';qty.value='1';qty.required=true;
-qty.setAttribute('aria-label','Количество');
-const checkout=document.createElement('a');
-checkout.href='/request/';checkout.textContent='Перейти к заявке →';checkout.hidden=true;
-const label=document.createElement('label');
-label.append('Количество ',qty,' '+(p.unit||'шт.'));
-actions.append(label,add,checkout);
-box.replaceChildren(brand,h,skuEl,media,desc,price,actions);
-window.tdPick(box,p,location.pathname);
-const lists=document.createElement('div');
-lists.className='td-picks';
-lists.innerHTML='<a href="/catalog/?view=favorites#selection">Открыть избранное</a><a href="/catalog/?view=compare#selection">Сравнить товары</a>';
-box.append(lists);window.tdGuide?.(p,box);if(p.technical_specs&&Object.keys(p.technical_specs).length){const sh=document.createElement('h2');sh.textContent='Технические характеристики';const table=document.createElement('div');table.className='info-list';Object.entries(p.technical_specs).forEach(([k,v])=>{if(v===null||v==='')return;const row=document.createElement('div');row.textContent=(labels[k]||k.replaceAll('_',' '))+': '+(Array.isArray(v)?v.join(', '):(typeof v==='object'?JSON.stringify(v):v));table.append(row)});box.append(sh,table)}const links=document.createElement('div');links.className='info-list';if(p.manufacturer_url){const row=document.createElement('div'),a=document.createElement('a');a.href=p.manufacturer_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Официальная информация производителя';row.append(a);links.append(row)}if(p.technical_documentation_url){const row=document.createElement('div'),a=document.createElement('a');a.href=p.technical_documentation_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Техническая документация';row.append(a);links.append(row)}if(p.image_source_url){const row=document.createElement('div'),a=document.createElement('a');a.href=p.image_source_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Источник фотографии';row.append(a);links.append(row)}if(links.childElementCount)box.append(links);
-const path=location.pathname+location.search;
-const historyItems=JSON.parse(localStorage.getItem('td-recent')||'[]').filter(x=>x.path!==path);
-localStorage.setItem('td-recent',JSON.stringify([{name:title,path},...historyItems].slice(0,4)))}).catch(()=>{box.innerHTML='<div class="empty">Не удалось загрузить данные товара.</div>'})})();
+function guidance(p){
+ const code=p.category.slice(0,2);
+ const checks={
+  '01':'Сверьте маркировку материала и наружный диаметр. PN обозначает класс давления. Допустимое давление при рабочей температуре уточните по паспорту серии.',
+  '02':'Для соединения важны наружный диаметр трубы, толщина стенки и тип фитинга. Для пресс-фитинга проверьте профиль инструмента.',
+  '03':'Уточните, где пройдёт канализация, внутри здания или снаружи. Проверьте диаметр, тип раструба и уплотнения.',
+  '04':'Сверьте расположение труб и способ подключения. Межосевое расстояние измеряют между центрами подводящих труб. Не путайте его с высотой радиатора.',
+  '05':'НР означает наружную резьбу, ВР — внутреннюю. Сверьте обе стороны крана, размер резьбы и допустимые параметры среды.',
+  '06':'Проверьте размер и тип резьбы на обоих концах. НР означает наружную резьбу, ВР — внутреннюю.',
+  '07':'Сверьте диаметр входа, число выходов и тип подключения каждой линии.',
+  '19':'Для насоса важны расход, напор и рабочая среда. Сверьте рабочую точку с графиком производителя.',
+  '08':'Сверьте размер подключения и требуемую тонкость очистки. Уточните, какой сменный элемент подходит к корпусу и хватит ли места для его замены.',
+  '09':'Найдите стрелку направления потока и проверьте допустимое положение клапана при монтаже. Уточните размер соединений и давление открытия.',
+  '10':'Проверьте тип системы отопления, направление подачи и исполнение клапана. Для термоголовки сверьте крепление с моделью клапана.',
+  '12':'Для замены счётчика понадобятся монтажная длина, диаметр и диапазон температуры воды. Для передачи показаний проверьте вид выхода.',
+  '13':'Проверьте назначение бака, объём, рабочее давление и расположение патрубка. Для питьевой воды сверьте допуск мембраны по паспорту.',
+  '14':'Измерьте наружный диаметр трубы с учётом покрытия. Сверьте толщину, длину и единицу продажи изоляции.',
+  '15':'Сверьте назначение расходного материала, фасовку и совместимость с рабочей средой. Для герметизации проверьте тип соединения.',
+  '16':'Сверьте элементы с проектом тёплого пола. Для трубы уточните длину бухты и диаметр, для автоматики проверьте питание и совместимость с приводами.',
+  '17':'Сверьте размеры и материал деталей, с которыми предстоит работать. Уточните, какие насадки входят в комплект.',
+  '18':'Сверьте с проектом условный проход DN, номинальное давление PN, рабочую среду и исполнение присоединительных поверхностей.',
+  '20':'Проверьте диапазон измерений или регулировки, размер подключения и положение прибора. Для электрических моделей сверьте тип сигнала и питание.',
+  '21':'Проверьте марку стали, размер трубы и способ соединения. Для пресс-систем сверьте профиль губок инструмента.',
+  '22':'Проверьте наружный диаметр, материал и состояние поверхности трубы. Уточните исполнение второго конца и рабочую среду.',
+  '23':'Сверьте габариты, расположение подводки и допустимое положение монтажа. Проверьте мощность и требования производителя к электропитанию.',
+  '25':'Проверьте допуск для конкретного вида газа, давление и способ присоединения. Подбор и установку согласуйте со специалистом газовой службы.',
+  '26':'Измерьте расстояние между подводками и свободное место на стене. Проверьте вариант подключения и комплект крепежа.',
+  '29':'Сверьте наружный диаметр и толщину стенки. Для соединительных деталей уточните способ монтажа, а для отводов ещё и угол поворота.',
+  '27':'Проверьте наружный диаметр, назначение трубы и способ соединения. Для питьевой воды уточните допуск производителя.'
+ };
+ const section=el('section','detail-section advice-box');
+ section.append(el('h2','','Что проверить перед покупкой'),
+  el('p','',p.guide?.check||checks[code]||'Сопоставьте маркировку, размеры и условия эксплуатации с паспортом модели. Если у вас есть проект или фото старой детали, приложите их к письму.'));
+ const subject='Подбор по артикулу '+p.sku;
+ const body='Здравствуйте! Помогите проверить совместимость товара '+(p.official_name||p.name)+' (арт. '+p.sku+').\n\nС чем нужно соединить: ';
+ section.append(link('Спросить о совместимости →','mailto:technodom.pro@bk.ru?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)));
+ return section;
+}
+function documentation(p){
+ const section=el('section','detail-section product-docs');
+ const sources=new Set();
+ if(p.guide){
+  const original=el('details');
+  original.append(el('summary','','Наименование в прайс-листе'),el('p','',p.name));
+  section.append(original);
+ }
+ for(const [url,text] of [[p.manufacturer_url,'Сайт производителя'],[p.technical_documentation_url,'Техническая информация'],[p.documentation_url,'Документация'],[p.image_source_url,'Источник фотографии']]){
+  if(!url||!/^https?:\/\//i.test(url)||sources.has(url))continue;
+  const a=link(text+' ↗',url);a.target='_blank';a.rel='noopener noreferrer';
+  sources.add(url);section.append(a);
+ }
+ if(p.technical_source){
+  const source=el('details');source.append(el('summary','','Откуда взяты данные'),el('p','',p.technical_source));section.append(source);
+ }
+ if(!section.children.length)return null;
+ section.prepend(el('h2','','Источники и документы'));
+ return section;
+}
+function sizePicker(p,data){
+ const group=data?.groups?.[data.sizes[p.sku]];
+ if(!group||!group.items.some(([code])=>code===p.sku))return;
+ const nav=el('nav','size-options');
+ nav.setAttribute('aria-label',group.label);
+ nav.append(el('strong','',group.label));
+ for(const [code,text,url] of group.items){
+  if(!url?.startsWith('/catalog/'))continue;
+  const size=group.label==='Резьба'?text.replace(/^11\/(2|4)"$/,'1 1/$1″').replace('"','″'):text;
+  const item=link(size,url);
+  if(p.sku===code)item.setAttribute('aria-current','page');
+  item.title='Артикул '+code;
+  nav.append(item);
+ }
+ return nav;
+}
+function buy(p,data){
+ const area=el('section','detail-purchase');
+ const price=el('div','detail-price',cost(p)?money(cost(p)):'Цена по запросу');
+ if(cost(p))price.append(el('small','',' за '+p.unit));
+ const status=stockBadge(p);
+ const qty=quantity(p);
+ const count=el('label','detail-quantity');
+ count.append('Количество, '+p.unit,qty);
+ const total=el('output','line-total');
+ const extras=el('fieldset','accessories');
+ const selected=[];
+ const ids=data?.sets?.[p.sku]||[];
+ if(ids.length){
+  extras.append(el('legend','','Добавить фитинги'),el('p','selection-note',p.brand+' · '+p.filters[1]+' мм. Совпадают бренд и диаметр. Проверьте серию, способ соединения и условия эксплуатации.'));
+  for(const id of ids){
+   const part=data.parts[id];
+   const row=el('div','extra-row');
+   const check=el('input');check.type='checkbox';check.setAttribute('aria-label','Выбрать '+id);
+   const detail=el('div');
+   detail.append(link(part.official_name||part.name,part.seo_url),
+    el('small','','Арт. '+part.sku+' · '+(cost(part)?money(cost(part))+' / '+part.unit:'По запросу')));
+   const amount=quantity(part);amount.disabled=true;
+   check.onchange=()=>{amount.disabled=!check.checked;update()};
+   amount.oninput=update;
+   selected.push({part,check,amount});
+   row.append(check,detail,amount);extras.append(row);
+  }
+ }
+ const add=button('В корзину','btn purchase-add');
+ const message=el('p','add-message');message.setAttribute('role','status');
+ const go=link('Перейти в корзину →','/request/','view-order');
+ const included=el('span','in-cart');
+ const cartRow=el('div','cart-state');cartRow.append(included,go);
+ const order=()=>[[p,qty],...selected.filter(x=>x.check.checked).map(x=>[x.part,x.amount])];
+ function update(){
+  const cart=read();
+  const old=Number(cart.find(x=>x.key===key(p))?.quantity||0);
+  included.textContent=old?'В корзине '+old+' '+p.unit:'';
+  cartRow.hidden=!cart.length;
+  const entries=order();
+  const valid=entries.every(([item,input])=>input.checkValidity());
+  const sum=entries.reduce((s,[item,input])=>s+cost(item)*input.valueAsNumber,0);
+  total.textContent=valid&&Number.isSafeInteger(sum)&&entries.every(([item])=>cost(item))?money(sum):'Сумма уточняется';
+  status.update(old+(qty.valueAsNumber||0));
+  const short=entries.some(([item,input])=>{
+   const n=balances.get(key(item));
+   return n!=null&&input.valueAsNumber+Number(cart.find(x=>x.key===key(item))?.quantity||0)>n;
+  });
+  message.textContent=short?'Количество превышает тестовый остаток. В корзине можно запросить поставку.':'';
+  add.textContent=entries.length>1?'Добавить комплект · '+entries.length:old?'Добавить ещё':'Добавить в корзину';
+ }
+ qty.oninput=update;
+ add.onclick=()=>{
+  const entries=order();
+  for(const [,field] of entries)if(!field.reportValidity())return;
+  if(!adjust(entries.map(([item,field])=>[item,field.valueAsNumber]),'product')){
+   message.textContent='Проверьте количество товаров.';return;
+  }
+  selected.forEach(({check,amount})=>{check.checked=false;amount.disabled=true;amount.value='1'});
+  qty.value='1';update();
+  message.textContent=entries.length===1?'Товар добавлен.':'Комплект добавлен в корзину.';
+ };
+ const top=el('div','price-stock');top.append(price,status);
+ const actions=el('div','detail-actions');actions.append(count,total,add);
+ area.append(top);
+ if(ids.length)area.append(extras);
+ area.append(actions,cartRow,message,link('Самовывоз и доставка по Петербургу и области →','/contacts/#pickup','pickup-link'));
+ update();
+ window.addEventListener('storage',update);
+ window.addEventListener('pageshow',update);
+ return area;
+}
+function render(p,data){
+ const title=p.guide?.title||p.official_name||p.name;
+ document.title=title+' — TECHNODOM';
+ const id=el('div','detail-id');
+ const skuText=el('span','','Арт. '+p.sku);
+ const copy=button('Копировать','copy-sku');
+ copy.setAttribute('aria-label','Скопировать артикул '+p.sku);
+ copy.onclick=async()=>{
+  try{await navigator.clipboard.writeText(String(p.sku));copy.textContent='Скопировано'}
+  catch{
+   const range=document.createRange();range.selectNodeContents(skuText);
+   const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+   copy.textContent='Артикул выделен';
+  }
+ };
+ if(p.brand&&p.brand!=='Бренд не указан')id.append(link(p.brand,'/catalog/?brand='+encodeURIComponent(p.brand)));
+ id.append(skuText,copy);
+ const media=el('div','product-detail-media');photo(p,media,true);
+ const left=el('div','detail-visual');
+ left.append(media);
+ window.tdPick(left,p,location.pathname+location.search);
+ const links=el('div','detail-links');
+ links.append(link('Избранное →','/catalog/?view=favorites#selection'),link('Сравнить товары →','/catalog/?view=compare#selection'));
+ left.append(links);
+ const info=el('div','detail-offer');
+ const top=el('div','detail-top');
+ top.append(id,el('h1','',title));
+ const quick=el('div','card-facts');
+ for(const f of facts(p).slice(0,4))quick.append(el('span','',f.text));
+ if(quick.children.length)info.append(quick);
+ if(p.guide)info.append(el('p','item-purpose',p.guide.summary));
+ const picker=sizePicker(p,data);
+ if(picker)info.append(picker);
+ info.append(buy(p,data));
+ const hero=el('div','detail-hero');hero.append(top,left,info);
+ const below=el('div','detail-columns');
+ const primary=el('div'),secondary=el('div');
+ if(p.description&&!p.guide){
+  const text=el('section','detail-section');text.append(el('h2','','Описание'),el('p','',p.description));
+  primary.append(text);
+ }
+ const specs=specifications(p);
+ if(specs)primary.append(specs);
+ if(!specs&&!p.description){
+  const missing=el('section','detail-section');
+  missing.append(el('h2','','Параметры уточняются'),el('p','','Укажите артикул '+p.sku+' в письме менеджеру, чтобы получить характеристики модели.'));
+  primary.append(missing);
+ }
+ secondary.append(guidance(p));
+ const related=window.tdTaskLinks?.(p.category.slice(0,2));
+ if(related){
+  const section=el('section','detail-section product-docs');
+  section.append(el('h2','','Смотрите в каталоге'),...Array.from(related.children));secondary.append(section);
+ }
+ const docs=documentation(p);if(docs)secondary.append(docs);
+ below.append(primary,secondary);
+ box.replaceChildren(hero,below);
+ const path=location.pathname+location.search;
+ try{
+  const history=JSON.parse(localStorage.getItem('td-recent')||'[]').filter(x=>x.path!==path);
+  localStorage.setItem('td-recent',JSON.stringify([{name:title,path},...history].slice(0,4)));
+ }catch{}
+}
+Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready]).then(([products,data])=>{
+ const matches=products.filter(p=>String(p.sku||'')===sku&&(!name||[p.name,p.official_name,p.legacy_name].includes(name))&&(!category||[p.category,p.catalog_category].includes(category)));
+ if(matches.length!==1){
+  const error=el('div','empty',matches.length?'У этого артикула несколько вариантов. ':'Товар не найден. ');
+  error.append(link('Выбрать в каталоге →','/catalog/?q='+encodeURIComponent(sku)));
+  box.replaceChildren(error);return;
+ }
+ const p=matches[0];
+ p.filters=data?.facts?.[p.sku]||p.filters||[];
+ render(p,data);
+}).catch(error=>{
+ console.error(error);
+ box.innerHTML='<div class="empty">Не удалось загрузить данные товара. <a href="/catalog/">Вернуться в каталог →</a></div>';
+});
+})();

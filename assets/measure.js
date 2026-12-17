@@ -1,69 +1,3 @@
-(()=>{
-// The current catalogue predates the redesigned cart. Observe only rendered
-// results and confirmed changes in item counts, never fields in the contact form.
-function observeCurrentStore(tracker,signal){
- const q=document.getElementById('catalogSearch');
- const count=document.getElementById('resultsCount');
- const products=document.getElementById('products');
- const pending=[];
- const observe=(node,update)=>{
-  const watcher=new MutationObserver(update);
-  watcher.observe(node,{subtree:true,childList:true,characterData:true});
-  signal.addEventListener('abort',()=>watcher.disconnect(),{once:true});
- };
- if(q&&count&&products){
-  let landing=location.hash==='#td-search'&&!!q.value;
-  let typed=false;
-  if(landing)history.replaceState(history.state,'',location.pathname+location.search);
-  function result(){
-   if(!(landing||typed)||!count.textContent.startsWith('Найдено:'))return;
-   const restricted=location.pathname!=='/catalog/'||!!document.getElementById('brandFilter')?.value||
-    !!new URLSearchParams(location.search).get('view')||
-    [...document.querySelectorAll('.td-options select,.mp-filter-panel select')].some(s=>s.value)||
-    [...document.querySelectorAll('.type-picker [aria-pressed=true]')].some(b=>b.parentElement.firstElementChild!==b);
-   tracker.search(q.value,!products.querySelector('.product-card'),restricted,landing);
-   landing=false;typed=false;
-  }
-  observe(count,result);
-  q.addEventListener('input',()=>{typed=true;landing=false;queueMicrotask(result)},{signal});
-  result();
- }
- const cart=()=>{
-  try{return new Map(JSON.parse(localStorage.getItem('td-cart')||'[]').map(x=>[x.key,Number(x.quantity)]))}
-  catch{return new Map()}
- };
- document.addEventListener('click',event=>{
-  const button=event.target.closest('button');
-  const source=button?.matches('#products .product-add')?'catalog':
-   button?.matches('#productDetail .td-order button')?'product':
-   button?.matches('#review button')?'bulk':null;
-  if(source)pending.push({button,source,before:cart()});
- },{capture:true,signal});
- document.addEventListener('click',event=>{
-  const change=pending.pop();
-  if(!change||event.target.closest('button')!==change.button)return;
-  const keys=[];
-  for(const [key,n] of cart())if(n>(change.before.get(key)||0))keys.push(key);
-  if(keys.length)tracker.added(keys,change.source);
- },{signal});
- const form=document.getElementById('requestForm');
- const status=document.getElementById('requestStatus');
- if(form&&status){
-  let waiting=false;
-  form.addEventListener('submit',()=>{
-   if(!waiting&&form.querySelector('button[type=submit]')?.disabled){
-    waiting=true;tracker.order('start','inquiry','unspecified');
-   }
-  },{signal});
-  observe(status,()=>{
-   if(!waiting||!status.textContent||form.querySelector('button[type=submit]')?.disabled)return;
-   waiting=false;
-   const success=status.textContent.startsWith('Заявка успешно отправлена.');
-   tracker.order(success?'confirmed':'unconfirmed','inquiry','unspecified');
-  });
- }
-}
-
 // The private preview loads this script directly. The optional public bundle
 // passes a separate transport, activated only for visitors who opt in.
 (()=>{
@@ -108,7 +42,6 @@ function observeCurrentStore(tracker,signal){
   if(sink.order)window.tdStats.order=(...args)=>{
    if(!abort.signal.aborted)sink.order(...args);
   };
-  observeCurrentStore(window.tdStats,abort.signal);
   const changed=[];
   function attach(){
    const header=document.querySelector('.mp form');
@@ -222,8 +155,8 @@ function observeCurrentStore(tracker,signal){
   function order(outcome,mode,method){
    // A fixed vocabulary only. Never accept form fields, IDs, totals or error messages.
    const results={start:'Заявка · попытка',confirmed:'Заявка · подтверждена',unconfirmed:'Заявка · без подтверждения'};
-   const prices={inquiry:'Форма заявки',site:'Цена сайта',trade:'Оптовый расчёт'};
-   const ways={unspecified:'Способ получения не выбран',pickup:'Самовывоз',city:'Доставка по СПб',region:'Доставка по области'};
+   const prices={site:'Цена сайта',trade:'Оптовый расчёт'};
+   const ways={pickup:'Самовывоз',city:'Доставка по СПб',region:'Доставка по области'};
    if(!Object.hasOwn(results,outcome)||!Object.hasOwn(prices,mode)||!Object.hasOwn(ways,method))return;
    push({type:'order',outcome:results[outcome],mode:prices[mode],method:ways[method]});
   }
@@ -315,6 +248,4 @@ function observeCurrentStore(tracker,signal){
  window.addEventListener('storage',e=>{if(e.key===key||e.key===null)sync()});
  window.addEventListener('pageshow',e=>{if(e.persisted)sync()});
  sync();
-})();
-
 })();

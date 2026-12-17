@@ -182,6 +182,9 @@ return window.TD_PRODUCTS_PROMISE;
 }
 if(!detailPage&&!root){originalData();return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
+// The notes apply only to the exact SKU, name, brand and unit they were written for.
+const replacements=fetch('/assets/card-photos.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+const notes=fetch('/assets/card-guides.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
 window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async response=>{
  if(!response.ok)throw Error('Missing catalog index');
  const data=await response.json();
@@ -189,7 +192,17 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
  return data.rows.map(row=>Object.fromEntries(data.keys.map((key,i)=>[key,row[i]])));
 }).catch(()=>originalData()).then(async products=>{
  const extra=await fetch('/assets/catalog-photo-additions-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+ const [guides,photos]=await Promise.all([notes,replacements]);
  products=products.map(p=>{
+  const guide=Object.hasOwn(guides,p.sku)?guides[p.sku]:null;
+  if(guide&&p.name===guide.source&&p.unit===guide.unit&&p.brand===guide.brand)p={...p,guide};
+  // A SKU may represent several sizes, even within a brand.
+  const table=Object.hasOwn(photos,p.sku)?photos[p.sku]:null;
+  const entry=table&&Object.hasOwn(table,p.name)?table[p.name]:null;
+  if(entry&&entry[0]===p.brand){
+   const [,image,source,caption]=entry;
+   return {...p,image,image_source_url:source,image_scope:'series',image_caption:caption};
+  }
   const byName=Object.hasOwn(extra,p.sku)?extra[p.sku]:null;
   const photo=byName&&Object.hasOwn(byName,p.name)?byName[p.name]:null;
   return !p.image&&Array.isArray(photo)?{...p,image:photo[0],image_caption:photo[1],image_scope:photo[2],image_source_url:photo[3]}:p;
@@ -231,3 +244,141 @@ window.tdPick=(host,p,url)=>{
  }
  host.append(row);
 };
+// Shared by the fast catalog, individual product pages and the comparison table.
+(()=>{
+ if(typeof document.createElement!=='function')return;
+ const demo=document.body.hasAttribute('data-stock-demo');
+ const key=p=>JSON.stringify([p.sku||'',p.name||'',p.catalog_category||p.category||'']);
+ const element=(tag,cls,text)=>{
+  const el=document.createElement(tag);
+  if(cls)el.className=cls;
+  if(text!=null)el.textContent=text;
+  return el;
+ };
+ const titles=['Материал','Диаметр, мм','Номинальное давление PN','Присоединительный размер','Мощность, кВт','Количество контуров','Установка котла','Армирование','Тип панели','Высота радиатора, мм','Длина радиатора, мм','Количество секций','Подключение радиатора','Напор, м','Расход, л/мин','Исполнение насоса','Резьба крана','Рукоятка','Форма крана','Количество выходов','Оснащение коллектора','Вход коллектора','Система труб','Соединение фитинга','Резьба фитинга','Первый размер фитинга, мм'];
+ const short=['','Ø ','','','','Контуров: ','','Армирование: ','Тип ','Высота ','Длина ','Секций: ','','','','','','','','Выходов: ','','Вход: ','','','','Размер: '];
+ const units={1:' мм',4:' кВт',9:' мм',10:' мм',13:' м',14:' л/мин',25:' мм'};
+ const facts=p=>{
+  if(p.guide?.fields&&p.category.startsWith('03.')){
+   return Object.entries(p.guide.fields).filter(([k])=>k!=='Цвет').map(([label,value])=>({
+    label,value,text:(label==='Основная линия'?'Линия ':label==='Ответвление'?'Отвод ':label==='Диаметр'?'Ø ':'')+value
+   }));
+  }
+  const result=[];
+  for(const i of [1,25,3,16,24,2,4,5,6,8,9,10,11,12,13,14,15,17,18,19,20,21,7,23,22,0]){
+   const value=[].concat(p.filters?.[i]??[]).join(' / ');
+   if(!value||result.some(f=>f.value===value&&[0,22].includes(i)))continue;
+   result.push({i,value,label:titles[i],text:short[i]+value+(units[i]||'')});
+  }
+  return result;
+ };
+ const price=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
+ const money=n=>price.format(n/100)+' ₽';
+ const cost=p=>p.price>0?Math.round(p.price*100):0;
+ const read=()=>JSON.parse(localStorage.getItem('td-cart')||'[]');
+ function adjust(entries,source){
+  const cart=read();
+  for(const [p,amount] of entries){
+   const id=key(p);
+   const item=cart.find(x=>x.key===id);
+   const quantity=Number(item?.quantity||0)+amount;
+   if(!Number.isSafeInteger(quantity)||quantity<0||quantity>2147483647)return false;
+   if(item)item.quantity=quantity;
+   else if(quantity)cart.push({key:id,sku:p.sku,name:p.official_name||p.name,unit:p.unit||'шт.',category:p.category,quantity});
+  }
+  localStorage.setItem('td-cart',JSON.stringify(cart.filter(x=>x.quantity>0)));
+  if(source)window.tdStats?.added(entries.filter(([,qty])=>qty>0).map(([p])=>key(p)),source);
+  window.dispatchEvent(new Event('td-update'));
+  return true;
+ }
+ function quantity(p){
+  const field=element('input');
+  field.type='number';field.min='1';field.max='2147483647';field.required=true;field.value='1';
+  field.inputMode='numeric';field.setAttribute('aria-label','Количество '+p.sku+', '+(p.unit||'шт.'));
+  return field;
+ }
+ const balances=new Map();
+ function stockInfo(p,n=1){
+  const qty=balances.get(key(p));
+  if(qty==null)return ['unknown','Наличие уточняется'];
+  if(!qty)return ['out','Нет в наличии · демо'];
+  return [qty>=n?'ok':'short',(qty>=n?'На складе ':'Доступно только ')+qty+' '+p.unit+' · демо'];
+ }
+ function stockBadge(p){
+  const el=element('span','td-balance');
+  el.update=(n=1)=>{
+   const [state,text]=stockInfo(p,n);
+   el.dataset.state=state;el.textContent=text;
+  };
+  el.update();return el;
+ }
+ const ready=demo?fetch('/demo/catalog-stock',{cache:'no-store'}).then(r=>r.json()).then(data=>{
+  if(data.demo===true)for(const [id,n] of Object.entries(data.balances))balances.set(id,n);
+ }).catch(()=>{}):Promise.resolve();
+ function showPhoto(img,p,caption){
+  const dialog=element('dialog','td-photo-dialog');
+  dialog.setAttribute('aria-label','Фото товара, артикул '+p.sku);
+  const title=element('strong','',p.guide?.title||p.official_name||p.name);
+  const bar=element('div','td-photo-bar');
+  const close=element('button','','Закрыть ×');close.type='button';
+  close.onclick=()=>dialog.close();
+  bar.append(element('span','','Арт. '+p.sku),close);
+  const area=element('div','td-photo-area');
+  const large=img.cloneNode();
+  large.loading='eager';
+  area.append(large);
+  const zoom=element('button','','Увеличить ×2');zoom.type='button';
+  zoom.setAttribute('aria-pressed','false');
+  function toggle(){
+   const on=area.classList.toggle('magnified');
+   zoom.textContent=on?'Целиком':'Увеличить ×2';
+   zoom.setAttribute('aria-pressed',String(on));
+   area.scrollLeft=(area.scrollWidth-area.clientWidth)/2;
+   area.scrollTop=(area.scrollHeight-area.clientHeight)/2;
+  }
+  zoom.onclick=toggle;large.onclick=toggle;
+  const bottom=element('div','td-photo-bar');
+  bottom.append(element('span','',caption||''),zoom);
+  dialog.append(bar,title,area,bottom);
+  dialog.addEventListener('click',e=>{
+   if(e.target!==dialog)return;
+   const r=dialog.getBoundingClientRect();
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+  document.body.append(dialog);dialog.showModal();
+ }
+ function photo(p,host,detail=false){
+  function fallback(){
+   const note=element('span','photo-fallback');
+   note.append(element('span','','Фото уточняется'));
+   if(detail){
+    const request=element('a','ask-photo','Запросить фото');
+    const subject='Фото товара · '+p.sku;
+    const body='Здравствуйте! Пришлите, пожалуйста, фото товара '+(p.guide?.title||p.official_name||p.name)+' (арт. '+p.sku+').';
+    request.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    note.append(request);
+   }
+   host.replaceChildren(note);
+  }
+  if(!p.image||!(p.image.startsWith('https://')||p.image.startsWith('http://')||/^\/assets\/(?:catalog-kalde\/kalde-\d+\.(?:jpg|png)|catalog-rommer\/(?:compact|ventil)\.png|catalog-rtp\/rtp-\d+\.jpg|catalog-mvi\/mvi-\d+\.jpg|catalog-valtec\/valtec-(?:tech-)?\d+\.jpg|catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg|catalog-dendor\/dendor-(?:47gv|017w|010c|012f|kms|021y)\.jpg|catalog-aq\/aq-\d+(?:-\d+){1,4}\.jpg|catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg|catalog-al\/al-\d+(?:-\d+){1,4}\.jpg|catalog-en\/en-\d+(?:-\d+){1,4}\.jpg|catalog-unio\/unio-\d+-\d+\.jpg|catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg|catalog-stil\/stil-[67]-\d+\.jpg|catalog-je(?:price)?\/je(?:price)?-\d+-\d+\.jpg|catalog-westp?\/westp?-\d+-\d+\.jpg|catalog-vprice\/vp-\d+-\d+\.jpg|catalog-rtpweb\/rtp-\d+\.jpg|catalog-mviweb\/mvi-[a-z0-9-]+\.jpg|catalog-verified\/[a-f0-9]{24}\.(?:jpg|svg)|catalog-decast\/decast-\d+-\d+\.jpg)$/.test(p.image)))return fallback();
+  const img=element('img');
+  const thread=p.guide?.fields?.['Размер резьбы'];
+  const caption=p.image_scope!=='series'?'':thread
+   ?'Фото серии. Размер на фото может отличаться. Выбрано '+thread+'.'
+   :(p.image_caption||'Фото серии производителя. Исполнение может отличаться.');
+  img.alt=(p.guide?.title||p.official_name||p.name);
+  img.loading=detail?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+  img.onerror=fallback;
+  if(detail&&typeof HTMLDialogElement!=='undefined'&&HTMLDialogElement.prototype.showModal){
+   const open=element('button','td-open-photo');
+   open.type='button';open.setAttribute('aria-label','Увеличить фото товара '+p.sku);
+   open.append(img,element('span','','⤢'));
+   open.onclick=()=>{if(img.naturalWidth)showPhoto(img,p,caption)};
+   host.append(open);
+  }else host.append(img);
+  if(caption)host.append(element('small','product-photo-caption',detail?caption:'Фото серии'));
+  img.src=p.image;
+ }
+ window.tdGoods={key,element,titles,facts,money,cost,read,adjust,quantity,stockBadge,balances,ready,photo,demo};
+})();
