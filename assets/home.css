@@ -82,3 +82,12 @@ body:has(#taskPicker[open]){overflow:hidden}
 .shipping-link svg{width:21px;height:21px;flex-shrink:0}
 .shipping-link:hover{text-decoration:underline}
 @media(max-width:600px){.hero .shipping-link{font-size:13px;margin-top:14px}}
+
+/* Главная: иллюстрация инженерных систем. */
+.hero-system{position:absolute;right:0;top:50%;width:min(33%,400px);transform:translateY(-50%);overflow:hidden;border-radius:20px;box-shadow:0 12px 40px #326eb933;background:#deeeff}
+.hero-system img{display:block;width:100%;height:auto}
+@media(max-width:940px){.hero-system{width:28%}}
+@media(max-width:740px){
+ .mp-ready .hero h1,.hero h1{max-width:none}
+ .hero-system{position:relative;inset:auto;transform:none;width:min(100%,520px);margin:18px auto 0;border-radius:14px}
+}
