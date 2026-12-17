@@ -1,0 +1,34 @@
+/* A removable seasonal layer. The logo, links and layout stay intact. */
+.mp-row .td-frost-logo{display:block;position:relative;flex-shrink:0;isolation:isolate}
+.td-frost-logo>.td-cap{position:absolute;display:block;width:29%;height:auto;max-width:none;top:-46%;left:-6.6%;transform-origin:61% 71%;filter:drop-shadow(0 1px 1px #163a622b);pointer-events:none;user-select:none;z-index:1}
+@media(max-width:600px){.mp .mp-row:has(.td-frost-logo){padding-top:15px}}
+.hero>.td-flurry{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;user-select:none;
+ background:radial-gradient(ellipse at 75% 106%,#95c9ff57,transparent 58%),linear-gradient(109deg,#f6faff55,#8dc3fc30)}
+.td-flurry>.td-crystal{position:absolute;display:block;left:var(--x);top:-44px;width:var(--d);height:calc(100% + 88px);pointer-events:none;opacity:var(--a);animation:td-fall var(--t) linear var(--dt) infinite}
+.td-crystal>svg,.td-crystal>i{display:block;width:100%;height:auto;aspect-ratio:1;animation:td-drift var(--s) ease-in-out var(--dt) infinite alternate}
+.td-crystal>i{border-radius:50%;background:#fff;box-shadow:0 0 3px #fff}
+@keyframes td-fall{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--wind),100%,0)}}
+@keyframes td-drift{from{transform:translateX(calc(-1 * var(--sway))) rotate(var(--angle))}to{transform:translateX(var(--sway)) rotate(calc(var(--angle) + var(--turn)))}}
+@keyframes td-cap-move{0%,100%{transform:rotate(0)}40%{transform:rotate(-8deg) translateY(-2%)}75%{transform:rotate(3deg)}}
+@media(prefers-reduced-motion:no-preference){.td-frost-logo:is(:hover,:focus-visible) .td-cap{animation:td-cap-move .72s ease-in-out}}
+.hero>.td-snow-switch{position:absolute;z-index:2;right:max(12px,calc((100% - 1200px)/2));top:10px;width:32px;height:32px;display:grid;place-items:center;cursor:pointer;background:#ffffffb8;border:1px solid #bfd9f3;color:#2c618d;border-radius:50%;padding:0}
+.hero>.td-snow-switch:hover,.hero>.td-snow-switch:focus-visible{background:#fff;color:#005aba}
+.td-snow-switch svg{display:block;width:16px;height:16px;fill:currentColor}
+.td-flurry[data-paused] .td-crystal,.td-flurry[data-paused] .td-crystal>*,.td-flurry[data-away] .td-crystal,.td-flurry[data-away] .td-crystal>*{animation-play-state:paused}
+@media(max-width:940px){.td-crystal:nth-child(n+34){display:none!important}.hero>.td-snow-switch{top:8px;right:9px}}
+@media(max-width:600px){
+ .hero>.td-snow-switch{width:28px;height:28px;right:8px;top:10px}
+ .hero .eyebrow{max-width:calc(100% - 29px)}
+ .td-flurry>.td-crystal{width:calc(var(--d) * .82)}
+ .td-crystal:nth-child(n+25){display:none!important}
+ .td-flurry{mask-image:linear-gradient(to right,#000b 0%,#0009 52%,#000 82%)}
+}
+@media(max-width:355px){
+ .hero .eyebrow{letter-spacing:.085em}
+ .mp-ready .hero .hero-actions .btn{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+ .td-flurry .td-crystal,.td-flurry .td-crystal>*{animation-play-state:paused}
+ .hero>.td-snow-switch{display:none}
+}
+@media print{.td-frost-logo>.td-cap,.hero>.td-flurry,.hero>.td-snow-switch{display:none}}

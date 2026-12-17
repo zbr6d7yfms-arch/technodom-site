@@ -145,21 +145,71 @@
 })();
 window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEach(el=>el.sync?.()));
 
-(()=>{
+;(()=>{
+ const logo=document.querySelector('.site-header .mp-row .logo');
  const hero=document.querySelector('main .hero');
- if(!hero)return;
- const ribbon=document.createElement('div');
- ribbon.className='winter';
- ribbon.innerHTML='<strong>С наступающим Новым годом и Рождеством!</strong><span>Тепла и уюта вашему дому</span>';
- for(let n=0;n<40;n++){
-  if(n>=10&&n<=30)continue;
-  const flake=document.createElement('i');
-  flake.setAttribute('aria-hidden','true');
-  flake.textContent=n%4?'•':'❄';
-  flake.style.cssText='left:'+n*2.5+'%;top:'+(n*31%100)+'%;animation-delay:-'+(n%9)+'s;font-size:'+(9+n%5*3)+'px';
-  ribbon.append(flake);
- }
- hero.before(ribbon);
+ if(!logo||logo.closest('.td-frost-logo'))return;
+ const css=document.createElement('link');
+ css.rel='stylesheet';css.href='/assets/frost.css?v=1';
+ css.onload=()=>{
+  const cap=document.createElement('img');
+  cap.className='td-cap';cap.alt='';cap.draggable=false;
+  cap.onload=()=>{
+   logo.parentElement.classList.add('td-frost-logo');
+   logo.after(cap);
+  };
+  cap.src='/assets/ded-moroz.svg';
+  if(!hero)return;
+  const layer=document.createElement('div');
+  layer.className='td-flurry';layer.setAttribute('aria-hidden','true');
+  // Six arms share a centre. Vary the branching pattern, drift and spin by depth.
+  const shapes=[
+   'M0 0V-14M-5-10L0-6 5-10M-3-13L0-10 3-13',
+   'M0 0V-14M-4-12L0-8 4-12M-3-5L0-7 3-5',
+   'M0 0V-14M-5-9L0-4 5-9M-2-12L0-10 2-12M-7-8H-4V-11M7-8H4V-11'
+  ];
+  const arms=shapes.map(shape=>Array.from({length:6},(_,n)=>'<path d="'+shape+'" transform="rotate('+60*n+')"/>').join(''));
+  let seed=217;
+  const random=()=>((seed=seed*16807%2147483647)/2147483647);
+  for(let n=0;n<54;n++){
+   const star=document.createElement('span');
+   star.className='td-crystal';
+   const dust=n%3!==0&&!(n<24&&n%7===2);
+   const near=random();
+   const x=(n*61.803+5)%100;
+   const d=dust?2+5*near:15+17*near;
+   const t=19-8*near+3*random();
+   const sign=n%2?-1:1;
+   const vars={x:x+'%',d:d+'px',a:(x<52 ? .5 : .8)+random()*.2,t:t+'s',dt:-t*random()+'s',
+    wind:((x>79?-1:1)*(10+28*random()))+'px',sway:(6+random()*16)+'px',s:(3+random()*3)+'s',
+    angle:Math.floor(random()*60)+'deg',turn:sign*(35+random()*65)+'deg'};
+   for(const [key,value] of Object.entries(vars))star.style.setProperty('--'+key,value);
+   const color=(n%4===0||n===9||n===21)?'#77ace4':'#fff';
+   star.innerHTML=dust?'<i></i>':'<svg viewBox="-16 -16 32 32" fill="none" stroke="'+color+'" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+arms[Math.floor(n/3)%3]+'</svg>';
+   layer.append(star);
+  }
+  const control=document.createElement('button');
+  control.type='button';control.className='td-snow-switch';
+  const saveKey='td-snow-paused';
+  function pause(value){
+   layer.toggleAttribute('data-paused',value);
+   control.title=value?'Продолжить снегопад':'Приостановить снегопад';
+   control.setAttribute('aria-label',control.title);
+   control.innerHTML='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="'+(value?'M6 3.5v13L16 10Z':'M5 4h3.5v12H5zM11.5 4H15v12h-3.5z')+'"/></svg>';
+  }
+  let paused=false;
+  try{paused=localStorage.getItem(saveKey)==='1'}catch{}
+  pause(paused);
+  control.onclick=()=>{
+   paused=!paused;pause(paused);
+   try{localStorage.setItem(saveKey,paused?'1':'0')}catch{}
+  };
+  hero.prepend(layer);hero.append(control);
+  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{
+   layer.toggleAttribute('data-away',!entry.isIntersecting);
+  }).observe(hero);
+ };
+ document.head.append(css);
 })();
 
 // Opt-in site statistics. No third-party requests before the visitor agrees.
