@@ -13,12 +13,15 @@ function normalize(value){
   .replace(/[ø⌀]\s*(?=\d)/g,'').replace(/(\d)\s*[xх×]\s*(?=\d)/g,'$1x').replace(/(\d),(?=\d)/g,'$1.')
   .replace(/(?:про[\s-]*аква|pro[\s-]*aqua)/g,'pro aqua').replace(/валтек|вальтек/g,'valtec')
   .replace(/(^|[^а-яa-z])(мви|ртп|каль?де|роммер|термекс)(?=$|[^а-яa-z])/g,(_,s,b)=>s+({мви:'mvi',ртп:'rtp',калде:'kalde',кальде:'kalde',роммер:'rommer',термекс:'thermex'})[b])
+  .replace(/нержавейк[аеиу]|нержавеющ(?:ая|ей|ую)\s+стал[ьи]|нерж\.?\s+стал[ьи]/g,'нержавеющая сталь')
   .replaceAll('ё','е').replace(/котлы/g,'котел').replace(/газовы[ей]/g,'газов').replace(/электрически[ей]/g,'электрич')
   .replace(/фитинги/g,'фитинг').replace(/шаров(ой|ый|ые)/g,'шаров').replace(/холодн(ая|ой|ого)/g,'холодн')
   .replace(/вод(а|ы|оснабжени[ея])/g,'вод').replace(/(^|[^а-я])трубы(?=$|[^а-я])/g,'$1труба')
   .replace(/(^|[^а-я])краны(?=$|[^а-я])/g,'$1кран').replace(/\s+/g,' ').trim();
 }
 
+// Header hints have a lightweight index that may still store the source category.
+const isInox=p=>p.category?.startsWith('21.')||(/^VALTEC$/i.test(p.brand)&&/^VTi\.(?:900\.304L?\.|(?:90[1-9]|93[1-3]|941|95[0-9]|961|971|980)\.I\.)/i.test(p.sku));
 function index(p){
  let entry=indexed.get(p);
  if(entry)return entry;
@@ -37,7 +40,7 @@ function index(p){
   /(?:вн|вр)[./ -]+(?:нар|нр)(?![а-я])|(?:нар|нр)[./ -]+(?:вн|вр)(?![а-я])/.test(name)?'ВР/НР':'');
  const meta=normalize([p.brand,f[0],f[1],f[2],f[3],f[7],f[9],f[10],f[12],f[22],f[25],
   p.category?.startsWith('01.')?'полипропилен':'',p.category?.startsWith('03.')?'канализация':'',f[11]?f[11]+' секц':''].join(' '));
- const text=name+' '+meta;
+ const text=name+' '+meta+(isInox(p)?' нержавеющая сталь':'');
  const size=pipe&&(f[1]||name.match(/(?:^|[\s?d])(\d{2,3}(?:\.\d+)?)(?=\s*(?:[x*(]\s*\d|мм|,))/)?.[1]);
  const panel=radiator&&name.match(/\b\d{2}\/(\d{3})\/(\d{3,4})\b/);
  entry={name,pipe,radiator,valve,pump,ends,text,code:skuKey(p.sku),f,size,panel};
@@ -63,6 +66,11 @@ export function search(rows,term,{classify=()=>[],guided=false}={}){
   .replace(/(^|\s)(?:ппр|пп-р|ppr|pp-r)(?=$|\s)/g,'$1полипропилен')
   .replace(/скважин(?:ы|у|ный|ные|ного)?(?=$|\s)/g,'скважин')
   .replace(/^внутренняя канализация$/,'внутрен').replace(/^наружная канализация$/,'наружн');
+ const inoxBrand=query.match(/^(?:(valtec|mvi) нержавеющая сталь|нержавеющая сталь (valtec|mvi))$/);
+ if(inoxBrand){
+  const brand=(inoxBrand[1]||inoxBrand[2]).toUpperCase();
+  return rows.filter(p=>p.brand===brand&&isInox(p));
+ }
  const isPipe=/(^| )труба( |$)/.test(query);
  const isValve=/(^| )кран( |$)/.test(query);
  const isPump=/(^| )насос( |$)/.test(query);
