@@ -161,3 +161,17 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
  }
  hero.before(ribbon);
 })();
+
+// Opt-in site statistics. No third-party requests before the visitor agrees.
+;(()=>{
+ if(location.origin!=='https://www.technodom.pro'||window.top!==window||
+    navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||
+    document.body.matches('[data-owner-preview],[data-stock-demo]')||
+    document.querySelector('script[data-counter]'))return;
+ const sheet=document.createElement('link');
+ sheet.rel='stylesheet';sheet.href='/assets/metrika.css?v=10';
+ const script=document.createElement('script');
+ script.dataset.counter='115157489';
+ script.src='/assets/measure.js?v=10';
+ document.head.append(sheet,script);
+})();
