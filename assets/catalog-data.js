@@ -183,6 +183,30 @@ return window.TD_PRODUCTS_PROMISE;
 if(!detailPage&&!root){originalData();return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
 // The notes apply only to the exact SKU, name, brand and unit they were written for.
+// Attach reviewed content only to the original variant. Never change cart keys or SEO routes.
+const reviewedContent=fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null);
+function applyReviewed(products,data){
+ if(!data?.items||!Array.isArray(data.texts)||!Array.isArray(data.photos))return products;
+ return products.map(p=>{
+  const variants=Object.hasOwn(data.items,p.sku)?data.items[p.sku]:null;
+  if(!Array.isArray(variants))return p;
+  const entry=variants.find(v=>Array.isArray(v)&&v[0]===p.name&&v[1]===(p.catalog_category||p.category)&&v[2]===p.brand&&v[3]===p.unit);
+  if(!entry)return p;
+  const [,,,,textId,photoId,title,brand]=entry;
+  const result={...p};
+  if(!p.description&&Number.isInteger(textId)&&data.texts[textId])result.description=data.texts[textId];
+  if(title&&!p.official_name)result.official_name=title;
+  if(brand&&p.brand==='Бренд не указан')result.brand=brand;
+  const pair=Number.isInteger(photoId)&&data.photos[photoId];
+  if(!p.image&&Array.isArray(pair)&&pair[0]){
+   result.image=pair[0];
+   result.image_source_url=pair[1];
+   result.image_scope='series';
+   result.image_caption='Фото серии. Размер, маркировка и комплектация могут отличаться. Параметры выбранного товара указаны в названии.';
+  }
+  return result;
+ });
+}
 const replacements=fetch('/assets/card-photos.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
 const notes=fetch('/assets/card-guides.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
 window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async response=>{
@@ -225,6 +249,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
   const photo=byName&&Object.hasOwn(byName,p.name)?byName[p.name]:null;
   return !p.image&&Array.isArray(photo)?{...p,image:photo[0],image_caption:photo[1],image_scope:photo[2],image_source_url:photo[3]}:p;
  });
+ products=applyReviewed(products,await reviewedContent);
  if(!products.some(p=>p.brand==='KALDE'))return products;
  const names=await fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
  return products.map(p=>{
