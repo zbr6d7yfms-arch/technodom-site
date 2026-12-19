@@ -1,0 +1,1816 @@
+{
+  "checked_on": "2026-12-20",
+  "note": "Уточнение бренда по артикулам или однозначно идентифицируемым моделям и типоразмерам. Для локальных артикулов подтверждается модель/типоразмер, не сам внутренний код. Названия, цены, исходные параметры и состав исходных товаров не менялись.",
+  "items": [
+    {
+      "sku": "711587",
+      "name": "Крестовина 2-х плоск. левая 110х110х50/87, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "712587",
+      "name": "Крестовина 2-х плоск. правая 110х110х50/87, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "711187P",
+      "name": "Крестовина 2-х плоск.110х110х110/87, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "715587",
+      "name": "Крестовина 2-х плоск.110х50х110х50/87 с двумя выходами (пятерник), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "801187",
+      "name": "Крестовина одноплоскостная 110х110/87 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "801587P",
+      "name": "Крестовина одноплоскостная 110х110х50/90 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "805587P",
+      "name": "Крестовина одноплоскостная 110х50х50/87град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "855587",
+      "name": "Крестовина одноплоскостная 50х50/87*, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/catalog-prisoedineniya-k-unitazu-polytron-comfort-45.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "10010587L",
+      "name": "Отвод 110 с выходом на 50 левый 90 гр, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://proaquasystems.com/storage/editor/5d23076e_Internal_sewage_system_catalog.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "10010587R",
+      "name": "Отвод 110 с выходом на 50 правый 90 гр, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://proaquasystems.com/storage/editor/5d23076e_Internal_sewage_system_catalog.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "10010587U",
+      "name": "Отвод 110x90 с выходом 50 (прямой), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://proaquasystems.com/storage/editor/5d23076e_Internal_sewage_system_catalog.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "100187",
+      "name": "Отвод 110х87 град, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/tp-fitingi-vnutrennej-kanalizatsii-polytron-otvod-45.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "10010587F",
+      "name": "Отвод 110х90 с выходом на 50 (фронтальный), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://proaquasystems.com/storage/editor/5d23076e_Internal_sewage_system_catalog.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "110387",
+      "name": "Отвод 32х87 град. (ПК), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/tp-fitingi-vnutrennej-kanalizatsii-polytron-otvod-45.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "110487",
+      "name": "Отвод 40х87 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/tp-fitingi-vnutrennej-kanalizatsii-polytron-otvod-45.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "100587",
+      "name": "Отвод 50х87 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/tp-fitingi-vnutrennej-kanalizatsii-polytron-otvod-45.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "100787",
+      "name": "Отвод 75x87, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/tp-fitingi-vnutrennej-kanalizatsii-polytron-otvod-45.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "925050",
+      "name": "Переход на черную ПНД канализацию Polytron Comfort 50/48, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/perekhod-na-chernuyu-pnd-kanalizatsiyu-pro-aqua-comfort/?tovar=925050",
+      "match": "sku"
+    },
+    {
+      "sku": "201187",
+      "name": "Тройник 110х110/87 град, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/troynik-87-5-pro-aqua-comfort/",
+      "match": "sku"
+    },
+    {
+      "sku": "201587",
+      "name": "Тройник 110х50/87 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/tp-fitingi-vnutrennej-kanalizatsii-polytron-otvod-30.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "203287",
+      "name": "Тройник 32х32/87 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/troynik-87-5-pro-aqua-comfort/",
+      "match": "sku"
+    },
+    {
+      "sku": "214487",
+      "name": "Тройник 40х40/87 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/troynik-87-5-pro-aqua-comfort/",
+      "match": "sku"
+    },
+    {
+      "sku": "215487",
+      "name": "Тройник 50х40/87 град., шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://teplo3000.spb.ru/doc/fit_kanal/tp-fitingi-vnutrennej-kanalizatsii-polytron-otvod-30.pdf#page=4",
+      "match": "sku"
+    },
+    {
+      "sku": "205587",
+      "name": "Тройник 50х50/87 град, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/troynik-87-5-pro-aqua-comfort/",
+      "match": "sku"
+    },
+    {
+      "sku": "207787",
+      "name": "Тройник 75х75/87 град, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/troynik-87-5-pro-aqua-comfort/",
+      "match": "sku"
+    },
+    {
+      "sku": "ST855587W",
+      "name": "Крестовина одноплоскостная Stilte Белая 50x50x50/87, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://lunda.ru/catalog/category/c12513/product/krestovina-stilte-pro-aqua_127889/item/l6018.html",
+      "match": "sku"
+    },
+    {
+      "sku": "1491055",
+      "name": "Труба с раструбом   110х500  наружн.  (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://hemkor.ru/outdoor-sewer/sn4",
+      "match": "sku"
+    },
+    {
+      "sku": "1491061",
+      "name": "Труба с раструбом  110х6000 наружн. (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://hemkor.ru/outdoor-sewer/sn4",
+      "match": "sku"
+    },
+    {
+      "sku": "1491062",
+      "name": "Труба с раструбом  160х 500 наружн. (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://hemkor.ru/outdoor-sewer/sn4",
+      "match": "sku"
+    },
+    {
+      "sku": "1491067",
+      "name": "Труба с раструбом  160х6000 наружн. (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://hemkor.ru/outdoor-sewer/sn4",
+      "match": "sku"
+    },
+    {
+      "sku": "1491072",
+      "name": "Труба с раструбом  200х6000 наружн. (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://ost-ya.ru/catalog/kanalizatsiya_truby_i_fitingi_dlya_naruzhnoy_kanalizatsii_truby_i_fitingi_iz_pvkh_truby_pvkh_kanalizatsionnye_rastrubnye/truba_npvkh_kanalizatsionnaya_korichnevaya_sn4_200kh4_9kh6090_nk_gost_r_54475_2011_khemkor_1491072.php",
+      "match": "sku"
+    },
+    {
+      "sku": "2491091",
+      "name": "Тройник для нар. канал-ции 110/110х90 град. (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://hemkor.ru/outdoor-sewer/troynik-87",
+      "match": "sku"
+    },
+    {
+      "sku": "2491092",
+      "name": "Тройник для нар. канал-ции 160/110х90 град. (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://hemkor.ru/outdoor-sewer/troynik-87",
+      "match": "sku"
+    },
+    {
+      "sku": "2491093",
+      "name": "Тройник для нар. канал-ции 160/160х90 град. (К) Хемкор, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ХЕМКОР",
+      "source": "https://hemkor.ru/outdoor-sewer/troynik-87",
+      "match": "sku"
+    },
+    {
+      "sku": "PPK 3290011000",
+      "name": "Кольцо уплотнительное для гофротрубы 1000, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://dn.ru/storage/certificates/pro-aqua/fitingi/catalog-pro-aqua.pdf#page=134",
+      "match": "sku"
+    },
+    {
+      "sku": "PPK 3290010600",
+      "name": "Кольцо уплотнительное для гофротрубы 600, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://dn.ru/storage/certificates/pro-aqua/fitingi/catalog-pro-aqua.pdf#page=134",
+      "match": "sku"
+    },
+    {
+      "sku": "PPK 3290010200",
+      "name": "Кольцо уплотнительное для гофротрубы ID 200, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://dn.ru/storage/certificates/pro-aqua/fitingi/catalog-pro-aqua.pdf#page=134",
+      "match": "sku"
+    },
+    {
+      "sku": "PPK 3290010250",
+      "name": "Кольцо уплотнительное для гофротрубы ID 250, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://dn.ru/storage/certificates/pro-aqua/fitingi/catalog-pro-aqua.pdf#page=134",
+      "match": "sku"
+    },
+    {
+      "sku": "PPK 3290010300",
+      "name": "Кольцо уплотнительное для гофротрубы ID 300, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://dn.ru/storage/certificates/pro-aqua/fitingi/catalog-pro-aqua.pdf#page=134",
+      "match": "sku"
+    },
+    {
+      "sku": "PPK 3290010400",
+      "name": "Кольцо уплотнительное для гофротрубы ID 400, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "PRO AQUA",
+      "source": "https://dn.ru/storage/certificates/pro-aqua/fitingi/catalog-pro-aqua.pdf#page=134",
+      "match": "sku"
+    },
+    {
+      "sku": "K821",
+      "name": "Слив для унитаза гофрир. 110 мм 200-360мм (гладк. конец) K821, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "АНИ",
+      "source": "https://santrek.ru/media/file/price_list/santrek_price.pdf#page=42",
+      "match": "sku"
+    },
+    {
+      "sku": "K828R",
+      "name": "Слив для унитаза гофрир. 110мм АНИ 110мм 231-500мм с мягк. манжетой K828R , шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "АНИ",
+      "source": "https://www.aniplast.ru/catalog/podklyuchenie-unitaza/soediniteli-dlya-unitaza-gibkie/udlinitel-gibkiy-dlya-unitaza-vypusk-110mm-230-530mm-%D0%9A828R/",
+      "match": "sku"
+    },
+    {
+      "sku": "K828",
+      "name": "Слив для унитаза гофрир. 110мм АНИ 225-520мм K828, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "АНИ",
+      "source": "https://santrek.ru/media/file/price_list/santrek_price.pdf#page=42",
+      "match": "sku"
+    },
+    {
+      "sku": "K918",
+      "name": "Слив для унитаза гофрир. армир. вып. 110 (220-430) K918, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "АНИ",
+      "source": "https://santrek.ru/media/file/price_list/santrek_price.pdf#page=42",
+      "match": "sku"
+    },
+    {
+      "sku": "APV32",
+      "name": "Трап  ALСAPLAST 105*105/50мм вертикальный нерж.решетка  (комб.сухой затвор) APV32, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ALCADRAIN",
+      "source": "https://www.alcadrain.cz/documents/letaky/letak_SMART.pdf#page=1",
+      "match": "sku"
+    },
+    {
+      "sku": "APV31",
+      "name": "Трап  ALСAPLAST 105*105/50мм горизонтальный нерж.решетка  (комб.сухой затвор)  APV31, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "ALCADRAIN",
+      "source": "https://www.alcadrain.cz/documents/letaky/letak_SMART.pdf#page=1",
+      "match": "sku"
+    },
+    {
+      "sku": "151111",
+      "name": "Кран незамерз.уличный Arrowhead Euro, ключ с антисифоном 250-450мм, шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://www.termonet.ru/upload/iblock/934/b8psw7w3okauay8gaiwxl736ex3wyy8z/arrowhead_EURO_new.pdf#page=7",
+      "match": "sku"
+    },
+    {
+      "sku": "151121",
+      "name": "Кран незамерз.уличный Arrowhead Euro, ключ с антисифоном 450-1000мм, шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://www.termonet.ru/upload/iblock/934/b8psw7w3okauay8gaiwxl736ex3wyy8z/arrowhead_EURO_new.pdf#page=7",
+      "match": "sku"
+    },
+    {
+      "sku": "FF75M08-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка 200мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FF75M10-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка 250мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FF75M14-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка 350мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FF75M16-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка 400мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FF75M20-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка 500мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FA75M08-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка с антисифоном 200мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FA75M10-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка с антисифоном 250мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FA75M14-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка с антисифоном 350мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FA75M16-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка с антисифоном 400мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FA75M18-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка с антисифоном 450мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FA75M20-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка с антисифоном 500мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "FA75M22-RUS",
+      "name": "Кран незамерз.уличный Arrowhead лат.трубка с антисифоном 550мм с подкл. 1/2\"ВР (3/4\"НР), шт",
+      "category": "05. Водозапорная арматура",
+      "brand": "ARROWHEAD",
+      "source": "https://master-water.ru/files/pdf/arrowhead_catalog_prn_new_cur-7_compressed.pdf#page=7",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРВ-1-П",
+      "name": "Шкаф коллекторный внутренний WESTER ПРЕМИУМ ШРВ-1 (Ш 450 х Г 120-180 х В 648-711), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРВ-2-П",
+      "name": "Шкаф коллекторный внутренний WESTER ПРЕМИУМ ШРВ-2 (Ш 550 х Г 120-180 х В 648-711), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРВ-3-П",
+      "name": "Шкаф коллекторный внутренний WESTER ПРЕМИУМ ШРВ-3 (Ш 700 х Г 120-180 х В 648-711), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРВ-4-П",
+      "name": "Шкаф коллекторный внутренний WESTER ПРЕМИУМ ШРВ-4 (Ш 850 х Г 120-180 х В 648-711), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРВ-5-П",
+      "name": "Шкаф коллекторный внутренний WESTER ПРЕМИУМ ШРВ-5 (Ш 1 000 х Г 120-180 х В 648-711), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРВ-6-П",
+      "name": "Шкаф коллекторный внутренний WESTER ПРЕМИУМ ШРВ-6 (Ш 1150 х Г 120-180 х В 648-711), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРВ-7-П",
+      "name": "Шкаф коллекторный внутренний WESTER ПРЕМИУМ ШРВ-7 (Ш 1300 х Г 120-180 х В 648-711), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРН-1-П",
+      "name": "Шкаф коллекторный наружный WESTER ПРЕМИУМ ШРН-1 (Ш 450 х Г 118 х В 652-715), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРН-2-П",
+      "name": "Шкаф коллекторный наружный WESTER ПРЕМИУМ ШРН-2 (Ш 550 х Г 118 х В 652-715), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРН-3-П",
+      "name": "Шкаф коллекторный наружный WESTER ПРЕМИУМ ШРН-3 (Ш 697 х Г 118 х В 652-715), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРН-4-П",
+      "name": "Шкаф коллекторный наружный WESTER ПРЕМИУМ ШРН-4 (Ш 848 х Г 118 х В 652-715), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРН-5-П",
+      "name": "Шкаф коллекторный наружный WESTER ПРЕМИУМ ШРН-5 (Ш 998 х Г 118 х В 652-715), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРН-6-П",
+      "name": "Шкаф коллекторный наружный WESTER ПРЕМИУМ ШРН-6 (Ш 1147 х Г 118 х В 652-715), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ШРН-7-П",
+      "name": "Шкаф коллекторный наружный WESTER ПРЕМИУМ ШРН-7 (Ш 1300 х Г 118 х В 652-715), шт",
+      "category": "07. Коллекторные системы",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1011/1033/Pasport_shkafy_raspredelitel_nye_2021.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ULP2012-100",
+      "name": "ULP2012-100, Мембрана для Систем Обратного Осмоса. Производитель VONTRON. Производительность 100 гал, шт",
+      "category": "08. Фильтры",
+      "brand": "VONTRON",
+      "source": "https://vontron.com.tr/en/products/residential/",
+      "match": "sku"
+    },
+    {
+      "sku": "ULP1812-75",
+      "name": "Мембрана ULP-1812-75 для Систем Обратного Осмоса VONTRON, шт",
+      "category": "08. Фильтры",
+      "brand": "VONTRON",
+      "source": "https://vontron.com.tr/en/products/residential/",
+      "match": "sku"
+    },
+    {
+      "sku": "H.157.06",
+      "name": "Н.157 Фильтр сетчатый 1 \", шт",
+      "category": "08. Фильтры",
+      "brand": "ENOLGAS",
+      "source": "https://zana-trading.com/wp-content/uploads/2024/04/ENOLGAS-26-03-2024.pdf#page=114",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.157.08",
+      "name": "Н.157 Фильтр сетчатый 1 1/2\", шт",
+      "category": "08. Фильтры",
+      "brand": "ENOLGAS",
+      "source": "https://zana-trading.com/wp-content/uploads/2024/04/ENOLGAS-26-03-2024.pdf#page=114",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.157.07",
+      "name": "Н.157 Фильтр сетчатый 1 1/4\", шт",
+      "category": "08. Фильтры",
+      "brand": "ENOLGAS",
+      "source": "https://zana-trading.com/wp-content/uploads/2024/04/ENOLGAS-26-03-2024.pdf#page=114",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.157.04",
+      "name": "Н.157 Фильтр сетчатый 1/2 \", шт",
+      "category": "08. Фильтры",
+      "brand": "ENOLGAS",
+      "source": "https://zana-trading.com/wp-content/uploads/2024/04/ENOLGAS-26-03-2024.pdf#page=114",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.157.09",
+      "name": "Н.157 Фильтр сетчатый 2 \", шт",
+      "category": "08. Фильтры",
+      "brand": "ENOLGAS",
+      "source": "https://zana-trading.com/wp-content/uploads/2024/04/ENOLGAS-26-03-2024.pdf#page=114",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.10",
+      "name": "H.161 Клапан  обратный \"EUROSTOP\"  2 1/2\", шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.04",
+      "name": "H.161 Клапан  обратный \"EUROSTOP\" 1/2, шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.05",
+      "name": "H.161 Клапан  обратный \"EUROSTOP\" 3/4, шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.06",
+      "name": "H.161 Клапан обратный \"EUROSTOP\" 1\", шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.08",
+      "name": "H.161 Клапан обратный \"EUROSTOP\" 11/2\", шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.07",
+      "name": "H.161 Клапан обратный \"EUROSTOP\" 11/4\", шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.09",
+      "name": "H.161 Клапан обратный \"EUROSTOP\" 2\", шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "H.161.11",
+      "name": "H.161 Клапан обратный \"EUROSTOP\" 3\", шт",
+      "category": "09. Обратные клапана",
+      "brand": "ENOLGAS",
+      "source": "https://vergiz.shop/category/predohranitelnaya-armatura/obratnye-klapany/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "MK-U 15",
+      "name": "MK-U 15 Cчетчик универсальный кварт.110мм  до+90С Minkor, шт",
+      "category": "12. Счетчики воды",
+      "brand": "MINKOR",
+      "source": "https://minkor.ru/goods-counters.shtml",
+      "match": "sku"
+    },
+    {
+      "sku": "MK-U 15L",
+      "name": "MK-U15L Cчетчик универсальный кварт.110мм БЕЗ СГОНОВ до+90С Minkor, шт",
+      "category": "12. Счетчики воды",
+      "brand": "MINKOR",
+      "source": "https://minkor.ru/goods-counters.shtml",
+      "match": "sku"
+    },
+    {
+      "sku": "VHM-T-20/2,5-П",
+      "name": "Теплосчетчик квартирн,с тахометрическим расходомером(на подающий трубопровод)(Qn=2,5) 3/4\", шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-20/2,5/O/",
+      "name": "Теплосчетчик квартирн.,с тахометрическим расходомером(на обратный трубопровод)(Qn=2,5) 3/4\", шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/0,6-О",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером (на обратный тр.) 0,6 м3/час 1/2\", шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/1,5-О",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером (на обратный трубопровод) 1/2\", шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/0,6/O/",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером (на обратный трубопровод) 1/2\", шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/0,6-П",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером (на подающий трубопровод 0,6) 1/2\", шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/1,5-П",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером (на подающий трубопровод 1,5) 1/2\" , шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/0,6-С-О",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером, RS-485  (на обратный тр.) 0,6 м3/час, шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/1,5-С-О",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером, RS-485  (на обратный тр.) 1,5 м3/час, шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "VHM-T-15/0,6-С-П",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером, RS-485  (на подающий тр.) 0,6 м3/час, шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b246aa2dbbd=#page=126",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "WAO19",
+      "name": "Гидроаккумулятор горизонтальный WESTER WAO 19л 10 бар, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "WESTER",
+      "source": "https://www.wester.su/netcat_files/1009/1026/Pasport_WAV_WAO.pdf",
+      "match": "model"
+    },
+    {
+      "sku": "93852",
+      "name": "Гидроаккумулятор вертикальный ГВ 50 (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/bde/rk0ho700vjt3lfqexoywpz5epz7tmvqy/Instruktsiya-gidroakkumulyatory-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "21064",
+      "name": "Гидроаккумулятор вертикальный ГВ 80 (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/bde/rk0ho700vjt3lfqexoywpz5epz7tmvqy/Instruktsiya-gidroakkumulyatory-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "18157",
+      "name": "Гидроаккумулятор горизонтальный ГГ 24М (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/bde/rk0ho700vjt3lfqexoywpz5epz7tmvqy/Instruktsiya-gidroakkumulyatory-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "55731",
+      "name": "Гидроаккумулятор горизонтальный ГГ 35М (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/bde/rk0ho700vjt3lfqexoywpz5epz7tmvqy/Instruktsiya-gidroakkumulyatory-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "68334",
+      "name": "Гидроаккумулятор горизонтальный ГГ 50М (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/bde/rk0ho700vjt3lfqexoywpz5epz7tmvqy/Instruktsiya-gidroakkumulyatory-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "34799",
+      "name": "Гидроаккумулятор горизонтальный ГГ 80М (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/bde/rk0ho700vjt3lfqexoywpz5epz7tmvqy/Instruktsiya-gidroakkumulyatory-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "30971",
+      "name": "Расширительный бак красный вертикальный РВ 100 (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/134/wm2206j71mp52ztpw6zmqnbx577wi8vb/Instruktsiya-rasshiritelnyy-bak-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "19240",
+      "name": "Расширительный бак красный вертикальный РВ 35 (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/134/wm2206j71mp52ztpw6zmqnbx577wi8vb/Instruktsiya-rasshiritelnyy-bak-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "59350",
+      "name": "Расширительный бак красный вертикальный РВ 50 (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/134/wm2206j71mp52ztpw6zmqnbx577wi8vb/Instruktsiya-rasshiritelnyy-bak-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "76576",
+      "name": "Расширительный бак красный вертикальный РВ 80 (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/134/wm2206j71mp52ztpw6zmqnbx577wi8vb/Instruktsiya-rasshiritelnyy-bak-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "20724",
+      "name": "Расширительный бак красный подвесной РП 24 (БЭЗ), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "БЭЗ",
+      "source": "https://unipump.ru/upload/iblock/134/wm2206j71mp52ztpw6zmqnbx577wi8vb/Instruktsiya-rasshiritelnyy-bak-BEZ.pdf#page=5",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ACS.008",
+      "name": "CM.ACS Бак расширительный  8л. для ГВС белый, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2023.pdf#page=283",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ACS.016",
+      "name": "CM.ACS Бак расширительный 16л. для ГВС белый, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2023.pdf#page=283",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ACS.024",
+      "name": "CM.ACS Бак расширительный 24л. для ГВС белый, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2023.pdf#page=283",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.AFE.500",
+      "name": "CM.AFE Бак расш. для с-м водосн 500л СИНИЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cimmspa.com/en/product/replaceable-membranes-for-expansion-vessels/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.AFE.100",
+      "name": "CM.AFE Бак расш. для с-м водосн.100л. СИНИЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cimmspa.com/en/product/replaceable-membranes-for-expansion-vessels/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.AFE.150",
+      "name": "CM.AFE Бак расш. для с-м водосн.150л. СИНИЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cimmspa.com/en/product/replaceable-membranes-for-expansion-vessels/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00030200",
+      "name": "CM.AFE Бак расш. для с-м водосн.200л. СИНИЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cimmspa.com/en/product/replaceable-membranes-for-expansion-vessels/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00030300",
+      "name": "CM.AFE Бак расш. для с-м водосн.300л. СИНИЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cimmspa.com/en/product/replaceable-membranes-for-expansion-vessels/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00030050",
+      "name": "CM.AFE Бак расш. для с-м водосн.50л. СИНИЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cimmspa.com/en/product/replaceable-membranes-for-expansion-vessels/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00030080",
+      "name": "CM.AFE Бак расш. для с-м водосн.80л. СИНИЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cimmspa.com/en/product/replaceable-membranes-for-expansion-vessels/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00040200",
+      "name": "CM.AFESB CE Бак расш.  для с-м водосн.200л. СИНИЙ горизонт., шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cllatspa.it/allegati/cim_afosb_afesb.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00040500",
+      "name": "CM.AFESB CE Бак расш.  для с-м водосн.500л. СИНИЙ горизонт., шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cllatspa.it/allegati/cim_afosb_afesb.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00040050",
+      "name": "CM.AFESB CE Бак расш.  для с-м водосн.50л. СИНИЙ горизонт., шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.cllatspa.it/allegati/cim_afosb_afesb.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00060006",
+      "name": "CM.ERE Бак расшир.  6л  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://mestershop.hu/custom/mestershop/image/data/product/1390007.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00060008",
+      "name": "CM.ERE Бак расшир.  8л  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://mestershop.hu/custom/mestershop/image/data/product/1390007.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0010",
+      "name": "CM.ERE Бак расшир. 10л  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://mestershop.hu/custom/mestershop/image/data/product/1390007.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0012",
+      "name": "CM.ERE Бак расшир. 12л  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://mestershop.hu/custom/mestershop/image/data/product/1390007.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0018",
+      "name": "CM.ERE Бак расшир. 18л  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://mestershop.hu/custom/mestershop/image/data/product/1390007.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0024",
+      "name": "CM.ERE Бак расшир. 24л  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://mestershop.hu/custom/mestershop/image/data/product/1390007.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0035",
+      "name": "CM.ERE Бак расшир. 35л с ножками КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0050",
+      "name": "CM.ERE Бак расшир. 50л с ножками КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00070080",
+      "name": "CM.ERE Бак расшир. 80л. с подставкой КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0100",
+      "name": "CM.ERE Бак расшир.100л. с подст.  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00070150",
+      "name": "CM.ERE Бак расшир.150л. с подст.  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0200",
+      "name": "CM.ERE Бак расшир.200л. с подст. КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0250",
+      "name": "CM.ERE Бак расшир.250л. с подст. КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0300",
+      "name": "CM.ERE Бак расшир.300л. с подст. КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00070400",
+      "name": "CM.ERE Бак расшир.400л. с подст. КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00070500",
+      "name": "CM.ERE Бак расшир.500л. с подст. КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "W00070600",
+      "name": "CM.ERE Бак расшир.600л. с подст. КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=302",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "CM.ERE.0006",
+      "name": "Бак расш. 6л.  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://mestershop.hu/custom/mestershop/image/data/product/1390007.pdf#page=2",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "40751",
+      "name": "Герметик анаэробный разборный 250 мл. желтый, SANFIX, шт",
+      "category": "15. Расходные материалы",
+      "brand": "SANFIX",
+      "source": "https://www.vseinstrumenti.ru/category/komplektuyuschie-i-armatura-dlya-pissuarov-170080/sanfix-2102942/",
+      "match": "sku"
+    },
+    {
+      "sku": "61144",
+      "name": "Сантехническая смазка LUBRIUM, тюбик 60 гр, шт",
+      "category": "15. Расходные материалы",
+      "brand": "LUBRIUM",
+      "source": "https://regiontorg.com/catalog/stroitelnye-materialy/stroitelnaya-khimiya-smazki-reagenty-masla-i-dr/smazki/",
+      "match": "sku"
+    },
+    {
+      "sku": "61146",
+      "name": "Смазка сантехническая аэрозоль 400 мл Lubrium, шт",
+      "category": "15. Расходные материалы",
+      "brand": "LUBRIUM",
+      "source": "https://regiontorg.com/catalog/stroitelnye-materialy/stroitelnaya-khimiya-smazki-reagenty-masla-i-dr/smazki/",
+      "match": "sku"
+    },
+    {
+      "sku": "40749",
+      "name": "Герметик анаэробный разборный  50 мл., гармошка синий, SANFIX, шт",
+      "category": "15. Расходные материалы",
+      "brand": "SANFIX",
+      "source": "https://www.vseinstrumenti.ru/category/komplektuyuschie-i-armatura-dlya-pissuarov-170080/sanfix-2102942/",
+      "match": "sku"
+    },
+    {
+      "sku": "70420",
+      "name": "Ключ трубный газовый FIT Профи 45гр 2\" , шт",
+      "category": "17. Инструмент",
+      "brand": "FIT",
+      "source": "https://autoliga.biz/images/pdf/fit.pdf#page=53",
+      "match": "sku"
+    },
+    {
+      "sku": "5.12250",
+      "name": "Переставные клещи VOLL Cobra с механизмом быстрой фиксации, L-10\" (250 мм), CrV, шт",
+      "category": "17. Инструмент",
+      "brand": "VOLL",
+      "source": "https://nn.voll.ru/product/slesarno-montazhnyy-instrument/santekhnicheskiy-instrument/",
+      "match": "sku"
+    },
+    {
+      "sku": "5.12300",
+      "name": "Переставные клещи VOLL Cobra с механизмом быстрой фиксации, L-12\" (300 мм), CrV, шт",
+      "category": "17. Инструмент",
+      "brand": "VOLL",
+      "source": "https://nn.voll.ru/product/slesarno-montazhnyy-instrument/santekhnicheskiy-instrument/",
+      "match": "sku"
+    },
+    {
+      "sku": "5.12175",
+      "name": "Переставные клещи VOLL Cobra с механизмом быстрой фиксации, L-7\" (175 мм), CrV, шт",
+      "category": "17. Инструмент",
+      "brand": "VOLL",
+      "source": "https://nn.voll.ru/product/slesarno-montazhnyy-instrument/santekhnicheskiy-instrument/",
+      "match": "sku"
+    },
+    {
+      "sku": "5.00382",
+      "name": "Устройство для обработки края резьбы 3/8 - 2\", шт",
+      "category": "17. Инструмент",
+      "brand": "VOLL",
+      "source": "https://www.vseinstrumenti.ru/brand/voll-13671/",
+      "match": "sku"
+    },
+    {
+      "sku": "2.10040",
+      "name": "Электрический клупп V-Matic  B1, набор 1/2\"-1.1/4\", шт",
+      "category": "17. Инструмент",
+      "brand": "VOLL",
+      "source": "https://www.vseinstrumenti.ru/brand/voll-13671/",
+      "match": "sku"
+    },
+    {
+      "sku": "050RSV81A220",
+      "name": "Затвор REON тип RSV81 DN50 с эл.приводом 220В (тип А, BMS-10), шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "REON",
+      "source": "https://reon-armatura.ru/upload/iblock/bb7/3swcxgl6manz8tpsu08jmx1rhhin0mgu.pdf#page=38",
+      "match": "sku"
+    },
+    {
+      "sku": "065RSV81A220",
+      "name": "Затвор REON тип RSV81 DN65 с эл.приводом 220В (тип А, BMS-10), шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "REON",
+      "source": "https://reon-armatura.ru/upload/iblock/bb7/3swcxgl6manz8tpsu08jmx1rhhin0mgu.pdf#page=38",
+      "match": "sku"
+    },
+    {
+      "sku": "HBR4451.-4",
+      "name": "Клапан балансировочный латунный,  1/2\" (HBR4451) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://tdavm.ru/balansirovochnyj-klapan-hornhof-hbr4451/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451Eco",
+      "name": "Клапан балансировочный латунный,  1/2\" (HBR4451Eco), HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://armariks.ru/49_Hornhof_Reg/pasport_balansirovochnyj_klapan_hbr4451eco.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451.-5",
+      "name": "Клапан балансировочный латунный,  3/4\" (HBR4451) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://tdavm.ru/balansirovochnyj-klapan-hornhof-hbr4451/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451Eco.-2",
+      "name": "Клапан балансировочный латунный,  3/4\" (HBR4451Eco), HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://armariks.ru/49_Hornhof_Reg/pasport_balansirovochnyj_klapan_hbr4451eco.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451.-2",
+      "name": "Клапан балансировочный латунный, 1\" (HBR4451) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://tdavm.ru/balansirovochnyj-klapan-hornhof-hbr4451/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451Eco.-1",
+      "name": "Клапан балансировочный латунный, 1\" (HBR4451Eco), HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://armariks.ru/49_Hornhof_Reg/pasport_balansirovochnyj_klapan_hbr4451eco.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451.-3",
+      "name": "Клапан балансировочный латунный, 11/2\"  (HBR4451) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://tdavm.ru/balansirovochnyj-klapan-hornhof-hbr4451/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451Eco.-3",
+      "name": "Клапан балансировочный латунный, 11/2\"  (HBR4451Eco) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://armariks.ru/49_Hornhof_Reg/pasport_balansirovochnyj_klapan_hbr4451eco.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451.-1",
+      "name": "Клапан балансировочный латунный, 11/4\" (HBR4451) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://tdavm.ru/balansirovochnyj-klapan-hornhof-hbr4451/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451Eco.-4",
+      "name": "Клапан балансировочный латунный, 11/4\" (HBR4451Eco) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://armariks.ru/49_Hornhof_Reg/pasport_balansirovochnyj_klapan_hbr4451eco.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451",
+      "name": "Клапан балансировочный латунный, 2\" (HBR4451) HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://tdavm.ru/balansirovochnyj-klapan-hornhof-hbr4451/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "HBR4451Eco.-5",
+      "name": "Клапан балансировочный латунный, 2\" (HBR4451Eco), HORNHOF, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "HORNHOF",
+      "source": "https://armariks.ru/49_Hornhof_Reg/pasport_balansirovochnyj_klapan_hbr4451eco.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.2281N.07",
+      "name": "S.2281N Двухход.шар.кран с сервопр. 1 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/catalog/recommended/klapany_i_vozduhootvodchiki/kran_sharovoj_s_servoprivodom.html",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.2281N.06",
+      "name": "S.2281N Двухход.шар.кран с сервопр. 1\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/catalog/recommended/klapany_i_vozduhootvodchiki/kran_sharovoj_s_servoprivodom.html",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.2281N.04",
+      "name": "S.2281N Двухход.шар.кран с сервопр. 1/2\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/catalog/recommended/klapany_i_vozduhootvodchiki/kran_sharovoj_s_servoprivodom.html",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.2281N.05",
+      "name": "S.2281N Двухход.шар.кран с сервопр. 3/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/catalog/recommended/klapany_i_vozduhootvodchiki/kran_sharovoj_s_servoprivodom.html",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "БТ-31",
+      "name": "БТ-31 Термометр D63 задн. подк. 1/2\"  0-120* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termometers/seriya_211_obschetehnicheskie_tylnoe/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "БT-31-160",
+      "name": "БТ-31 Термометр D63 задн. подк. 1/2\"  0-160* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termometers/seriya_211_obschetehnicheskie_tylnoe/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "БТ-51",
+      "name": "БТ-51 Термометр Dу100 с задн. подк. 1/2\" 0-120* L=64мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termometers/seriya_211_obschetehnicheskie_tylnoe/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "БТ-51-160",
+      "name": "БТ-51 Термометр Dу100 с задн. подк. 1/2\" 0-160* L=64мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termometers/seriya_211_obschetehnicheskie_tylnoe/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310P.0204",
+      "name": "ТМ-310Р Манометр  D63 с нижн. подкл.  0-4 бар 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310P.0206",
+      "name": "ТМ-310Р Манометр  D63 с нижн. подкл.  0-6 бар 1/4'', шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310P.0210",
+      "name": "ТМ-310Р Манометр  D63 с нижн. подкл. 0-10 бар 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310P.0216",
+      "name": "ТМ-310Р Манометр  D63 с нижн. подкл. 0-16 бар 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310T.0204",
+      "name": "ТМ-310Т Манометр D63 с тыльным подк.  0-4 бар 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310T.0206",
+      "name": "ТМ-310Т Манометр D63 с тыльным подк.  0-6 бар 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310T.0210",
+      "name": "ТМ-310Т Манометр D63 с тыльным подк. 0-10 бар 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-310T.0216",
+      "name": "ТМ-310Т Манометр D63 с тыльным подк. 0-16 бар 1/4\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/prices/manometry/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМ-510Р.M2.-1",
+      "name": "ТМ-510Р  Манометр  D100 с нижн. подк.  0-10 бар 150* 1/2'' (для ЖКХ), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/manometers/standartnoe_ispolnenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМ-510Р.M2.-2",
+      "name": "ТМ-510Р  Манометр  D100 с нижн. подк.  0-16 бар 150* 1/2'' (для ЖКХ), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/manometers/standartnoe_ispolnenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-510P.0406",
+      "name": "ТМ-510Р Манометр  D100 с нижн. подк.  0-6 бар 150* 1/2'', шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/manometers/standartnoe_ispolnenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-510P.0410",
+      "name": "ТМ-510Р Манометр  D100 с нижн. подк. 0-10 бар 150* 1/2\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/manometers/standartnoe_ispolnenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "TM-510P.0416",
+      "name": "ТМ-510Р Манометр  D100 с нижн. подк. 0-16 бар 150* 1/2\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/manometers/standartnoe_ispolnenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31P.0410120",
+      "name": "ТМТБ-31Р Термоманом-р D80 с нижн.под.0-10 бар 120* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/radialnoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31P.0410150",
+      "name": "ТМТБ-31Р Термоманом-р D80 с нижн.под.0-10бар 150* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/radialnoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31Р.0406120",
+      "name": "ТМТБ-31Р Термоманом-р D80 с нижн.под.0-6 бар 120* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/radialnoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31P.0406150",
+      "name": "ТМТБ-31Р Термоманом-р D80 с нижн.под.0-6бар 150* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/radialnoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31T.0410120",
+      "name": "ТМТБ-31Т Термоманом-р D80 с задним.под.0-10 бар 120* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31T.0410150",
+      "name": "ТМТБ-31Т Термоманом-р D80 с задним.под.0-10 бар 150* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31Т.0406120",
+      "name": "ТМТБ-31Т Термоманом-р D80 с задним.под.0-6 бар 120* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-31T.0406150",
+      "name": "ТМТБ-31Т Термоманом-р D80 с задним.под.0-6 бар 150* 1/2\" L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-41Р.0410150",
+      "name": "ТМТБ-41Р Термоманом-р D100 ниж.под.1/2\"0-10 бар 150* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/radialnoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-41P.0406120",
+      "name": "ТМТБ-41Р Термоманом-р D100 ниж.под.1/2\"0-6 бар 120* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/radialnoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-41Т.0410120",
+      "name": "ТМТБ-41Т Термоманом-р D100 зад.под.1/2\"0-10 бар 120* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-41Т.0410150",
+      "name": "ТМТБ-41Т Термоманом-р D100 зад.под.1/2\"0-10 бар 150* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-41T.0406120",
+      "name": "ТМТБ-41Т Термоманом-р D100 зад.под.1/2\"0-6 бар 120* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "ТМТБ-41Т.0406150",
+      "name": "ТМТБ-41Т Термоманом-р D100 зад.под.1/2\"0-6 бар 150* L=46мм, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "РОСМА",
+      "source": "https://rosma.spb.ru/termomanometers/osevoe_prisoedinenie/",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "BEC/ETMR-2000",
+      "name": "Конвектор электрический Ballu Ettore BEC/ETMR-2000, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://ballu-climate.com/product/konvektor-elektricheskij-ballu-ettore-bec-etmr-2000/",
+      "match": "sku"
+    },
+    {
+      "sku": "BOH/CL-07WRN 1500",
+      "name": "Масляный радиатор Ballu BOH/CL-07WRN 1500 (Classic 7 секций), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://kompas.ge/en/product/oil-heater-ballu-bohcl-07wrn",
+      "match": "sku"
+    },
+    {
+      "sku": "BOH/CL-09WRN 2000",
+      "name": "Масляный радиатор Ballu BOH/CL-09WRN 2000 (Classic 9 секций), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://www.ballu.ru/catalog/promyshlennoe_oborudovanie/tekhnika_dlya_doma_i_ofisa/",
+      "match": "sku"
+    },
+    {
+      "sku": "BHH/M-09N",
+      "name": "Обогреватель инфракрасный BALLU BHH/M-09N, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://b2b.rusklimat.com/catalog/product/infrakrasnyy-obogrevatel-ballu-bhh-m-09n/",
+      "match": "sku"
+    },
+    {
+      "sku": "BHP-P2-3",
+      "name": "Пушка тепловая BALLU BHP-P2-3, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://www.c-o-k.ru/library/instructions/ballu-machine/teplovye-zavesy-i-pushki/25573/101496.pdf#page=10",
+      "match": "sku"
+    },
+    {
+      "sku": "BKN-3",
+      "name": "Пушка тепловая BALLU BKN-3, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://ballu.com.kz/thermal-aid/teplovie-pushki/bkn/bkn-3",
+      "match": "sku"
+    },
+    {
+      "sku": "BFH/S-04",
+      "name": "Тепловентилятор Ballu BFH/S-04, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://rkcdn.ru/products/9cc0caf2-78a4-11ee-b737-005056941658/src.pdf#page=23",
+      "match": "sku"
+    },
+    {
+      "sku": "BFH/S-10",
+      "name": "Тепловентилятор Ballu BFH/S-10, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://ballurussia.ru/product/teploventiljator-ballu-bfh-s-10/",
+      "match": "sku"
+    },
+    {
+      "sku": "BFH/С-29",
+      "name": "Тепловентилятор Ballu BFH/С-29, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "BALLU",
+      "source": "https://ballu.nt-rt.ru/images/showcase/catalog-teplo.pdf#page=18",
+      "match": "sku"
+    },
+    {
+      "sku": "S.272 (S.1222)",
+      "name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1 1/4'', шт",
+      "category": "25. Газовая арматура",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/document/technical/S.271-272-277-278-0918.pdf?69b2577e6340c=#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.272.06",
+      "name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1'', шт",
+      "category": "25. Газовая арматура",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/document/technical/S.271-272-277-278-0918.pdf?69b2577e6340c=#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.272.04",
+      "name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1/2'', шт",
+      "category": "25. Газовая арматура",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/document/technical/S.271-272-277-278-0918.pdf?69b2577e6340c=#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.277.04",
+      "name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
+      "category": "25. Газовая арматура",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/document/technical/S.271-272-277-278-0918.pdf?69b2577e6340c=#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "S.277.05",
+      "name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
+      "category": "25. Газовая арматура",
+      "brand": "ENOLGAS",
+      "source": "https://valtec.ru/document/technical/S.271-272-277-278-0918.pdf?69b2577e6340c=#page=1",
+      "match": "model_dimensions"
+    }
+  ],
+  "discrepancies": [
+    {
+      "sku": "050RSV81A220",
+      "note": "Каталог REON указывает BMS-05, исходное название BMS-10; требует уточнения."
+    },
+    {
+      "sku": "065RSV81A220",
+      "note": "Каталог REON указывает BMS-05, исходное название BMS-10; требует уточнения."
+    },
+    {
+      "sku": "K828R",
+      "note": "Каталог АНИ указывает 230–530 мм, исходное название 231–500 мм; требует уточнения."
+    },
+    {
+      "sku": "61144",
+      "note": "Источник код 61144 описывает 50 г, исходное название 60 г; требует уточнения."
+    },
+    {
+      "sku": "K918",
+      "note": "В источниках различается диапазон длины, требуется уточнение."
+    },
+    {
+      "sku": "K821",
+      "note": "В источниках различается диапазон длины, требуется уточнение."
+    },
+    {
+      "sku": "2491091,2491092,2491093",
+      "note": "У производителя угол 87°, исходное название 90°; требует уточнения."
+    }
+  ],
+  "photos": [
+    {
+      "sku": "MK-U 15",
+      "url": "https://minkor.ru/upload/catalog/counters/MK-U%2015.jpg",
+      "caption": "Фото производителя MINKOR, модель MK-U 15",
+      "scope": "exact",
+      "source": "https://minkor.ru/goods-counters.shtml"
+    },
+    {
+      "sku": "MK-U 15L",
+      "url": "https://minkor.ru/upload/catalog/counters/MK-U%2015L.jpg",
+      "caption": "Фото производителя MINKOR, модель MK-U 15L",
+      "scope": "exact",
+      "source": "https://minkor.ru/goods-counters.shtml"
+    },
+    {
+      "sku": "CM.ACS.008",
+      "url": "https://valtec.ru/image/goods/400x400/CM.ACS/CM.ACS_0.jpg?6b26f40eb6067",
+      "caption": "Фото серии CIMM ACS — внешний вид зависит от объёма",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/recommended/baki_membrannye/bak_membrannyj_dlya_gvs.html"
+    },
+    {
+      "sku": "CM.ACS.016",
+      "url": "https://valtec.ru/image/goods/400x400/CM.ACS/CM.ACS_0.jpg?6b26f40eb6067",
+      "caption": "Фото серии CIMM ACS — внешний вид зависит от объёма",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/recommended/baki_membrannye/bak_membrannyj_dlya_gvs.html"
+    },
+    {
+      "sku": "CM.ACS.024",
+      "url": "https://valtec.ru/image/goods/400x400/CM.ACS/CM.ACS_0.jpg?6b26f40eb6067",
+      "caption": "Фото серии CIMM ACS — внешний вид зависит от объёма",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/recommended/baki_membrannye/bak_membrannyj_dlya_gvs.html"
+    },
+    {
+      "sku": "W00030050",
+      "url": "https://valtec.ru/image/goods/400x400/CM.AFE/CM.AFE_0.jpg?6b26f416849f4",
+      "caption": "Фото серии CIMM AFE — внешний вид зависит от объёма",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/recommended/baki_membrannye/bak_membrannyj_dlya_vodosnabjeniya.html"
+    }
+  ]
+}
