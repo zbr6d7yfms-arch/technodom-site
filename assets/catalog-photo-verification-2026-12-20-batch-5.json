@@ -1,0 +1,136 @@
+{
+  "checked_on": "2026-12-20",
+  "note": "Фотографии подтверждённых серий/артикулов. Фото серии не выдаётся за фото точного размера.",
+  "photos": [
+    {
+      "sku": "Vti.735.0.0635",
+      "name": "VT.735 Резак для труб из нержавеющей стали (6-35мм), шт",
+      "brand": "VALTEC",
+      "image": "https://valtec.ru/image/goods/400x400/VTi.735.0/VTi.735.0_0.jpg?6b26fc23f33e6",
+      "scope": "exact",
+      "source": "https://valtec.ru/catalog/instrument/rezaki/rezak_dlya_trub_iz_nerjaveyushej_stali.html"
+    },
+    {
+      "sku": "VT.EFP203.0.220",
+      "name": "Пресс-инструмент электрический VALTEC EFP203 (без насадок) в пластиковом ящике (48319-51), шт",
+      "brand": "VALTEC",
+      "image": "https://valtec.ru/image/goods/400x400/VT.EFP203.0/VT.EFP203.0_0.jpg?6b26fc2b83256",
+      "scope": "exact",
+      "source": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_efp203.html"
+    },
+    {
+      "sku": "VT.572111.PPSE.R220",
+      "name": "Пресс-инструмент электрический VALTEC \"Power-Press SЕ\" (без насадок) в стальном ящике, шт",
+      "brand": "VALTEC",
+      "image": "https://valtec.ru/image/goods/400x400/VT.572111.PPSE/VT.572111.PPSE_0.jpg?6b26fc2d0d6fc",
+      "scope": "exact",
+      "source": "https://valtec.ru/catalog/instrument/press_instrument/press_instrument_elektricheskij.html"
+    },
+    {
+      "sku": "VR1620.200C",
+      "name": "Трубы  из полиэтилена повышенной термостойкости PE-RT (тип 2)  16(2,0) бухта по 200м, м",
+      "brand": "VALTEC",
+      "image": "https://valtec.ru/image/goods/400x400/VR1620.200C/VR1620.200C_0.jpg?6b26fc3307772",
+      "scope": "exact",
+      "source": "https://valtec.ru/catalog/sistemy_metallopolimernyh_i_polimernyh_truboprovodov/truby_iz_polietilena_povyshennoj_termostojkosti_pe_rt/truba_iz_polietilena_povyshennoj_termostojkosti_vr1620200c.html"
+    },
+    {
+      "sku": "VR1620.100",
+      "name": "Труба полимерная PE-RT 16(2,0) VALTEC бухта 100м серая, м",
+      "brand": "VALTEC",
+      "image": "https://valtec.ru/image/goods/400x400/VR1620.1/VR1620.1_0.jpg?6b20c746bb55b",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/sistemy_metallopolimernyh_i_polimernyh_truboprovodov/truby_iz_polietilena_povyshennoj_termostojkosti_pe_rt/truba_iz_polietilena_povyshennoj_termostojkosti.html"
+    },
+    {
+      "sku": "MWG60-32 горб",
+      "name": "Полотенцесушитель M б/п (н.р.1\") 60/32 (горбатый) (к-0, Полиров.) INDIGO, шт",
+      "brand": "INDIGO",
+      "image": "https://indigorus.ru/upload/iblock/ade/zubfzvcpumsx29rp7hb44rqscyvvewrj.png",
+      "scope": "exact",
+      "source": "https://indigorus.ru/catalog/vodyanye_polotentsesushiteli/seriya_prostye/857/?oid=2327"
+    },
+    {
+      "sku": "MWG60-32 горб без упак",
+      "name": "Полотенцесушитель M б/п (н.р.1\") 60/32 (горбатый) (к-0, Полиров.) INDIGO без упак, шт",
+      "brand": "INDIGO",
+      "image": "https://indigorus.ru/upload/iblock/ade/zubfzvcpumsx29rp7hb44rqscyvvewrj.png",
+      "scope": "exact",
+      "source": "https://indigorus.ru/catalog/vodyanye_polotentsesushiteli/seriya_prostye/857/?oid=2327"
+    },
+    {
+      "sku": "5.12250",
+      "name": "Переставные клещи VOLL Cobra с механизмом быстрой фиксации, L-10\" (250 мм), CrV, шт",
+      "brand": "VOLL",
+      "image": "https://voll.ru/upload/resize_cache/iblock/144/j1j0egsu0qgkzggpjt2jh6md0dbpvahq/450_450_140cd750bba9870f18aada2478b24840a/c4e9b320-f72e-11ee-b811-0050568d8c20_78c2b894-4048-11f0-b81f-0050568d8c20.jpg",
+      "scope": "exact",
+      "source": "https://voll.ru/product/slesarno-montazhnyy-instrument/santekhnicheskiy-instrument/perestavnye-kleshchi-voll-cobra-s-mekhanizmom-bystroy-fiksatsii-l-10-250-mm-crv-5-12250/"
+    },
+    {
+      "sku": "НС-1196705",
+      "name": "Радиатор ROYAL THERMO Vittoria Super 350 VDR  6 секц. (нижнее подключение), шт",
+      "brand": "ROYAL THERMO",
+      "image": "https://rkcdn.ru/products/484bd7e0-2963-11ef-b8d8-00505601218a/main_big.jpg",
+      "scope": "exact",
+      "source": "https://b2b.rusklimat.com/catalog/product/radiator-royal-thermo-vittoria-350-vdr-6-sekts/"
+    },
+    {
+      "sku": "НС-1196706",
+      "name": "Радиатор ROYAL THERMO Vittoria Super 350 VDR  8 секц. (нижнее подключение), шт",
+      "brand": "ROYAL THERMO",
+      "image": "https://rkcdn.ru/products/484bd7e2-2963-11ef-b8d8-00505601218a/main_big.jpg",
+      "scope": "exact",
+      "source": "https://b2b.rusklimat.com/catalog/product/radiator-royal-thermo-vittoria-350-vdr-8-sekts/"
+    },
+    {
+      "sku": "PE.420.04",
+      "name": "Труба PEX-A EVOH MVI 16*2,2 (бухта 20 м) , шт",
+      "brand": "MVI",
+      "image": "/assets/catalog-mviweb/mvi-pe-420-04.jpg",
+      "scope": "series",
+      "source": "https://mvi-rus.ru/catalog/truboprovodnye-sistemy/truba-iz-sshitogo-polietilena-pex-a-s-antikislorodnym-barerom-evoh/truba-pex-a-evoh-16-2-2-bukhta-200-m.html"
+    },
+    {
+      "sku": "VTm.281.HN.002015",
+      "name": "VTm.281 Угольник радиаторный пресс с латунной хром. трубкой 15 мм, 20х15 (700 мм. длинный), шт",
+      "brand": "VALTEC",
+      "image": "https://valtec.ru/image/goods/400x400/VTm.281.P/VTm.281.P_0.jpg?6b20c6f41fcb1",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/radiatornaya_armatura/komplektuyuschie_dlya_radiatorov/press_fiting__ugolnik_s_hromirovannoj_trubkoj_pryamoj.html"
+    },
+    {
+      "sku": "37847",
+      "name": "Кран шар р/б латНР/НР 3/4,PN25,УП,ник,RTP, шт",
+      "brand": "РТП",
+      "image": "/assets/catalog-rtpweb/rtp-37848.jpg",
+      "scope": "series",
+      "source": "https://www.ekonomstroy.ru/catalog/krany_sharovye_latunnye/kran_sharovoy_rukoyatka_babochka_naruzhnaya_naruzhnaya_rezba_rtp_pn25_3_4/"
+    },
+    {
+      "sku": "СН 3,5-2-45",
+      "name": "Скважинный насос JEMIX, кабель 35 м СН 3,5-2-45 Напор=60м Расход=4,5м3/ч, шт",
+      "brand": "JEMIX",
+      "image": "/assets/catalog-jem/jem-8-323-301-411-446.jpg",
+      "scope": "series",
+      "source": "https://cdn.vseinstrumenti.ru/instruction/nomenclaturecontent/202405/37396552.pdf/jemix-sn-3-5-2-80-14415677.pdf#page=5"
+    }
+  ],
+  "discrepancies": [
+    {
+      "sku": "НС-1196706",
+      "note": "Исходный каталог содержит 8 и 10 секций под одним SKU. Источник подтверждает 8 секций; 10 секций оставлено без фотографии."
+    },
+    {
+      "sku": "СН 3,5-2-45",
+      "note": "Вторая строка называет СН 3,5-2-25 — не изменена."
+    },
+    {
+      "sku": "050RSV81A220, 065RSV81A220",
+      "note": "В каталоге REON приводы BMS-05, в прайсе BMS-10. Не изменены."
+    },
+    {
+      "sku": "VT.572111.PPSE.R220",
+      "note": "Производитель указывает снятие с производства; наличие не проверено."
+    }
+  ]
+}
