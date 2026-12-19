@@ -1,0 +1,412 @@
+{
+  "checked_on": "2026-12-20",
+  "note": "Фото подтверждены по модели, артикулу или фасовке; изображения серии отмечены отдельно. Часть источников — официальные производители, часть — дилеры. В исходном каталоге названия, цены, артикулы и категории не изменены.",
+  "photos": [
+    {
+      "sku": "70015",
+      "name": "Мини-труборез MINI МАХ 3-28мм, 1/8-1.1/8\", шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://www.verkter.fi/media/catalog/product/cache/dd185c1e0b1e232d03ce7dc3f027f0cb/1/2/124090_p1.jpg",
+      "scope": "exact",
+      "source": "https://www.verkter.fi/putkileikkuri-rothenberger-minimax-3-28-mm.html"
+    },
+    {
+      "sku": "61185",
+      "name": "Насос электрический для опрессовки трубопроводных систем RP PRO-3, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://www.triton.com.ro/media/catalog/product/cache/6a95917b15e7db1af755874ab602fc94/_/4/_4040801_pompa-electrica-testare-presiune-rothenberger-61185-1.jpg",
+      "scope": "exact",
+      "source": "https://www.triton.com.ro/pompa-electrica-testare-presiune-in-instalatii-rp-pro-iii-rothenberger"
+    },
+    {
+      "sku": "52000",
+      "name": "Ножницы \"Рокат 42TС\" для труб 0-42мм, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://asset.conrad.com/media10/isa/160267/c1/-/hr/1664075_BB_00_FB/image.jpg",
+      "scope": "exact",
+      "source": "https://www.conrad.hr/hr/p/rothenberger-skare-za-rezanje-cijevi-od-umjetne-mase-pp-pe-pex-pb-i-pvdf-rocut-tc-42-professional-52000-1664075.html"
+    },
+    {
+      "sku": "52030",
+      "name": "Ножницы \"Рокат 63TС\" для труб 0-63мм, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://static.rapidonline.com/catalogueimages/product/06/46/s06-4623p01wc.jpg",
+      "scope": "exact",
+      "source": "https://www.rapidonline.com/rothenberger-52030-rocut-tc63-pipe-shears-cuts-pp-pe-pex-pb-pvdf-63mm-06-4623"
+    },
+    {
+      "sku": "61130",
+      "name": "Ручное опрессовочное устройство RP 30, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://www.buildandplumb.co.uk/images/rothenberger-rp30-pressure-testing-pump-0-30-bar-61130-p2622-159311_zoom.jpg",
+      "scope": "exact",
+      "source": "https://www.buildandplumb.co.uk/tools-c35/plumbing-tools-c211/service-maintenance-c542/rothenberger-rp30-pressure-testing-pump-0-30-bar-61130-p2622"
+    },
+    {
+      "sku": "70027",
+      "name": "Телеск. труборез TUBE CUTTER 35, 6-35мм, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://www.kubaninstrument.ru/uploads/product/600-34950158638.jpg",
+      "scope": "exact",
+      "source": "https://www.kubaninstrument.ru/catalog/product/truborez-rothenberger-tube-cutter-35-pro-6-35mm-70027"
+    },
+    {
+      "sku": "71085",
+      "name": "Труборез INOX TUBE CUTTER 30, 1/8-1.1/8, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://werkzeugstore24.de/media/eb/29/a0/1731930932/4028_inox_tube_cutter_30pro_71085_p01_86d6ac40.jpg?ts=1751881560",
+      "scope": "exact",
+      "source": "https://werkzeugstore24.de/rothenberger-tube-cutter-30-pro-rohrabschneider-inox-3-30-mm-71085"
+    },
+    {
+      "sku": "11006",
+      "name": "Фаскосниматель: внутри и снаружи, 3 реж.кромки, пластм.корпус, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://static.rapidonline.com/catalogueimages/product/06/45/s06-4597p01wc.jpg",
+      "scope": "exact",
+      "source": "https://www.rapidonline.com/rothenberger-11006-deburrer-tool-for-copper-plastic-pipes-4-36-mm-06-4597"
+    },
+    {
+      "sku": "1500000237",
+      "name": "Фаскосниматель:внутри и снаружи,6-35,1/4-1.3/8 стальной корпус, шт",
+      "brand": "ROTHENBERGER",
+      "image": "https://static.rapidonline.com/catalogueimages/product/06/46/s06-4601p01wc.jpg",
+      "scope": "exact",
+      "source": "https://www.rapidonline.com/rothenberger-1500000237-countersink-6-35mm-for-copper-and-aluminium-pipes-06-4601"
+    },
+    {
+      "sku": "VTs.560.N.01",
+      "name": "Кран- букса для коллектора VTc.560.N, шт",
+      "brand": "VALTEC",
+      "image": "https://stl-nn.com/images/detailed/715/VTs.560.N.01_6.jpg",
+      "scope": "exact",
+      "source": "https://stl-nn.com/vodosnabgenie-i-otoplenie/kollektory-i-kollektornye-gruppy/kran-buksa-dlya-kollektora/"
+    },
+    {
+      "sku": "VT.501.S.06",
+      "name": "Воздухоотводчик VALTEC автомат. для рад. лев. 1\", шт",
+      "brand": "VALTEC",
+      "image": "https://cdn.vseinstrumenti.ru/images/goods/santehnicheskoe-oborudovanie/komplektuyuschie-i-rashodnye-materialy-dlya-santehniki/1571479/1200x800/156794285.jpg",
+      "scope": "exact",
+      "source": "https://www.vseinstrumenti.ru/product/vozduhootvodchik-valtec-dlya-radiatorov-avtomaticheskij-levyj-1-vt-501-s-06-1571479/"
+    },
+    {
+      "sku": "VT.088.0.R",
+      "name": "VT.88 Манометр для редуктора VT.088.N, шт",
+      "brand": "VALTEC",
+      "image": "https://cdn.vseinstrumenti.ru/images/goods/santehnicheskoe-oborudovanie/komplektuyuschie-i-rashodnye-materialy-dlya-santehniki/1577652/1000x1000/52751439.jpg",
+      "scope": "exact",
+      "source": "https://www.vseinstrumenti.ru/product/manometr-dlya-reduktora-valtec-vt-088-n-vt-088-0-r-1577652/"
+    },
+    {
+      "sku": "AKEY0407R",
+      "name": "Ключ для разъемн. соед. \"американка\" с трещеткой 1/2-11/4, шт",
+      "brand": "VALTEC",
+      "image": "https://cdn.vseinstrumenti.ru/images/goods/ruchnoj-instrument/gaechnye-klyuchi/1574621/1000x1000/52737244.jpg",
+      "scope": "exact",
+      "source": "https://www.vseinstrumenti.ru/product/klyuch-dlya-razemnyh-soedinenij-valtec-rbm-1-2-1-1-4-amerikanka-s-treschotkoj-akey0407r-1574621/"
+    },
+    {
+      "sku": "AKEY0407RA",
+      "name": "Ключ для разъемных соединений \"американка\" с универсальным адаптером под трещотку, шт",
+      "brand": "VALTEC",
+      "image": "https://www.vestatrade.ru/image/cache/catalog/product/valtek/new/AKEY0407RA_0-1000x1000.jpg",
+      "scope": "exact",
+      "source": "https://www.vestatrade.ru/instrument-2/instrument-valtec/kljuch-dlja-razemnyh-soedinenij-amerikanka-s-universalnym-adapterom-pod-treschotku/"
+    },
+    {
+      "sku": "BV.522.06",
+      "name": "VT.228 Кран шаровой угл.со сг. вн.-нар. 1\" MVI, шт",
+      "brand": "MVI",
+      "image": "https://gazmagnat.ru/image/cache/catalog/krany-sharovye-latun-folder/6/8/452140692-kran-sharovoj-latunnyj-uglovoj-mvi-du25-ru40-vn-amerikanka-babochka-sn-1000x1000.png",
+      "scope": "exact",
+      "source": "https://gazmagnat.ru/kran-sharovoj-latunnyj-uglovoj-mvi-du25-ru40-vn-amerikanka-babochka/"
+    },
+    {
+      "sku": "2169519",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (50 м), шт",
+      "brand": "TANGIT",
+      "image": "https://cdn.vseinstrumenti.ru/images/goods/santehnicheskoe-oborudovanie/inzhenernaya-santehnika/1527143/560x504/158300578.jpg",
+      "scope": "exact",
+      "source": "https://www.vseinstrumenti.ru/product/nit-dlya-germetizatsii-tangit-2169519-b0041867-1527143/"
+    },
+    {
+      "sku": "881800",
+      "name": "Смазка техническая 150 г (Ostendorf) - ЧЗ, шт",
+      "brand": "Ostendorf",
+      "image": "https://vodazone.ru/image/cache/catalog/photo/Ostendorf/881800-500x500.jpg",
+      "scope": "exact",
+      "source": "https://vodazone.ru/smazka-santehnicheskaya-ostendorf-150-gr"
+    },
+    {
+      "sku": "881810",
+      "name": "Смазка техническая 250 г (Ostendorf) - ЧЗ, шт",
+      "brand": "Ostendorf",
+      "image": "https://www.samplus.sk/products/miniatures/3958-mazivo.png",
+      "scope": "exact",
+      "source": "https://www.samplus.sk/montazne-mazivo-250-g-881810"
+    },
+    {
+      "sku": "881820",
+      "name": "Смазка техническая 500 г (Ostendorf) - ЧЗ, шт",
+      "brand": "Ostendorf",
+      "image": "https://cdn.vseinstrumenti.ru/images/goods/oborudovanie-dlya-avtoservisa-i-garazha/avtomobilnye-masla-i-smazki/1227025/1000x1000/58215722.jpg",
+      "scope": "exact",
+      "source": "https://www.vseinstrumenti.ru/product/santehnicheskaya-smazka-ostendorf-500-gramm-881820-1227025/"
+    },
+    {
+      "sku": "5.12300",
+      "name": "Переставные клещи VOLL Cobra с механизмом быстрой фиксации, L-12\" (300 мм), CrV, шт",
+      "brand": "VOLL",
+      "image": "https://voll.ru/upload/iblock/9b8/4uoe9qyykzvqxa9umchz9ql17946zuni/d2824542_f72e_11ee_b811_0050568d8c20_b46b07ca_3ba2_11f0_b81f_0050568d8c20.jpg",
+      "scope": "exact",
+      "source": "https://voll.ru/product/slesarno-montazhnyy-instrument/santekhnicheskiy-instrument/perestavnye-kleshchi-voll-cobra-s-mekhanizmom-bystroy-fiksatsii-l-12-300-mm-crv-5-12300/"
+    },
+    {
+      "sku": "2.10040",
+      "name": "Электрический клупп V-Matic  B1, набор 1/2\"-1.1/4\", шт",
+      "brand": "VOLL",
+      "image": "https://cdn.vseinstrumenti.ru/images/goods/stroitelnyj-instrument/kluppy-elektricheskie/1457769/560x504/52225510.jpg",
+      "scope": "exact",
+      "source": "https://www.vseinstrumenti.ru/product/elektricheskij-klupp-voll-v-matic-b1-nabor-1-2-1-1-4-2-10040-1457769/"
+    },
+    {
+      "sku": "OR.1809.04",
+      "name": "OR.1809 Трубка демпферная д/манометра 1/2\", шт",
+      "brand": "OFFICINE RIGAMONTI",
+      "image": "https://kranikoff.ru/uploads/thumbs/store/product/500x500_f666dfd4-6bca-11e3-83cf-e840f209ce95_4f4c9595-568d-11e7-a1f7-002590a68d6f.jpeg",
+      "scope": "exact",
+      "source": "https://kranikoff.ru/store/1066-trubka-dempfernaya-sifonnaya-mednaya-dlya-podklyucheniya-manometra-petlevaya-pryamaya-12-or1809.html"
+    },
+    {
+      "sku": "TCY-15.15.0.0.00.G",
+      "name": "Теплосчетчик ультразвуковой, без интерфейса, 1,5 м3/час (на подающий тр.), шт",
+      "brand": "VALTEC",
+      "image": "https://valtec.ru/image/goods/1000x1000/T%D0%A1Y-15/T%D0%A1Y-15_3.jpg",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/pribory_ucheta/teploschetchiki/teploschyotchik_ultrazvukovoj.html"
+    },
+    {
+      "sku": "503161",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (80м), шт",
+      "brand": "TANGIT",
+      "image": "https://media.decora.ee/catalog/product/cache/a9f7317a4d94acd7f797c8beddb2cde2/0/3/e/7/03e7d77b8895ee5dd2c6fc2d63947d958f916cd8_Decora_Tangit_Uni_Lock_Piping_Cord_80m_1200x1200px.jpg",
+      "scope": "series",
+      "source": "https://www.decora.ee/keermenoor-tangit-uni-lock-80m"
+    },
+    {
+      "sku": "K821",
+      "name": "Слив для унитаза гофрир. 110 мм 200-360мм (гладк. конец) K821, шт",
+      "brand": "АНИ",
+      "image": "https://cdn.pandashop.md/i/?i=%2Fi%2Fproducts%2F280%2F2804997.jpg",
+      "scope": "series",
+      "source": "https://www.pandashop.md/ru/product/gofra-dlja-unitaza-aniplast-k821-01115389/"
+    },
+    {
+      "sku": "K828",
+      "name": "Слив для унитаза гофрир. 110мм АНИ 225-520мм K828, шт",
+      "brand": "АНИ",
+      "image": "https://istochnik.com.ua/content/images/25/536x536l50nn0/82355577367105.jpg",
+      "scope": "series",
+      "source": "https://istochnik.com.ua/ru/hofra-dlia-unitazu-ani-plast-k828-230-530-mm/"
+    },
+    {
+      "sku": "K918",
+      "name": "Слив для унитаза гофрир. армир. вып. 110 (220-430) K918, шт",
+      "brand": "АНИ",
+      "image": "https://www.aniplast.ru/upload/resize_cache/iblock/668/1000_800_1/cfiq51wlxqnjbu9c3awbwoe0i6uzrtjd.png",
+      "scope": "series",
+      "source": "https://www.aniplast.ru/catalog/podklyuchenie-unitaza/soediniteli-dlya-unitaza-gibkie/udlinitel-gibk-dlya-unit-s-met-spiralyu-vyp-110-185-350mm-K918/"
+    },
+    {
+      "sku": "115725",
+      "name": "Переход редукционный  короткий  110/50 мм (Ostendorf), шт",
+      "brand": "Ostendorf",
+      "image": "https://optsantex.ru/upload/iblock/1c9/xgtfic37tunqt4al6ibpmja3o3wzd84v.jpg",
+      "scope": "exact",
+      "source": "https://optsantex.ru/catalog/truby-i-fitingi/kanalizatsionnye/vnutrennyaya-kanalizatsiya-ostendorf/mufty-i-perekhody/perekhod-kanalizatsionnyy-korotkiy-110kh50-ostendorf/"
+    },
+    {
+      "sku": "5.12175",
+      "name": "Переставные клещи VOLL Cobra с механизмом быстрой фиксации, L-7\" (175 мм), CrV, шт",
+      "brand": "VOLL",
+      "image": "https://voll-russia.ru/upload/iblock/dff/cxfstq0mc17335ae6x5n7m7h92ahxais.jpg",
+      "scope": "exact",
+      "source": "https://voll-russia.ru/catalog/trubnye-klyuchi-i-tiski/perestavnye-kleshchi-voll-cobra-175-mm-mekhanizmom-bystroy-fiksatsii/"
+    },
+    {
+      "sku": "7001",
+      "name": "Лен сантехнический UNIPAK UNIGARN в п/э упак 100гр., шт",
+      "brand": "UNIPAK",
+      "image": "https://ars.ua/media/catalog/product/5/f/5fdfd0b33616c39b7c7eb36c17579d94ed046c95_661644_lon_volokno_100gr_unigarn.jpg",
+      "scope": "exact",
+      "source": "https://ars.ua/ru/paklja-santehnichna-unipak-unigarn-1500010-kosichka-100-g.html"
+    },
+    {
+      "sku": "7002",
+      "name": "Лен сантехнический UNIPAK UNIGARN в п/э упак 200гр., шт",
+      "brand": "UNIPAK",
+      "image": "https://profimann.com.ua/images/thumbnails/500/500/detailed/49/unipakl-1500020.jpg",
+      "scope": "exact",
+      "source": "https://profimann.com.ua/uk/instrument-dlya-montazha/pakovochnye-santehnicheskie-materialy/len-santehnicheskiy-paklya-unipak-unigarn-200-g-kosichka-1500020/"
+    },
+    {
+      "sku": "7003",
+      "name": "Лен сантехнический UNIPAK UNIGARN в п/э упак 500гр, шт",
+      "brand": "UNIPAK",
+      "image": "https://rkcdn.ru/products/0ef4cb3e-f132-11ec-b732-005056013a69/main_big.jpg",
+      "scope": "exact",
+      "source": "https://b2b.rusklimat.com/catalog/product/lyen-santekhn-v-poliet-upak-500-g/"
+    },
+    {
+      "sku": "7009.-1",
+      "name": "Паста уплотнительная (шпаклевка)  UNIPAK 250г. - ЧЗ, шт",
+      "brand": "UNIPAK",
+      "image": "https://truber.com.ua/content/images/27/1800x1800l80mc0/73266417703071.jpeg",
+      "scope": "exact",
+      "source": "https://truber.com.ua/pasta-pakovochnaia-tiubyk-250g-unipak/"
+    },
+    {
+      "sku": "7008",
+      "name": "Паста уплотнительная (шпаклевка)  UNIPAK 360г. - Ч.З, шт",
+      "brand": "UNIPAK",
+      "image": "https://a.allegroimg.com/original/11cb4a/abb36a664ec89456355c4ea03952/PASTA-USZCZELNIAJACA-DO-GWINTOW-USZCZELNIACZ-360g-INSTALACJE-WODY-PITNEJ-CO",
+      "scope": "exact",
+      "source": "https://allegro.pl/oferta/pasta-uszczelniajaca-do-gwintow-uszczelniacz-360g-instalacje-wody-pitnej-co-13662107689"
+    },
+    {
+      "sku": "00-00000057",
+      "name": "Рулон ТИЛИТ СУПЕР толщ. 10мм, 20м2 , шт",
+      "brand": "ТИЛИТ",
+      "image": "https://zavodlit.ru/upload/iblock/405/ybiohtp7iksg87g3ju3zvtn2feo1l7q0.png",
+      "scope": "series",
+      "source": "https://zavodlit.ru/product/teploizolyacia/otoplenie-i-vodosnabzhenie/izolyatsiya-dlya-trub-bolshogo-diametra/"
+    },
+    {
+      "sku": "240325422",
+      "name": "ТИЛИТ теплоизоляция 22 красный (13мм) Супер ПРОТЕКТ (временно не изготавливается), м",
+      "brand": "ТИЛИТ",
+      "image": "https://zavodlit.ru/upload/iblock/57a/jnk75wct5o0nk1nr895mt9o1j2d044qc.png",
+      "scope": "series",
+      "source": "https://zavodlit.ru/product/teploizolyacia/otoplenie-i-vodosnabzhenie/izolyatsiya-dlya-trub-v-sistemakh-otopleniya-vodosnabzheniya-i-kanalizatsii/trubnaya-teploizolyatsiya-tilit-super-protekt/"
+    },
+    {
+      "sku": "240308040",
+      "name": "Лента демпферная Тилит Базис толщ. 8 мм, шир. 100 мм, дл. 25 п.м, шт",
+      "brand": "ТИЛИТ",
+      "image": "https://zavodlit.ru/upload/iblock/17d/pumbrdlll34m2blx1lg862zr4cdouyff.png",
+      "scope": "series",
+      "source": "https://zavodlit.ru/product/teploizolyacia/sistemy-plavayushchiy-i-teplyy-pol/lenta-dempfernaya-tilit-bazis/"
+    },
+    {
+      "sku": "N-EG-65-20",
+      "name": "Теплоноситель NIXIEGEL -65С 20 кг на основе этиленгликоля - ЧЗ, шт",
+      "brand": "NIXIEGEL",
+      "image": "https://www.stm66.ru/upload/webp/resize_cache/iblock/47d/kohw9z14j1r3qh3163prlt7o1tr6svz5/508_508_0/teplonositel-antifriz-nixiegel-65-20kg-z9623_1.webp",
+      "scope": "exact",
+      "source": "https://www.stm66.ru/p/teplonositel-antifriz-nixiegel-65-20kg-z9623/"
+    },
+    {
+      "sku": "N-EG-65-50",
+      "name": "Теплоноситель NIXIEGEL -65С 50 кг на основе этиленгликоля - ЧЗ, шт",
+      "brand": "NIXIEGEL",
+      "image": "https://dn.ru/storage/images/dixis/img-antifriz-dixis-65-big.jpg",
+      "scope": "exact",
+      "source": "https://dn.ru/otopitelnoe-oborudovanie/teplonositeli-antifrizy/dixis/etilenglikol/50kg-65"
+    },
+    {
+      "sku": "ZPR0003020",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (20 кг.) (пропиленгликоль) - ЧЗ, шт",
+      "brand": "ГОЛЬФСТРИМ",
+      "image": "https://www.remont3000.ru/upload/resize_cache/webp/resize_cache/iblock/a2b/220_220_1/vi6qgxucuxyr686o4ba1bytgyf2zoo0y.webp",
+      "scope": "exact",
+      "source": "https://www.remont3000.ru/catalog/antifriz_dlya_sistem_otopleniya/golfstrim_elita_30_antifriz_dlya_sistem_otopleniya_20kg/"
+    },
+    {
+      "sku": "ZPR0003020",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (20 кг.) (пропиленгликоль), шт",
+      "brand": "ГОЛЬФСТРИМ",
+      "image": "https://www.remont3000.ru/upload/resize_cache/webp/resize_cache/iblock/a2b/220_220_1/vi6qgxucuxyr686o4ba1bytgyf2zoo0y.webp",
+      "scope": "exact",
+      "source": "https://www.remont3000.ru/catalog/antifriz_dlya_sistem_otopleniya/golfstrim_elita_30_antifriz_dlya_sistem_otopleniya_20kg/"
+    },
+    {
+      "sku": "ZPR00030.-3",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (50 кг.)  (пропиленгликоль) - ЧЗ, шт",
+      "brand": "ГОЛЬФСТРИМ",
+      "image": "https://www.remont3000.ru/upload/resize_cache/webp/resize_cache/iblock/af6/220_220_1/lg8x9f5c9xc3nlx0qkg9869j5zyxy28j.webp",
+      "scope": "exact",
+      "source": "https://www.remont3000.ru/catalog/antifriz_dlya_sistem_otopleniya/golfstrim_elita_30_antifriz_dlya_sistem_otopleniya_50kg/"
+    },
+    {
+      "sku": "ZPR00030.-3",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (50 кг.)  (пропиленгликоль), шт",
+      "brand": "ГОЛЬФСТРИМ",
+      "image": "https://www.remont3000.ru/upload/resize_cache/webp/resize_cache/iblock/af6/220_220_1/lg8x9f5c9xc3nlx0qkg9869j5zyxy28j.webp",
+      "scope": "exact",
+      "source": "https://www.remont3000.ru/catalog/antifriz_dlya_sistem_otopleniya/golfstrim_elita_30_antifriz_dlya_sistem_otopleniya_50kg/"
+    },
+    {
+      "sku": "12-0007",
+      "name": "Трос канализационный пружинно-навитой d 9 мм.(утолщенный) L=2,5м, шт",
+      "brand": "СУПРИМПЛАСТ",
+      "image": "https://www.supremeplast.ru/upload/iblock/e65/xb3qmwu6ge1c58luye9zolkhbut39cfo/tros_kanalizatsionnyy_pruzhinno_navitoy_d_9_mm_utolshchennyy_l_2_5_m.png",
+      "scope": "exact",
+      "source": "https://www.supremeplast.ru/produktsiya/katalog-tovarov/trosy_kanalizatsionnye_pruzhinno_navitye/tros_kanalizatsionnyy_pruzhinno_navitoy_d_9_mm_utolshchennyy_l_2_5_m/"
+    },
+    {
+      "sku": "12-0008",
+      "name": "Трос канализационный пружинно-навитой d 9 мм.(утолщенный) L=3.5м, шт",
+      "brand": "СУПРИМПЛАСТ",
+      "image": "https://www.supremeplast.ru/upload/iblock/8bf/qs2274v2lzzzob8wwp1ymdagdrychn3z/tros_kanalizatsionnyy_pruzhinno_navitoy_d_9_mm_utolshchennyy_l_3_5_m.png",
+      "scope": "exact",
+      "source": "https://www.supremeplast.ru/produktsiya/katalog-tovarov/trosy_kanalizatsionnye_pruzhinno_navitye/tros_kanalizatsionnyy_pruzhinno_navitoy_d_9_mm_utolshchennyy_l_3_5_m/"
+    },
+    {
+      "sku": "2169520",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (100м), шт",
+      "brand": "TANGIT",
+      "image": "https://santehgrad.ru/images/product_images/thumbnail_images/nit__tangit_uni_lok__dlya_germetizaczii_rez_byi__100m_.jpg",
+      "scope": "exact",
+      "source": "https://santehgrad.ru/nit-dlya-germetizacii-rezbi.html"
+    },
+    {
+      "sku": "1287280",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (160м), шт",
+      "brand": "TANGIT",
+      "image": "https://santehgrad.ru/images/product_images/thumbnail_images/nit__tangit_uni_lok__dlya_germetizaczii_rez_byi__160m_.PNG",
+      "scope": "exact",
+      "source": "https://santehgrad.ru/nit-dlya-germetizacii-rezbi.html"
+    },
+    {
+      "sku": "OR.0232.020",
+      "name": "Регулятор давления порш. Ду20 Ру16 м/м Рн1-5,5 OR.0232.20, шт",
+      "brand": "OFFICINE RIGAMONTI",
+      "image": "https://images.prom.ua/6814821331_w640_h640_regulyator-tisku-officine.jpg",
+      "scope": "exact",
+      "source": "https://cklpro.com.ua/ua/p2739468215-regulyator-tisku-officine.html"
+    },
+    {
+      "sku": "OR.0232.015",
+      "name": "Регулятор давления порш. Ду15 Ру16 м/м Рн1-5,5 OR.0232.15, шт",
+      "brand": "OFFICINE RIGAMONTI",
+      "image": "https://rolfis.com.ua/userfiles/shop/large/6635_reduktor-davleniya-officine-rigamon.jpeg",
+      "scope": "exact",
+      "source": "https://rolfis.com.ua/shop/raskhodnye-materialy-i-komplektuyuschie/komplektuyuschie/reduktory-davleniya/reduktor-davleniya-officine-rigamonti-sabo-pn16.html"
+    }
+  ],
+  "discrepancies": [
+    {
+      "sku": "793039",
+      "note": "В прайсе 20 м; один из поставщиков указывает 50 м с этим артикулом. Оставлено без фото."
+    },
+    {
+      "sku": "K821, K828, K918",
+      "note": "Размеры старых позиций отличаются от актуальных карточек; фото модели, указано расхождение в подписи."
+    },
+    {
+      "sku": "TCY-15.15.0.0.00.G",
+      "note": "Подтверждена серия, не индивидуальное изображение исполнения."
+    }
+  ]
+}
