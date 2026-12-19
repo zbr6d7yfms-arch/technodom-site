@@ -1,0 +1,1184 @@
+{
+  "checked_on": "2026-12-20",
+  "note": "Уточнение бренда по артикулам, названиям или идентифицируемым сериям; исходные цены, названия, артикулы и категории сохранены. Фото с официальной страницы, указана область применимости.",
+  "items": [
+    {
+      "sku": "ПМ/25",
+      "name": "Муфта противопожарная ПМ 25 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ПМ/32",
+      "name": "Муфта противопожарная ПМ 32 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ПМ/40",
+      "name": "Муфта противопожарная ПМ 40 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ПМ/50",
+      "name": "Муфта противопожарная ПМ 50 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ПМ/65",
+      "name": "Муфта противопожарная ПМ 65 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ПМ/80",
+      "name": "Муфта противопожарная ПМ 80 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ПМ/100",
+      "name": "Муфта противопожарная ПМ110 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ПМ/160",
+      "name": "Муфта противопожарная ПМ160 (Рубеж), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РУБЕЖ",
+      "source": "https://www.vnishpool.ru/protivopozharnoe-oborudovanie/mufta-protivopozharnaya/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "11443",
+      "name": "Труба фанВК110х125,бел,W1218, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://domklimat24.ru/truba-bel-fanovaya-120-w1218-rtp-45/",
+      "match": "sku"
+    },
+    {
+      "sku": "39121",
+      "name": "ТройникВК ПП 50/32х45,сер,S, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://dn.ru/storage/certificates/rtp/fitingi/ps-fason-vn-kanaliz.pdf#page=16",
+      "match": "sku"
+    },
+    {
+      "sku": "39122",
+      "name": "ТройникВК ПП 50/32х87,сер,S, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://dn.ru/storage/certificates/rtp/fitingi/ps-fason-vn-kanaliz.pdf#page=16",
+      "match": "sku"
+    },
+    {
+      "sku": "39125",
+      "name": "ТройникВК ПП110/32х45,сер,S, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://dn.ru/storage/certificates/rtp/fitingi/ps-fason-vn-kanaliz.pdf#page=16",
+      "match": "sku"
+    },
+    {
+      "sku": "39126",
+      "name": "ТройникВК ПП110/40х45,сер,S, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://dn.ru/storage/certificates/rtp/fitingi/ps-fason-vn-kanaliz.pdf#page=16",
+      "match": "sku"
+    },
+    {
+      "sku": "39124",
+      "name": "ТройникВК ПП110/40х87,сер,S, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://dn.ru/storage/certificates/rtp/fitingi/ps-fason-vn-kanaliz.pdf#page=16",
+      "match": "sku"
+    },
+    {
+      "sku": "61153",
+      "name": "Замазка сантехническая PlastiFix 250 грамм, банка, шт",
+      "category": "15. Расходные материалы",
+      "brand": "СантехМастер",
+      "source": "https://www.teplodvor.ru/truby-fitingi/raskhodnye-materialy/santehmastergel/zamazki-plastifix.html",
+      "match": "sku"
+    },
+    {
+      "sku": "61154",
+      "name": "Замазка сантехническая PlastiFix 50 грамм, блистер, шт",
+      "category": "15. Расходные материалы",
+      "brand": "СантехМастер",
+      "source": "https://www.teplodvor.ru/truby-fitingi/raskhodnye-materialy/santehmastergel/zamazki-plastifix.html",
+      "match": "sku"
+    },
+    {
+      "sku": "N-EG-65-10",
+      "name": "Теплоноситель NIXIEGEL -65С 10 кг на основе этиленгликоля - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "NIXIEGEL",
+      "source": "https://www.termoclub.ru/catalog/teplonositel/na-osnove-etilenglikolya/teplonositel-nixiegel--65s-30-kg-na-osnove-etilenglikolya.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "N-EG-65-20",
+      "name": "Теплоноситель NIXIEGEL -65С 20 кг на основе этиленгликоля - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "NIXIEGEL",
+      "source": "https://www.termoclub.ru/catalog/teplonositel/na-osnove-etilenglikolya/teplonositel-nixiegel--65s-30-kg-na-osnove-etilenglikolya.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "N-EG-65-30",
+      "name": "Теплоноситель NIXIEGEL -65С 30 кг на основе этиленгликоля - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "NIXIEGEL",
+      "source": "https://www.termoclub.ru/catalog/teplonositel/na-osnove-etilenglikolya/teplonositel-nixiegel--65s-30-kg-na-osnove-etilenglikolya.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "N-EG-65-50",
+      "name": "Теплоноситель NIXIEGEL -65С 50 кг на основе этиленгликоля - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "NIXIEGEL",
+      "source": "https://www.termoclub.ru/catalog/teplonositel/na-osnove-etilenglikolya/teplonositel-nixiegel--65s-30-kg-na-osnove-etilenglikolya.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR000610",
+      "name": "Теплоноситель Гольфстрим - 65 (10 кг.) (этиленгликоль), шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://antifreeze.ru/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR000610",
+      "name": "Теплоноситель Гольфстрим - 65 (10 кг.) (этиленгликоль) - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://antifreeze.ru/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR000600.-2",
+      "name": "Теплоноситель Гольфстрим - 65 (20 кг.) (этиленгликоль), шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://antifreeze.ru/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR000600.-2",
+      "name": "Теплоноситель Гольфстрим - 65 (20 кг.) (этиленгликоль) - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://antifreeze.ru/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR000650",
+      "name": "Теплоноситель Гольфстрим - 65 (50 кг.) (этиленгликоль), шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://antifreeze.ru/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR000650",
+      "name": "Теплоноситель Гольфстрим - 65 (50 кг.) (этиленгликоль) - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://antifreeze.ru/",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR0003010",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (10 кг.) (пропиленгликоль), шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://www.antifreeze.ru/elita.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR0003010",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (10 кг.) (пропиленгликоль) - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://www.antifreeze.ru/elita.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR0003020",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (20 кг.) (пропиленгликоль) - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://www.antifreeze.ru/elita.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR00030.-3",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (50 кг.)  (пропиленгликоль) - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://www.antifreeze.ru/elita.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR0003020",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (20 кг.) (пропиленгликоль), шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://www.antifreeze.ru/elita.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "ZPR00030.-3",
+      "name": "Теплоноситель Гольфстрим Элита - 30 (50 кг.)  (пропиленгликоль), шт",
+      "category": "15. Расходные материалы",
+      "brand": "ГОЛЬФСТРИМ",
+      "source": "https://www.antifreeze.ru/elita.html",
+      "match": "explicit_brand_and_series"
+    },
+    {
+      "sku": "7512.-2",
+      "name": "Кран шаровый REGULA под сварку  DN20 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7512.-3",
+      "name": "Кран шаровый REGULA под сварку  DN25 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7512.-1",
+      "name": "Кран шаровый REGULA под сварку  DN32 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7513",
+      "name": "Кран шаровый REGULA под сварку  DN40 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7514",
+      "name": "Кран шаровый REGULA под сварку  DN50 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7515",
+      "name": "Кран шаровый REGULA под сварку  DN65 PN25, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7516",
+      "name": "Кран шаровый REGULA под сварку  DN80 PN25, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7517",
+      "name": "Кран шаровый REGULA под сварку DN100/80 PN25, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7518",
+      "name": "Кран шаровый REGULA под сварку DN125/100 PN25, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7519",
+      "name": "Кран шаровый REGULA под сварку DN150/125 PN25, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7520",
+      "name": "Кран шаровый REGULA под сварку DN200/150 PN25, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf#page=7",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7414",
+      "name": "Кран шаровый REGULA фланцевый   DN20 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7415",
+      "name": "Кран шаровый REGULA фланцевый   DN25 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7419.-1",
+      "name": "Кран шаровый REGULA фланцевый   DN32 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7418",
+      "name": "Кран шаровый REGULA фланцевый   DN40 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7417",
+      "name": "Кран шаровый REGULA фланцевый   DN50 PN40, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7415.-1",
+      "name": "Кран шаровый REGULA фланцевый   DN65 PN16, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7420",
+      "name": "Кран шаровый REGULA фланцевый   DN80 PN16, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7416",
+      "name": "Кран шаровый REGULA фланцевый  DN100/80 PN16, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7419",
+      "name": "Кран шаровый REGULA фланцевый  DN100/80 PN25, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7420.-1",
+      "name": "Кран шаровый REGULA фланцевый  DN125/100 PN16 комплектно с редуктором, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7421",
+      "name": "Кран шаровый REGULA фланцевый  DN150/125 PN16 комплектно с редуктором, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "7422",
+      "name": "Кран шаровый REGULA фланцевый  DN150/125 PN25 комплектно с редуктором, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "LD",
+      "source": "https://dn.ru/storage/pasport/ld/katalog_reguliruyushchiye_sharovyye_krany_ld_regula.pdf",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "ВН-4-106-32",
+      "name": "ВИНТОВОЙ насос ? 102 mm (4 дюйма) 370 Ватт эл.кабель 25 метров ВН-4-106-32 Напор=106м Расход=1,9м3/ч, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://waterhim.ru/vintovye-nasosy-jemix",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "ВН-4-106-45",
+      "name": "ВИНТОВОЙ насос ? 102 mm (4 дюйма) 550 Ватт эл.кабель 30 метров ВН-4-106-45 Напор=106м Расход=2,7м3/ч, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://waterhim.ru/vintovye-nasosy-jemix",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "ВН-3-70-29",
+      "name": "ВИНТОВОЙ насос ? 76  mm (3 дюйма) 370 Ватт эл. кабель 20 метров ВН-3-70-29 Напор=70м Расход=1,7м3/ч, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://waterhim.ru/vintovye-nasosy-jemix",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "ВН-3-90-32",
+      "name": "ВИНТОВОЙ насос ? 76  mm (3 дюйма) 550 Ватт эл. кабель 25 метров ВН-3-90-32 Напор=90м Расход=1,9м3/ч, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://waterhim.ru/vintovye-nasosy-jemix",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "ВН-3-110-32",
+      "name": "ВИНТОВОЙ насос ? 76  mm (3 дюйма) 750 Ватт эл.кабель 30 метров ВН-3-110-32 Напор=110м Расход=1,9м3/ч, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://waterhim.ru/vintovye-nasosy-jemix",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "FESTOCK-750",
+      "name": "Насос ФЕКАЛЬНЫЙ для тяжелых условий работы FESTOCK-750, Напор=13м Расход=330л/мин  СЕРИЯ СТАНДАРТ , шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://santexcentr.ru/brendy/katalog_jemix.pdf#page=17",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "SUPERCUT-1800",
+      "name": "Насос ФЕКАЛЬНЫЙ с режущим НОЖОМ типа ГРИНДЕР, Напор=16 м Расход=415л/мин SUPERCUT-1800, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://santexcentr.ru/brendy/katalog_jemix.pdf#page=17",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "SUPERCUT-2200",
+      "name": "Насос ФЕКАЛЬНЫЙ с режущим НОЖОМ типа ГРИНДЕР, Напор=19,5м Расход=600л/мин SUPERCUT-2200, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://santexcentr.ru/brendy/katalog_jemix.pdf#page=17",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "CUT-1100",
+      "name": "Насос ФЕКАЛЬНЫЙ со стандартным режущим НОЖОМ CUT-1100, Напор=8м Расход=265л/мин, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://santexcentr.ru/brendy/katalog_jemix.pdf#page=17",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "CUT-1500",
+      "name": "Насос ФЕКАЛЬНЫЙ со стандартным режущим НОЖОМ CUT-1500, Напор=15м Расход=415 л/мин , шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://santexcentr.ru/brendy/katalog_jemix.pdf#page=17",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "TBC3-5 WAYS",
+      "name": "Переходник латунный для насосной станции (вес 165 грамм) TBC3-5 WAYS, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://sanriks.ru/catalog/otopitelnoe_i_nasosnoe_oborudovanie/nasosy_i_nasosnoe_oborudovanie/aksessuary_dlya_nasosov/troynik_jemix_tbc3_5ways_dlya_nasosnoy_stantsii/",
+      "match": "sku"
+    },
+    {
+      "sku": "XPD-2-1  РДМ-5",
+      "name": "Реле давления XPD-2-1, Аналог РДМ-5 ВР (1,4-2,8 bar, класс IP-54) Внутренняя Резьба (МАМА) , шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://jemix.ru/images/A5Jemix.pdf#page=12",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "XPD-2-3W",
+      "name": "Реле давления XPD-2-3W,  (1,4-2,8 bar, класс IP-54) (МАМА) , шт",
+      "category": "19. НАСОСЫ",
+      "brand": "JEMIX",
+      "source": "https://jemix.ru/images/A5Jemix.pdf#page=12",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "55321001",
+      "name": "Соединение резьбовое трубное комплект G 1 55321001, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "Shinhoo",
+      "source": "https://fwater.ru/upload/iblock/ac0/43owm2by8kwlay7rqzu8pnxh06zmk2dz/SHINHOO.-TSIRKULYATSIONNYE-NASOSY-C-MOKRYM-ROTOROM.pdf#page=29",
+      "match": "sku"
+    },
+    {
+      "sku": "55321002",
+      "name": "Соединение резьбовое трубное комплект G 11/2 55321002, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "Shinhoo",
+      "source": "https://fwater.ru/upload/iblock/ac0/43owm2by8kwlay7rqzu8pnxh06zmk2dz/SHINHOO.-TSIRKULYATSIONNYE-NASOSY-C-MOKRYM-ROTOROM.pdf#page=29",
+      "match": "sku"
+    },
+    {
+      "sku": "55321003",
+      "name": "Соединение резьбовое трубное комплект G 2 55321003, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "Shinhoo",
+      "source": "https://fwater.ru/upload/iblock/ac0/43owm2by8kwlay7rqzu8pnxh06zmk2dz/SHINHOO.-TSIRKULYATSIONNYE-NASOSY-C-MOKRYM-ROTOROM.pdf#page=29",
+      "match": "sku"
+    },
+    {
+      "sku": "76511001",
+      "name": "Установка насосная канализационная CITILIFT TRIO 76511001, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "VANDJORD",
+      "source": "https://vandjord.com/upload/iblock/2a3/pdtb87ewyb7riahru2v0tg14tnqdmzil/%D0%9D%D0%90%D0%A1%D0%9E%D0%A1%D0%AB%20%D0%98%20%D0%A3%D0%A1%D0%A2%D0%90%D0%9D%D0%9E%D0%92%D0%9A%D0%98%20%D0%94%D0%9B%D0%AF%20%D0%94%D0%A0%D0%95%D0%9D%D0%90%D0%96%D0%90%20%D0%98%20%D0%9A%D0%90%D0%9D%D0%90%D0%9B%D0%98%D0%97%D0%90%D0%A6%D0%98%D0%98%20SG%2C%20VSL%2C%20VSV%2C%20APV%2C%20VDS%2C%20CITILIFT%2C%20PROLIFT%2C%20VSL-T.pdf#page=163",
+      "match": "sku"
+    },
+    {
+      "sku": "9008",
+      "name": "Выключатель поплавковый универсальный с проводом 3х1,0 мм2, L=1,0 м., шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://boiler-gas.ru/content/Docs/catalog-jeelex-2019.pdf#page=7",
+      "match": "sku"
+    },
+    {
+      "sku": "7014",
+      "name": "Гидроаккумулятор 14 Г  (горизонтальный для хол.в) Джилекс, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://et-energy.ru/inzhenernaya-santekhnika/9176-inzhenernaya-santekhnika-dzhileks",
+      "match": "sku"
+    },
+    {
+      "sku": "7151",
+      "name": "Гидроаккумулятор 150 В (для хол.в) Джилекс, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://et-energy.ru/inzhenernaya-santekhnika/9176-inzhenernaya-santekhnika-dzhileks",
+      "match": "sku"
+    },
+    {
+      "sku": "9813",
+      "name": "Комплект для всасывания \"УЖ\" 25-7,5, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/manuals/shlangi-i-komplekty-dlya-vsasyvaniya-uzh.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "9814",
+      "name": "Комплект для всасывания \"УЖ\" 32-7,5, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/manuals/shlangi-i-komplekty-dlya-vsasyvaniya-uzh.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "1518",
+      "name": "Насос вибрационный \"Малыш\" шнур питания 10 м., шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ЛИВГИДРОМАШ",
+      "source": "https://sanriks.ru/news/novinki_ot_kompanii_dzhileks__klapan_slivnoy/",
+      "match": "sku"
+    },
+    {
+      "sku": "1519",
+      "name": "Насос вибрационный \"Малыш\" шнур питания 15 м., шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ЛИВГИДРОМАШ",
+      "source": "https://sanriks.ru/news/novinki_ot_kompanii_dzhileks__klapan_slivnoy/",
+      "match": "sku"
+    },
+    {
+      "sku": "1520",
+      "name": "Насос вибрационный \"Малыш\" шнур питания 25 м., шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ЛИВГИДРОМАШ",
+      "source": "https://sanriks.ru/news/novinki_ot_kompanii_dzhileks__klapan_slivnoy/",
+      "match": "sku"
+    },
+    {
+      "sku": "8500",
+      "name": "Насос вибрационный КАЧАН 20/60-10м, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=24",
+      "match": "sku"
+    },
+    {
+      "sku": "8502",
+      "name": "Насос вибрационный КАЧАН 20/60-25м, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=24",
+      "match": "sku"
+    },
+    {
+      "sku": "8503",
+      "name": "Насос вибрационный КАЧАН 20/60-40м, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=24",
+      "match": "sku"
+    },
+    {
+      "sku": "3001",
+      "name": "Насос поверхностный Джилекс Джамбо 60/35 П, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=42",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3000",
+      "name": "Насос поверхностный Джилекс Джамбо 60/35 Ч, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=42",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3701",
+      "name": "Насос поверхностный Джилекс Джамбо 70/50 П, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=42",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3700",
+      "name": "Насос поверхностный Джилекс Джамбо 70/50 Ч, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=42",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "4022",
+      "name": "Насос-автомат Джамбо 60/35 Н-24 Джилекс, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://santehgrad.ru/nasosnie-stancii-dzileks.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "4752",
+      "name": "Насос-автомат Джамбо 70/50 Н-50 Джилекс, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://santehgrad.ru/nasosnie-stancii-dzileks.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "4721",
+      "name": "Насос-автомат Джамбо 70/50 П-24 Джилекс, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://santehgrad.ru/nasosnie-stancii-dzileks.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "4751",
+      "name": "Насос-автомат Джамбо 70/50 П-50 Джилекс, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://santehgrad.ru/nasosnie-stancii-dzileks.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "4001",
+      "name": "Насос-автомат Джилекс Джамбо 70/50 П-К \"Комфорт\", шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.ru/catalog/poverhnostnye-nasosy-avtomaty-dzhambo-komfort/",
+      "match": "model_and_name"
+    },
+    {
+      "sku": "6100",
+      "name": "Оголовок скважинный ОСАБ 130-140/32 (Антивандальный), шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=75",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "6002",
+      "name": "Оголовок скважинный ОСП – 110-130/25 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=75",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "6003",
+      "name": "Оголовок скважинный ОСП – 110-130/32 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=75",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "6004",
+      "name": "Оголовок скважинный ОСП – 130-140/32 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=75",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "6005",
+      "name": "Оголовок скважинный ОСП – 130-140/40 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/showcase/catalog.pdf#page=75",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "6015",
+      "name": "Оголовок скважинный ОСПБ – 110-130/25 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://boiler-gas.ru/content/Docs/catalog-jeelex-2021-3.pdf#page=6",
+      "match": "sku"
+    },
+    {
+      "sku": "6016",
+      "name": "Оголовок скважинный ОСПБ – 110-130/32 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://boiler-gas.ru/content/Docs/catalog-jeelex-2021-3.pdf#page=6",
+      "match": "sku"
+    },
+    {
+      "sku": "6017",
+      "name": "Оголовок скважинный ОСПБ – 110-140/32 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://boiler-gas.ru/content/Docs/catalog-jeelex-2021-3.pdf#page=6",
+      "match": "sku"
+    },
+    {
+      "sku": "6019",
+      "name": "Оголовок скважинный ОСПБ – 140-160/32 «Джилекс», шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://boiler-gas.ru/content/Docs/catalog-jeelex-2021-3.pdf#page=6",
+      "match": "sku"
+    },
+    {
+      "sku": "9002",
+      "name": "Реле давления РДМ-5  1,0-5,5бар, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://optsantex.ru/catalog/nasosy/nasosnoe-oborudovanie-dzhileks/",
+      "match": "sku"
+    },
+    {
+      "sku": "9114",
+      "name": "Удлинитель шланга «УДАВ» 32х32, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/manuals/shlangi-udliniteli-fitingi-udav.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "9115",
+      "name": "Удлинитель шланга «УДАВ» 40х40, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/manuals/shlangi-udliniteli-fitingi-udav.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "9110",
+      "name": "Шланг «УДАВ» 32 х 1?\" М (20м), шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/manuals/shlangi-udliniteli-fitingi-udav.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "9111",
+      "name": "Шланг «УДАВ» 40 х 1?\" М (20м), шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.nt-rt.ru/images/manuals/shlangi-udliniteli-fitingi-udav.pdf#page=3",
+      "match": "sku"
+    },
+    {
+      "sku": "OR.1807.04",
+      "name": "OR.1807 Кран трехходовой для подкл. манометра 1/2\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://www.komfortika.vestatrade.ru/kontrolno-izmeritelnye-pribory/",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1809.04",
+      "name": "OR.1809 Трубка демпферная д/манометра 1/2\", шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://www.komfortika.vestatrade.ru/kontrolno-izmeritelnye-pribory/",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.04",
+      "name": "OR.1831  Клапан предохр.регул. 1-16бар  1/2\" вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.05",
+      "name": "OR.1831  Клапан предохр.регул. 1-16бар  3/4\" вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.06",
+      "name": "OR.1831 Клапан предохр.регул. 1-16бар  1\"  вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.08",
+      "name": "OR.1831 Клапан предохр.регул. 1-16бар  11/2\" вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.07",
+      "name": "OR.1831 Клапан предохр.регул. 1-16бар  11/4\" вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.09",
+      "name": "OR.1831 Клапан предохр.регул. 1-16бар  2\" вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.10",
+      "name": "OR.1831 Клапан предохр.регул. 1-16бар  21/2\" вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.1831.11",
+      "name": "OR.1831 Клапан предохр.регул. 1-16бар  3\" вн. р., шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gaz-t.ru/catalog/35475/?oid=35480",
+      "match": "sku_and_series"
+    },
+    {
+      "sku": "OR.0233.115",
+      "name": "Регулятор давл порш Ду15 Ру25 м/м Рн1-5,5 OR 0233.115, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "sku"
+    },
+    {
+      "sku": "OR.0233.120",
+      "name": "Регулятор давл порш Ду20 Ру25 м/м Рн1-5,5 OR 0233.120, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "sku"
+    },
+    {
+      "sku": "OR.0233.125",
+      "name": "Регулятор давл порш Ду25 Ру25 м/м Рн1-5,5 OR 0233.125, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "sku"
+    },
+    {
+      "sku": "OR.0233.133",
+      "name": "Регулятор давл порш Ду32 Ру25 м/м Рн1-5,5 OR 0233.133, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "sku"
+    },
+    {
+      "sku": "OR.0233.142",
+      "name": "Регулятор давл порш Ду40 Ру25 м/м Рн1-5,5 OR 0233.142, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "sku"
+    },
+    {
+      "sku": "OR.0232.015",
+      "name": "Регулятор давления порш. Ду15 Ру16 м/м Рн1-5,5 OR.0232.15, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://stoking.ru/catalog/regulyatory-davleniya/reduktory-davleniya-redukciofficine-rigamonti-or",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "OR.0232.020",
+      "name": "Регулятор давления порш. Ду20 Ру16 м/м Рн1-5,5 OR.0232.20, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://stoking.ru/catalog/regulyatory-davleniya/reduktory-davleniya-redukciofficine-rigamonti-or",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "OR.233.N.07",
+      "name": "Редуктор давления поршневой PN25, от 1 до 5,5 бара, 1 1/4\", никель (аналог VT.086.NH.07), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "OR.233.N.06",
+      "name": "Редуктор давления поршневой PN25, от 1 до 5,5 бара, 1\", никель (аналог VT.086.NH.06), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "OR.233.N.08",
+      "name": "Редуктор давления поршневой PN25, от 1 до 5,5 бара, облегченный, 1 1/2\", (аналог VT.086.NH.08), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "OR.233.N.09",
+      "name": "Редуктор давления поршневой PN25, от 1 до 5,5 бара, облегченный, 2\", никель (аналог VT.086.NH.09), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://dn.ru/storage/certificates/or/or-regulator-0233-teh-info.pdf#page=1",
+      "match": "model_dimensions"
+    },
+    {
+      "sku": "OR.502.020",
+      "name": "OR.502  Автомат. воздухоотводчик VALMAT  3/4\" никель, шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "OFFICINE RIGAMONTI",
+      "source": "https://gremir.ru/filtry/vozduhootvodchiki/vozduhootvodchik-avtomaticheskiy-latunnyy-du-20-3-4-ru-10-nr-nar-pryamoy-or-502/",
+      "match": "sku"
+    },
+    {
+      "sku": "16111",
+      "name": "зажимная муфта внутр. \"Стандарт+\" 1.1/2\" (Дн 47,9 - 51,5), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16109",
+      "name": "зажимная муфта внутр. \"Стандарт+\" 1\" (Дн 31,4 - 34,2), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16107",
+      "name": "зажимная муфта внутр. \"Стандарт+\" 1/2\" (Дн 19,7 - 21,8), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16114",
+      "name": "зажимная муфта внутр. \"Стандарт+\" 2\" (57); Ду 50; Дн 56,4-58,0, шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16112",
+      "name": "зажимная муфта внутр. \"Стандарт+\" 2\" (Дн 59,7 - 63,6), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16108",
+      "name": "зажимная муфта внутр. \"Стандарт+\" 3/4\" (Дн 24,6 - 27,3), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16105",
+      "name": "зажимная муфта наруж. \"Стандарт+\" 1.1/2\" (Дн 47,9 - 51,5), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16104",
+      "name": "зажимная муфта наруж. \"Стандарт+\" 1.1/4\" (Дн 40,0 - 42,9), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16103",
+      "name": "зажимная муфта наруж. \"Стандарт+\" 1\" (Дн 31,4 - 34,2), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16101",
+      "name": "зажимная муфта наруж. \"Стандарт+\" 1/2\" (Дн 19,7 - 21,8), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16113",
+      "name": "зажимная муфта наруж. \"Стандарт+\" 2\" (57); Ду 50; Дн 56,4-58,0, шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16106",
+      "name": "зажимная муфта наруж. \"Стандарт+\" 2\" (Дн 59,7 - 63,6), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "16102",
+      "name": "зажимная муфта наруж. \"Стандарт+\" 3/4\" (Дн 24,6 - 27,3), шт",
+      "category": "22. Соединительные эл-ты GEBO (Польша)",
+      "brand": "САНСФЕРА",
+      "source": "https://manaro.ru/category/fitingi-obzhimnye-stalnye-sansfera-standart-/",
+      "match": "sku_and_name"
+    }
+  ],
+  "discrepancies": [
+    [
+      "6017",
+      "Каталог Джилекс: ОСПБ 130–140/32; в исходном названии 110–140/32. Не изменено."
+    ],
+    [
+      "XPD-2-3W",
+      "В каталоге Jemix и исходном наименовании есть расхождение параметров выключения/резьбы. Уточнить перед заказом."
+    ],
+    [
+      "OR.1831",
+      "В источниках различается диапазон настройки, 1–12 и 1–16 бар; исходное название не изменено."
+    ],
+    [
+      "OR.0233.142",
+      "Каталог производителя: 1½″; в исходном названии Ду40. Сохранено исходное."
+    ],
+    [
+      "7517/7416/7419",
+      "Для REGULA маркировка номинала и внутреннего прохода в отдельных каталогах различается; не изменяли размеры."
+    ],
+    [
+      "16101–16114",
+      "САНСФЕРА, серия Стандарт+, подтверждено каталогом с артикулами; находятся в разделе с названием GEBO. Категорию не меняли; подтверждены фотографии по артикулам на странице поставщика, но ранее сохранённые локальные фотографии серии оставлены, чтобы не ухудшать доступность."
+    ],
+    [
+      "ПМ/100",
+      "Исходный внутренний код ПМ/100, название ПМ110. Не меняли ни код, ни название."
+    ],
+    [
+      "3001",
+      "В каталоге две позиции с одинаковым SKU. Производитель указан только для насоса Джамбо; корпус фильтра не изменён."
+    ]
+  ],
+  "photos": [
+    {
+      "sku": "VT.LR.M4.0",
+      "name": "Счетч имп.-регистр беспр LoRAWAN (4 сч. кан. + 4 авар кан., автоном. питание, внутр. Ант., IP20), шт",
+      "image": "https://valtec.ru/image/goods/400x400/VT.LR.M/VT.LR.M_0.jpg?6b26f6f3585b8",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/sistemy_dispetcherizacii/schetchiki_impulsov/schetchik_impulsov_besprovodnoj_lorawan.html"
+    },
+    {
+      "sku": "VT.EPL202.0.220",
+      "name": "Пресс-инструмент электрический VALTEC EPL202 (без насадок) в пластиковом ящике, шт",
+      "image": "https://valtec.ru/image/goods/400x400/VT.EPL202.0/VT.EPL202.0_8.jpg?6b26f6f421cc9",
+      "scope": "exact",
+      "source": "https://valtec.ru/catalog/sistemy_truboprovodov_iz_nerzhavejushhej_stali/press_instrument_inox/press_instrument_elektricheskij_valtec_epl202.html"
+    }
+  ]
+}
