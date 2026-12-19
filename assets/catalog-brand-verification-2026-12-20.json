@@ -1,0 +1,471 @@
+{
+  "checked_on": "2026-12-20",
+  "note": "Уточнение бренда по артикулам и идентифицируемым моделям. Цены, названия, параметры и состав исходных товаров не менялись.",
+  "items": [
+    {
+      "sku": "R.3202-tfr-900020",
+      "name": "Труба PN20 (GF)  ?90 х 12,30, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://www.teremonline.ru/product/r-3202-tfr-900020-kalde-d-90kh12-3-pn-20-truba-polipropilenovaya-armirovannaya-steklovolokno-tsvet-b/"
+    },
+    {
+      "sku": "R.3202-tfr-110020",
+      "name": "Труба PN20 (GF) ?110 х 15,10, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://www.fwater.ru/catalog/truby_i_shlangi/truba_polipropilenovaya/kalde/truba_polipropilenovaya_kalde_d_110kh15_1_pn_20_armirovannaya_belaya/"
+    },
+    {
+      "sku": "R.3202-tox-250000",
+      "name": "Труба PN25 (Al) Oxi-Supperpipe  ?25 (?\") х 4.2, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://www.fwater.ru/catalog/truby_i_shlangi/truba_polipropilenovaya/kalde/truba_polipropilenovaya_kalde_d_25x4_2_pn_25_armirovannaya_alyuminiem_belaya/"
+    },
+    {
+      "sku": "R.3202-tox-320000",
+      "name": "Труба PN25 (Al) Oxi-Supperpipe  ?32 (1\") х 5.4, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://comtermo.ru/products/truba-polipropilenovaya-armirovannaya-alyuminiem-kalde-32x5-4-pn25-tmax-70-c-shtanga-4m-rossiya-327507/"
+    },
+    {
+      "sku": "R.3202-tox-400000",
+      "name": "Труба PN25 (Al) Oxi-Supperpipe  ?40 (1?\") х 6.7, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://www.fwater.ru/catalog/truby_i_shlangi/truba_polipropilenovaya/kalde/truba_polipropilenovaya_kalde_d_40kh6_7_pn_25_armirovannaya_alyuminiem_belaya/"
+    },
+    {
+      "sku": "R.3202-tox-500000",
+      "name": "Труба PN25 (Al) Oxi-Supperpipe  ?50 (1?\") х 8.3, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://www.fwater.ru/catalog/truby_i_shlangi/truba_polipropilenovaya/kalde/truba_polipropilenovaya_kalde_d_50kh8_3_pn_25_armirovannaya_alyuminiem_belaya/"
+    },
+    {
+      "sku": "R.3202-tox-630000",
+      "name": "Труба PN25 (Al) Oxi-Supperpipe  ?63 (2\") х 10.5, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://www.fwater.ru/catalog/truby_i_shlangi/truba_polipropilenovaya/kalde/truba_polipropilenovaya_kalde_d_63kh10_5_pn_25_armirovannaya_alyuminiem_belaya/"
+    },
+    {
+      "sku": "R.3202-tfr-900000",
+      "name": "Труба PN25 (GF)  ?90 х 15.5, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://www.fwater.ru/catalog/truby_i_shlangi/truba_polipropilenovaya/kalde/truba_polipropilenovaya_kalde_d_90kh15_pn_25_armirovannaya_belaya/"
+    },
+    {
+      "sku": "R.3202-tfr-110000",
+      "name": "Труба PN25 (GF) ?110 х 18,3, шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "KALDE",
+      "source": "https://evitec.ru/truby-dlya-vody-i-otopleniya/truby-dlya-vody-i-otopleniya-polipropilenovye-truby/kalde-truba-polipropilenovaya-110-h-18-3-mm-pn-25-armirovannaya-steklovolokno"
+    },
+    {
+      "sku": "ЭдЭБ00120",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX H 15 O (pro) (над раковиной), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://www.teremonline.ru/product/thermex-111003-thermex-h-15-o-pro/"
+    },
+    {
+      "sku": "151124",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX IF 50 V (pro) Wi-FI нерж., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://www.teplograd.ru/catalog/serie/jelektricheskie_vodonagrevateli/thermex_if_50_v_pro_wi_fi"
+    },
+    {
+      "sku": "ЭдЭБ01019",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX TitaniumHeat 50 V Slim, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://therm-russia.ru/product/nakopitelnyj-vodonagrevatel-thermex-titaniumheat-50-v-slim/"
+    },
+    {
+      "sku": "121004",
+      "name": "Водонагреватель электрический аккумуляционный EDISSON ER 100 V, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "EDISSON",
+      "source": "https://petrovich.ru/product/1005665/"
+    },
+    {
+      "sku": "121003",
+      "name": "Водонагреватель электрический аккумуляционный EDISSON ER 80 V, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "EDISSON",
+      "source": "https://thermex.by/edisson-all/edisson-cumulative-water-heaters/seriya-es-er/edisson-er-80-v"
+    },
+    {
+      "sku": "116001",
+      "name": "Водонагреватель электрический аккумуляционный Garanterm ER  50 V, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "GARANTERM",
+      "source": "https://www.santehnica.ru/catalog/vodonagrevateli/garanterm/"
+    },
+    {
+      "sku": "116002",
+      "name": "Водонагреватель электрический аккумуляционный Garanterm ER  80 V, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "GARANTERM",
+      "source": "https://www.santehnica.ru/product/195750.html"
+    },
+    {
+      "sku": "116003",
+      "name": "Водонагреватель электрический аккумуляционный Garanterm ER 100 V, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "GARANTERM",
+      "source": "https://www.santehnica.ru/catalog/vodonagrevateli/garanterm/"
+    },
+    {
+      "sku": "2202211",
+      "name": "Котел электрический Arderia E12 (12 кВт), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://mkt87.ru/catalog/kotlyi-elektricheskie/-arderia/"
+    },
+    {
+      "sku": "2202212",
+      "name": "Котел электрический Arderia E16 (16 кВт), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://mkt87.ru/catalog/kotlyi-elektricheskie/-arderia/"
+    },
+    {
+      "sku": "2202213",
+      "name": "Котел электрический Arderia E20 (20 кВт), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://mkt87.ru/catalog/kotlyi-elektricheskie/-arderia/"
+    },
+    {
+      "sku": "2202214",
+      "name": "Котел электрический Arderia E24 (24 кВт), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://mkt87.ru/catalog/kotlyi-elektricheskie/-arderia/"
+    },
+    {
+      "sku": "2202208",
+      "name": "Котел электрический Arderia E4 (4 кВт), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://mkt87.ru/catalog/kotlyi-elektricheskie/-arderia/"
+    },
+    {
+      "sku": "2202209",
+      "name": "Котел электрический Arderia E6 (6 кВт), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://mkt87.ru/catalog/kotlyi-elektricheskie/-arderia/"
+    },
+    {
+      "sku": "GA0U0YU00RU",
+      "name": "Котел электрич. однофазный одноконтурный HAIER 6кВт 220В Voltron 1.06.220, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "HAIER",
+      "source": "https://www.c-o-k.ru/library/catalogs/haier/37653/137459.pdf#page=37"
+    },
+    {
+      "sku": "GA0U0ZU00RU",
+      "name": "Котел электрич. однофазный одноконтурный HAIER 8кВт 220В Voltron 1.08.220, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "HAIER",
+      "source": "https://www.c-o-k.ru/library/catalogs/haier/37653/137459.pdf#page=37"
+    },
+    {
+      "sku": "GA0U0XU00RU",
+      "name": "Котел электрич. трёхфазный одноконтурный HAIER 10кВт 380В Voltron 1.10.380, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "HAIER",
+      "source": "https://www.c-o-k.ru/library/catalogs/haier/37653/137459.pdf#page=37"
+    },
+    {
+      "sku": "GA0U0WU00RU",
+      "name": "Котел электрич. трёхфазный одноконтурный HAIER 12кВт 380В Voltron 1.12.380, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "HAIER",
+      "source": "https://www.c-o-k.ru/library/catalogs/haier/37653/137459.pdf#page=37"
+    },
+    {
+      "sku": "GE0Q6LE0CRU",
+      "name": "Термостат комнатный Haier Ecoheat RT-i, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "HAIER",
+      "source": "https://haierproff.ru/heaters/catalog/gas_boilers/eliteline/GE0Q6HE0CRU/"
+    },
+    {
+      "sku": "21013117",
+      "name": "Клапан трехходовой ARDERIA 3/4” с электроприводом, комплект NEW (Датчик ГВС в комплекте), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://kermi-fko.ru/arderia-21013117.aspx"
+    },
+    {
+      "sku": "2601244",
+      "name": "Комплект коаксиального дымохода ARDERIA D60/100  \"АНТИЛЕД\", универсальный, 1,0м, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://arderia-russia.ru/product/komplekt-koaksialnogo-dymohoda-arderia-d60-100-antiled-universalnyj-1-0m/"
+    },
+    {
+      "sku": "2201354",
+      "name": "Котел газовый настенный Arderia D14 (14 кВт), v3, 2 - контур., закр., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://dev.duim.ru/upload/iblock/e04/catalog_new_products_25082023.pdf#page=4"
+    },
+    {
+      "sku": "2201356",
+      "name": "Котел газовый настенный Arderia D18 (18 кВт), v3, 2 - контур., закр., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://dev.duim.ru/upload/iblock/e04/catalog_new_products_25082023.pdf#page=4"
+    },
+    {
+      "sku": "2201357",
+      "name": "Котел газовый настенный Arderia D24 (24 кВт), v3, 2 - контур., закр., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://dev.duim.ru/upload/iblock/e04/catalog_new_products_25082023.pdf#page=4"
+    },
+    {
+      "sku": "2201358",
+      "name": "Котел газовый настенный Arderia D28 (28 кВт), v3, 2 - контур., закр., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://www.c-o-k.ru/library/instructions/arderia/kondensacionnye-kotly/43955/150360.pdf#page=3"
+    },
+    {
+      "sku": "2201359",
+      "name": "Котел газовый настенный Arderia D32 (32 кВт), v3, 2 - контур., закр., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://dev.duim.ru/upload/iblock/e04/catalog_new_products_25082023.pdf#page=4"
+    },
+    {
+      "sku": "2201360",
+      "name": "Котел газовый настенный Arderia D40 (40 кВт), v3, 2 - контур., закр., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://www.c-o-k.ru/library/instructions/arderia/kondensacionnye-kotly/43955/150360.pdf#page=3"
+    },
+    {
+      "sku": "2201375",
+      "name": "Котел газовый настенный Arderia SB24 (24 кВт), v3, 1 - контур., закр. (С 3ёх ходовым), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://tavago.ru/kotly-otopleniya/gazovye-kotly-otopleniya/nastennye-gazovye-odnokonturnye-kotly/arderia/nastennyy-gazovyy-odnokonturnyy-kotel-otopleniya-arderia-s-32-kit-sb.html"
+    },
+    {
+      "sku": "2201376",
+      "name": "Котел газовый настенный Arderia SB28 (28 кВт), v3, 1 - контур., закр. (С 3ёх ходовым), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://tavago.ru/kotly-otopleniya/gazovye-kotly-otopleniya/nastennye-gazovye-odnokonturnye-kotly/arderia/nastennyy-gazovyy-odnokonturnyy-kotel-otopleniya-arderia-s-32-kit-sb.html"
+    },
+    {
+      "sku": "2201377",
+      "name": "Котел газовый настенный Arderia SB32 (32 кВт), v3, 1 - контур., закр. (С 3ёх ходовым), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://tavago.ru/kotly-otopleniya/gazovye-kotly-otopleniya/nastennye-gazovye-odnokonturnye-kotly/arderia/nastennyy-gazovyy-odnokonturnyy-kotel-otopleniya-arderia-s-32-kit-sb.html"
+    },
+    {
+      "sku": "2201378",
+      "name": "Котел газовый настенный Arderia SB40 (40 кВт), v3, 1 - контур., закр. (С 3ёх ходовым), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ARDERIA",
+      "source": "https://tavago.ru/kotly-otopleniya/gazovye-kotly-otopleniya/nastennye-gazovye-odnokonturnye-kotly/arderia/nastennyy-gazovyy-odnokonturnyy-kotel-otopleniya-arderia-s-32-kit-sb.html"
+    },
+    {
+      "sku": "ML00005454",
+      "name": "GSM/Wi-Fi контроллер на DIN-рейку, 3 универсальных выхода Zont H-1V.02, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00005890",
+      "name": "WiFi/GSM-термостат ZONT H-1V на DIN-рейку new, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00005144",
+      "name": "Датчик температуры и влажности комнатный МЛ-779 RS-485, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML8569",
+      "name": "Датчик температуры комнатный DS18S20, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00005143",
+      "name": "Датчик температуры комнатный МЛ-778 RS-485, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00004837",
+      "name": "Датчик температуры уличный цифровой МЛ-771 (DS), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00003614",
+      "name": "Датчик температуры уличный/теплоносителя DS18В20 проводной, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00004479",
+      "name": "Отопительный GSM / Wi-Fi контроллер ZONT SMART 2.0, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00005886",
+      "name": "Отопительный WiFi/GSM контроллер ZONT SMART new, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00004486",
+      "name": "Погодозависимый автоматический GSM / Wi-Fi регулятор ZONT Climatic 1.3, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML14053",
+      "name": "Радиодатчик протечки воды ZONT МЛ-712 (868 МГц), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00004439",
+      "name": "Радиодатчик температуры и влажности ZONT МЛ-745 (868 МГц), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00004741",
+      "name": "Радиомодуль ZONT МЛ-590 (868 МГц), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00004436",
+      "name": "Радиотермодатчик комнатный ZONT МЛ-740 (868 МГц), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML13866",
+      "name": "Радиотермодатчик уличный ZONT МЛ-711 (868 МГц), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00005842",
+      "name": "Универсальная плата цифровых шин для ZONT Climatic, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00006086",
+      "name": "Универсальный GSM / Etherrnet контроллер ZONT H2000+ PRO.V2, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00006584",
+      "name": "Универсальный GSM / Wi-Fi / Etherrnet контроллер ZONT H1000+ Pro.V2, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ML00005557",
+      "name": "Универсальный GSM / Wi-Fi контроллер ZONT H700+ Pro, шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://ssl.zont-russia.ru/zont-ml00005557/"
+    },
+    {
+      "sku": "ML00005505",
+      "name": "Универсальный адаптер цифровых шин (DIN), шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "ZONT",
+      "source": "https://www.tvp-electro.ru/wp-content/uploads/2023/08/prays_tvp-electronics-_18.03.2026.pdf#page=1"
+    },
+    {
+      "sku": "ЭдЭБ00583",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX IRP 200 V (combi) нерж., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://www.santech.ru/catalog/508/518/i50453/v160072/"
+    },
+    {
+      "sku": "151221",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX Nixen 150 F combi  (косвенного нагрева) нерж., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://www.thermex.ru/upload/catalog-thermex-2024.pdf#page=144"
+    },
+    {
+      "sku": "151222",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX Nixen 200 F combi  (косвенного нагрева) нерж., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://www.thermex.ru/upload/catalog-thermex-2024.pdf#page=144"
+    },
+    {
+      "sku": "151223",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX Nixen 250 F combi  (косвенного нагрева) нерж., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://www.thermex.ru/upload/catalog-thermex-2024.pdf#page=144"
+    },
+    {
+      "sku": "151224",
+      "name": "Водонагреватель аккумуляционный электрический THERMEX Nixen 300 F combi  (косвенного нагрева) нерж., шт",
+      "category": "23. Водонагреватели электрические",
+      "brand": "THERMEX",
+      "source": "https://www.thermex.ru/upload/catalog-thermex-2024.pdf#page=144"
+    }
+  ],
+  "discrepancies": [
+    {
+      "sku": "R.3202-tfr-900000",
+      "note": "Расхождение толщины стенки между исходным названием и источником; оставлено исходное название."
+    },
+    {
+      "sku": "VT.3011.0.0",
+      "note": "Официальная карточка указывает диапазон 20–62 °C, исходное название 20–70 °C; диапазон в исходном названии не изменён."
+    }
+  ]
+}
