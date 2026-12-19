@@ -1,0 +1,944 @@
+{
+  "checked_on": "2026-12-20",
+  "note": "Уточнение марки и изображений; источники, точные фото и фото серий с обозначением применимости. Цены, названия, артикулы и категории не менялись.",
+  "items": [
+    {
+      "sku": "70989",
+      "name": "Ножницы для ПП трубы FIT до 63мм (70989), шт",
+      "category": "01. Полипропиленовые трубы и фитинги",
+      "brand": "FIT",
+      "source": "https://www.fit-instrument.ru/catalog/handtool/7000100/catalog-view-70989.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "AKEY0407",
+      "name": "Ключ для разъемн. соед. \"американка\" 1/2-1 1/4, шт",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "brand": "VALTEC",
+      "source": "https://tdsayany.ru/catalogue/cat/prochiy-instrument/",
+      "match": "sku_and_distributor_brand"
+    },
+    {
+      "sku": "AKEY0407R",
+      "name": "Ключ для разъемн. соед. \"американка\" с трещеткой 1/2-11/4, шт",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "brand": "VALTEC",
+      "source": "https://tdsayany.ru/catalogue/cat/prochiy-instrument/",
+      "match": "sku_and_distributor_brand"
+    },
+    {
+      "sku": "AKEY0407RF",
+      "name": "Ключ для разъемных соединений \"американка\" с трещоткой RF 1/2-1 1/4, шт",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "brand": "VALTEC",
+      "source": "https://tdsayany.ru/catalogue/cat/prochiy-instrument/",
+      "match": "sku_and_distributor_brand"
+    },
+    {
+      "sku": "AKEY0407RA",
+      "name": "Ключ для разъемных соединений \"американка\" с универсальным адаптером под трещотку, шт",
+      "category": "02. Металлопластиковые трубы и фитинги",
+      "brand": "VALTEC",
+      "source": "https://tdsayany.ru/catalogue/cat/prochiy-instrument/",
+      "match": "sku_and_distributor_brand"
+    },
+    {
+      "sku": "11450",
+      "name": "Труба фанВК110х22,бел,W2220, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://www.vseinstrumenti.ru/product/fanovaya-truba-rtp-w-2220-110-mm-22-5-gradusov-11450-1282210/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "11445",
+      "name": "Труба фанВК110х250,бел,W1220, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://yunimag.ru/goods/7758178-truba-fanovaya-vk-110h250-ani-w1220-bel-rtp-11445.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "11454",
+      "name": "Труба фанВК110х45,бел,W4220, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://www.vseinstrumenti.ru/product/fanovaya-truba-rtp-w-4220-110-mm-45-gradusov-11454-1282216/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "11458",
+      "name": "Труба фанВК110х90,бел,W9220, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://www.vseinstrumenti.ru/product/fanovaya-truba-rtp-w-9220-110-mm-90-gradusov-11458-1282202/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "36319",
+      "name": "Редукция эксцВК ПП110/125,сер,S, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://www.rtp.ru/upload/katalog.pdf#page=56",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "33511",
+      "name": "Сифон д/нап унитВК ПП110/315,сер,G, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://rtp.ru/product/sifon-d-nap-unitvk-pp110-135-ser-g/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23160527",
+      "name": "W S-Xtream Переход на раструб трубы ПВХ 200/200, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://ost-m.ru/upload/Katalogi%20postavshikov/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD%20%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pdf#page=15",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23154107",
+      "name": "W X-Stream Отвод 150x45, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://www.c-o-k.ru/library/catalogs/egoplast/30770/111211.pdf#page=62",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23154117",
+      "name": "W X-Stream Отвод 150x90, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://www.c-o-k.ru/library/catalogs/egoplast/30770/111211.pdf#page=62",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23160107",
+      "name": "W X-Stream Отвод 200x45, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://www.c-o-k.ru/library/catalogs/egoplast/30770/111211.pdf#page=62",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23160117",
+      "name": "W X-Stream Отвод 200x90, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://www.c-o-k.ru/library/catalogs/egoplast/30770/111211.pdf#page=62",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23154517",
+      "name": "W X-Stream Переход на гладкий конец ПВХ 150x160, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://ost-m.ru/upload/Katalogi%20postavshikov/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD%20%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pdf#page=15",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23154157",
+      "name": "W X-Stream Тройник равнопроходной 150x150x45, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://ost-m.ru/upload/Katalogi%20postavshikov/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD%20%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pdf#page=13",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23154147",
+      "name": "W X-Stream Тройник равнопроходной 150x150x90, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://ost-m.ru/upload/Katalogi%20postavshikov/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD%20%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pdf#page=13",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "23160157",
+      "name": "W X-Stream Тройник равнопроходной 200х200х45, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "WAVIN",
+      "source": "https://ost-m.ru/upload/Katalogi%20postavshikov/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD/%D0%92%D0%B0%D0%B2%D0%B8%D0%BD%20%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.pdf#page=13",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "11657",
+      "name": "Отвод НК 160х67, П, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "РТП",
+      "source": "https://www.rtp.ru/upload/katalog.pdf#page=63",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "1VN136R219_0202",
+      "name": "Вантуз конический белый, диаметр 136мм, ручка пластмассовая h=219мм, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/upload/iblock/33f/20kalq62m6sc6kckowcojo9otfsc00ev/Prai_s-po-kategoriyam-OOO-SUPRIMPLAST-_na-vsyu-produktsiyu_-tseny-na-17.01-2025-_-kopiya-2.pdf#page=12",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "1VN136R319_0202",
+      "name": "Вантуз конический белый, диаметр 136мм, ручка пластмассовая h=319мм, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/upload/iblock/33f/20kalq62m6sc6kckowcojo9otfsc00ev/Prai_s-po-kategoriyam-OOO-SUPRIMPLAST-_na-vsyu-produktsiyu_-tseny-na-17.01-2025-_-kopiya-2.pdf#page=12",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "1VN136R319_0101",
+      "name": "Вантуз конический черный, диаметр 136 мм, ручка пластмассовая h=319мм, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/upload/iblock/33f/20kalq62m6sc6kckowcojo9otfsc00ev/Prai_s-po-kategoriyam-OOO-SUPRIMPLAST-_na-vsyu-produktsiyu_-tseny-na-17.01-2025-_-kopiya-2.pdf#page=12",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "1VN172R319_0202",
+      "name": "Вантуз-Гигант конический белый, диаметр 172 мм, ручка пластмассовая h=319мм, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/upload/iblock/33f/20kalq62m6sc6kckowcojo9otfsc00ev/Prai_s-po-kategoriyam-OOO-SUPRIMPLAST-_na-vsyu-produktsiyu_-tseny-na-17.01-2025-_-kopiya-2.pdf#page=12",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "1VN172R319_0101",
+      "name": "Вантуз-Гигант конический черный, диаметр 172 мм, ручка пластмассовая h=319мм, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/upload/iblock/33f/20kalq62m6sc6kckowcojo9otfsc00ev/Prai_s-po-kategoriyam-OOO-SUPRIMPLAST-_na-vsyu-produktsiyu_-tseny-na-17.01-2025-_-kopiya-2.pdf#page=12",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "12-0004",
+      "name": "Трос канализационный пружинно-навитой d 6 мм. L= 3м, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/produktsiya/katalog-tovarov/trosy_kanalizatsionnye_pruzhinno_navitye/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "12-0007",
+      "name": "Трос канализационный пружинно-навитой d 9 мм.(утолщенный) L=2,5м, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/produktsiya/katalog-tovarov/trosy_kanalizatsionnye_pruzhinno_navitye/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "12-0008",
+      "name": "Трос канализационный пружинно-навитой d 9 мм.(утолщенный) L=3.5м, шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "СУПРИМПЛАСТ",
+      "source": "https://www.supremeplast.ru/produktsiya/katalog-tovarov/trosy_kanalizatsionnye_pruzhinno_navitye/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "Я00000000014413",
+      "name": "трос с/т 10м*9мм FIT (74360), шт",
+      "category": "03. Канализационные трубы и фитинги",
+      "brand": "FIT",
+      "source": "https://www.vseinstrumenti.ru/product/santehnicheskij-tros-dlya-chistki-trub-fit-it-10-m-x-9-0-mm-74360-785401/",
+      "match": "manufacturer_sku_in_name"
+    },
+    {
+      "sku": "TENRAD.NKAV",
+      "name": "Ключ для воздухоотводчика ручного, шт",
+      "category": "04. Радиаторы  и комплектующие",
+      "brand": "TENRAD",
+      "source": "https://valtec.ru/document/technical/Passport-TENRAD.pdf?69b2578fd8752=#page=3",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "VTs.560.N.01",
+      "name": "Кран- букса для коллектора VTc.560.N, шт",
+      "category": "07. Коллекторные системы",
+      "brand": "VALTEC",
+      "source": "https://stl-nn.com/vodosnabgenie-i-otoplenie/kollektory-i-kollektornye-gruppy/kran-buksa-dlya-kollektora/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "FT.187.05",
+      "name": "FT.187 Фильтр  пластиковый (без эл-та) 3/4 \", шт",
+      "category": "08. Фильтры",
+      "brand": "International Drops",
+      "source": "https://valtec.ru/document/TechCat_2024_compressed.pdf#page=324",
+      "match": "model_series_and_size"
+    },
+    {
+      "sku": "FT.187.06",
+      "name": "FT.187 Фильтр пластиковый ( без эл-та) 1 \", шт",
+      "category": "08. Фильтры",
+      "brand": "International Drops",
+      "source": "https://valtec.ru/document/TechCat_2024_compressed.pdf#page=324",
+      "match": "model_series_and_size"
+    },
+    {
+      "sku": "FT.187.07",
+      "name": "FT.187 Фильтр пластиковый ( без эл-та) 1 1/4\", шт",
+      "category": "08. Фильтры",
+      "brand": "International Drops",
+      "source": "https://valtec.ru/document/TechCat_2024_compressed.pdf#page=324",
+      "match": "model_series_and_size"
+    },
+    {
+      "sku": "FT.188",
+      "name": "FT.188 Фильтр эл-т нитяной 10\", шт",
+      "category": "08. Фильтры",
+      "brand": "International Drops",
+      "source": "https://valtec.ru/document/TechCat_2024_compressed.pdf#page=324",
+      "match": "model_series_and_size"
+    },
+    {
+      "sku": "FT.189",
+      "name": "FT.189 Фильтрующий элемент нейлоновый, шт",
+      "category": "08. Фильтры",
+      "brand": "International Drops",
+      "source": "https://valtec.ru/document/TechCat_2024_compressed.pdf#page=324",
+      "match": "model_series_and_size"
+    },
+    {
+      "sku": "R.194",
+      "name": "R.194 Ключ для пласт.фильтра, шт",
+      "category": "08. Фильтры",
+      "brand": "International Drops",
+      "source": "https://tavago.ru/filtry-i-sistemy-ochistki-vody/magistralnye-kartridzhnye-filtry-dlya-vody/kartridzhi-dlya-filtrov/international-drops/klyuch-dlya-filtra-international-drops-plastikovogo.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "8019",
+      "name": "Корпус из нержавеющей стали 10BB (HSH-10BB 1\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://petrovich.ru/product/887455/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3011",
+      "name": "Корпус непрозрачный 10BB (HTC-10BB 1 \"B\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://tdelektrica.ru/brands/gidrotek/",
+      "match": "sku_and_model"
+    },
+    {
+      "sku": "3003",
+      "name": "Корпус непрозрачный 10SL 1/2\" для холодной воды (HTC-10SL 1/2\" \"W\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://tdelektrica.ru/brands/gidrotek/",
+      "match": "sku_and_model"
+    },
+    {
+      "sku": "3004",
+      "name": "Корпус непрозрачный 10SL 3/4\" для холодной воды (HTC-10SL 3/4\" \"W\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://tdelektrica.ru/brands/gidrotek/",
+      "match": "sku_and_model"
+    },
+    {
+      "sku": "3012",
+      "name": "Корпус непрозрачный 20BB (HTC-20BB 1 \"B\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://tdelektrica.ru/brands/gidrotek/",
+      "match": "sku_and_model"
+    },
+    {
+      "sku": "3013",
+      "name": "Корпус прозрачный 10BB (HTC-10BB 1 \"С\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://akvalink.ru/catalog/inzhenernaya-santekhnika/filtry/filtry-magistralnye_1/filtry-magistralnye/korpus-gidrotek-10-big-blue-prozrachnyy-10bb-htc-10bb-1-s-3013%40",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3001",
+      "name": "Корпус прозрачный 10SL 1/2\" для холодной воды (HTC-10SL 1/2\" \"C\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://tdelektrica.ru/brands/gidrotek/",
+      "match": "sku_and_model"
+    },
+    {
+      "sku": "3002",
+      "name": "Корпус прозрачный 10SL 3/4\" для холодной воды (HTC-10SL 3/4\" \"С\"), шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://tdelektrica.ru/brands/gidrotek/",
+      "match": "sku_and_model"
+    },
+    {
+      "sku": "3103",
+      "name": "Прокладка верхняя для HTC-10BB, HTC-20BB, шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://akvalink.ru/catalog/inzhenernaya-santekhnika/filtry/komplektuyushchie-dlya-filtrov/gidrotek/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3101",
+      "name": "Прокладка верхняя для HTC-10SL, шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://akvalink.ru/catalog/inzhenernaya-santekhnika/filtry/komplektuyushchie-dlya-filtrov/gidrotek/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3104",
+      "name": "Прокладка нижняя для HTC-10BB, HTC-20BB, шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://akvalink.ru/catalog/inzhenernaya-santekhnika/filtry/komplektuyushchie-dlya-filtrov/gidrotek/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "3102",
+      "name": "Прокладка нижняя для HTC-10SL, шт",
+      "category": "08. Фильтры",
+      "brand": "ГИДРОТЕК",
+      "source": "https://akvalink.ru/catalog/inzhenernaya-santekhnika/filtry/komplektuyushchie-dlya-filtrov/gidrotek/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "TCY-15.15.0.0.00.G",
+      "name": "Теплосчетчик ультразвуковой, без интерфейса, 1,5 м3/час (на подающий тр.), шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69e28eb3b290e=#page=125",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "SAHM.05",
+      "name": "Адаптер для подкл. датчика темп., 5,0/5,2 мм, шт",
+      "category": "12. Счетчики воды",
+      "brand": "VALTEC",
+      "source": "https://inrusstrade.ru/system/files/4388/Valtec_07.06.2022.pdf#page=8",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "СВ15",
+      "name": "Водосчетчик МЕТЕР СВ-15 (Китай) со штуцерами  (с к-том штуцеров), шт",
+      "category": "12. Счетчики воды",
+      "brand": "МЕТЕР",
+      "source": "https://meter.ru/product/meter-sv-15-110-mm-s-kmch",
+      "match": "explicit_brand_and_model"
+    },
+    {
+      "sku": "СВ110-004",
+      "name": "Счетчик воды универсальный ЭКО НОМ-СВ-15  110мм  (с к-том штуцеров и обр.клапаном), шт",
+      "category": "12. Счетчики воды",
+      "brand": "ЭКО НОМ",
+      "source": "https://petrovich.ru/product/752858/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "999ME089",
+      "name": "Мембрана (проходная) для баков 100  с   горловиной   диаметром 89 мм (для синих баков), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "WESTER",
+      "source": "https://revitech.ru/upload/uf/16c/quhlr7i1lhcy0frm72qvq0fz1r7aoxco/WESTER-AKVATEK-2025.pdf#page=8",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "999ME055",
+      "name": "Мембрана для баков 35, 50 с горловиной диаметром 89 мм (универсальн.), шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "WESTER",
+      "source": "https://revitech.ru/upload/uf/16c/quhlr7i1lhcy0frm72qvq0fz1r7aoxco/WESTER-AKVATEK-2025.pdf#page=8",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "821000",
+      "name": "CM.ERE Бак расшир.  1000л. 8бар для отопления  КРАСНЫЙ, шт",
+      "category": "13. Баки расширительные и емкости",
+      "brand": "CIMM",
+      "source": "https://www.teplograd.ru/catalog/serie/rasshiritelnye_baki/cimm_ere_ce_1000",
+      "match": "series_and_nominal_size"
+    },
+    {
+      "sku": "61056",
+      "name": "Уплотнительная нить Sprint 100м бокс, блистер, шт",
+      "category": "15. Расходные материалы",
+      "brand": "СантехМастер",
+      "source": "https://tdsayany.ru/catalogue/cat/uplotnitelnaya-nit/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "61057",
+      "name": "Уплотнительная нить Sprint 160м бокс, блистер, шт",
+      "category": "15. Расходные материалы",
+      "brand": "СантехМастер",
+      "source": "https://tdsayany.ru/catalogue/cat/uplotnitelnaya-nit/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "2169520",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (100м), шт",
+      "category": "15. Расходные материалы",
+      "brand": "TANGIT",
+      "source": "https://teplo-com.ru/catalog/c19853/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "1287280",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (160м), шт",
+      "category": "15. Расходные материалы",
+      "brand": "TANGIT",
+      "source": "https://teplo-com.ru/catalog/c19853/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "793039",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (20м), шт",
+      "category": "15. Расходные материалы",
+      "brand": "TANGIT",
+      "source": "https://www.indpart-shop.ru/upload/uf/0e9/0e9ac80217e4a20fbe1e50828dafae9e.pdf#page=92",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "2169519",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (50 м), шт",
+      "category": "15. Расходные материалы",
+      "brand": "TANGIT",
+      "source": "https://www.indpart-shop.ru/upload/uf/0e9/0e9ac80217e4a20fbe1e50828dafae9e.pdf#page=92",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "503161",
+      "name": "Нить для герметизации резьбы  \"Tangit Уни-лок\" (80м), шт",
+      "category": "15. Расходные материалы",
+      "brand": "TANGIT",
+      "source": "https://inteknogroup.kz/p4534970-tangit-uni-lock.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "40722",
+      "name": "Смазка сантехническая силиконовая 400 мл., АЭРОЗОЛЬ, SANFIX - ЧЗ, шт",
+      "category": "15. Расходные материалы",
+      "brand": "SANFIX",
+      "source": "https://rtp.ru/product/smazka-sant-silik-d-soed-400-aerozol-fix/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "VA1622.3.200",
+      "name": "Труба полимерная PEX-a, c антидиффузионным слоем EVOH, 16(2,2) бухта 200м ВНИМАНИЕ АРТИКУЛ , м",
+      "category": "16. Системы напольного отопления",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b24eba3ca40=#page=9",
+      "match": "model_and_dimensions"
+    },
+    {
+      "sku": "VA1622.3.C.050",
+      "name": "Труба напорная из сшитого полиэтилена с барьерным слоем EVOH, тип PE-Xa 16(2.2) бухта 50 м, м",
+      "category": "16. Системы напольного отопления",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b24eba3ca40=#page=9",
+      "match": "model_and_dimensions"
+    },
+    {
+      "sku": "240301709",
+      "name": "Лента демпферная  Тилит Супер толщ 10 мм шир. 100 мм дл. 25 п.м в гофрокоробах, шт",
+      "category": "16. Системы напольного отопления",
+      "brand": "ТИЛИТ",
+      "source": "https://xn--h1aai0ad.xn--p1ai/wp-content/uploads/2019/12/catalog-zavod-lit-2019.pdf#page=24",
+      "match": "explicit_brand_and_product_series"
+    },
+    {
+      "sku": "THZ.LD.100.01.25",
+      "name": "Лента демпферная Супер 10/0,1-25 (шт.), шт",
+      "category": "16. Системы напольного отопления",
+      "brand": "ЗАВОД ЛИТ",
+      "source": "https://tdsayany.ru/catalogue/cat/lenta-dempfernaya/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "240308040",
+      "name": "Лента демпферная Тилит Базис толщ. 8 мм, шир. 100 мм, дл. 25 п.м, шт",
+      "category": "16. Системы напольного отопления",
+      "brand": "ТИЛИТ",
+      "source": "https://xn--h1aai0ad.xn--p1ai/wp-content/uploads/2019/12/catalog-zavod-lit-2019.pdf#page=24",
+      "match": "explicit_brand_and_product_series"
+    },
+    {
+      "sku": "240301710",
+      "name": "Мат теплоизоляционный Тилит ТП толщ.25, шир.1000, дл.5м (покрытие фольга), (5 м2)",
+      "category": "16. Системы напольного отопления",
+      "brand": "ТИЛИТ",
+      "source": "https://xn--h1aai0ad.xn--p1ai/wp-content/uploads/2019/12/catalog-zavod-lit-2019.pdf#page=24",
+      "match": "explicit_brand_and_product_series"
+    },
+    {
+      "sku": "240301749",
+      "name": "Материал Тилит Супер ТП толщ. 5, шир.1.2, дл. 15, м2",
+      "category": "16. Системы напольного отопления",
+      "brand": "ТИЛИТ",
+      "source": "https://xn--h1aai0ad.xn--p1ai/wp-content/uploads/2019/12/catalog-zavod-lit-2019.pdf#page=24",
+      "match": "explicit_brand_and_product_series"
+    },
+    {
+      "sku": "240301747",
+      "name": "Подложка для теплого пола  Тилит Супер ТП толщ. 3, шир.1.2, дл. 15 Алюм. Фольга  (18 м2), (18 м2)",
+      "category": "16. Системы напольного отопления",
+      "brand": "ТИЛИТ",
+      "source": "https://xn--h1aai0ad.xn--p1ai/wp-content/uploads/2019/12/catalog-zavod-lit-2019.pdf#page=24",
+      "match": "explicit_brand_and_product_series"
+    },
+    {
+      "sku": "VA2028.3.100",
+      "name": "Труба полимерная PEX-a, c антидиффузионным слоем EVOH, 20(2,8) бухта 100м, м",
+      "category": "16. Системы напольного отопления",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b24eba3ca40=#page=9",
+      "match": "model_and_dimensions"
+    },
+    {
+      "sku": "VR1620.200C",
+      "name": "Трубы  из полиэтилена повышенной термостойкости PE-RT (тип 2)  16(2,0) бухта по 200м, м",
+      "category": "16. Системы напольного отопления",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/catalog/sistemy_vodyanogo_teplogo_pola/truby_dlya_vodyanogo_teplogo_pola/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "70164",
+      "name": "Ключ разводной FIT 300мм Люкс (шкала 40мм, прорез.ручка), шт",
+      "category": "17. Инструмент",
+      "brand": "FIT",
+      "source": "https://lavka-s.ru/instrument/slesarno-montazhnyj/klyuch_razvodnoj_fit_lyuks/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "70015",
+      "name": "Мини-труборез MINI МАХ 3-28мм, 1/8-1.1/8\", шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://gb.rothenberger.com/gb-en/products/pipe-cutters/mini-max-70015/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "61185",
+      "name": "Насос электрический для опрессовки трубопроводных систем RP PRO-3, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://rothenberger.com/scandi-en/products/water-pressure-testing/rp-pro-iii-electric-61185",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "52000",
+      "name": "Ножницы \"Рокат 42TС\" для труб 0-42мм, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://www.toolteam.com/nl-NL/rothenberger-kunststofschaar-rocut-r-tc-42-prof-0-42mm-pp-pe-pb-pex-pvdf-rothenberger-52000-t-1166629-4004625520000",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "52030",
+      "name": "Ножницы \"Рокат 63TС\" для труб 0-63мм, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://rothenberger.com/nl-nl/producten/kunststof-schaar/rocut-professional-63tc-kunststofschaar-52030",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "61130",
+      "name": "Ручное опрессовочное устройство RP 30, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://www.technischeunie.nl/product/prd1999859884",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "7435-3",
+      "name": "Ручной труборез Zenten Cu-INOX 3-35мм, шт",
+      "category": "17. Инструмент",
+      "brand": "ZENTEN",
+      "source": "https://stabr.by/product/ruchnoj-truborez-zenten-dlja-mednyh-trub-do-1-3-8/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "70027",
+      "name": "Телеск. труборез TUBE CUTTER 35, 6-35мм, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://rothenberger.com/gb-en/products/pipe-cutters/tube-cutter-35-70027",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "71085",
+      "name": "Труборез INOX TUBE CUTTER 30, 1/8-1.1/8, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://gb.rothenberger.com/gb-en/products/pipe-cutter-for-stainless-steel-inox-and-steel/inox-tube-cutter-30-pro-71085/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "11006",
+      "name": "Фаскосниматель: внутри и снаружи, 3 реж.кромки, пластм.корпус, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://www.rothenberger.ru/upload/iblock/a50/l8gwqhcnmx7e7yogdayttvuwp6tbvj4f/ROWELD_Professionalnoe_oborudovanie_dlya_svarki_plastikovykh_trub.pdf#page=20",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "1500000237",
+      "name": "Фаскосниматель:внутри и снаружи,6-35,1/4-1.3/8 стальной корпус, шт",
+      "category": "17. Инструмент",
+      "brand": "ROTHENBERGER",
+      "source": "https://www.rothenberger.ru/upload/iblock/a50/l8gwqhcnmx7e7yogdayttvuwp6tbvj4f/ROWELD_Professionalnoe_oborudovanie_dlya_svarki_plastikovykh_trub.pdf#page=20",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "33513",
+      "name": "Фаскосниматель д/труб ПП/ПЭ ПП75-110,зел, шт",
+      "category": "17. Инструмент",
+      "brand": "РТП",
+      "source": "https://tt46.ru/product/faskosnimatel_dlya_plastikovykh_trub_pp_75_110_zelenyy_rtp/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "BLF.110.05",
+      "name": "Удлинитель порта для клапана BL.110.05, шт",
+      "category": "18. ПРОМЫШЛЕННАЯ АРМАТУРА",
+      "brand": "MVI",
+      "source": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/kombinirovannyy-balansirovochnyy-klapan-mvi/udlinitel-porta-dlya-klapana-bl-110-05.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "4017",
+      "name": "Насос-автомат Джилекс Джамбо 50/28 Ч-18, шт",
+      "category": "19. НАСОСЫ",
+      "brand": "ДЖИЛЕКС",
+      "source": "https://jeelex.ru/about/news/dzhambo_55_35_p_18_vmesto_dzhambo_50_28_ch_18/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "Vti.735.0.0635",
+      "name": "VT.735 Резак для труб из нержавеющей стали (6-35мм), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "VALTEC",
+      "source": "https://valtec.ru/catalog/instrument/rezaki/rezak_dlya_trub_iz_nerjaveyushej_stali.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "Vti.W735.SS.00I500",
+      "name": "VT.735 Ролик отрезной для труб из нержавеющей стали (для 735-го резака), шт",
+      "category": "20. Автоматика, Воздухоотводчики и КИП",
+      "brand": "VALTEC",
+      "source": "https://www.teplogid.ru/prod/rolik-otreznoy-dlya-trub-iz-nerzhaveyuschey-stali-dlya-735-go-rezaka/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "83075000000F212",
+      "name": "UNIO Отвод с внутренней резьбой 75x212, шт",
+      "category": "27. Напорные трубы и фитинги из ПНД",
+      "brand": "PRO AQUA",
+      "source": "https://avrora-arm.ru/produkcziya/trubyi-pe-pvx-pp-i-fitingi/trubyi-i-fitingi-pro-aqua/fitingi/kompressionnyie-fitingi-dlya-pe-trub/unio-otvod-s-vnutrennej-rezboj.html",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "82063000000M112",
+      "name": "UNIO Отвод с наружной резьбой 63x1 1/2, шт",
+      "category": "27. Напорные трубы и фитинги из ПНД",
+      "brand": "PRO AQUA",
+      "source": "https://manaro.ru/category/otvody-kompressionnye-pe-nr-pro-aqua/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "91600000000F100",
+      "name": "UNIO Седло (крепление болт) 160X1, шт",
+      "category": "27. Напорные трубы и фитинги из ПНД",
+      "brand": "PRO AQUA",
+      "source": "https://vergiz.shop/category/fitingi-dlya-trub-otopleniya-i-vodoprovoda/fitingi-i-truby-pnd/sedlo-pnd/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "91600000000F114",
+      "name": "UNIO Седло (крепление болт) 160x1 1/4, шт",
+      "category": "27. Напорные трубы и фитинги из ПНД",
+      "brand": "PRO AQUA",
+      "source": "https://vergiz.shop/category/fitingi-dlya-trub-otopleniya-i-vodoprovoda/fitingi-i-truby-pnd/sedlo-pnd/",
+      "match": "sku_and_name"
+    },
+    {
+      "sku": "91600000000F034",
+      "name": "UNIO Седло (крепление болт) 160x3/4, шт",
+      "category": "27. Напорные трубы и фитинги из ПНД",
+      "brand": "PRO AQUA",
+      "source": "https://vergiz.shop/category/fitingi-dlya-trub-otopleniya-i-vodoprovoda/fitingi-i-truby-pnd/sedlo-pnd/",
+      "match": "sku_and_name"
+    }
+  ],
+  "discrepancies": [
+    [
+      "33511",
+      "В исходном наименовании 110/315, каталог РТП: 110/135. Бренд подтверждён, размер не меняли."
+    ],
+    [
+      "70989",
+      "В исходном названии до 63 мм, производитель указывает 64 мм. Официальное фото общее для серии; не меняли название."
+    ],
+    [
+      "4017",
+      "Снят с ассортимента производителем в 2022 г. Не удаляли из каталога; наличие требует проверки."
+    ],
+    [
+      "11445/11450/11454/11458",
+      "Артикулы подтверждены как RTP в торговых каталогах; отдельные поставщики относят фановую трубу к АНИ. Сохранена маркировка по конкретному артикулу; проверить происхождение при закупке."
+    ],
+    [
+      "WAVIN X-Stream",
+      "Бренд Wavin по историческому фирменному каталогу, отдельные поставщики относят к PRO AQUA; не заменяли на другой бренд."
+    ],
+    [
+      "AKEY0407",
+      "Маркетинговая маркировка VALTEC у дистрибьютора; часть инструментов произведена RBM. Не утверждаем производство VALTEC."
+    ],
+    [
+      "VA1622.3.200/VA2028.3.100",
+      "Актуальный справочник содержит дополнительную букву C в коде; маркировка VALTEC подтверждена по модели и размеру, внутренний код сохранён."
+    ],
+    [
+      "R.400",
+      "Фото модели подтверждено каталогом VALTEC, но фактический производитель не подтверждён; бренд оставлен без указания."
+    ],
+    [
+      "SLT AQUA",
+      "Серия SDR6 подтверждена; изображения из ранее опубликованных карточек соответствующего диаметра, длина может отличаться."
+    ],
+    [
+      "THZ.LD.100.08.25",
+      "Противоречие ширины в прайсе и поставщика и отдельный бренд «Формат», не изменено."
+    ]
+  ],
+  "photos": [
+    {
+      "sku": "3SLTPGF62025",
+      "name": "Труба PPR-FB-PPR 20х3,4мм (PN-25) армиров. стекловол. SLT Aqua 3 м, м",
+      "image": "https://slt-aqua.ru/upload/resize_cache/iblock/d3e/bw57ccfizg3kpwdn8ul3x05oy55s817o/587_587_1/5_TRUBA_SLT_AQUA_PP_RPP_R_GFPP_R_SDR_6.jpg",
+      "scope": "series",
+      "source": "https://slt-aqua.ru/product/truba-slt-aqua-pp-r-pp-r-gf-pp-r-sdr-6/"
+    },
+    {
+      "sku": "29SLTPGF63225",
+      "name": "Труба PPR-FB-PPR 32х5,4мм (PN-25) армиров. стекловол. SLT Aqua 2,9 м, м",
+      "image": "/assets/catalog-verified/9d245135325163f31399e86d.jpg",
+      "scope": "series",
+      "source": "https://slt-aqua.ru/product/truba-slt-aqua-pp-r-pp-r-gf-pp-r-sdr-6/"
+    },
+    {
+      "sku": "3SLTPGF63225",
+      "name": "Труба PPR-FB-PPR 32х5,4мм (PN-25) армиров. стекловол. SLT Aqua 3 м, м",
+      "image": "/assets/catalog-verified/9d245135325163f31399e86d.jpg",
+      "scope": "series",
+      "source": "https://slt-aqua.ru/product/truba-slt-aqua-pp-r-pp-r-gf-pp-r-sdr-6/"
+    },
+    {
+      "sku": "29SLTPGF64025",
+      "name": "Труба PPR-FB-PPR 40х6,7мм (PN-25) армиров. стекловол. SLT Aqua 2,9 м, м",
+      "image": "/assets/catalog-verified/9d245135325163f31399e86d.jpg",
+      "scope": "series",
+      "source": "https://slt-aqua.ru/product/truba-slt-aqua-pp-r-pp-r-gf-pp-r-sdr-6/"
+    },
+    {
+      "sku": "3SLTPGF65025",
+      "name": "Труба PPR-FB-PPR 50х8,3мм (PN-25) армиров. стекловол. SLT Aqua 3 м, м",
+      "image": "https://slt-aqua.ru/upload/resize_cache/iblock/d3e/bw57ccfizg3kpwdn8ul3x05oy55s817o/587_587_1/5_TRUBA_SLT_AQUA_PP_RPP_R_GFPP_R_SDR_6.jpg",
+      "scope": "series",
+      "source": "https://slt-aqua.ru/product/truba-slt-aqua-pp-r-pp-r-gf-pp-r-sdr-6/"
+    },
+    {
+      "sku": "PA16122PG",
+      "name": "Обвод с муфтой40 PRO-AQUA СЕРЫЙ, шт",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/06b/ds2qgfap1oe8z7bbm8raizeqx95hapea/600_600_140cd750bba9870f18aada2478b24840a/004598.JPG",
+      "scope": "series",
+      "source": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/obvod-polipropilenovyy-pro-aqua-s-muftami-pp-r70/?tovar=PA16118PG"
+    },
+    {
+      "sku": "PPK 00 0499 06",
+      "name": "PRO AQUA ProKan Труба с интегрированной муфтой SN8 OD 500x6000, шт",
+      "image": "https://www.proaqua.pro/upload/resize_cache/iblock/d9d/oyqj9xhi56ek7wvmkjnt7cn3kw8158tz/600_600_1/005963.JPG",
+      "scope": "series",
+      "source": "https://www.prombase.ru/assets/files/docs/other/polytron-pasport.pdf#page=5"
+    },
+    {
+      "sku": "3592-bck-404200",
+      "name": "Опора двойная ?40 Kalde, шт",
+      "image": "/assets/catalog-kalde/kalde-564.jpg",
+      "scope": "series",
+      "source": "https://ok-opt.ru/brands/kalde/?PAGEN_1=5&q=Kalde"
+    },
+    {
+      "sku": "VHM-T-20/2,5-П",
+      "name": "Теплосчетчик квартирн,с тахометрическим расходомером(на подающий трубопровод)(Qn=2,5) 3/4\", шт",
+      "image": "/assets/catalog-verified/b1bde3866e5cd3d2b8af489f.jpg",
+      "scope": "series",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b251e03a28f=#page=126"
+    },
+    {
+      "sku": "VHM-T-20/2,5/O/",
+      "name": "Теплосчетчик квартирн.,с тахометрическим расходомером(на обратный трубопровод)(Qn=2,5) 3/4\", шт",
+      "image": "/assets/catalog-verified/b1bde3866e5cd3d2b8af489f.jpg",
+      "scope": "series",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b251e03a28f=#page=126"
+    },
+    {
+      "sku": "VHM-T-15/0,6/O/",
+      "name": "Теплосчетчик квартирный, с тахометрическим расходомером (на обратный трубопровод) 1/2\", шт",
+      "image": "/assets/catalog-verified/b1bde3866e5cd3d2b8af489f.jpg",
+      "scope": "series",
+      "source": "https://valtec.ru/document/Catalog_VALTEC.pdf?69b251e03a28f=#page=126"
+    },
+    {
+      "sku": "VT.382.BX.07",
+      "name": "Фильтр-дешламатор с пластиковым корпусом (Dirstop XL, модель 2022), 1 1/4\", шт",
+      "image": "https://valtec.ru/image/goods/400x400/VT.382.BX/VT.382.BX_0.jpg?6b20c742ea912",
+      "scope": "series",
+      "source": "https://valtec.ru/catalog/filtry/deshlamatory/filtr_deshlamator_s_plastikovym_korpusom_xl_model_2022_g.html"
+    },
+    {
+      "sku": "ГВС-СМАРТ-25-6",
+      "name": "ГВС-СМАРТ-25-6, Циркуляционный насос JEMIX для ГВС  (Горячее водоснабжение), Напор=6м Расход=3600л/м, шт",
+      "image": "/assets/catalog-jem/jem-32-763.jpg",
+      "scope": "series",
+      "source": "https://dn.ru/storage/certificates/jemix/nasosy/katalog-nasosy-jemix.pdf#page=32"
+    },
+    {
+      "sku": "82063000000M112",
+      "name": "UNIO Отвод с наружной резьбой 63x1 1/2, шт",
+      "image": "/assets/catalog-unio/unio-13-260.jpg",
+      "scope": "series",
+      "source": "https://manaro.ru/category/otvody-kompressionnye-pe-nr-pro-aqua/"
+    },
+    {
+      "sku": "BLF.110.05",
+      "name": "Удлинитель порта для клапана BL.110.05, шт",
+      "image": "https://mvi-rus.ru/upload/resize_cache/iblock/2b0/poxczs6pd28xhii9acnnjl085pul90z1/500_500_140cd750bba9870f18aada2478b24840a/BLF.110.05.jpg",
+      "scope": "exact",
+      "source": "https://mvi-rus.ru/catalog/balansirovochnaya-armatura/kombinirovannyy-balansirovochnyy-klapan-mvi/udlinitel-porta-dlya-klapana-bl-110-05.html"
+    },
+    {
+      "sku": "40722",
+      "name": "Смазка сантехническая силиконовая 400 мл., АЭРОЗОЛЬ, SANFIX - ЧЗ, шт",
+      "image": "https://rtp.ru/upload/iblock/3f0/767wyepk3p0g0swa1e40lmhz31sqkt2w.webp",
+      "scope": "exact",
+      "source": "https://rtp.ru/product/smazka-sant-silik-d-soed-400-aerozol-fix/"
+    },
+    {
+      "sku": "70989",
+      "name": "Ножницы для ПП трубы FIT до 63мм (70989), шт",
+      "image": "https://www.fit-instrument.ru/pics/70987_main.jpg",
+      "scope": "series",
+      "source": "https://www.fit-instrument.ru/catalog/handtool/7000100/catalog-view-70989.html"
+    },
+    {
+      "sku": "R.400",
+      "name": "R.400 Воздухоотводчик ручной для радиатора 1/2\" (кран Маевского), шт",
+      "image": "https://valtec.ru/image/goods/400x400/R.400/R.400_0.jpg?6b26f8fc7932e",
+      "scope": "exact",
+      "source": "https://valtec.ru/catalog/recommended/radiatory_otopleniya/vozduhootvodchik_ruchnoj_radiatornyj.html"
+    }
+  ]
+}
