@@ -1,9 +1,13 @@
 const fs=require('node:fs');
 const {keys,rows}=require('../assets/fast/list.json');
 const logos=require('../assets/makers/sources.json');
+const reviewed=require('../assets/catalog-reviewed-v1.json');
 const counts=new Map();
 for(const row of rows){
- const name=row[keys.indexOf('brand')];
+ const p=Object.fromEntries(keys.map((key,i)=>[key,row[i]]));
+ const variants=Object.hasOwn(reviewed.items,p.sku)?reviewed.items[p.sku]:null;
+ const entry=Array.isArray(variants)?variants.find(v=>Array.isArray(v)&&v[0]===p.name&&v[1]===(p.catalog_category||p.category)&&v[2]===p.brand&&v[3]===p.unit):null;
+ const name=p.brand==='Бренд не указан'&&entry?.[7]?entry[7]:p.brand;
  if(name&&name!=='Бренд не указан')counts.set(name,1+(counts.get(name)||0));
 }
 function escape(s){return s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')}

@@ -134,7 +134,7 @@ function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=s
  };
  e.append(reset);grid.append(e)}}
 const guided=new URLSearchParams(location.search).get('guide')==='1';
-const engine=import('/assets/find.mjs');
+const engine=import('/assets/find.mjs?v=20261219');
 let find,available=[];
 const panel=document.createElement('details');
 panel.className='td-options';

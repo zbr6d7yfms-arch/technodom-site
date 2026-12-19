@@ -12,14 +12,17 @@ function normalize(value){
   .replace(/\bpn[\s‑–-]*(?=\d)/g,'pn').replace(/(\d)\s*(?:мм|mm)(?![a-zа-я])/g,'$1 мм')
   .replace(/[ø⌀]\s*(?=\d)/g,'').replace(/(\d)\s*[xх×]\s*(?=\d)/g,'$1x').replace(/(\d),(?=\d)/g,'$1.')
   .replace(/(?:про[\s-]*аква|pro[\s-]*aqua)/g,'pro aqua').replace(/валтек|вальтек/g,'valtec')
-  .replace(/(^|[^а-яa-z])(мви|ртп|каль?де|роммер|термекс)(?=$|[^а-яa-z])/g,(_,s,b)=>s+({мви:'mvi',ртп:'rtp',калде:'kalde',кальде:'kalde',роммер:'rommer',термекс:'thermex'})[b])
+  .replace(/(^|[^а-яa-z])(мви|ртп|каль?де|роммер|термекс|бакси|навьен|навиен|лд|гебо|остендорф|джемикс)(?=$|[^а-яa-z])/g,(_,s,b)=>s+({мви:'mvi',ртп:'rtp',калде:'kalde',кальде:'kalde',роммер:'rommer',термекс:'thermex',бакси:'baxi',навьен:'navien',навиен:'navien',лд:'ld',гебо:'gebo',остендорф:'ostendorf',джемикс:'jemix'})[b])
   .replace(/нержавейк[аеиу]|нержавеющ(?:ая|ей|ую)\s+стал[ьи]|нерж\.?\s+стал[ьи]/g,'нержавеющая сталь')
   .replaceAll('ё','е').replace(/котлы/g,'котел').replace(/газовы[ей]/g,'газов').replace(/электрически[ей]/g,'электрич')
-  .replace(/фитинги/g,'фитинг').replace(/шаров(ой|ый|ые)/g,'шаров').replace(/холодн(ая|ой|ого)/g,'холодн')
+  .replace(/фитинги/g,'фитинг').replace(/шаров(ой|ый|ые)/g,'шаров').replace(/(^|[^а-я])шар\.(?=$|[^а-я])/g,'$1шаров').replace(/(^|[^а-я])шар(?=\s)/g,'$1шаров').replace(/холодн(ая|ой|ого)/g,'холодн')
   .replace(/вод(а|ы|оснабжени[ея])/g,'вод').replace(/(^|[^а-я])трубы(?=$|[^а-я])/g,'$1труба')
   .replace(/(^|[^а-я])краны(?=$|[^а-я])/g,'$1кран').replace(/\s+/g,' ').trim();
 }
 
+// A union-type ball valve is also commonly called an "американка".
+const unionPattern=/(^|[^а-яa-z])(?:американ[а-я]*|амер\.?|(?:полу)?сгон[а-я]*|сг\.)(?=$|[^а-яa-z])/;
+const unionQuery=/(^|[^а-яa-z])(?:(?:со|с|c)\s+)?(?:американ[а-я]*|амер\.?|(?:полу)?сгон[а-я]*|сг\.)(?=$|[^а-яa-z])/g;
 // Header hints have a lightweight index that may still store the source category.
 const isInox=p=>p.category?.startsWith('21.')||(/^VALTEC$/i.test(p.brand)&&/^VTi\.(?:900\.304L?\.|(?:90[1-9]|93[1-3]|941|95[0-9]|961|971|980)\.I\.)/i.test(p.sku));
 function index(p){
@@ -40,7 +43,7 @@ function index(p){
   /(?:вн|вр)[./ -]+(?:нар|нр)(?![а-я])|(?:нар|нр)[./ -]+(?:вн|вр)(?![а-я])/.test(name)?'ВР/НР':'');
  const meta=normalize([p.brand,f[0],f[1],f[2],f[3],f[7],f[9],f[10],f[12],f[22],f[25],
   p.category?.startsWith('01.')?'полипропилен':'',p.category?.startsWith('03.')?'канализация':'',f[11]?f[11]+' секц':''].join(' '));
- const text=name+' '+meta+(isInox(p)?' нержавеющая сталь':'');
+ const text=name+' '+meta+(isInox(p)?' нержавеющая сталь':'')+(valve&&unionPattern.test(name)?' американка':'');
  const size=pipe&&(f[1]||name.match(/(?:^|[\s?d])(\d{2,3}(?:\.\d+)?)(?=\s*(?:[x*(]\s*\d|мм|,))/)?.[1]);
  const panel=radiator&&name.match(/\b\d{2}\/(\d{3})\/(\d{3,4})\b/);
  entry={name,pipe,radiator,valve,pump,ends,text,code:skuKey(p.sku),f,size,panel};
@@ -78,7 +81,7 @@ export function search(rows,term,{classify=()=>[],guided=false}={}){
  const isHeater=/(^| )водонагревател(?:ь|и)?( |$)/.test(query);
  let ends='',sections='';
  if(isValve){
-  query=threadSize(query).replace(/(\d\/\d)["″]/g,'$1');
+  query=threadSize(query).replace(/(\d\/\d)["″]/g,'$1').replace(unionQuery,'$1американка').replace(/\s+/g,' ').trim();
   query=query.replace(/(?:^| )(вр[ /-]+вр|нр[ /-]+нр|вр[ /-]+нр|нр[ /-]+вр|вв|нн|вн|нв)(?= |$)/g,(_,pair)=>{
    const key=pair.replace(/[р /-]/g,'');
    ends=key==='вв'?'ВР/ВР':key==='нн'?'НР/НР':'ВР/НР';return ' ';
@@ -89,6 +92,11 @@ export function search(rows,term,{classify=()=>[],guided=false}={}){
  }
  const diameter=isPipe?query.match(/(?:^| )(\d{2,3})(?= |$|x)/)?.[1]:'';
  const panelSize=isRadiator&&query.match(/(?:^| )(\d{3}) (?:мм )?(\d{3,4})(?= |$)/);
+ // A brand mentioned explicitly is an exact filter, not a substring (LD is not KALDE).
+ const knownBrands=['pro aqua','slt aqua','valtec','mvi','rtp','kalde','rommer','thermex','baxi','navien','ld','gebo','ostendorf','jemix','reon','wester','enolgas','dendor','royal thermo','сантехмастер','indigo','aqualink','aqualine','shinhoo','aquahit','tenrad','alcadrain'];
+ const padded=' '+query+' ';
+ const brandTerms=knownBrands.filter(b=>padded.includes(' '+b+' '));
+ const onlyBrand=brandTerms.length===1?brandTerms[0]:'';
  const words=query.split(/\s+/).filter(t=>t&&t!=='для'&&!(t==='мм'&&(diameter||isRadiator)));
  const fraction=isValve&&words.find(w=>/^\d{1,2}\/\d$/.test(w));
  const inch=fraction&&new RegExp('(^|[^0-9/])'+fraction+'(?![0-9/])');
@@ -108,6 +116,7 @@ export function search(rows,term,{classify=()=>[],guided=false}={}){
  for(const p of rows){
   const e=index(p);
   if(compact.length>=3&&!raw.includes(' ')&&e.code.startsWith(compact)){prefix.push(p);continue}
+  if(onlyBrand&&normalize(String(p.brand||''))!==onlyBrand)continue;
   if((isValve&&!e.valve)||(isPump&&!e.pump)||(isPipe&&!e.pipe)||(isRadiator&&!e.radiator))continue;
   if(isHeater&&!e.name.includes('водонагревател'))continue;
   if(ends&&e.ends!==ends)continue;

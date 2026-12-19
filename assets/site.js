@@ -18,7 +18,7 @@
  header.innerHTML=`<div class="wrap mp-row"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png" alt="TECHNODOM — главная"></a>${catalog}
  <form action="/catalog/" role="search"><input aria-label="Поиск по каталогу" type="search" name="q" required placeholder="Товар, бренд или артикул"><button aria-label="Найти">${icon('search')}</button></form>
  <nav class="mp-actions">${actions}</nav></div>
- <nav class="wrap mp-bar"><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
+ <nav class="wrap mp-bar"><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
  <nav class="mp-bottom" aria-label="Основное меню"><a href="/">${icon('home')}Главная</a>${catalog}${actions}</nav>`;
  const params=new URLSearchParams(location.search);
  header.querySelector('input').value=params.get('q')||'';
@@ -39,7 +39,7 @@
  const sections=[['pipes','Трубы и фитинги'],['heating','Отопление'],['water','Водоснабжение'],['valves','Арматура и соединения'],['pumps','Насосы'],['tools','Монтаж и инструмент'],['waste','Канализация'],['collectors','Коллекторы'],['other','Прочие товары']];
  menu.innerHTML=`<div><a href="/catalog/">Весь каталог →</a><button aria-label="Закрыть">${icon('close')}</button></div>
  <nav><a href="/catalog/heating/?type=Котлы">Котлы</a>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
- <footer><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/#tasks">Для дома</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
+ <footer><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
  document.body.append(menu);
  header.querySelectorAll('.mp-open').forEach(b=>b.onclick=()=>menu.showModal());
  menu.onclick=e=>{if(e.target===menu||e.target.closest('button,a'))menu.close()};
@@ -161,10 +161,24 @@
   }
   async function suggest(stamp,term){
    try{
-    source??=Promise.all([import('/assets/find.mjs'),fetch('/assets/fast/hints.json')
-     .then(r=>{if(!r.ok)throw Error('catalog');return r.json()})
-     .then(rows=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>
-      ({sku,name,official_name,brand,category,price,unit,filters,url,image})))]);
+    source??=Promise.all([import('/assets/find.mjs?v=20261219'),Promise.all([
+     fetch('/assets/fast/hints.json').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
+     fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
+     fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():null).catch(()=>null)
+    ]).then(([rows,reviewed,kalde])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
+     const entries=reviewed?.items&&Object.hasOwn(reviewed.items,sku)?reviewed.items[sku]:null;
+     const variants=Array.isArray(entries)?entries.filter(v=>v[0]===name&&v[1]?.startsWith(category)&&v[2]===brand&&v[3]===unit):[];
+     if(variants.length===1){
+      const [,,,,,photoId,title,correctedBrand]=variants[0];
+      if(title&&!official_name)official_name=title;
+      if(correctedBrand&&brand==='Бренд не указан')brand=correctedBrand;
+      const photo=Number.isInteger(photoId)&&reviewed.photos?.[photoId];
+      if(!image&&Array.isArray(photo))image=photo[0];
+     }
+     const verified=brand==='KALDE'&&kalde&&Object.hasOwn(kalde,sku)?kalde[sku]:null;
+     if(Array.isArray(verified)&&verified[0]===name)official_name=verified[1];
+     return {sku,name,official_name,brand,category,price,unit,filters,url,image};
+    }))]);
     const [{search},items]=await source;
     if(stamp!==generation||document.activeElement!==input)return;
     const matches=search(items,term).slice(0,4);
