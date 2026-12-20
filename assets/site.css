@@ -454,3 +454,8 @@ html:has(.td-photo-dialog[open]){overflow:hidden}
  .detail-visual .product-detail-media{height:225px}
  .detail-visual .td-open-photo img{padding:8px 18px}
 }
+
+/* Mobile navigation: keep search available one tap away. */
+.mp-bottom .mp-search-jump{display:flex;flex-direction:column;align-items:center;gap:4px;position:relative;font-size:12px;font-weight:600;color:#173653;border:0;background:#fff;cursor:pointer;font:inherit}
+.mp-bottom .mp-search-jump:focus-visible{outline:2px solid #1266c5;outline-offset:3px}
+.mp .mp-bottom a:focus-visible,.mp .mp-bottom .mp-open:focus-visible{outline:2px solid #1266c5;outline-offset:3px}

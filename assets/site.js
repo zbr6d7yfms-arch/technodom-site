@@ -8,6 +8,7 @@
   favorites:'M12 21 3 12C-2 5 7 0 12 7 17 0 26 5 21 12Z',
   compare:'M5 20V10M12 20V4M19 20V13',
   cart:'M2 3H5L8 16H19L22 7H6M10 20a1 1 0 1 1-2 0 1 1 0 1 1 2 0M20 20a1 1 0 1 1-2 0 1 1 0 1 1 2 0',
+  projects:'M3 7H10L12 9H21V20H3ZM3 7V4H10L12 6H21V9',
   close:'M5 5L19 19M19 5L5 19'
  };
  const icon=k=>'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[k]+'"/></svg>';
@@ -19,9 +20,10 @@
  <form action="/catalog/" role="search"><input aria-label="Поиск по каталогу" type="search" name="q" required placeholder="Товар, бренд или артикул"><button aria-label="Найти">${icon('search')}</button></form>
  <nav class="mp-actions">${actions}</nav></div>
  <nav class="wrap mp-bar"><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
- <nav class="mp-bottom" aria-label="Основное меню"><a href="/">${icon('home')}Главная</a>${catalog}${actions}</nav>`;
+ <nav class="mp-bottom" aria-label="Основное меню"><a href="/">${icon('home')}Главная</a>${catalog}<button class="mp-search-jump" type="button" aria-label="Поиск">${icon('search')}Поиск</button><a href="/request/">${icon('cart')}Корзина<small data-count="cart"></small></a><a href="/request/#projects">${icon('projects')}Объекты</a></nav>`;
  const params=new URLSearchParams(location.search);
  header.querySelector('input').value=params.get('q')||'';
+ header.querySelector('.mp-search-jump')?.addEventListener('click',()=>{window.scrollTo({top:0,behavior:'instant'});header.querySelector('input').focus()});
  const local=document.getElementById('catalogSearch');
  if(local&&location.pathname==='/catalog/'&&!params.has('view')){
   local.parentElement.classList.add('mp-filters');
@@ -36,10 +38,10 @@
  const menu=document.createElement('dialog');
  menu.className='mp-dialog';
  menu.setAttribute('aria-label','Разделы каталога');
- const sections=[['pipes','Трубы и фитинги'],['heating','Отопление'],['water','Водоснабжение'],['valves','Арматура и соединения'],['pumps','Насосы'],['tools','Монтаж и инструмент'],['waste','Канализация'],['collectors','Коллекторы'],['other','Прочие товары']];
+ const sections=[['pipes','Трубы и фитинги'],['waste','Канализация'],['heating','Отопление'],['water','Водоснабжение'],['valves','Арматура и соединения'],['pumps','Насосы'],['tools','Монтаж и инструмент'],['collectors','Коллекторы'],['other','Прочие товары']];
  menu.innerHTML=`<div><a href="/catalog/">Весь каталог →</a><button aria-label="Закрыть">${icon('close')}</button></div>
- <nav><a href="/catalog/heating/?type=Котлы">Котлы</a>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
- <footer><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
+ <nav><a href="/catalog/heating/?type=Котельное%20оборудование">Котлы</a><a href="/catalog/heating/?type=Водонагреватели">Водонагреватели</a><a href="/catalog/heating/?q=тёплый%20пол">Тёплый пол</a><a href="/catalog/valves/?q=фильтр">Фильтры</a>${sections.map(([key,label])=>'<a href="/catalog/'+key+'/">'+label+'</a>').join('')}</nav>
+ <footer><a href="/catalog/?view=favorites#selection">Избранное</a><a href="/catalog/?view=compare#selection">Сравнение</a><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></footer>`;
  document.body.append(menu);
  header.querySelectorAll('.mp-open').forEach(b=>b.onclick=()=>menu.showModal());
  menu.onclick=e=>{if(e.target===menu||e.target.closest('button,a'))menu.close()};
@@ -161,7 +163,7 @@
   }
   async function suggest(stamp,term){
    try{
-    source??=Promise.all([import('/assets/find.mjs?v=20261219'),Promise.all([
+    source??=Promise.all([import('/assets/find.mjs?v=20261220-ux1'),Promise.all([
      fetch('/assets/fast/hints.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
      fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
      fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),

@@ -97,3 +97,9 @@ body:has(#taskPicker[open]){overflow:hidden}
 .shop .waste-category-photo img{width:50%;height:100%;object-fit:contain;min-width:0;flex:1 1 0}
 @media(max-width:940px){.shop .waste-category-photo{width:100%;flex:0 0 auto}}
 @media(max-width:600px){.shop .waste-category-photo{height:86px}}
+
+/* Two purchase paths without duplicating the catalogue. */
+.buyer-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:24px 0}
+.buyer-paths a{display:grid;gap:8px;align-content:start;border:1px solid #dfe7f3;background:#fff;border-radius:14px;padding:20px;line-height:1.45;transition:border-color .15s}
+.buyer-paths a:hover{border-color:#1266c5}.buyer-paths strong{font-size:20px;color:#10233e}.buyer-paths span{color:#435875}.buyer-paths b{color:#0758a7;font-size:14px}
+@media(max-width:740px){.hero-system{display:none}.mp-ready .hero>.wrap,.hero>.wrap{padding:18px 0}.hero p{margin:12px 0 15px}.buyer-paths{grid-template-columns:1fr;gap:10px;padding:16px 0}.buyer-paths a{padding:16px}.buyer-paths strong{font-size:18px}}

@@ -417,15 +417,14 @@ function render(p,data){
   localStorage.setItem('td-recent',JSON.stringify([{name:title,path},...history].slice(0,4)));
  }catch{}
 }
-Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready]).then(([products,data])=>{
+Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v=20261220-ux1')]).then(([products,data,,searchModule])=>{
  const matches=products.filter(p=>String(p.sku||'')===sku&&(!name||[p.name,p.official_name,p.legacy_name].includes(name))&&(!category||[p.category,p.catalog_category].includes(category)));
  if(matches.length!==1){
   const error=el('div','empty',matches.length?'У этого артикула несколько вариантов. ':'Товар не найден. ');
   error.append(link('Выбрать в каталоге →','/catalog/?q='+encodeURIComponent(sku)));
   box.replaceChildren(error);return;
  }
- const p=matches[0];
- p.filters=data?.facts?.[p.sku]||p.filters||[];
+ const p=searchModule.enrichAttributes({...matches[0], filters:data?.facts?.[matches[0].sku]||matches[0].filters||[]});
  render(p,data);
 }).catch(error=>{
  console.error(error);
