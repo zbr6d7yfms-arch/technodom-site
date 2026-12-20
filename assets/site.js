@@ -186,7 +186,7 @@
       if(checked.image)image=checked.image;
      }
      return {sku,name,official_name,brand,category,price,unit,filters,url,image};
-    }))]);
+    })).then(items=>items.filter(p=>!new Set(["52410-07R.-2","52410-01R","52410-02R","52410-03R","52410-04R","52410-05R","52410-06R","52410-07R","52410-07R.-1","120562.-1","120563","120564","120565"]).has(String(p.sku||''))&&![p.brand,p.name,p.official_name].some(v=>/(?:^|[^\p{L}])(?:meer[\s-]*plast|мир[\s-]*пласт|кросс|kross|cross)(?=$|[^\p{L}])/iu.test(String(v||'')))))]);
     const [{search},items]=await source;
     if(stamp!==generation||document.activeElement!==input)return;
     const matches=search(items,term).slice(0,4);

@@ -1,4 +1,8 @@
 (()=>{
+// Brands withdrawn from the public assortment. Keep exclusion even after a price import.
+const retiredBrand=/(?:^|[^\p{L}])(?:meer[\s-]*plast|мир[\s-]*пласт|кросс|kross|cross)(?=$|[^\p{L}])/iu;
+const retiredSku=new Set(["52410-07R.-2","52410-01R","52410-02R","52410-03R","52410-04R","52410-05R","52410-06R","52410-07R","52410-07R.-1","120562.-1","120563","120564","120565"]);
+const publicProduct=p=>!retiredSku.has(String(p.sku||''))&&![p.brand,p.name,p.official_name].some(v=>retiredBrand.test(String(v||'')));
 const detailPage=!!document.querySelector('[data-product]');
 const params=new URLSearchParams(location.search);
 const requestedSku=document.querySelector('[data-product]')?.dataset.sku||params.get('sku')||'';
@@ -39,7 +43,7 @@ const mergeProducts=(base,patches,official,photos)=>{
 const byKey=new Map(),bySku=new Map(),patchSkuCounts=new Map(),imageBySku=new Map(),skuCounts=new Map();
 (base.products||[]).forEach(p=>{const k=String(p.sku||'');skuCounts.set(k,(skuCounts.get(k)||0)+1)});
 patches.flatMap(x=>x.products||[]).forEach(p=>{const sku=String(p.sku||'');byKey.set((p.sku||'')+'::'+(p.name||''),p);bySku.set(sku,p);patchSkuCounts.set(sku,(patchSkuCounts.get(sku)||0)+1);if(p.image)imageBySku.set(sku,p.image)});
-return (base.products||[]).filter(p=>p.published!==false).map(p=>{
+return (base.products||[]).filter(p=>p.published!==false&&publicProduct(p)).map(p=>{
 const sku=String(p.sku||'');const exactPatch=byKey.get((p.sku||'')+'::'+(p.name||''));const uniqueSkuPatch=skuCounts.get(sku)===1&&patchSkuCounts.get(sku)===1?bySku.get(sku):null;const patch=exactPatch||uniqueSkuPatch||{};
 const product={...p,catalog_category:p.category};
 if(patch.name&&patch.name!==p.name) product.legacy_name=patch.name;
@@ -172,7 +176,7 @@ window.TD_PRODUCTS_PROMISE=Promise.all([
 basePromise,
 fetch('/enrichment-index.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))
 ]).then(([base,index])=>{
-const relevant=(base.products||[]).filter(p=>p.published!==false&&(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group)));
+const relevant=(base.products||[]).filter(p=>p.published!==false&&publicProduct(p)&&(exactCategory?p.category===exactCategory:(group==='all'||groupFor(p.category)===group)));
 const names=[...new Set(relevant.flatMap(p=>index[String(p.sku||'')]||[]))];
 return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([patches,official,photos])=>mergeProducts(base,patches,official,photos));
 });
@@ -215,6 +219,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
  if(detailPage)return data;
  return data.rows.map(row=>Object.fromEntries(data.keys.map((key,i)=>[key,row[i]])));
 }).catch(()=>originalData()).then(async products=>{
+ products=products.filter(publicProduct);
  const extra=await fetch('/assets/catalog-photo-additions-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
  const [guides,photos]=await Promise.all([notes,replacements]);
  // INOX-PRESS: exact catalog articles; diameters and threaded endings checked against the manufacturer passport.
@@ -272,6 +277,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
   }
   return updated;
  });
+ products=products.filter(publicProduct);
  if(!products.some(p=>p.brand==='KALDE'))return products;
  const names=await fetch('/assets/kalde-names-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
  return products.map(p=>{
