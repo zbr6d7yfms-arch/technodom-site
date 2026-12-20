@@ -200,13 +200,14 @@ function specifications(p){
  const row=(title,value)=>{
   if(/(?:источник|откуда взяты данные|сайт производителя)/i.test(title))return;
   value=publicText(value);
+  if(/^(?:https?:|нет данных|не указано)$/i.test(value))return;
   if(value===''||shown.has(title+value))return;
   shown.add(title+value);
   const pair=el('div');
   pair.append(el('dt','',title),el('dd','',value));list.append(pair);
  };
  const curated=p.guide?.fields;
- if(curated)for(const [label,value] of Object.entries(curated))row(label,value);
+ if(curated)for(const [label,value] of Object.entries(curated))row(label,valueText(value));
  const specs=curated?{}:(p.technical_specs||{});
  if(!curated&&!Object.keys(specs).length){
   row('Раздел',p.category.replace(/^\d+\.\s*/,'').replace(/\s+/g,' '));
@@ -215,7 +216,7 @@ function specifications(p){
  }
  for(const [code,value] of Object.entries(specs)){
   if(/(?:^|_)(?:source|url)(?:_|$)/i.test(code))continue;
-  const title=labels[code]||code;
+  const title=labels[code]||code.replaceAll('_',' ');
   row(title,valueText(value));
  }
  for(const f of curated?[]:facts(p)){
@@ -267,7 +268,7 @@ function guidance(p){
  return section;
 }
 function sizePicker(p,data){
- const group=data?.groups?.[data.sizes[p.sku]];
+ const group=data?.groups?.[data?.sizes?.[p.sku]];
  if(!group||!group.items.some(([code])=>code===p.sku))return;
  const nav=el('nav','size-options');
  nav.setAttribute('aria-label',group.label);
@@ -288,16 +289,23 @@ function buy(p,data){
  if(cost(p))price.append(el('small','',' за '+p.unit));
  const status=stockBadge(p);
  const qty=quantity(p);
- const count=el('label','detail-quantity');
- count.append('Количество, '+p.unit,qty);
- const total=el('output','line-total');
+ const count=el('div','detail-quantity');
+ const label=el('span','quantity-label','Количество, '+(p.unit||'шт.'));
+ const step=el('div','detail-stepper');
+ const minus=button('−','qty-minus'),plus=button('+','qty-plus');
+ minus.setAttribute('aria-label','Уменьшить количество');plus.setAttribute('aria-label','Увеличить количество');
+ const change=delta=>{const n=qty.valueAsNumber;if(!Number.isSafeInteger(n))qty.value='1';else qty.value=String(Math.max(1,Math.min(2147483647,n+delta)));update()};
+ minus.onclick=()=>change(-1);plus.onclick=()=>change(1);
+ step.append(minus,qty,plus);count.append(label,step);
+ const total=el('output','line-total');total.setAttribute('aria-live','polite');
+ const totalBlock=el('div','selected-total');totalBlock.append(el('span','','Сумма за выбранное количество'),total);
  const extras=el('fieldset','accessories');
  const selected=[];
  const ids=data?.sets?.[p.sku]||[];
  if(ids.length){
   extras.append(el('legend','','Добавить фитинги'),el('p','selection-note',p.brand+' · '+p.filters[1]+' мм. Совпадают бренд и диаметр. Проверьте серию, способ соединения и условия эксплуатации.'));
   for(const id of ids){
-   const part=data.parts[id];
+   const part=data?.parts?.[id];if(!part||!part.seo_url?.startsWith('/catalog/'))continue;
    const row=el('div','extra-row');
    const check=el('input');check.type='checkbox';check.setAttribute('aria-label','Выбрать '+id);
    const detail=el('div');
@@ -331,7 +339,8 @@ function buy(p,data){
    return n!=null&&input.valueAsNumber+Number(cart.find(x=>x.key===key(item))?.quantity||0)>n;
   });
   message.textContent=short?'Количество превышает тестовый остаток. В корзине можно запросить поставку.':'';
-  add.textContent=entries.length>1?'Добавить комплект · '+entries.length:old?'Добавить ещё':'Добавить в корзину';
+  add.textContent=entries.length>1?'Добавить комплект · '+entries.length+' поз.':old?'Добавить ещё':'Добавить в корзину';
+  minus.disabled=qty.valueAsNumber<=1;plus.disabled=qty.valueAsNumber>=2147483647;
  }
  qty.oninput=update;
  add.onclick=()=>{
@@ -345,17 +354,24 @@ function buy(p,data){
   message.textContent=entries.length===1?'Товар добавлен.':'Комплект добавлен в корзину.';
  };
  const top=el('div','price-stock');top.append(price,status);
- const actions=el('div','detail-actions');actions.append(count,total,add);
- area.append(top);
- if(ids.length)area.append(extras);
- area.append(actions,cartRow,message,link('Самовывоз и доставка по Петербургу и области →','/contacts/#pickup','pickup-link'));
+ const actions=el('div','detail-actions');actions.append(count,totalBlock,add);
+ area.append(top,actions,cartRow,message);
+ const delivery=el('div','purchase-delivery');
+ delivery.append(el('strong','','Получение заказа'),el('span','','Самовывоз со склада или доставка по Санкт-Петербургу и Ленинградской области.'),link('Условия получения →','/contacts/#pickup','pickup-link'));
+ area.append(delivery);
+ if(selected.length){
+  const optional=el('details','related-accessories');
+  optional.append(el('summary','','Дополнить комплект фитингами'),extras);area.append(optional);
+ }
  update();
+ window.addEventListener('td-update',update);
  window.addEventListener('storage',update);
  window.addEventListener('pageshow',update);
  return area;
 }
 function render(p,data){
  const title=p.official_name||p.guide?.title||p.name;
+ const meta=document.querySelector('meta[name=description]');if(meta){const text=publicText(p.guide?.summary||p.description);meta.content=(title+'. Артикул '+p.sku+'. '+(text||'Характеристики и заказ в TECHNODOM.')).slice(0,320)}
  document.title=title+' — TECHNODOM';
  const id=el('div','detail-id');
  const skuText=el('span','','Арт. '+p.sku);
@@ -381,9 +397,9 @@ function render(p,data){
  const info=el('div','detail-offer');
  const top=el('div','detail-top');
  top.append(id,el('h1','',title));
- const quick=el('div','card-facts');
- for(const f of facts(p).slice(0,4))quick.append(el('span','',f.text));
- if(quick.children.length)info.append(quick);
+ const quick=el('dl','quick-specs');
+ for(const f of facts(p).slice(0,4)){const pair=el('div');pair.append(el('dt','',f.label),el('dd','',f.value));quick.append(pair)}
+ if(quick.children.length){info.append(quick,link('Все характеристики ↓','#characteristics','details-jump'))}
  if(p.guide)info.append(el('p','item-purpose',publicText(p.guide.summary)));
  const picker=sizePicker(p,data);
  if(picker)info.append(picker);
@@ -391,14 +407,15 @@ function render(p,data){
  const hero=el('div','detail-hero');hero.append(top,left,info);
  const below=el('div','detail-columns');
  const primary=el('div'),secondary=el('div');
- if(p.description&&!p.guide){
-  const text=el('section','detail-section');text.append(el('h2','','Описание'),el('p','',publicText(p.description)));
+ const specs=specifications(p);
+ if(specs){specs.id='characteristics';primary.append(specs)}
+ const description=publicText(p.description);
+ if(description&&description!==publicText(p.guide?.summary)){
+  const text=el('section','detail-section');text.id='description';text.append(el('h2','','Описание'),el('p','description-content',description));
   primary.append(text);
  }
- const specs=specifications(p);
- if(specs)primary.append(specs);
  if(!specs&&!p.description){
-  const missing=el('section','detail-section');
+  const missing=el('section','detail-section');missing.id='characteristics';
   missing.append(el('h2','','Параметры уточняются'),el('p','','Укажите артикул '+p.sku+' в письме менеджеру, чтобы получить характеристики модели.'));
   primary.append(missing);
  }

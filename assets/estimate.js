@@ -17,10 +17,11 @@
   box.hidden=!cart.length;
   box.replaceChildren();
   if(!cart.length)return;
+  window.tdUpdateCartTotal?.(0,0,false);
   box.textContent='Рассчитываем стоимость…';
   let prices;
   try{prices=await window.sitePrices()}
-  catch{if(id===version)box.textContent='Не удалось получить цены. Обновите страницу для расчёта.';return}
+  catch{if(id===version){box.textContent='Не удалось получить цены. Обновите страницу для расчёта.';document.querySelectorAll('#requestItems .line-price').forEach(el=>el.textContent='Цена уточняется');window.tdUpdateCartTotal?.(0,0,false)}return}
   if(id!==version)return;
   let sum=0,missing=0;
   const rows=cart.map((p,i)=>{
@@ -29,10 +30,10 @@
     : prices.byKey.get(p.key)?.cost;
    const line=Math.round(cost*p.quantity);
    const valid=cost&&Number.isSafeInteger(line)&&line>0;
-   const el=document.createElement('strong');
-   el.className='td-line';
-   el.textContent=valid?money(cost)+' × '+p.quantity+' '+p.unit+' = '+money(line):'Цена по запросу';
-   document.querySelector('#requestItems').children[i].querySelector('.line-price').append(el);
+   const el=document.createElement('strong');el.className='td-line';
+   el.textContent=valid?money(line):'Цена по запросу';
+   const unit=document.createElement('small');unit.textContent=valid?money(cost)+' / '+(p.unit||'шт.'):'';
+   document.querySelector('#requestItems').children[i]?.querySelector('.line-price')?.replaceChildren(el,unit);
    if(valid)sum+=line;else missing++;
    return [String(p.sku||'—'),Number(p.quantity),p.unit||'шт.',p.name,p.category||'—',valid?cost/100:'Уточнить',valid?line/100:'—'];
   });
@@ -40,13 +41,16 @@
   const note=(missing?'Без цены — '+missing+' поз. Они исключены из суммы. ':'')+fulfilment+' Для оптовой цены запросите расчёт.';
   const date=new Date().toLocaleDateString('ru-RU');
   const headers=['Артикул','Кол-во','Ед.','Наименование','Категория','Цена, ₽','Сумма, ₽'];
-  box.innerHTML='<small>TECHNODOM · СМЕТА</small><h2></h2><p></p><div></div><span role="status"></span>';
-  box.querySelector('h2').textContent=title+' · '+money(sum);
+  const validSum=Number.isSafeInteger(sum);
+  box.innerHTML='<h2>Ваш заказ</h2><div class="estimate-total"><span></span><strong></strong></div><p></p><a class="btn estimate-checkout" href="#checkout">Перейти к оформлению →</a><div class="estimate-downloads"></div><span role="status"></span>';
+  box.querySelector('.estimate-total span').textContent=(missing?'По известным ценам':'Итого за товары')+' · '+cart.length+' поз.';
+  box.querySelector('.estimate-total strong').textContent=missing===cart.length?'Цена по запросу':validSum?money(sum):'Сумма уточняется';
   box.querySelector('p').textContent=note;
+  window.tdUpdateCartTotal?.(sum,missing,validSum&&missing<cart.length);
   for(const type of ['Excel','PDF']){
    const button=document.createElement('button');
    button.type='button';button.textContent='Скачать '+type;
-   box.querySelector('div').append(button);
+   box.querySelector('.estimate-downloads').append(button);if(!validSum)button.disabled=true;
    button.onclick=async()=>{
     button.disabled=true;
     const message=box.querySelector('span');

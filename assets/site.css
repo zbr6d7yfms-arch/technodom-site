@@ -459,3 +459,38 @@ html:has(.td-photo-dialog[open]){overflow:hidden}
 .mp-bottom .mp-search-jump{display:flex;flex-direction:column;align-items:center;gap:4px;position:relative;font-size:12px;font-weight:600;color:#173653;border:0;background:#fff;cursor:pointer;font:inherit}
 .mp-bottom .mp-search-jump:focus-visible{outline:2px solid #1266c5;outline-offset:3px}
 .mp .mp-bottom a:focus-visible,.mp .mp-bottom .mp-open:focus-visible{outline:2px solid #1266c5;outline-offset:3px}
+
+/* Unified product purchase and specification layout */
+#productDetail .detail-hero{grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:16px 30px}
+#productDetail .detail-offer{display:flex;flex-direction:column;align-items:stretch}
+#productDetail .quick-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0}
+#productDetail .quick-specs div{min-width:0;background:#f3f7fc;border:1px solid #e3ebf5;border-radius:9px;padding:9px 11px}
+#productDetail .quick-specs dt{font-size:12px;color:#516981;line-height:1.35;margin-bottom:3px}
+#productDetail .quick-specs dd{margin:0;color:#163653;font-size:15px;line-height:1.35;font-weight:650;overflow-wrap:anywhere}
+#productDetail .details-jump{align-self:flex-start;margin:7px 0 0;color:#005aba;font-size:13px;font-weight:600}
+#productDetail #characteristics,#productDetail #description{scroll-margin-top:120px}
+#productDetail .description-content{white-space:pre-line}
+#productDetail .detail-purchase{margin-top:16px;padding:16px;border:1px solid #dfe7ef;border-radius:14px;background:#fff}
+#productDetail .price-stock{margin:0 0 14px;padding:0;border:0;gap:12px;align-items:flex-start}
+#productDetail .detail-price{font-size:clamp(23px,3vw,32px);letter-spacing:-.02em}
+#productDetail .detail-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:12px;margin:0}
+#productDetail .detail-quantity,#productDetail .selected-total{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+#productDetail .selected-total{align-items:flex-end;text-align:right;font-size:13px;color:#516981}
+#productDetail .line-total{font-weight:bold;font-size:21px;color:#10233e;line-height:1.3}
+#productDetail .detail-stepper{display:flex;align-items:center;border:1px solid #b9cee4;border-radius:9px;overflow:hidden;background:white;max-width:100%}
+#productDetail .detail-stepper button{border:0;background:#f0f6ff;color:#0758a7;min-width:35px;height:40px;cursor:pointer;font-size:20px;font-weight:600}
+#productDetail .detail-stepper button:disabled{opacity:.45;cursor:default}
+#productDetail .detail-stepper input{border:0;border-radius:0;text-align:center;padding:7px 3px;width:66px;min-width:0;appearance:textfield;-moz-appearance:textfield}
+#productDetail .detail-stepper input::-webkit-inner-spin-button,#productDetail .detail-stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
+#productDetail .detail-actions .purchase-add{grid-column:1/-1;width:100%;margin:0}
+#productDetail .cart-state{margin-top:10px;padding:9px 0;border-bottom:1px solid #e3ebf4}
+#productDetail .add-message{color:#0a714e;font-size:14px;min-height:0;margin:6px 0}
+#productDetail .add-message:empty{display:none}
+#productDetail .purchase-delivery{display:grid;gap:4px;padding-top:13px;margin-top:12px;border-top:1px solid #e4ecf7;font-size:13px;line-height:1.4;color:#415b74}
+#productDetail .purchase-delivery strong{color:#173653;font-size:15px}
+#productDetail .related-accessories{margin-top:14px;padding-top:12px;border-top:1px solid #e4ecf7}
+#productDetail .related-accessories summary{cursor:pointer;color:#005aba;font-weight:650;font-size:14px}
+#productDetail .related-accessories .accessories{margin-top:10px}
+#productDetail .related-accessories .accessories legend{display:none}
+#productDetail .detail-actions button:focus-visible,#productDetail .detail-stepper input:focus-visible{outline:2px solid #1266c5;outline-offset:-2px}
+@media(max-width:700px){#productDetail .detail-hero{grid-template-columns:minmax(0,1fr);gap:10px;padding:13px}#productDetail .quick-specs div{padding:7px 9px}#productDetail .quick-specs dt{font-size:11px}#productDetail .quick-specs dd{font-size:14px}#productDetail .detail-purchase{padding:13px}#productDetail .detail-actions{gap:9px}#productDetail .line-total{font-size:18px}}

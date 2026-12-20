@@ -1,16 +1,27 @@
 (()=>{
- let pending;
+ // Cart, estimate and list imports all use the same public products as catalogue cards.
+ let pending,loadCatalogue;
+ function products(){
+  if(window.TD_PRODUCTS_PROMISE)return window.TD_PRODUCTS_PROMISE;
+  return loadCatalogue??=new Promise((resolve,reject)=>{
+   const script=document.createElement('script');
+   script.src='/assets/catalog-data.js?v=20261220-ux2';
+   script.onload=()=>window.TD_PRODUCTS_PROMISE?window.TD_PRODUCTS_PROMISE.then(resolve,reject):reject(Error('catalog'));
+   script.onerror=()=>reject(Error('catalog'));
+   document.head.append(script);
+  }).catch(e=>{loadCatalogue=null;throw e});
+ }
+ const retired=/(?:^|[^\p{L}])(?:meer[\s-]*plast|мир[\s-]*пласт|кросс|kross|cross)(?=$|[^\p{L}])/iu;
+ const retiredSku=new Set(["52410-07R.-2","52410-01R","52410-02R","52410-03R","52410-04R","52410-05R","52410-06R","52410-07R","52410-07R.-1","120562.-1","120563","120564","120565"]);
+ const keyOf=p=>JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
  async function read(){
-  const response=await fetch('/assets/fast/list.json?v=20261220-names-2',{cache:'no-cache'});
-  if(!response.ok)throw Error('catalog');
-  const {keys,rows}=await response.json();
+  const rows=await products();
   const byKey=new Map(),legacy=new Map();
-  for(const row of rows){
-   const get=k=>row[keys.indexOf(k)]||'';
-   const sku=get('sku'),sourceName=get('name'),category=get('category'),official=get('official_name'),name=official||sourceName;
-   const key=JSON.stringify([sku,sourceName,get('catalog_category')||category]);
-   const price=get('price'),cost=Number.isFinite(price)&&price>0?Math.round(price*100):null;
-   const item={key,sku,name,category,unit:get('unit')||'шт.',brand:get('brand'),official,sourceName,cost};
+  for(const p of rows){
+   const key=keyOf(p),sku=String(p.sku),sourceName=String(p.name),official=p.official_name||p.guide?.title||'',name=official||sourceName;
+   const cost=Number.isFinite(p.price)&&p.price>0?Math.round(p.price*100):null;
+   const url='/product/?sku='+encodeURIComponent(sku)+'&name='+encodeURIComponent(sourceName)+'&category='+encodeURIComponent(p.catalog_category||p.category);
+   const item={key,sku,name,category:p.category,unit:p.unit||'шт.',brand:p.brand,official,sourceName,cost,url,image:p.image||'',imageFallback:p.image_fallback||''};
    if(byKey.has(key)&&byKey.get(key).cost!==cost)item.cost=null;
    byKey.set(key,item);
    for(const alias of new Set([sourceName.trim(),name.trim()])){
@@ -18,15 +29,18 @@
     legacy.set(id,legacy.has(id)&&legacy.get(id)!==item.cost?null:item.cost);
    }
   }
-  const extra=await fetch('/assets/selection.json?v=2');
-  if(!extra.ok)throw Error('selection');
-  for(const [sku,name,cost,unit,brand,category,alias] of await extra.json()){
-   const key=JSON.stringify([sku,name,category]);
-   const previous=byKey.get(key);
-   byKey.set(key,{key,sku,name:previous?.official||name,cost,unit,brand,category,alias,official:previous?.official||''});
-   legacy.set(JSON.stringify([sku,name]),cost);
-  }
-  return {byKey,legacy};
+  // Old saved retail requests remain readable; never replace the live catalogue price with an old selection price.
+  try{
+   const extra=await fetch('/assets/selection.json?v=2');
+   if(extra.ok)for(const [sku,name,cost,unit,brand,category,alias] of await extra.json()){
+    if(retiredSku.has(String(sku))||[brand,name].some(x=>retired.test(String(x||''))))continue;
+    const key=JSON.stringify([sku,name,category]);
+    if(!byKey.has(key))byKey.set(key,{key,sku,name,cost,unit,brand,category,alias,official:''});
+    const id=JSON.stringify([String(sku).trim(),String(name).trim()]);
+    if(!legacy.has(id))legacy.set(id,cost);
+   }
+  }catch{}
+  return {byKey,legacy,products:rows};
  }
  window.sitePrices=()=>pending??=read().catch(e=>{pending=null;throw e});
 })();
