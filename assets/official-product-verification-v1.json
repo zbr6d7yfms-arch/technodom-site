@@ -1672,6 +1672,181 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34872": [
+      {
+        "original_name": "Кран шар амер р/б латВР/НР1,PN25,УП,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой с американкой, ручка бабочка, латунь, внутренняя/наружная резьба 1\", индивидуальная упаковка, RTP (PN уточняется)",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_family_and_size_pressure_conflict",
+        "discrepancy": "В исходном прайсе PN25; две карточки с точным артикулом у продавцов указывают PN40. Официальный каталог подтверждает модель 1″ с американкой и бабочкой (28034), но не давление для 34872. Давление исключено из названия до сверки маркировки/паспорта.",
+        "manufacturer_related_sku": "28034",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-s-amerikankoj-babochka-g-1-34872-1575203/",
+        "second_supporting_source_url": "https://vektor24.ru/catalog/kran_sharovoy/kran_sharovoy_s_amerikankoy_ruchka_babochka_latun_vnutr_naruzhn_rezba_1dyuym_pn40_nikel_ind_upak_rtp/"
+      },
+      {
+        "original_name": "Кран шар амер р/б латВР/НР1,PN25,УП,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой с американкой, ручка бабочка, латунь, внутренняя/наружная резьба 1\", индивидуальная упаковка, RTP (PN уточняется)",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_family_and_size_pressure_conflict",
+        "discrepancy": "В исходном прайсе PN25; две карточки с точным артикулом у продавцов указывают PN40. Официальный каталог подтверждает модель 1″ с американкой и бабочкой (28034), но не давление для 34872. Давление исключено из названия до сверки маркировки/паспорта.",
+        "manufacturer_related_sku": "28034",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-s-amerikankoj-babochka-g-1-34872-1575203/",
+        "second_supporting_source_url": "https://vektor24.ru/catalog/kran_sharovoy/kran_sharovoy_s_amerikankoy_ruchka_babochka_latun_vnutr_naruzhn_rezba_1dyuym_pn40_nikel_ind_upak_rtp/"
+      },
+      {
+        "original_name": "Кран шар амер р/б латВР/НР1,PN25,УП,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой с американкой, ручка бабочка, латунь, внутренняя/наружная резьба 1\", индивидуальная упаковка, RTP (PN уточняется)",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_family_and_size_pressure_conflict",
+        "discrepancy": "В исходном прайсе PN25; две карточки с точным артикулом у продавцов указывают PN40. Официальный каталог подтверждает модель 1″ с американкой и бабочкой (28034), но не давление для 34872. Давление исключено из названия до сверки маркировки/паспорта.",
+        "manufacturer_related_sku": "28034",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-s-amerikankoj-babochka-g-1-34872-1575203/",
+        "second_supporting_source_url": "https://vektor24.ru/catalog/kran_sharovoy/kran_sharovoy_s_amerikankoy_ruchka_babochka_latun_vnutr_naruzhn_rezba_1dyuym_pn40_nikel_ind_upak_rtp/"
+      }
+    ],
+    "34873": [
+      {
+        "original_name": "Кран шар р/б латВР/ВР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25821 (другой код упаковки). Исходный артикул 34873 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25821",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-25-ruchka-babochka-g-1-34873-1573364/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25821 (другой код упаковки). Исходный артикул 34873 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25821",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-25-ruchka-babochka-g-1-34873-1573364/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25821 (другой код упаковки). Исходный артикул 34873 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25821",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-25-ruchka-babochka-g-1-34873-1573364/"
+      }
+    ],
+    "34874": [
+      {
+        "original_name": "Кран шар р/р латВР/ВР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/внутренняя резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25354 (другой код упаковки). Исходный артикул 34874 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25354",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-vn-pn-25-rychag-g-1-34874-1574380/"
+      },
+      {
+        "original_name": "Кран шар р/р латВР/ВР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/внутренняя резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25354 (другой код упаковки). Исходный артикул 34874 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25354",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-vn-pn-25-rychag-g-1-34874-1574380/"
+      },
+      {
+        "original_name": "Кран шар р/р латВР/ВР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/внутренняя резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25354 (другой код упаковки). Исходный артикул 34874 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25354",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-vn-pn-25-rychag-g-1-34874-1574380/"
+      }
+    ],
+    "34875": [
+      {
+        "original_name": "Кран шар р/б латВР/ВР1,PN40,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25833 (другой код упаковки). Исходный артикул 34875 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25833",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-1-34875-1574388/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР1,PN40,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25833 (другой код упаковки). Исходный артикул 34875 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25833",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-1-34875-1574388/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР1,PN40,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25833 (другой код упаковки). Исходный артикул 34875 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25833",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-1-34875-1574388/"
+      }
+    ],
     "34876": [
       {
         "original_name": "Кран шар р/р латВР/ВР1,PN40,УП,ник,RTP, шт",
@@ -1682,6 +1857,49 @@
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=5&sort=popular",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "34878": [
+      {
+        "original_name": "Кран шар р/р латВР/НР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25355 (другой код упаковки). Исходный артикул 34878 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25355",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-nar-pn-25-rychag-g-1-34878-1573863/"
+      },
+      {
+        "original_name": "Кран шар р/р латВР/НР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25355 (другой код упаковки). Исходный артикул 34878 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25355",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-nar-pn-25-rychag-g-1-34878-1573863/"
+      },
+      {
+        "original_name": "Кран шар р/р латВР/НР1,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 1\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25355 (другой код упаковки). Исходный артикул 34878 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25355",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-nar-pn-25-rychag-g-1-34878-1573863/"
       }
     ],
     "34879": [
@@ -1708,6 +1926,49 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34881": [
+      {
+        "original_name": "Кран шар р/б латВР/ВР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1/2\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27390 (другой код упаковки). Исходный артикул 34881 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27390",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-25-ruchka-babochka-g-1-2-34881-1573432/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1/2\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27390 (другой код упаковки). Исходный артикул 34881 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27390",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-25-ruchka-babochka-g-1-2-34881-1573432/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1/2\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27390 (другой код упаковки). Исходный артикул 34881 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27390",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-25-ruchka-babochka-g-1-2-34881-1573432/"
+      }
+    ],
     "34882": [
       {
         "original_name": "Кран шар р/р латВР/ВР 1/2,PN25,УП,ник,RTP, шт",
@@ -1718,6 +1979,49 @@
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=5&sort=popular",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "34883": [
+      {
+        "original_name": "Кран шар р/б латВР/ВР 1/2,PN40,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1/2\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27511 (другой код упаковки). Исходный артикул 34883 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27511",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-1-2-34883-1575193/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 1/2,PN40,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1/2\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27511 (другой код упаковки). Исходный артикул 34883 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27511",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-1-2-34883-1575193/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 1/2,PN40,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 1/2\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27511 (другой код упаковки). Исходный артикул 34883 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27511",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-1-2-34883-1575193/"
       }
     ],
     "34884": [
@@ -1732,6 +2036,49 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34885": [
+      {
+        "original_name": "Кран шар р/б латВР/НР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 1/2\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25822 (другой код упаковки). Исходный артикул 34885 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25822",
+        "supporting_source_url": "https://elstrong.ru/shop/goods/kran_sharovoy_ruchka_babochka_latun_vnutr_naruzhn_rezba_1_2dyuym_pn25_nikel_ind_upak_rtp_34885"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 1/2\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25822 (другой код упаковки). Исходный артикул 34885 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25822",
+        "supporting_source_url": "https://elstrong.ru/shop/goods/kran_sharovoy_ruchka_babochka_latun_vnutr_naruzhn_rezba_1_2dyuym_pn25_nikel_ind_upak_rtp_34885"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 1/2\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25822 (другой код упаковки). Исходный артикул 34885 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25822",
+        "supporting_source_url": "https://elstrong.ru/shop/goods/kran_sharovoy_ruchka_babochka_latun_vnutr_naruzhn_rezba_1_2dyuym_pn25_nikel_ind_upak_rtp_34885"
+      }
+    ],
     "34886": [
       {
         "original_name": "Кран шар р/р латВР/НР 1/2,PN25,УП,ник,RTP, шт",
@@ -1742,6 +2089,49 @@
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=3&sort=popular",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "34887": [
+      {
+        "original_name": "Кран шар р/б латВР/НР 1/2,PN40,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 1/2\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27928 (другой код упаковки). Исходный артикул 34887 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27928",
+        "supporting_source_url": "https://minpromarket.ru/product/26522"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 1/2,PN40,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 1/2\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27928 (другой код упаковки). Исходный артикул 34887 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27928",
+        "supporting_source_url": "https://minpromarket.ru/product/26522"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 1/2,PN40,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 1/2\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27928 (другой код упаковки). Исходный артикул 34887 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27928",
+        "supporting_source_url": "https://minpromarket.ru/product/26522"
       }
     ],
     "34888": [
@@ -1756,6 +2146,49 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34889": [
+      {
+        "original_name": "Кран шар р/б латВР/ВР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25349 (другой код упаковки). Исходный артикул 34889 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25349",
+        "supporting_source_url": "https://minpromarket.ru/product/26798"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25349 (другой код упаковки). Исходный артикул 34889 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25349",
+        "supporting_source_url": "https://minpromarket.ru/product/26798"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25349 (другой код упаковки). Исходный артикул 34889 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25349",
+        "supporting_source_url": "https://minpromarket.ru/product/26798"
+      }
+    ],
     "34890": [
       {
         "original_name": "Кран шар р/р латВР/ВР 3/4,PN25,УП,ник,RTP, шт",
@@ -1768,6 +2201,49 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34891": [
+      {
+        "original_name": "Кран шар р/б латВР/ВР 3/4,PN40,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 3/4\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25826 (другой код упаковки). Исходный артикул 34891 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25826",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-3-4-34891-1573843/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 3/4,PN40,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 3/4\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25826 (другой код упаковки). Исходный артикул 34891 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25826",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-3-4-34891-1573843/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/ВР 3/4,PN40,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/внутренняя резьба 3/4\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25826 (другой код упаковки). Исходный артикул 34891 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25826",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-vn-pn-40-babochka-g-3-4-34891-1573843/"
+      }
+    ],
     "34892": [
       {
         "original_name": "Кран шар р/р латВР/ВР 3/4,PN40,УП,ник,RTP, шт",
@@ -1778,6 +2254,135 @@
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=3&sort=popular",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "34893": [
+      {
+        "original_name": "Кран шар р/б латВР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25351 (другой код упаковки). Исходный артикул 34893 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25351",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-nar-pn-25-ruchka-babochka-g-3-4-34893-1573422/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25351 (другой код упаковки). Исходный артикул 34893 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25351",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-nar-pn-25-ruchka-babochka-g-3-4-34893-1573422/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25351 (другой код упаковки). Исходный артикул 34893 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25351",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-nar-pn-25-ruchka-babochka-g-3-4-34893-1573422/"
+      }
+    ],
+    "34894": [
+      {
+        "original_name": "Кран шар р/р латВР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25353 (другой код упаковки). Исходный артикул 34894 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25353",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-nar-pn-25-rychag-g-3-4-34894-1573447/"
+      },
+      {
+        "original_name": "Кран шар р/р латВР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25353 (другой код упаковки). Исходный артикул 34894 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25353",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-nar-pn-25-rychag-g-3-4-34894-1573447/"
+      },
+      {
+        "original_name": "Кран шар р/р латВР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 3/4\", PN25, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 25353 (другой код упаковки). Исходный артикул 34894 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "25353",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/sharovoj-kran-rtp-latunnyj-vn-nar-pn-25-rychag-g-3-4-34894-1573447/"
+      }
+    ],
+    "34895": [
+      {
+        "original_name": "Кран шар р/б латВР/НР 3/4,PN40,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 3/4\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27393 (другой код упаковки). Исходный артикул 34895 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27393",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-nar-pn-40-babochka-g-3-4-34895-1573443/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 3/4,PN40,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 3/4\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27393 (другой код упаковки). Исходный артикул 34895 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27393",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-nar-pn-40-babochka-g-3-4-34895-1573443/"
+      },
+      {
+        "original_name": "Кран шар р/б латВР/НР 3/4,PN40,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, внутренняя/наружная резьба 3/4\", PN40, индивидуальная упаковка, никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 27393 (другой код упаковки). Исходный артикул 34895 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "27393",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-rtp-latunnyj-vn-nar-pn-40-babochka-g-3-4-34895-1573443/"
       }
     ],
     "34896": [
@@ -1900,6 +2505,92 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "37846": [
+      {
+        "original_name": "Кран шар р/б латНР/НР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, наружная/наружная резьба 1/2\", PN25, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 36170 (другой код упаковки). Исходный артикул 37846 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "36170",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/tag-page/krany-sharovye-nr-nr-rtp-2022508/"
+      },
+      {
+        "original_name": "Кран шар р/б латНР/НР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, наружная/наружная резьба 1/2\", PN25, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 36170 (другой код упаковки). Исходный артикул 37846 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "36170",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/tag-page/krany-sharovye-nr-nr-rtp-2022508/"
+      },
+      {
+        "original_name": "Кран шар р/б латНР/НР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, наружная/наружная резьба 1/2\", PN25, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 36170 (другой код упаковки). Исходный артикул 37846 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "36170",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/tag-page/krany-sharovye-nr-nr-rtp-2022508/"
+      }
+    ],
+    "37847": [
+      {
+        "original_name": "Кран шар р/б латНР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, наружная/наружная резьба 3/4\", PN25, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 36171 (другой код упаковки). Исходный артикул 37847 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "36171",
+        "supporting_source_url": "https://www.ekonomstroy.ru/catalog/krany_sharovye_latunnye/kran_sharovoy_rukoyatka_babochka_naruzhnaya_naruzhnaya_rezba_rtp_pn25_3_4/"
+      },
+      {
+        "original_name": "Кран шар р/б латНР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка бабочка, латунь, наружная/наружная резьба 3/4\", PN25, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 36171 (другой код упаковки). Исходный артикул 37847 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "36171",
+        "supporting_source_url": "https://www.ekonomstroy.ru/catalog/krany_sharovye_latunnye/kran_sharovoy_rukoyatka_babochka_naruzhnaya_naruzhnaya_rezba_rtp_pn25_3_4/"
+      },
+      {
+        "original_name": "Кран шар р/б латНР/НР 3/4,PN25,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка бабочка, латунь, наружная/наружная резьба 3/4\", PN25, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 36171 (другой код упаковки). Исходный артикул 37847 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "36171",
+        "supporting_source_url": "https://www.ekonomstroy.ru/catalog/krany_sharovye_latunnye/kran_sharovoy_rukoyatka_babochka_naruzhnaya_naruzhnaya_rezba_rtp_pn25_3_4/"
+      }
+    ],
     "37848": [
       {
         "original_name": "Кран шар р/б латНР/НР1,PN25,УП,ник,RTP, шт",
@@ -1948,6 +2639,49 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "37856": [
+      {
+        "original_name": "Кран шар р/р латPPR/НР 20х1/2,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, с переходом на трубу PP-R/наружная резьба 20×1/2\", индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=32",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 34675 (другой код упаковки). Исходный артикул 37856 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "34675",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-ruchka-rychag-latun-s-perehodom-na-trubu-ppr-naruzhnaya-rezba-20x1-2-evroslot-nikel-rtp-37856-17496335/"
+      },
+      {
+        "original_name": "Кран шар р/р латPPR/НР 20х1/2,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка рычаг, латунь, с переходом на трубу PP-R/наружная резьба 20×1/2\", индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=32",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 34675 (другой код упаковки). Исходный артикул 37856 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "34675",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-ruchka-rychag-latun-s-perehodom-na-trubu-ppr-naruzhnaya-rezba-20x1-2-evroslot-nikel-rtp-37856-17496335/"
+      },
+      {
+        "original_name": "Кран шар р/р латPPR/НР 20х1/2,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, с переходом на трубу PP-R/наружная резьба 20×1/2\", индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=32",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 34675 (другой код упаковки). Исходный артикул 37856 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "34675",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/product/kran-sharovoj-ruchka-rychag-latun-s-perehodom-na-trubu-ppr-naruzhnaya-rezba-20x1-2-evroslot-nikel-rtp-37856-17496335/"
+      }
+    ],
     "37857": [
       {
         "original_name": "Кран шар р/р латPPR/НР 25х3/4,УП,ник,RTP, шт",
@@ -1958,6 +2692,49 @@
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=3&sort=popular",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "37858": [
+      {
+        "original_name": "Кран шар р/р латPPR/PPR 20,УП,ник,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, с двумя переходами на трубу PP-R 20 мм, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=32",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 34663 (другой код упаковки). Исходный артикул 37858 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "34663",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/tag-page/sharovye-latunnye-krany-pod-privarku-1717279/"
+      },
+      {
+        "original_name": "Кран шар р/р латPPR/PPR 20,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка рычаг, латунь, с двумя переходами на трубу PP-R 20 мм, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=32",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 34663 (другой код упаковки). Исходный артикул 37858 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "34663",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/tag-page/sharovye-latunnye-krany-pod-privarku-1717279/"
+      },
+      {
+        "original_name": "Кран шар р/р латPPR/PPR 20,УП,ник,RTP, шт",
+        "original_brand": "RTP",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой ручка рычаг, латунь, с двумя переходами на трубу PP-R 20 мм, индивидуальная упаковка (еврослот), никель, RTP",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=32",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_dealer_exact_packaging_sku",
+        "discrepancy": "Заводской каталог РТП: исполнение и размер подтверждены по позиции 34663 (другой код упаковки). Исходный артикул 37858 найден в карточках торговых организаций, но отсутствует в доступной редакции каталога производителя; заводское соответствие кода упаковки не подтверждено.",
+        "manufacturer_related_sku": "34663",
+        "supporting_source_url": "https://www.vseinstrumenti.ru/tag-page/sharovye-latunnye-krany-pod-privarku-1717279/"
       }
     ],
     "38390": [
@@ -9725,22 +10502,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N38"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N38",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/2'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N38"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N38",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.271.07": [
@@ -9750,22 +10531,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/4\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1 1/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N37"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N37",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/4'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/4\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1 1/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N37"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N37",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.271.06": [
@@ -9775,22 +10560,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N36"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N36",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N36"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N36",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.271.04": [
@@ -9800,22 +10589,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N34"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N34",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N34"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N34",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.271.09": [
@@ -9825,22 +10618,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N39"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N39",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 2'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N39"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N39",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.271.05": [
@@ -9850,22 +10647,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 3/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N35"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N35",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 3/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0271N35"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1221N35",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.272.06": [
@@ -9875,22 +10676,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, НР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0272N36"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1222N36",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, НР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0272N36"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1222N36",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.272.04": [
@@ -9900,22 +10705,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, НР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0272N34"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1222N34",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1/2'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, НР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0272N34"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1222N34",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=299",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.277.04": [
@@ -9925,22 +10734,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", Т-образная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1/2\", рукоятка «бабочка», никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0277N34"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1227N34",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=300",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", Т-образная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 1/2\", рукоятка «бабочка», никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0277N34"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1227N34",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=300",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.277.05": [
@@ -9950,22 +10763,26 @@
         "category": "25. Газовая арматура",
         "unit": "шт",
         "brand": "ENOLGAS",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", Т-образная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 3/4\", рукоятка «бабочка», никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0277N35"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1227N35",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=300",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       },
       {
         "original_name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
         "original_brand": "ENOLGAS",
         "category": "25. Газовая арматура",
         "unit": "шт",
-        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", Т-образная рукоятка, никелированный",
-        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS TOP-GAS, ВР/ВР 3/4\", рукоятка «бабочка», никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf",
         "checked_on": "2026-12-20",
-        "match": "manufacturer_series_and_size_cross_reference",
-        "manufacturer_sku": "S0277N35"
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "manufacturer_sku": "S1227N35",
+        "supporting_source_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=300",
+        "discrepancy": "Уточнена серия по российскому каталогу VALTEC (S.271, S.272, S.277 — TOP-GAS) и каталогу изготовителя ENOLGAS (S1221, S1222, S1227). Прежняя привязка OMEGA заменена; исходный артикул и коммерческие данные сохранены."
       }
     ],
     "S.041.0404": [
@@ -11005,6 +11822,234 @@
         "checked_on": "2026-12-20",
         "match": "manufacturer_archived_catalog_exact_sku",
         "discrepancy": "Точное совпадение артикула и типоразмера в каталоге производителя PRO AQUA 2023, опубликованном в отраслевой библиотеке; актуальная карточка на сайте производителя не найдена. Ошибочная ссылка на модель VT.392 исключена из отображаемого названия."
+      }
+    ],
+    "52410-07R.-2": [
+      {
+        "original_name": "Кран шаровый для г.в. 110мм  (no name), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_unidentified",
+        "discrepancy": "Исходный прайс содержит пометку no name. Производитель не установлен; достоверный заводской артикул не найден. Название оставлено исходным до сверки с поставщиком."
+      }
+    ],
+    "52410-01R": [
+      {
+        "original_name": "Кран шаровый для г.в. 20мм (Мирпласт), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой из полипропилена MeerPlast для горячего водоснабжения 20 мм",
+        "manufacturer_url": "https://cdn.vseinstrumenti.ru/instruction/nomenclaturecontent/202506/52211949.pdf/2191596_other.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_family_size_sku_unverified",
+        "discrepancy": "Фирменный паспорт MeerPlast подтверждает номенклатуру полипропиленовых шаровых кранов и этот диаметр. Соответствие внутреннего артикула 52410-… конкретному заводскому исполнению не подтверждено; давление и другие неизвестные параметры не добавлялись. Исходное упоминание бренда сохранено в названии; поле бренда не изменено."
+      }
+    ],
+    "52410-02R": [
+      {
+        "original_name": "Кран шаровый для г.в. 25мм  (Мирпласт), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой из полипропилена MeerPlast для горячего водоснабжения 25 мм",
+        "manufacturer_url": "https://cdn.vseinstrumenti.ru/instruction/nomenclaturecontent/202506/52211949.pdf/2191596_other.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_family_size_sku_unverified",
+        "discrepancy": "Фирменный паспорт MeerPlast подтверждает номенклатуру полипропиленовых шаровых кранов и этот диаметр. Соответствие внутреннего артикула 52410-… конкретному заводскому исполнению не подтверждено; давление и другие неизвестные параметры не добавлялись. Исходное упоминание бренда сохранено в названии; поле бренда не изменено."
+      }
+    ],
+    "52410-03R": [
+      {
+        "original_name": "Кран шаровый для г.в. 32мм  (Мирпласт), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой из полипропилена MeerPlast для горячего водоснабжения 32 мм",
+        "manufacturer_url": "https://cdn.vseinstrumenti.ru/instruction/nomenclaturecontent/202506/52211949.pdf/2191596_other.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_family_size_sku_unverified",
+        "discrepancy": "Фирменный паспорт MeerPlast подтверждает номенклатуру полипропиленовых шаровых кранов и этот диаметр. Соответствие внутреннего артикула 52410-… конкретному заводскому исполнению не подтверждено; давление и другие неизвестные параметры не добавлялись. Исходное упоминание бренда сохранено в названии; поле бренда не изменено."
+      }
+    ],
+    "52410-04R": [
+      {
+        "original_name": "Кран шаровый для г.в. 40мм (Мирпласт), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой из полипропилена MeerPlast для горячего водоснабжения 40 мм",
+        "manufacturer_url": "https://cdn.vseinstrumenti.ru/instruction/nomenclaturecontent/202506/52211949.pdf/2191596_other.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_family_size_sku_unverified",
+        "discrepancy": "Фирменный паспорт MeerPlast подтверждает номенклатуру полипропиленовых шаровых кранов и этот диаметр. Соответствие внутреннего артикула 52410-… конкретному заводскому исполнению не подтверждено; давление и другие неизвестные параметры не добавлялись. Исходное упоминание бренда сохранено в названии; поле бренда не изменено."
+      }
+    ],
+    "52410-05R": [
+      {
+        "original_name": "Кран шаровый для г.в. 50мм (Мирпласт), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой из полипропилена MeerPlast для горячего водоснабжения 50 мм",
+        "manufacturer_url": "https://cdn.vseinstrumenti.ru/instruction/nomenclaturecontent/202506/52211949.pdf/2191596_other.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_family_size_sku_unverified",
+        "discrepancy": "Фирменный паспорт MeerPlast подтверждает номенклатуру полипропиленовых шаровых кранов и этот диаметр. Соответствие внутреннего артикула 52410-… конкретному заводскому исполнению не подтверждено; давление и другие неизвестные параметры не добавлялись. Исходное упоминание бренда сохранено в названии; поле бренда не изменено."
+      }
+    ],
+    "52410-06R": [
+      {
+        "original_name": "Кран шаровый для г.в. 63мм (Мирпласт), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой из полипропилена MeerPlast для горячего водоснабжения 63 мм",
+        "manufacturer_url": "https://cdn.vseinstrumenti.ru/instruction/nomenclaturecontent/202506/52211949.pdf/2191596_other.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_family_size_sku_unverified",
+        "discrepancy": "Фирменный паспорт MeerPlast подтверждает номенклатуру полипропиленовых шаровых кранов и этот диаметр. Соответствие внутреннего артикула 52410-… конкретному заводскому исполнению не подтверждено; давление и другие неизвестные параметры не добавлялись. Исходное упоминание бренда сохранено в названии; поле бренда не изменено."
+      }
+    ],
+    "52410-07R": [
+      {
+        "original_name": "Кран шаровый для г.в. 75мм   (no name), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_unidentified",
+        "discrepancy": "Исходный прайс содержит пометку no name. Производитель не установлен; достоверный заводской артикул не найден. Название оставлено исходным до сверки с поставщиком."
+      }
+    ],
+    "52410-07R.-1": [
+      {
+        "original_name": "Кран шаровый для г.в. 90мм  (no name), шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_unidentified",
+        "discrepancy": "Исходный прайс содержит пометку no name. Производитель не установлен; достоверный заводской артикул не найден. Название оставлено исходным до сверки с поставщиком."
+      }
+    ],
+    "01152": [
+      {
+        "original_name": "VT.215 Кран шаровый вн.-нар. 11/4\"  AQUALINK, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "AQUALINK",
+        "official_name": "Кран шаровой вн-нар 1 1/4\" ручка",
+        "manufacturer_url": "https://santehstandart.com/catalog/zapornaya_i_reguliruyushchaya_armatura/sharovye_krany_dlya_vody/sharovye_krany/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue",
+        "discrepancy": "Точное совпадение артикула 01152, бренда и наименования в каталоге СантехСтандарт. Ошибочная маркировка VT.215 убрана из публичного названия."
+      },
+      {
+        "original_name": "VT.215 Кран шаровый вн.-нар. 11/4\"  AQUALINK, шт",
+        "original_brand": "AQUALINK",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой вн-нар 1 1/4\" ручка",
+        "manufacturer_url": "https://santehstandart.com/catalog/zapornaya_i_reguliruyushchaya_armatura/sharovye_krany_dlya_vody/sharovye_krany/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue",
+        "discrepancy": "Точное совпадение артикула 01152, бренда и наименования в каталоге СантехСтандарт. Ошибочная маркировка VT.215 убрана из публичного названия."
+      }
+    ],
+    "BV.320.06": [
+      {
+        "original_name": "Кран шаровый со сг. вн.-нар. 1\" AquaHit, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "AquaHit",
+        "official_name": "Шаровой кран с полусгоном ВН ручка бабочка 1\" прямой AquaHit",
+        "manufacturer_url": "https://mvi-rus.ru/upload/uf/675/675a9af634684b37999a22be606c5982.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_passport",
+        "discrepancy": "Точное совпадение BV.320.06 в номенклатуре паспорта ПС-BV.32.03.2019.032 с сайта MVI."
+      },
+      {
+        "original_name": "Кран шаровый со сг. вн.-нар. 1\" AquaHit, шт",
+        "original_brand": "AquaHit",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Шаровой кран с полусгоном ВН ручка бабочка 1\" прямой AquaHit",
+        "manufacturer_url": "https://mvi-rus.ru/upload/uf/675/675a9af634684b37999a22be606c5982.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_passport",
+        "discrepancy": "Точное совпадение BV.320.06 в номенклатуре паспорта ПС-BV.32.03.2019.032 с сайта MVI."
+      },
+      {
+        "original_name": "Кран шаровый со сг. вн.-нар. 1\" AquaHit, шт",
+        "original_brand": "AQUAHIT",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "AquaHit",
+        "official_name": "Шаровой кран с полусгоном ВН ручка бабочка 1\" прямой AquaHit",
+        "manufacturer_url": "https://mvi-rus.ru/upload/uf/675/675a9af634684b37999a22be606c5982.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_passport",
+        "discrepancy": "Точное совпадение BV.320.06 в номенклатуре паспорта ПС-BV.32.03.2019.032 с сайта MVI."
+      },
+      {
+        "original_name": "Кран шаровый со сг. вн.-нар. 1\" AquaHit, шт",
+        "original_brand": "MVI",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "AquaHit",
+        "official_name": "Шаровой кран с полусгоном ВН ручка бабочка 1\" прямой AquaHit",
+        "manufacturer_url": "https://mvi-rus.ru/upload/uf/675/675a9af634684b37999a22be606c5982.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_passport",
+        "discrepancy": "Точное совпадение BV.320.06 в номенклатуре паспорта ПС-BV.32.03.2019.032 с сайта MVI."
+      }
+    ],
+    "S.272 (S.1222)": [
+      {
+        "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1 1/4'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой для газа ENOLGAS TOP-GAS со стальной рукояткой, полнопроходной, ВР-НР 1 1/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "discrepancy": "В заводском каталоге семейство S1222, размер 1 1/4″ соответствует S1222N37; российская модель S.272.07 подтверждена каталогом VALTEC. Исходный артикул сохранён.",
+        "manufacturer_sku": "S1222N37",
+        "supporting_source_url": "https://valtec.ru/catalog/recommended/krany_sharovye_dlya_gaza/kran_sharovoj_enolgas_top_gas_c_flajkovoj_rukoyatkoj_i_vnutrennejnarujnoj_rezboj.html"
+      },
+      {
+        "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1 1/4'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой для газа ENOLGAS TOP-GAS со стальной рукояткой, полнопроходной, ВР-НР 1 1/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "discrepancy": "В заводском каталоге семейство S1222, размер 1 1/4″ соответствует S1222N37; российская модель S.272.07 подтверждена каталогом VALTEC. Исходный артикул сохранён.",
+        "manufacturer_sku": "S1222N37",
+        "supporting_source_url": "https://valtec.ru/catalog/recommended/krany_sharovye_dlya_gaza/kran_sharovoj_enolgas_top_gas_c_flajkovoj_rukoyatkoj_i_vnutrennejnarujnoj_rezboj.html"
+      },
+      {
+        "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1 1/4'', шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой для газа ENOLGAS TOP-GAS со стальной рукояткой, полнопроходной, ВР-НР 1 1/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/30/top-gas-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_size_and_distributor_code_cross_reference",
+        "discrepancy": "В заводском каталоге семейство S1222, размер 1 1/4″ соответствует S1222N37; российская модель S.272.07 подтверждена каталогом VALTEC. Исходный артикул сохранён.",
+        "manufacturer_sku": "S1222N37",
+        "supporting_source_url": "https://valtec.ru/catalog/recommended/krany_sharovye_dlya_gaza/kran_sharovoj_enolgas_top_gas_c_flajkovoj_rukoyatkoj_i_vnutrennejnarujnoj_rezboj.html"
       }
     ]
   }
