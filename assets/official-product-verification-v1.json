@@ -6974,6 +6974,773 @@
         "match": "exact_sku_in_manufacturer_catalogue",
         "manufacturer_sku": "999000M020F020"
       }
+    ],
+    "SLTFA3201": [
+      {
+        "original_name": "Кран шаровой для радиатора прямой 20x1/2\" SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой для радиатора прямой 20×1/2\"",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy-dlya-radiatora-pryamoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA3252": [
+      {
+        "original_name": "Кран шаровой для радиатора прямой 25x3/4\" SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой для радиатора прямой 25×3/4\"",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy-dlya-radiatora-pryamoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA4201": [
+      {
+        "original_name": "Кран шаровой для радиатора угловой 20x1/2\" SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой для радиатора угловой 20×1/2\"",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy-dlya-radiatora-uglovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA4252": [
+      {
+        "original_name": "Кран шаровой для радиатора угловой 25x3/4\" SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой для радиатора угловой 25×3/4\"",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy-dlya-radiatora-uglovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA120": [
+      {
+        "original_name": "Кран шаровый для г.в. 20 SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой 20 мм",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA125": [
+      {
+        "original_name": "Кран шаровый для г.в. 25 SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой 25 мм",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA132": [
+      {
+        "original_name": "Кран шаровый для г.в. 32 SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой 32 мм",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA140": [
+      {
+        "original_name": "Кран шаровый для г.в. 40 SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой 40 мм",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA150": [
+      {
+        "original_name": "Кран шаровый для г.в. 50 SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой 50 мм",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "SLTFA163": [
+      {
+        "original_name": "Кран шаровый для г.в. 63 SLT Aqua, шт",
+        "original_brand": "SLT AQUA",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран SLT AQUA PP-R шаровой 63 мм",
+        "manufacturer_url": "https://slt-aqua.ru/catalog/slt-aqua/zapornaya-armatura/krany/detail/kran-slt-aqua-pp-r-sharovoy/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.781.0.04004": [
+      {
+        "original_name": "VTp.781 Тройник коллекторный PPR с шаровым краном, 40мм х 1/2\" нар. (конус), шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор полипропиленовый наборный с шаровым краном 40 мм х 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.781.0.04005": [
+      {
+        "original_name": "VTp.781 Тройник коллекторный PPR с шаровым краном, 40мм х 3/4\" нар. (евроконус), шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор полипропиленовый наборный с шаровым краном 40 мм х 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.743.0.020": [
+      {
+        "original_name": "Кран шаровый для г.в. 20 VALTEC, шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой полипропиленовый 20 мм",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.743.0.025": [
+      {
+        "original_name": "Кран шаровый для г.в. 25 VALTEC, шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой полипропиленовый 25 мм",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.743.0.032": [
+      {
+        "original_name": "Кран шаровый для г.в. 32 VALTEC, шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой полипропиленовый 32 мм",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.743.0.040": [
+      {
+        "original_name": "Кран шаровый для г.в. 40 VALTEC, шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой полипропиленовый 40 мм",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.743.0.050": [
+      {
+        "original_name": "Кран шаровый для г.в. 50 VALTEC, шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой полипропиленовый 50 мм",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTp.743.0.063": [
+      {
+        "original_name": "Кран шаровый для г.в. 63 VALTEC, шт",
+        "original_brand": "VALTEC",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой полипропиленовый 63 мм",
+        "manufacturer_url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.128.N.04": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ ГОСТ, для подключения датчика температуры, рукоятка бабочка, 1/2\", вн.-вн. , шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ для подключения датчика температуры (ГОСТ), рукоятка «бабочка», ВН-ВН 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=122",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.127.N.05": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ ГОСТ, с полусгоном 3/4\", вн.-нар. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ с полусгоном (ГОСТ) с рукояткой «бабочка», ВН-НР 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=122",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.121.N.06": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, ГОСТ, длинная рукоятка 1\", вн.-нар. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ (ГОСТ) с длинной рукояткой, ВН-НР 1\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=121",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.121.N.05": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, ГОСТ, длинная рукоятка 3/4\", вн.-нар. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ (ГОСТ) с длинной рукояткой, ВН-НР 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=121",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.122.N.04": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, ГОСТ, рукоятка бабочка 1/2\", вн.-вн. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ (ГОСТ) с рукояткой «бабочка», ВН-ВН 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=121",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.123.N.04": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, ГОСТ, рукоятка бабочка 1/2\", вн.-нар. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ (ГОСТ) с рукояткой «бабочка», ВН-НР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=122",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.122.N.05": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, ГОСТ, рукоятка бабочка 3/4\", вн.-вн. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ (ГОСТ) с рукояткой «бабочка», ВН-ВН 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=121",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.123.N.05": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, ГОСТ, рукоятка бабочка 3/4\", вн.-нар. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ (ГОСТ) с рукояткой «бабочка», ВН-НР 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=122",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.121.N.04": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, никель, длинная рукоятка 1/2\", вн.-нар. PN40 (ГОСТ), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ (ГОСТ) с длинной рукояткой, ВН-НР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=121",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.127.N.04": [
+      {
+        "original_name": "Кран шаровой СТАНДАРТ, никель, с полусгоном 1/2\", вн.-нар. PN40 (ГОСТ), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой СТАНДАРТ с полусгоном (ГОСТ) с рукояткой «бабочка», ВН-НР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2025_2.pdf#page=122",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.092.N.04": [
+      {
+        "original_name": "VT.092 Кран шаровой \"VALTEC COMPACT\" вн.-вн. 1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC COMPACT с рукояткой «бабочка», ВР-ВР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2023.pdf",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.092.N.05": [
+      {
+        "original_name": "VT.092 Кран шаровой \"VALTEC COMPACT\" вн.-вн. 3/4\", шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC COMPACT с рукояткой «бабочка», ВР-ВР 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2023.pdf",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.093.N.04": [
+      {
+        "original_name": "VT.093 Кран шаровой \"VALTEC COMPACT\" вн.-нар. 1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC COMPACT с рукояткой «бабочка», ВР-НР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2023.pdf",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.093.N.05": [
+      {
+        "original_name": "VT.093 Кран шаровой \"VALTEC COMPACT\" вн.-нар. 3/4\", шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC COMPACT с рукояткой «бабочка», ВР-НР 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2023.pdf",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.314.N.08": [
+      {
+        "original_name": "VT.314 Кран шаровой VALTEC PERFECT, стальная рукоятка 1 1/2\" вн.вн., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой 1 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.314.N.07": [
+      {
+        "original_name": "VT.314 Кран шаровой VALTEC PERFECT, стальная рукоятка 1 1/4\" вн.вн., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой 1 1/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.314.N.06": [
+      {
+        "original_name": "VT.314 Кран шаровой VALTEC PERFECT, стальная рукоятка 1\" вн.вн., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой 1\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.314.N.04": [
+      {
+        "original_name": "VT.314 Кран шаровой VALTEC PERFECT, стальная рукоятка 1/2\" вн.вн., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.314.N.09": [
+      {
+        "original_name": "VT.314 Кран шаровой VALTEC PERFECT, стальная рукоятка 2\" вн.вн., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой 2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.314.N.05": [
+      {
+        "original_name": "VT.314 Кран шаровой VALTEC PERFECT, стальная рукоятка 3/4\" вн.вн., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt314n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.315.N.04": [
+      {
+        "original_name": "VT.315 Кран шаровой VALTEC PERFECT, cтальная рукоятка 1/2\" вн.нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней–наружной резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.315.N.05": [
+      {
+        "original_name": "VT.315 Кран шаровой VALTEC PERFECT, стальная рукоятка 3/4\" вн.нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с флажковой рукояткой и внутренней–наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt315n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=123"
+      }
+    ],
+    "VT.317.N.04": [
+      {
+        "original_name": "VT.317 Кран шаровой VALTEC PERFECT, рукоятка бабочка 1/2\" вн.вн., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с ручкой-бабочкой и внутренней резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt317n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=124"
+      }
+    ],
+    "VT.318.N.04": [
+      {
+        "original_name": "VT.318 Кран шаровой VALTEC PERFECT, рукоятка бабочка 1/2\" вн.-нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с ручкой-бабочкой и внутренней–наружной резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=124"
+      }
+    ],
+    "VT.318.N.05": [
+      {
+        "original_name": "VT.318 Кран шаровой VALTEC PERFECT, рукоятка бабочка 3/4\" вн.-нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC PERFECT с ручкой-бабочкой и внутренней–наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_perfect/kran_sharovoj_usilennyj_valtec_perfect_vt318n.html",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue",
+        "archive_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=124"
+      }
+    ],
+    "VT.327.N.06": [
+      {
+        "original_name": "VT.327 Кран шаровой VALTEC PERFECT с полусгоном 1\" вн.-нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой усиленный с полусгоном с рукояткой «бабочка», НР-ВР 1\"",
+        "manufacturer_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=124",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.327.N.04": [
+      {
+        "original_name": "VT.327 Кран шаровой VALTEC PERFECT с полусгоном 1/2\" вн.-нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой усиленный с полусгоном с рукояткой «бабочка», НР-ВР 1/2\"",
+        "manufacturer_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=124",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.327.N.05": [
+      {
+        "original_name": "VT.327 Кран шаровой VALTEC PERFECT с полусгоном 3/4\" вн.-нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой усиленный с полусгоном с рукояткой «бабочка», НР-ВР 3/4\"",
+        "manufacturer_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=124",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "VT.328.N.05": [
+      {
+        "original_name": "VT.328 Кран шаровой VALTEC PERFECT угловой с полусгоном 3/4\" вн.-нар., шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой усиленный угловой с полусгоном с рукояткой «бабочка», НР-ВР 3/4\"",
+        "manufacturer_url": "https://www.valtec.ru/document/Price_VALTEC_2024_web.pdf#page=124",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_in_archived_catalogue"
+      }
+    ],
+    "MBV-m15-f15": [
+      {
+        "original_name": "Кран шаровый мини вн-нар. 1/2  Pro Aqua , шт",
+        "original_brand": "PRO AQUA",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Мини шаровой кран 1/2",
+        "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/armatura-dlya-bytovoy-tekhniki/mini-sharovoy-kran99/?tovar=MBV-M15-F15",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 47.300.15 W": [
+      {
+        "original_name": "VT.217 Кран шаровый вн.-вн.  1/2\" LD Pride white (белая бабочка), шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный LD Pride 47.15.В-В.Б Ду 15 Ру 40 бабочка (white)",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/products/2959--kran_sarovoj_latunnyj_ld_pride_47_15_v_v_b_du_15_ru_40_babocka_white/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 46.516.1.15": [
+      {
+        "original_name": "VT.330 Кран шаровой \"мини\" вн.-вн. 1/2\" LD Pride, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой мини для подключения сантехнических приборов LD Pride 46.15.В-В.Ф Ду15 Ру16",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/products/19212--kran_sarovoj_mini_dla_podklucenia_santehniceskih_priborov_ld_pride_46_15_v_v_f_du15_ru16/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 46.526.1.15": [
+      {
+        "original_name": "VT.331 Кран шаровой \"мини\" вн.-нар. 1/2\" LD Pride, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой мини для подключения сантехнических приборов LD Pride 46.15.В-Н.Ф Ду15 Ру16",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/products/19213--kran_sarovoj_mini_dla_podklucenia_santehniceskih_priborov_ld_pride_46_15_v_n_f_du15_ru16/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 44.516.1.15xM20": [
+      {
+        "original_name": "Кран шаровой для подключения манометра LD Pride 44.15.В-В.МЦ.Ф М20 Ду15 Ру40 с метрической резьбой, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой для подключения манометра LD Pride 44.15.В-В.МЦ.Ф М20 Ду15 Ру40 с метрической резьбой",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/products/19375--kran_sarovoj_dla_podklucenia_manometra_ld_pride_44_15_v_v_mc_f_m20_du15_ru40_s_metriceskoj_rez_boj/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 47.246.15": [
+      {
+        "original_name": "Кран шаровой латунный угловой с накидной гайкой LD Pride 47.15.В-НкГк.У.Б Ду15, бабочка, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный угловой с накидной гайкой LD Pride 47.15.В-НкГк.У.Б Ду 15 Ру 40 бабочка",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/products/4317--kran_sarovoj_latunnyj_uglovoj_s_nakidnoj_gajkoj_ld_pride_47_15_v_nkgk_u_b_du_15_ru_40_babocka/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "BV.911.09": [
+      {
+        "original_name": "VT.214 Кран шаровый вн.-вн. 2\" MVI ГОСТ, шт",
+        "original_brand": "MVI",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ГОСТ, 2\" вн.-вн., рычажная рукоятка (РММ)",
+        "manufacturer_url": "https://www.mvi-rus.ru/catalog/krany-mvi/kran_sharovoy_s_vnutrenney_rezboy_rychazhnaya_rukoyatka/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.271.N.06": [
+      {
+        "original_name": "VT.271 Кран шаровой газовый VALGAS вн.-вн. 1\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней резьбой и флажковой рукояткой 1\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt271n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.271.N.04": [
+      {
+        "original_name": "VT.271 Кран шаровой газовый VALGAS вн.-вн. 1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней резьбой и флажковой рукояткой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt271n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.271.N.05": [
+      {
+        "original_name": "VT.271 Кран шаровой газовый VALGAS вн.-вн. 3/4\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней резьбой и флажковой рукояткой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt271n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.272.N.04": [
+      {
+        "original_name": "VT.272 Кран шаровой газовый VALGAS вн.-нар. 1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней–наружной резьбой и флажковой рукояткой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt272n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.272.N.05": [
+      {
+        "original_name": "VT.272 Кран шаровой газовый VALGAS вн.-нар. 3/4\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней–наружной резьбой и флажковой рукояткой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt272n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.277.N.04": [
+      {
+        "original_name": "VT.277 Кран шаровой газовый VALGAS вн.-вн. 1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней резьбой и ручкой-бабочкой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt277n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.277.N.05": [
+      {
+        "original_name": "VT.277 Кран шаровой газовый VALGAS вн.-вн. 3/4\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней резьбой и ручкой-бабочкой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt277n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.278.N.04": [
+      {
+        "original_name": "VT.278 Кран шаровой газовый VALGAS вн.-нар. 1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней–наружной резьбой и ручкой-бабочкой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt278n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.278.N.05": [
+      {
+        "original_name": "VT.278 Кран шаровой газовый VALGAS вн.-нар. 3/4\", шт",
+        "original_brand": "VALTEC",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC VALGAS с внутренней–наружной резьбой и ручкой-бабочкой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt278n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
     ]
   }
 }
