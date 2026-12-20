@@ -3,7 +3,7 @@ const fs=require('node:fs');
 global.window={};
 global.document={querySelector:()=>null};
 global.location={search:''};
-global.fetch=async url=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(url.slice(1)))});
+global.fetch=async url=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(url.slice(1).split('?')[0]))});
 require('../assets/catalog-data.js');
 window.TD_PRODUCTS_PROMISE.then(products=>{
   const dir='assets/fast';

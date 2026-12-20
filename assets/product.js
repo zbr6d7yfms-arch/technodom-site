@@ -355,7 +355,7 @@ function buy(p,data){
  return area;
 }
 function render(p,data){
- const title=p.guide?.title||p.official_name||p.name;
+ const title=p.official_name||p.guide?.title||p.name;
  document.title=title+' — TECHNODOM';
  const id=el('div','detail-id');
  const skuText=el('span','','Арт. '+p.sku);

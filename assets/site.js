@@ -162,10 +162,10 @@
   async function suggest(stamp,term){
    try{
     source??=Promise.all([import('/assets/find.mjs?v=20261219'),Promise.all([
-     fetch('/assets/fast/hints.json?v=20261220-retired',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
+     fetch('/assets/fast/hints.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
      fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/kalde-names-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/official-product-verification-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
+     fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
+     fetch('/assets/official-product-verification-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
     ]).then(([rows,reviewed,kalde,verification])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
      const entries=reviewed?.items&&Object.hasOwn(reviewed.items,sku)?reviewed.items[sku]:null;
      const variants=Array.isArray(entries)?entries.filter(v=>v[0]===name&&v[1]?.startsWith(category)&&v[2]===brand&&v[3]===unit):[];
@@ -186,7 +186,7 @@
       if(checked.image)image=checked.image;
      }
      return {sku,name,official_name,brand,category,price,unit,filters,url,image};
-    })).then(items=>items.filter(p=>!new Set(["52410-07R.-2","52410-01R","52410-02R","52410-03R","52410-04R","52410-05R","52410-06R","52410-07R","52410-07R.-1","120562.-1","120563","120564","120565"]).has(String(p.sku||''))&&![p.brand,p.name,p.official_name].some(v=>/(?:^|[^\p{L}])(?:meer[\s-]*plast|мир[\s-]*пласт|кросс|kross|cross)(?=$|[^\p{L}])/iu.test(String(v||'')))))]);
+    }))]);
     const [{search},items]=await source;
     if(stamp!==generation||document.activeElement!==input)return;
     const matches=search(items,term).slice(0,4);

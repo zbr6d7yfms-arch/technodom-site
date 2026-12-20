@@ -208,6 +208,17 @@
   get('requestCount').textContent=cart.length?'Позиций в корзине — '+cart.length:'Корзина пуста';
   items.replaceChildren(...cart.map(row));
   if(!cart.length)items.append(create('p','Добавьте товары из каталога, вставьте список артикулов или откройте сохранённый объект.','empty'));
+  // Update titles in saved carts without modifying product identities or quantities.
+  if(!demo&&cart.length&&window.sitePrices){
+   try{
+    const {byKey}=await window.sitePrices();
+    if(stamp!==version)return;
+    let renamed=false;
+    for(const line of cart){const current=byKey.get(line.key);if(current?.official&&line.name!==current.official){line.name=current.official;renamed=true}}
+    if(renamed){localStorage.setItem('td-cart',JSON.stringify(cart));items.replaceChildren(...cart.map(row))}
+   }catch{}
+   if(stamp!==version)return;
+  }
   const total=window.showEstimate(cart,describe());
   if(!cart.length||!demo)return;
   reserve.disabled=true;reserve.textContent='Проверяем остатки…';

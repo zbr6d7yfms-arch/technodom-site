@@ -13,7 +13,8 @@ window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0
 function originalData(){
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
 const photoPromise=Promise.all(['/manufacturer-photos.json','/manufacturer-photos-batch-2.json','/manufacturer-photos-batch-3.json','/manufacturer-photos-batch-4.json','/manufacturer-photos-batch-5.json','/manufacturer-photos-batch-6.json','/manufacturer-photos-batch-7.json','/manufacturer-photos-batch-8.json','/manufacturer-photos-batch-9.json','/manufacturer-photos-batch-10.json', '/manufacturer-photos-batch-11.json', '/manufacturer-photos-batch-12.json', '/manufacturer-photos-batch-13.json', '/manufacturer-photos-batch-14.json', '/manufacturer-photos-batch-15.json', '/manufacturer-photos-batch-16.json', '/manufacturer-photos-batch-17.json','/manufacturer-photos-batch-18.json','/manufacturer-photos-batch-19.json','/manufacturer-photos-batch-20.json','/manufacturer-photos-batch-21.json','/manufacturer-photos-batch-22.json','/manufacturer-photos-batch-23.json','/manufacturer-photos-batch-24.json','/manufacturer-photos-batch-25.json','/manufacturer-photos-batch-26.json','/manufacturer-photos-batch-27.json','/manufacturer-photos-batch-28.json','/manufacturer-photos-batch-29.json','/manufacturer-photos-batch-30.json','/manufacturer-photos-batch-31.json','/manufacturer-photos-batch-32.json','/manufacturer-photos-batch-33.json','/manufacturer-photos-batch-34.json','/manufacturer-photos-batch-35.json','/manufacturer-photos-batch-36.json','/manufacturer-photos-batch-37.json','/manufacturer-photos-batch-38.json','/manufacturer-photos-batch-39.json','/manufacturer-photos-batch-40.json','/manufacturer-photos-batch-41.json','/manufacturer-photos-batch-42.json','/manufacturer-photos-batch-43.json','/manufacturer-photos-batch-44.json','/manufacturer-photos-batch-45.json','/manufacturer-photos-batch-46.json','/manufacturer-photos-batch-47.json','/manufacturer-photos-batch-48.json','/manufacturer-photos-batch-49.json','/manufacturer-photos-batch-50.json','/manufacturer-photos-batch-51.json','/manufacturer-photos-batch-52.json','/manufacturer-photos-batch-53.json','/manufacturer-photos-batch-54.json','/manufacturer-photos-batch-55.json','/manufacturer-photos-batch-56.json','/manufacturer-photos-batch-57.json','/manufacturer-photos-batch-58.json','/manufacturer-photos-batch-59.json','/manufacturer-photos-batch-60.json','/manufacturer-photos-batch-61.json','/manufacturer-photos-batch-62.json','/manufacturer-photos-batch-63.json','/manufacturer-photos-batch-64.json','/manufacturer-photos-batch-65.json','/manufacturer-photos-batch-66.json'].map(url=>fetch(url,{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}))));
-const basePromise=fetch('/TECHNODOM_catalog_2.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()});
+// The price file carries the official title; restore the original identity for existing links, photos and cart keys.
+const basePromise=fetch('/TECHNODOM_catalog_2.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(base=>({...base,products:(base.products||[]).map(p=>p.source_name?{...p,name:p.source_name,official_name:p.official_name||p.name}:p)}));
 const fetchPatches=names=>Promise.all([...names].sort().map(name=>fetch('/'+name,{cache:'force-cache'}).then(r=>r.ok?r.json():({products:[]})).catch(()=>({products:[]}))));
 const groupFor=value=>{
 const c=String(value||'').trim();
@@ -213,7 +214,7 @@ function applyReviewed(products,data){
 }
 const replacements=fetch('/assets/card-photos.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
 const notes=fetch('/assets/card-guides.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
-window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-retired',{cache:'no-cache'}).then(async response=>{
+window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2',{cache:'no-cache'}).then(async response=>{
  if(!response.ok)throw Error('Missing catalog index');
  const data=await response.json();
  if(detailPage)return data;
@@ -256,7 +257,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-retired'
  });
  products=applyReviewed(products,await reviewedContent);
  // Official manufacturer verification: original SKU and commercial data remain unchanged.
- const verification=await fetch('/assets/official-product-verification-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+ const verification=await fetch('/assets/official-product-verification-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
  if(verification?.items)products=products.map(p=>{
   const variants=Object.hasOwn(verification.items,p.sku)?verification.items[p.sku]:null;
   const entry=Array.isArray(variants)?variants.find(v=>v.original_name===p.name&&v.original_brand===p.brand&&v.category===(p.catalog_category||p.category)&&v.unit===p.unit):null;
@@ -279,7 +280,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-retired'
  });
  products=products.filter(publicProduct);
  if(!products.some(p=>p.brand==='KALDE'))return products;
- const names=await fetch('/assets/kalde-names-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+ const names=await fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
  return products.map(p=>{
   const entry=Object.hasOwn(names,p.sku)?names[p.sku]:null;
   return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
@@ -389,7 +390,7 @@ window.tdPick=(host,p,url)=>{
  function showPhoto(img,p,caption){
   const dialog=element('dialog','td-photo-dialog');
   dialog.setAttribute('aria-label','Фото товара, артикул '+p.sku);
-  const title=element('strong','',p.guide?.title||p.official_name||p.name);
+  const title=element('strong','',p.official_name||p.guide?.title||p.name);
   const bar=element('div','td-photo-bar');
   const close=element('button','','Закрыть ×');close.type='button';
   close.onclick=()=>dialog.close();
@@ -426,7 +427,7 @@ window.tdPick=(host,p,url)=>{
    if(detail){
     const request=element('a','ask-photo','Запросить фото');
     const subject='Фото товара · '+p.sku;
-    const body='Здравствуйте! Пришлите, пожалуйста, фото товара '+(p.guide?.title||p.official_name||p.name)+' (арт. '+p.sku+').';
+    const body='Здравствуйте! Пришлите, пожалуйста, фото товара '+(p.official_name||p.guide?.title||p.name)+' (арт. '+p.sku+').';
     request.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
     note.append(request);
    }
@@ -438,7 +439,7 @@ window.tdPick=(host,p,url)=>{
   const caption=p.image_scope!=='series'?'':thread
    ?'Фото серии. Размер на фото может отличаться. Выбрано '+thread+'.'
    :(p.image_caption||'Фото серии производителя. Исполнение может отличаться.');
-  img.alt=(p.guide?.title||p.official_name||p.name);
+  img.alt=(p.official_name||p.guide?.title||p.name);
   img.loading=detail?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';
   img.onerror=()=>{
    const previous=p.image_fallback;

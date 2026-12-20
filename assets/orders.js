@@ -116,7 +116,7 @@
   review.textContent='Проверяем артикулы…';
   if(!index){
    try{
-    const [{skuKey},{keys,rows}]=await Promise.all([import('/assets/find.mjs'),fetch('/assets/fast/list.json').then(r=>r.json())]);
+    const [{skuKey},{keys,rows}]=await Promise.all([import('/assets/find.mjs'),fetch('/assets/fast/list.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.json())]);
     const exact=new Map(),similar=new Map();
     for(const row of rows){
      const p=Object.fromEntries(keys.map((k,i)=>[k,row[i]]));
