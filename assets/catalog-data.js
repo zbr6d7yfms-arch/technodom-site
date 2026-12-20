@@ -251,7 +251,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
  });
  products=applyReviewed(products,await reviewedContent);
  // Official manufacturer verification: original SKU and commercial data remain unchanged.
- const verification=await fetch('/assets/official-product-verification-v1.json').then(r=>r.ok?r.json():null).catch(()=>null);
+ const verification=await fetch('/assets/official-product-verification-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
  if(verification?.items)products=products.map(p=>{
   const variants=Object.hasOwn(verification.items,p.sku)?verification.items[p.sku]:null;
   const entry=Array.isArray(variants)?variants.find(v=>v.original_name===p.name&&v.original_brand===p.brand&&v.category===(p.catalog_category||p.category)&&v.unit===p.unit):null;
@@ -273,11 +273,11 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
   return updated;
  });
  if(!products.some(p=>p.brand==='KALDE'))return products;
- const names=await fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+ const names=await fetch('/assets/kalde-names-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
  return products.map(p=>{
   const entry=Object.hasOwn(names,p.sku)?names[p.sku]:null;
   return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
-   ? {...p,official_name:entry[1],official_name_source:entry[2]}:p;
+   ? {...p,official_name:entry[1],official_name_source:entry[2],...(p.guide?{guide:{...p.guide,title:entry[1]}}:{})}:p;
  });
 });
 })();
