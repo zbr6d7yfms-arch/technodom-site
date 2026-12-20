@@ -10882,6 +10882,130 @@
         "match": "manufacturer_family_and_size_material_or_execution_unverified",
         "discrepancy": "Исходный артикул сокращён или внутренний. Сверена серия, присоединение, условный диаметр и номинальное давление; полное заводское обозначение, марка стали и неуказанные варианты исполнения не подтверждены. Дополнительные параметры исходного прайса сохранены."
       }
+    ],
+    "S.051.06": [
+      {
+        "original_name": "S.051 Кран шаровый со штуцером  1\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой водоразборный со съёмным штуцером ENOLGAS KIT 1\"",
+        "manufacturer_url": "https://valtec.ru/document/technical/S.051-0321.pdf#page=1",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_model_and_size",
+        "discrepancy": "Название по паспорту изготовителя Enolgas Bonomi, опубликованному VALTEC; размер и суффикс подтверждены историческим прайсом."
+      },
+      {
+        "original_name": "S.051 Кран шаровый со штуцером  1\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой водоразборный со съёмным штуцером ENOLGAS KIT 1\"",
+        "manufacturer_url": "https://valtec.ru/document/technical/S.051-0321.pdf#page=1",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_model_and_size",
+        "discrepancy": "Название по паспорту изготовителя Enolgas Bonomi, опубликованному VALTEC; размер и суффикс подтверждены историческим прайсом."
+      },
+      {
+        "original_name": "S.051 Кран шаровый со штуцером  1\", шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой водоразборный со съёмным штуцером ENOLGAS KIT 1\"",
+        "manufacturer_url": "https://valtec.ru/document/technical/S.051-0321.pdf#page=1",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_model_and_size",
+        "discrepancy": "Название по паспорту изготовителя Enolgas Bonomi, опубликованному VALTEC; размер и суффикс подтверждены историческим прайсом."
+      }
+    ],
+    "S.051.04": [
+      {
+        "original_name": "S.051 Кран шаровый со штуцером  1/2\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой водоразборный со съёмным штуцером ENOLGAS KIT 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/technical/S.051-0321.pdf#page=1",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_model_and_size",
+        "discrepancy": "Название по паспорту изготовителя Enolgas Bonomi, опубликованному VALTEC; размер и суффикс подтверждены историческим прайсом."
+      },
+      {
+        "original_name": "S.051 Кран шаровый со штуцером  1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой водоразборный со съёмным штуцером ENOLGAS KIT 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/technical/S.051-0321.pdf#page=1",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_model_and_size",
+        "discrepancy": "Название по паспорту изготовителя Enolgas Bonomi, опубликованному VALTEC; размер и суффикс подтверждены историческим прайсом."
+      },
+      {
+        "original_name": "S.051 Кран шаровый со штуцером  1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой водоразборный со съёмным штуцером ENOLGAS KIT 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/technical/S.051-0321.pdf#page=1",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_passport_model_and_size",
+        "discrepancy": "Название по паспорту изготовителя Enolgas Bonomi, опубликованному VALTEC; размер и суффикс подтверждены историческим прайсом."
+      }
+    ],
+    "S.219.04": [
+      {
+        "original_name": "S.219 Кран шаровой \"BASIC\" нар.-нар.   1/2\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой BASIC с рукояткой бабочка, НР-НР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=294",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_official_distributor_catalog",
+        "discrepancy": "Модель и размер подтверждены каталогом VALTEC 2024 с логотипом ENOLGAS; артикул с размерным суффиксом подтверждён историческим прайсом."
+      },
+      {
+        "original_name": "S.219 Кран шаровой \"BASIC\" нар.-нар.   1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой BASIC с рукояткой бабочка, НР-НР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=294",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_official_distributor_catalog",
+        "discrepancy": "Модель и размер подтверждены каталогом VALTEC 2024 с логотипом ENOLGAS; артикул с размерным суффиксом подтверждён историческим прайсом."
+      },
+      {
+        "original_name": "S.219 Кран шаровой \"BASIC\" нар.-нар.   1/2\", шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой BASIC с рукояткой бабочка, НР-НР 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Price_VALTEC_2024_web.pdf#page=294",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_model_and_size_official_distributor_catalog",
+        "discrepancy": "Модель и размер подтверждены каталогом VALTEC 2024 с логотипом ENOLGAS; артикул с размерным суффиксом подтверждён историческим прайсом."
+      }
+    ],
+    "ESV-m15-m15": [
+      {
+        "original_name": "VT.392 Кран шаровой угловой нар.-нар. 1/2х1/2 для сантехприборов  Pro Aqua, шт",
+        "original_brand": "PRO AQUA",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран угловой, НР/НР 1/2\" x 1/2\"",
+        "manufacturer_url": "https://www.c-o-k.ru/library/catalogs/egoplast/35030/126072.pdf#page=68",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_archived_catalog_exact_sku",
+        "discrepancy": "Точное совпадение артикула и типоразмера в каталоге производителя PRO AQUA 2023, опубликованном в отраслевой библиотеке; актуальная карточка на сайте производителя не найдена. Ошибочная ссылка на модель VT.392 исключена из отображаемого названия."
+      }
     ]
   }
 }
