@@ -192,10 +192,14 @@ try{
  }
 }catch{}
 if(back)box.before(back.parentElement);
+// Public descriptions and characteristics retain their substantive content, not source links.
+const publicText=v=>String(v??'').replace(/https?:\/\/[^\s<>"']+/gi,'').trim();
 function specifications(p){
  const list=el('dl','detail-specs');
  const shown=new Set();
  const row=(title,value)=>{
+  if(/(?:источник|откуда взяты данные|сайт производителя)/i.test(title))return;
+  value=publicText(value);
   if(value===''||shown.has(title+value))return;
   shown.add(title+value);
   const pair=el('div');
@@ -210,7 +214,7 @@ function specifications(p){
   if(p.unit)row('Единица продажи',p.unit);
  }
  for(const [code,value] of Object.entries(specs)){
-  if(code==='source_name_exact'&&value===p.name)continue;
+  if(/(?:^|_)(?:source|url)(?:_|$)/i.test(code))continue;
   const title=labels[code]||code;
   row(title,valueText(value));
  }
@@ -260,26 +264,6 @@ function guidance(p){
  const subject='Подбор по артикулу '+p.sku;
  const body='Здравствуйте! Помогите проверить совместимость товара '+(p.official_name||p.name)+' (арт. '+p.sku+').\n\nС чем нужно соединить: ';
  section.append(link('Спросить о совместимости →','mailto:technodom.pro@bk.ru?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)));
- return section;
-}
-function documentation(p){
- const section=el('section','detail-section product-docs');
- const sources=new Set();
- if(p.guide){
-  const original=el('details');
-  original.append(el('summary','','Наименование в прайс-листе'),el('p','',p.name));
-  section.append(original);
- }
- for(const [url,text] of [[p.manufacturer_url,'Сайт производителя'],[p.technical_documentation_url,'Техническая информация'],[p.documentation_url,'Документация'],[p.image_source_url,'Источник фотографии']]){
-  if(!url||!/^https?:\/\//i.test(url)||sources.has(url))continue;
-  const a=link(text+' ↗',url);a.target='_blank';a.rel='noopener noreferrer';
-  sources.add(url);section.append(a);
- }
- if(p.technical_source){
-  const source=el('details');source.append(el('summary','','Откуда взяты данные'),el('p','',p.technical_source));section.append(source);
- }
- if(!section.children.length)return null;
- section.prepend(el('h2','','Источники и документы'));
  return section;
 }
 function sizePicker(p,data){
@@ -400,7 +384,7 @@ function render(p,data){
  const quick=el('div','card-facts');
  for(const f of facts(p).slice(0,4))quick.append(el('span','',f.text));
  if(quick.children.length)info.append(quick);
- if(p.guide)info.append(el('p','item-purpose',p.guide.summary));
+ if(p.guide)info.append(el('p','item-purpose',publicText(p.guide.summary)));
  const picker=sizePicker(p,data);
  if(picker)info.append(picker);
  info.append(buy(p,data));
@@ -408,7 +392,7 @@ function render(p,data){
  const below=el('div','detail-columns');
  const primary=el('div'),secondary=el('div');
  if(p.description&&!p.guide){
-  const text=el('section','detail-section');text.append(el('h2','','Описание'),el('p','',p.description));
+  const text=el('section','detail-section');text.append(el('h2','','Описание'),el('p','',publicText(p.description)));
   primary.append(text);
  }
  const specs=specifications(p);

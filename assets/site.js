@@ -164,8 +164,9 @@
     source??=Promise.all([import('/assets/find.mjs?v=20261219'),Promise.all([
      fetch('/assets/fast/hints.json').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
      fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():null).catch(()=>null)
-    ]).then(([rows,reviewed,kalde])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
+     fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
+     fetch('/assets/official-product-verification-v1.json').then(r=>r.ok?r.json():null).catch(()=>null)
+    ]).then(([rows,reviewed,kalde,verification])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
      const entries=reviewed?.items&&Object.hasOwn(reviewed.items,sku)?reviewed.items[sku]:null;
      const variants=Array.isArray(entries)?entries.filter(v=>v[0]===name&&v[1]?.startsWith(category)&&v[2]===brand&&v[3]===unit):[];
      if(variants.length===1){
@@ -177,6 +178,13 @@
      }
      const verified=brand==='KALDE'&&kalde&&Object.hasOwn(kalde,sku)?kalde[sku]:null;
      if(Array.isArray(verified)&&verified[0]===name)official_name=verified[1];
+     const officialVariants=verification?.items&&Object.hasOwn(verification.items,sku)?verification.items[sku]:null;
+     const checked=Array.isArray(officialVariants)?officialVariants.find(v=>v.original_name===name&&v.original_brand===brand&&v.category.startsWith(category)&&v.unit===unit):null;
+     if(checked){
+      if(checked.official_name)official_name=checked.official_name;
+      if(checked.brand)brand=checked.brand;
+      if(checked.image)image=checked.image;
+     }
      return {sku,name,official_name,brand,category,price,unit,filters,url,image};
     }))]);
     const [{search},items]=await source;

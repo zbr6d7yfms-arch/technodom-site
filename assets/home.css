@@ -91,3 +91,9 @@ body:has(#taskPicker[open]){overflow:hidden}
  .mp-ready .hero h1,.hero h1{max-width:none}
  .hero-system{position:relative;inset:auto;transform:none;width:min(100%,520px);margin:18px auto 0;border-radius:14px}
 }
+
+/* Official PRO AQUA pipe and fitting photos on the sewer category tile. */
+.shop .waste-category-photo{display:flex;align-items:center;justify-content:center;flex:0 0 42%;width:42%;height:100px;min-width:0;gap:2px}
+.shop .waste-category-photo img{width:50%;height:100%;object-fit:contain;min-width:0;flex:1 1 0}
+@media(max-width:940px){.shop .waste-category-photo{width:100%;flex:0 0 auto}}
+@media(max-width:600px){.shop .waste-category-photo{height:86px}}

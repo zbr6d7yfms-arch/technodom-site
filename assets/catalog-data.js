@@ -250,6 +250,28 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async respon
   return !p.image&&Array.isArray(photo)?{...p,image:photo[0],image_caption:photo[1],image_scope:photo[2],image_source_url:photo[3]}:p;
  });
  products=applyReviewed(products,await reviewedContent);
+ // Official manufacturer verification: original SKU and commercial data remain unchanged.
+ const verification=await fetch('/assets/official-product-verification-v1.json').then(r=>r.ok?r.json():null).catch(()=>null);
+ if(verification?.items)products=products.map(p=>{
+  const variants=Object.hasOwn(verification.items,p.sku)?verification.items[p.sku]:null;
+  const entry=Array.isArray(variants)?variants.find(v=>v.original_name===p.name&&v.original_brand===p.brand&&v.category===(p.catalog_category||p.category)&&v.unit===p.unit):null;
+  if(!entry)return p;
+  const updated={...p};
+  if(entry.brand)updated.brand=entry.brand;
+  if(entry.official_name){
+   updated.official_name=entry.official_name;
+   if(p.guide)updated.guide={...p.guide,title:entry.official_name};
+  }
+  if(entry.manufacturer_url)updated.manufacturer_url=entry.manufacturer_url;
+  if(entry.image){
+   if(p.image&&p.image!==entry.image)updated.image_fallback=p.image;
+   updated.image=entry.image;
+   updated.image_source_url=entry.manufacturer_url;
+   updated.image_scope=entry.image_scope;
+   updated.image_caption=entry.image_caption;
+  }
+  return updated;
+ });
  if(!products.some(p=>p.brand==='KALDE'))return products;
  const names=await fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
  return products.map(p=>{
@@ -412,7 +434,13 @@ window.tdPick=(host,p,url)=>{
    :(p.image_caption||'Фото серии производителя. Исполнение может отличаться.');
   img.alt=(p.guide?.title||p.official_name||p.name);
   img.loading=detail?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';
-  img.onerror=fallback;
+  img.onerror=()=>{
+   const previous=p.image_fallback;
+   if(previous&&previous!==p.image&&(/^(https?:\/\/|\/assets\/)/.test(previous))){
+    img.onerror=fallback;img.src=previous;return;
+   }
+   fallback();
+  };
   if(detail&&typeof HTMLDialogElement!=='undefined'&&HTMLDialogElement.prototype.showModal){
    const open=element('button','td-open-photo');
    open.type='button';open.setAttribute('aria-label','Увеличить фото товара '+p.sku);
