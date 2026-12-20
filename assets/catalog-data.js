@@ -213,7 +213,7 @@ function applyReviewed(products,data){
 }
 const replacements=fetch('/assets/card-photos.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
 const notes=fetch('/assets/card-guides.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
-window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json').then(async response=>{
+window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-retired',{cache:'no-cache'}).then(async response=>{
  if(!response.ok)throw Error('Missing catalog index');
  const data=await response.json();
  if(detailPage)return data;

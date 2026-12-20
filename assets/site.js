@@ -162,7 +162,7 @@
   async function suggest(stamp,term){
    try{
     source??=Promise.all([import('/assets/find.mjs?v=20261219'),Promise.all([
-     fetch('/assets/fast/hints.json').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
+     fetch('/assets/fast/hints.json?v=20261220-retired',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
      fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
      fetch('/assets/kalde-names-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
      fetch('/assets/official-product-verification-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
