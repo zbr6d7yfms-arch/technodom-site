@@ -121,6 +121,29 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "17501": [
+      {
+        "original_name": "Кран шар СТпрохPPR40,PN25бел,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Кран шаровой стандартный проход PPR 40, белый, РТП",
+        "manufacturer_url": "https://www.rtp.ru/upload/katalog.pdf#page=18",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Кран шар СТпрохPPR40,PN25бел,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой стандартный проход PPR 40, белый, РТП",
+        "manufacturer_url": "https://www.rtp.ru/upload/katalog.pdf#page=18",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
     "17502": [
       {
         "original_name": "Кран шар СТпрохPPR63,PN25бел,RTP, шт",
@@ -129,6 +152,98 @@
         "unit": "шт",
         "official_name": "Кран шаровой стандартный проход PPR 63, белый, RTP",
         "manufacturer_url": "https://rtp.ru/catalog/alpha-zapornaya-armatura/?page=3",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "18731": [
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/2, бел, RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/2, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/2, бел, RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/2, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "18732": [
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/3, бел, RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/3, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/3, бел, RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/3, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "18733": [
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/4, бел, RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/4, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/4, бел, RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/4, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "18734": [
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/5, бел, RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/5, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR 40х20/5, бел, RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 40х20/5, бел, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
@@ -561,6 +676,213 @@
         "unit": "шт",
         "official_name": "Кран шаровой с американкой, бабочка 1\"",
         "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28197": [
+      {
+        "original_name": "Коллектор шар кр унивPPR25х20/2,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 25х20/2, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR25х20/2,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 25х20/2, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28198": [
+      {
+        "original_name": "Коллектор шар кр унивPPR25х20/3,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 25х20/3, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR25х20/3,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 25х20/3, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28200": [
+      {
+        "original_name": "Коллектор шар кр унивPPR25х20/4,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 25х20/4, RTP",
+        "manufacturer_url": "https://rtp.ru/product/kollektor-shar-kr-univppr25kh20-4-rtp/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR25х20/4,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 25х20/4, RTP",
+        "manufacturer_url": "https://rtp.ru/product/kollektor-shar-kr-univppr25kh20-4-rtp/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28201": [
+      {
+        "original_name": "Коллектор шар кр унивPPR32х20/3,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 32х20/3, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR32х20/3,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 32х20/3, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28202": [
+      {
+        "original_name": "Коллектор шар кр унивPPR32х20/4,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 32х20/4, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр унивPPR32х20/4,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном универсальный PPR 32х20/4, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28203": [
+      {
+        "original_name": "Коллектор шар кр синPPR32х20/3,бел,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном синий PPR 32х20/3, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр синPPR32х20/3,бел,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном синий PPR 32х20/3, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28204": [
+      {
+        "original_name": "Коллектор шар кр синPPR32х20/4,бел,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном синий PPR 32х20/4, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр синPPR32х20/4,бел,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном синий PPR 32х20/4, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28205": [
+      {
+        "original_name": "Коллектор шар кр красPPR32х20/3,бел,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном красный PPR 32х20/3, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр красPPR32х20/3,бел,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном красный PPR 32х20/3, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "28206": [
+      {
+        "original_name": "Коллектор шар кр красPPR32х20/4,бел,RTP, шт",
+        "original_brand": "Бренд не указан",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "brand": "РТП",
+        "official_name": "Коллектор с шаровым краном красный PPR 32х20/4, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Коллектор шар кр красPPR32х20/4,бел,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Коллектор с шаровым краном красный PPR 32х20/4, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-kollektory/",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
@@ -8455,6 +8777,90 @@
         "unit": "шт",
         "official_name": "Кран шаровой для радиатора, угловой KALDE 25 мм × 3/4″",
         "manufacturer_url": "https://kalde.com/Application/storage/app/public/uploads/39301693483694_pp-r-systems.pdf#page=52",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 44.345.15": [
+      {
+        "original_name": "VT.245 Кран шар. с дренажем и воздух. вн.-вн.  1/2\"  LD Pride, ручка, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный с дренажем и воздухоотводчиком трехходовой LD Pride 44.15.В-В.С.Р Ду 15 Ру 40 рычаг",
+        "manufacturer_url": "https://ld-global.by/products/2373--kran_sarovoj_latunnyj_s_drenazem_i_vozduhootvodcikom_trehhodovoj_ld_pride_44_15_v_v_s_r_du_15_ru_40_rycag/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 44.516.1.15": [
+      {
+        "original_name": "Кран шаровой для подключения манометра LD Pride 44.15.В-В.МЦ.Ф Ду15 Ру40 (новая конструкция), шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой для подключения манометра LD Pride 44.15.В-В.МЦ.Ф Ду15 Ру40",
+        "manufacturer_url": "https://ld-global.kz/products/19422--kran_sarovoj_dla_podklucenia_manometra_ld_pride_44_15_v_v_mc_f_du15_ru40/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 44.342.15.20": [
+      {
+        "original_name": "Кран шаровой латунный для манометра LD Pride 44.15.В-В.2М.Б Ду 15 М20 Ру40 бабочка, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный для манометра LD Pride 44.15.В-В.2М.Б Ду 15 М20 Ру 40 бабочка",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/products/17657--kran_sarovoj_latunnyj_dla_manometra_ld_pride_44_15_v_v_2m_b_du_15_m20_ru_40_babocka/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 44.342.15": [
+      {
+        "original_name": "Кран шаровой латунный для манометра LD Pride 44.15.В-В.2М.Б Ду 15 Ру 40 бабочка, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный для манометра LD Pride 44.15.В-В.2М.Б Ду 15 Ру 40 бабочка",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/products/17658--kran_sarovoj_latunnyj_dla_manometra_ld_pride_44_15_v_v_2m_b_du_15_ru_40_babocka/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "LD 47.200.15": [
+      {
+        "original_name": "Кран шаровой угловой вн.-вн.  Ду 15 LD Pride, бабочка, шт",
+        "original_brand": "LD",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный угловой LD Pride 47.15.В-В.У.Б Ду 15 Ру 40 бабочка",
+        "manufacturer_url": "https://xn--d1an.xn--p1ai/catalog/krany/diametr-rez-by-dujm--1_2/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "MC.422.06": [
+      {
+        "original_name": "Шаровые краны без термометра для коллектора 1\" MVI (комплект 2 шт.), компл.",
+        "original_brand": "MVI",
+        "category": "05. Водозапорная арматура",
+        "unit": "компл.",
+        "official_name": "Кран-американка ГОСТ без термометра, для коллектора (комплект 2 штуки), 1\" вн.-нар., рукоятка «бабочка»",
+        "manufacturer_url": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/sharovye-krany-dlya-kollektora-komplekt-2-shtuki/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "MC.412.06": [
+      {
+        "original_name": "Шаровые краны с термометром для коллектора 1\" MVI (комплект 2 шт.), компл.",
+        "original_brand": "MVI",
+        "category": "05. Водозапорная арматура",
+        "unit": "компл.",
+        "official_name": "Кран-американка ГОСТ с термометром, для коллектора (комплект 2 штуки), 1\" вн.-нар., рукоятка «бабочка»",
+        "manufacturer_url": "https://www.mvi-rus.ru/catalog/komplektuyushchie-k-kollektoram536/sharovye-krany-dlya-kollektora-komplekt-2-shtuki/",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
