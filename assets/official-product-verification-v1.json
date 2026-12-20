@@ -9542,6 +9542,56 @@
         "match": "manufacturer_series_and_size_cross_reference",
         "manufacturer_sku": "S0277N35"
       }
+    ],
+    "S.041.0404": [
+      {
+        "original_name": "S.041 Кран шаровой ENOLGAS угл. нар.-нар. 1/2\"х1/2\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой угловой ENOLGAS BOLA, НР/НР 1/2\" х 1/2\", с хромированным рычагом, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/Catalogo_Tecnico_Interattivo.pdf#page=108",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0041N04"
+      },
+      {
+        "original_name": "S.041 Кран шаровой ENOLGAS угл. нар.-нар. 1/2\"х1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой угловой ENOLGAS BOLA, НР/НР 1/2\" х 1/2\", с хромированным рычагом, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/Catalogo_Tecnico_Interattivo.pdf#page=108",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0041N04"
+      }
+    ],
+    "S.041.0405": [
+      {
+        "original_name": "S.041 Кран шаровой ENOLGAS угл. нар.-нар. 1/2\"х3/4\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой угловой ENOLGAS BOLA, НР/НР 1/2\" х 3/4\", с хромированным рычагом, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/Catalogo_Tecnico_Interattivo.pdf#page=108",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0041N18"
+      },
+      {
+        "original_name": "S.041 Кран шаровой ENOLGAS угл. нар.-нар. 1/2\"х3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой угловой ENOLGAS BOLA, НР/НР 1/2\" х 3/4\", с хромированным рычагом, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/Catalogo_Tecnico_Interattivo.pdf#page=108",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0041N18"
+      }
     ]
   }
 }
