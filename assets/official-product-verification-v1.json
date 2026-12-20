@@ -37,6 +37,30 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "14617": [
+      {
+        "original_name": "Кран шар СТпрох син.бабPPR20,PN25бел,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой стандартный проход синяя ручка бабочка PPR 20, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha/?page=23&sort=price-desc",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "14618": [
+      {
+        "original_name": "Кран шар СТпрох син.бабPPR25,PN25бел,RTP, шт",
+        "original_brand": "РТП",
+        "category": "01. Полипропиленовые трубы и фитинги",
+        "unit": "шт",
+        "official_name": "Кран шаровой стандартный проход синяя ручка бабочка PPR 25, белый, RTP",
+        "manufacturer_url": "https://rtp.ru/catalog/alpha-zapornaya-armatura/?sort=price-asc",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
     "14976": [
       {
         "original_name": "Кран шар СТпрох кр.бабPPR20,PN25бел,RTP, шт",
@@ -177,6 +201,30 @@
         "unit": "шт",
         "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 3/4\",PN25 никель, РТП",
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=2&sort=popular",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "25354": [
+      {
+        "original_name": "Кран шар р/р латВР/ВР1,PN25ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой PN25, внутр-внутр, рычаг 1\"",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "25355": [
+      {
+        "original_name": "Кран шар р/р латВР/НР1,PN25ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой PN25, внутр-наруж, рычаг 1\"",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
@@ -505,6 +553,18 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "28034": [
+      {
+        "original_name": "Кран шар амер р/б латВР/НР1,PN25/40,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой с американкой, бабочка 1\"",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
     "28601": [
       {
         "original_name": "Кран шар СТпрохPPR75,PN25бел,RTP, шт",
@@ -565,6 +625,18 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34642": [
+      {
+        "original_name": "Кран шар амер р/б латВР/НР1/2,PN25/40,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой с американкой, бабочка 1/2\"",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
     "34647": [
       {
         "original_name": "Кран шар р/б латВР/ВР1 1/4,PN25ник,RTP, шт",
@@ -589,6 +661,18 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34649": [
+      {
+        "original_name": "Кран шар р/р латВР/ВР1 1/4,PN25ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой PN25, внутр-внутр, рычаг 1 1/4\"",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
     "34650": [
       {
         "original_name": "Кран шар р/р латВР/ВР1 1/2,PN25ник,RTP, шт",
@@ -597,6 +681,18 @@
         "unit": "шт",
         "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/внутренняя резьба 1 1/2\",PN25 индивидуальная упаковка, никель, RTP",
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=5&sort=popular",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "34651": [
+      {
+        "original_name": "Кран шар р/р латВР/ВР2,PN25ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой PN25, внутр-внутр, рычаг 2\"",
+        "manufacturer_url": "https://rtp.ru/upload/katalog.pdf#page=31",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
@@ -889,6 +985,18 @@
         "match": "exact_sku_in_manufacturer_catalogue"
       }
     ],
+    "34886": [
+      {
+        "original_name": "Кран шар р/р латВР/НР 1/2,PN25,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/наружная резьба 1/2\",PN25 еврослот, никель, РТП",
+        "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=3&sort=popular",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
     "34888": [
       {
         "original_name": "Кран шар р/р латВР/НР 1/2,PN40,УП,ник,RTP, шт",
@@ -909,6 +1017,18 @@
         "unit": "шт",
         "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/внутренняя резьба 3/4\",PN25 еврослот, никель, РТП",
         "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=5&sort=popular",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "34892": [
+      {
+        "original_name": "Кран шар р/р латВР/ВР 3/4,PN40,УП,ник,RTP, шт",
+        "original_brand": "РТП",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой ручка рычаг, латунь, внутренняя/внутренняя резьба 3/4\",PN40 еврослот, никель, РТП",
+        "manufacturer_url": "https://rtp.ru/catalog/sigma-zapornaya-armatura_1/?page=3&sort=popular",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
@@ -7738,6 +7858,327 @@
         "unit": "шт",
         "official_name": "Кран шаровой VALTEC VALGAS с внутренней–наружной резьбой и ручкой-бабочкой 3/4\"",
         "manufacturer_url": "https://valtec.ru/catalog/sharovye_krany_dlya_gazosnabjeniya/sharovye_krany_dlya_gaza/kran_sharovoj_valtec_valgas_vt278n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "S.214.04": [
+      {
+        "original_name": "S.214 Кран шаровой \"BASIC\" вн.-вн.   1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, ВР/ВР 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0214N04"
+      }
+    ],
+    "S.214.05": [
+      {
+        "original_name": "S.214 Кран шаровой \"BASIC\" вн.-вн.   3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, ВР/ВР 3/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0214N05"
+      }
+    ],
+    "S.214.06": [
+      {
+        "original_name": "S.214 Кран шаровой \"BASIC\" вн.-вн.  1\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, ВР/ВР 1\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0214N06"
+      }
+    ],
+    "S.214.07": [
+      {
+        "original_name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 1 1/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, ВР/ВР 1 1/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0214N07"
+      }
+    ],
+    "S.214.08": [
+      {
+        "original_name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 11/2 \", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, ВР/ВР 1 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0214N08"
+      }
+    ],
+    "S.214.09": [
+      {
+        "original_name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 2 \", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, ВР/ВР 2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0214N09"
+      }
+    ],
+    "S.214.10": [
+      {
+        "original_name": "S.214 Кран шаровой \"BASIC\" вн.-вн. 2 1/2 \", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, ВР/ВР 2 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=2",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0214N10"
+      }
+    ],
+    "S.215.04": [
+      {
+        "original_name": "S.215 Кран шаровой \"BASIC\" вн.-нар.   1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, НР/ВР 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0215N04"
+      }
+    ],
+    "S.215.05": [
+      {
+        "original_name": "S.215 Кран шаровой \"BASIC\" вн.-нар.   3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, НР/ВР 3/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0215N05"
+      }
+    ],
+    "S.215.06": [
+      {
+        "original_name": "S.215 Кран шаровой \"BASIC\" вн.-нар.  1\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, НР/ВР 1\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0215N06"
+      }
+    ],
+    "S.215.07": [
+      {
+        "original_name": "S.215 Кран шаровой \"BASIC\" вн.-нар. 1 1/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, НР/ВР 1 1/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0215N07"
+      }
+    ],
+    "S.215.08": [
+      {
+        "original_name": "S.215 Кран шаровой \"BASIC\" вн.-нар. 11/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рычажной рукояткой, НР/ВР 1 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0215N08"
+      }
+    ],
+    "S.217.04": [
+      {
+        "original_name": "S.217 Кран шаровой \"BASIC\" вн.-вн.   1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рукояткой «бабочка», ВР/ВР 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0217N04"
+      }
+    ],
+    "S.217.05": [
+      {
+        "original_name": "S.217 Кран шаровой \"BASIC\" вн.-вн.   3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рукояткой «бабочка», ВР/ВР 3/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0217N05"
+      }
+    ],
+    "S.218.04": [
+      {
+        "original_name": "S.218 Кран шаровой \"BASIC\" вн.-нар.   1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рукояткой «бабочка», НР/ВР 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0218N04"
+      }
+    ],
+    "S.218.05": [
+      {
+        "original_name": "S.218 Кран шаровой \"BASIC\" вн.-нар.   3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с рукояткой «бабочка», НР/ВР 3/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=3",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0218N05"
+      }
+    ],
+    "S.227.04": [
+      {
+        "original_name": "S.227 Кран шаровой \"BASIC\" со сг. вн.-нар.   1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с полусгоном и рукояткой «бабочка» 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=4",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0227N04"
+      }
+    ],
+    "S.227.05": [
+      {
+        "original_name": "S.227 Кран шаровой \"BASIC\" со сг. вн.-нар.   3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с полусгоном и рукояткой «бабочка» 3/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=4",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0227N05"
+      }
+    ],
+    "S.227.06": [
+      {
+        "original_name": "S.227 Кран шаровой \"BASIC\" со сг. вн.-нар.  1\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC с полусгоном и рукояткой «бабочка» 1\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=4",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0227N06"
+      }
+    ],
+    "S.228.04": [
+      {
+        "original_name": "S.228 Кран шар. \"BASIC\" угл. со сг. вн.-нар.  1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC угловой с полусгоном и рукояткой «бабочка», ВР/НР 1/2\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=4",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0228N04"
+      }
+    ],
+    "S.228.05": [
+      {
+        "original_name": "S.228 Кран шар. \"BASIC\" угл. со сг. вн.-нар.  3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ENOLGAS BASIC угловой с полусгоном и рукояткой «бабочка», ВР/НР 3/4\"",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/16/basic-2024_0.pdf#page=4",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0228N05"
+      }
+    ],
+    "FWL61-f15-f15s": [
+      {
+        "original_name": "VT.247 Кран шар. для подкл. датчика темп. вн.-вн.  1/2\" Pro Aqua, шт",
+        "original_brand": "PRO AQUA",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной для подключения датчика температуры, ручка-рычаг, ВР/ВР 1/2",
+        "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/sharovye-krany-spetsialnogo-naznacheniya/kran-sharovoy-polnoprokhodnoy-dlya-podklyucheniya-datchika-temperatury-v-v13/",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "FWL61-f20-f20x": [
+      {
+        "original_name": "VT.247 Кран шар. для подкл. датчика темп. вн.-вн.  3/4\" Pro Aqua, шт",
+        "original_brand": "PRO AQUA",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный для подключения датчика температуры, ручка-рычаг, В-В 3/4",
+        "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/sharovye-krany-spetsialnogo-naznacheniya/kran-sharovoy-polnoprokhodnoy-dlya-podklyucheniya-datchika-temperatury-v-v13/?tovar=FWL61-F20-F20X",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "FWB65-m20-f20xw": [
+      {
+        "original_name": "Кран шаровый со сг. вн.-нар.  3/4\" Pro Aqua, белая ручка, шт",
+        "original_brand": "PRO AQUA",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой латунный со сгоном, ручка-бабочка (белая), Н-В 3/4",
+        "manufacturer_url": "https://www.proaqua.pro/catalog/armatura/sharovye-krany/sharovye-krany-novaya-konstruktsiya/kran-sharovoy-polnoprokhodnoy-so-sgonom-belaya-ruchka-babochka-n-v71/?tovar=FWB65-M20-F20XW",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "BV.522.06": [
+      {
+        "original_name": "VT.228 Кран шаровой угл.со сг. вн.-нар. 1\" MVI, шт",
+        "original_brand": "MVI",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран-американка угловой с накидной гайкой 1\"",
+        "manufacturer_url": "https://mvi-rus.ru/novosti/samyy-bolshoy-assortiment-kranov-po-gostu/",
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
