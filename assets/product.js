@@ -445,7 +445,7 @@ Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v
  render(p,data);
 }).catch(error=>{
  console.error(error);
- box.innerHTML='<div class="empty">Не удалось загрузить данные товара. <a href="/catalog/">Вернуться в каталог →</a></div>';
+ if(box.querySelector('.td-seo-preview')){const note=el('p','empty','Не удалось загрузить актуальные данные. Уточните цену и наличие у менеджера. ');note.append(link('Вернуться в каталог →','/catalog/'));box.append(note)}else box.innerHTML='<div class="empty">Не удалось загрузить данные товара. <a href="/catalog/">Вернуться в каталог →</a></div>';
 });
 })();
 

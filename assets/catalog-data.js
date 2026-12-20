@@ -185,7 +185,7 @@ return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([pa
 
 return window.TD_PRODUCTS_PROMISE;
 }
-if(!detailPage&&!root&&!document.getElementById('requestItems')){originalData();return}
+if(!detailPage&&!root&&!document.getElementById?.('requestItems')){originalData();return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
 // The notes apply only to the exact SKU, name, brand and unit they were written for.
 // Attach reviewed content only to the original variant. Never change cart keys or SEO routes.
@@ -279,6 +279,12 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   return updated;
  });
  products=products.filter(publicProduct);
+ const cache=await fetch('/assets/catalog-photo-cache.json?v=20261220-ux3').then(r=>r.ok?r.json():{}).catch(()=>({}));
+ products=products.map(p=>{
+  const hit=cache[p.image];
+  if(!hit||!/^\/assets\/catalog-cache\/[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(hit.path)||!(hit.width>=180&&hit.height>=180))return p;
+  return {...p,image_fallback:p.image_fallback||p.image,image:hit.path};
+ });
  if(!products.some(p=>p.brand==='KALDE'))return products;
  const names=await fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
  return products.map(p=>{
@@ -433,10 +439,10 @@ window.tdPick=(host,p,url)=>{
    }
    host.replaceChildren(note);
   }
-  if(!p.image||!(p.image.startsWith('https://')||p.image.startsWith('http://')||/^\/assets\/(?:catalog-kalde\/kalde-\d+\.(?:jpg|png)|catalog-rommer\/(?:compact|ventil)\.png|catalog-rtp\/rtp-\d+\.jpg|catalog-mvi\/mvi-\d+\.jpg|catalog-valtec\/valtec-(?:tech-)?\d+\.jpg|catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg|catalog-dendor\/dendor-(?:47gv|017w|010c|012f|kms|021y)\.jpg|catalog-aq\/aq-\d+(?:-\d+){1,4}\.jpg|catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg|catalog-al\/al-\d+(?:-\d+){1,4}\.jpg|catalog-en\/en-\d+(?:-\d+){1,4}\.jpg|catalog-unio\/unio-\d+-\d+\.jpg|catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg|catalog-stil\/stil-[67]-\d+\.jpg|catalog-je(?:price)?\/je(?:price)?-\d+-\d+\.jpg|catalog-westp?\/westp?-\d+-\d+\.jpg|catalog-vprice\/vp-\d+-\d+\.jpg|catalog-rtpweb\/rtp-\d+\.jpg|catalog-mviweb\/mvi-[a-z0-9-]+\.jpg|catalog-verified\/[a-f0-9]{24}\.(?:jpg|svg)|catalog-decast\/decast-\d+-\d+\.jpg)$/.test(p.image)))return fallback();
+  if(!p.image||!(p.image.startsWith('https://')||p.image.startsWith('http://')||/^\/assets\/(?:catalog-cache\/[a-f0-9]{64}\.(?:jpg|png|webp)|catalog-kalde\/kalde-\d+\.(?:jpg|png)|catalog-rommer\/(?:compact|ventil)\.png|catalog-rtp\/rtp-\d+\.jpg|catalog-mvi\/mvi-\d+\.jpg|catalog-valtec\/valtec-(?:tech-)?\d+\.jpg|catalog-proaqua\/proaqua-(?:(?:37360|35609|35610)-)?\d+\.jpg|catalog-dendor\/dendor-(?:47gv|017w|010c|012f|kms|021y)\.jpg|catalog-aq\/aq-\d+(?:-\d+){1,4}\.jpg|catalog-jem\/jem-\d+(?:-\d+){1,4}\.jpg|catalog-al\/al-\d+(?:-\d+){1,4}\.jpg|catalog-en\/en-\d+(?:-\d+){1,4}\.jpg|catalog-unio\/unio-\d+-\d+\.jpg|catalog-reonp?\/reonp?-\d+(?:-\d+){1,4}\.jpg|catalog-stil\/stil-[67]-\d+\.jpg|catalog-je(?:price)?\/je(?:price)?-\d+-\d+\.jpg|catalog-westp?\/westp?-\d+-\d+\.jpg|catalog-vprice\/vp-\d+-\d+\.jpg|catalog-rtpweb\/rtp-\d+\.jpg|catalog-mviweb\/mvi-[a-z0-9-]+\.jpg|catalog-verified\/[a-f0-9]{24}\.(?:jpg|svg)|catalog-decast\/decast-\d+-\d+\.jpg)$/.test(p.image)))return fallback();
   const img=element('img');
   const thread=p.guide?.fields?.['Размер резьбы'];
-  const caption=p.image_scope!=='series'?'':thread
+  let caption=p.image_scope!=='series'?'':thread
    ?'Фото серии. Размер на фото может отличаться. Выбрано '+thread+'.'
    :(p.image_caption||'Фото серии производителя. Исполнение может отличаться.');
   img.alt=(p.official_name||p.guide?.title||p.name);
@@ -444,6 +450,10 @@ window.tdPick=(host,p,url)=>{
   img.onerror=()=>{
    const previous=p.image_fallback;
    if(previous&&previous!==p.image&&(/^(https?:\/\/|\/assets\/)/.test(previous))){
+    if(!caption&&previous.startsWith('/assets/')&&!p.image.startsWith('/assets/catalog-cache/')){
+     caption='Фото серии. Исполнение и размер могут отличаться.';
+     host.append(element('small','product-photo-caption',detail?caption:'Фото серии'));
+    }
     img.onerror=fallback;img.src=previous;return;
    }
    fallback();

@@ -325,3 +325,12 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
  script.src='/assets/measure.js?v=12';
  document.head.append(sheet,script);
 })();
+
+// Use validated local copies of the original manufacturer photographs if available.
+(()=>{
+ const images=Array.from(document.querySelectorAll('.waste-category-photo img'));
+ if(!images.length)return;
+ fetch('/assets/catalog-photo-cache.json?v=20261220-ux3').then(r=>r.ok?r.json():{}).then(cache=>{
+  for(const image of images){const original=image.getAttribute('src');const hit=cache[original];if(hit&&/^\/assets\/catalog-cache\/[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(hit.path)){image.addEventListener('error',()=>{image.src=original},{once:true});image.src=hit.path}}
+ }).catch(()=>{});
+})();
