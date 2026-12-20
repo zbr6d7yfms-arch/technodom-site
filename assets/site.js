@@ -164,8 +164,8 @@
     source??=Promise.all([import('/assets/find.mjs?v=20261219'),Promise.all([
      fetch('/assets/fast/hints.json').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
      fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/kalde-names-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/official-product-verification-v1.json').then(r=>r.ok?r.json():null).catch(()=>null)
+     fetch('/assets/kalde-names-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
+     fetch('/assets/official-product-verification-v1.json?v=20261220-valves',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
     ]).then(([rows,reviewed,kalde,verification])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
      const entries=reviewed?.items&&Object.hasOwn(reviewed.items,sku)?reviewed.items[sku]:null;
      const variants=Array.isArray(entries)?entries.filter(v=>v[0]===name&&v[1]?.startsWith(category)&&v[2]===brand&&v[3]===unit):[];
