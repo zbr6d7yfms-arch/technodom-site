@@ -8864,6 +8864,684 @@
         "checked_on": "2026-12-20",
         "match": "exact_sku_in_manufacturer_catalogue"
       }
+    ],
+    "VT.214.N.04": [
+      {
+        "original_name": "VT.214 Кран шаровый вн.-вн.  1/2\"  VT Base Кончились, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      },
+      {
+        "original_name": "VT.214 Кран шаровый вн.-вн.  1/2\"  VT Base Кончились, шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      }
+    ],
+    "VT.214.N.05": [
+      {
+        "original_name": "VT.214 Кран шаровый вн.-вн.  3/4\"  VT Base Кончились!!!, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      },
+      {
+        "original_name": "VT.214 Кран шаровый вн.-вн.  3/4\"  VT Base Кончились!!!, шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      }
+    ],
+    "VT.215.N.04": [
+      {
+        "original_name": "VT.215 Кран шаровый вн.-нар.  1/2\" VT Base Кончились, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней–наружной резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      },
+      {
+        "original_name": "VT.215 Кран шаровый вн.-нар.  1/2\" VT Base Кончились, шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней–наружной резьбой 1/2\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      }
+    ],
+    "VT.215.N.05": [
+      {
+        "original_name": "VT.215 Кран шаровый вн.-нар.  3/4\" VT Base Кончились , шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней–наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      },
+      {
+        "original_name": "VT.215 Кран шаровый вн.-нар.  3/4\" VT Base Кончились , шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с флажковой рукояткой и внутренней–наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=83",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      }
+    ],
+    "VT.219.N.05": [
+      {
+        "original_name": "VT.219 Кран шаровой нар.-нар.  3/4\" VT Base\" Кончились!!!, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с ручкой-бабочкой и наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_base/kran_sharovoj_valtec_base_vt219n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "VT.219 Кран шаровой нар.-нар.  3/4\" VT Base\" Кончились!!!, шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с ручкой-бабочкой и наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_base/kran_sharovoj_valtec_base_vt219n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.226.N.05": [
+      {
+        "original_name": "VT.226 Кран шаровой c полусгоном нар.-нар. 3/4\" VT Base, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с полусгоном и наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_base/kran_sharovoj_valtec_base_s_polusgonom_i_narujnoj_rezboj_vt226n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "VT.226 Кран шаровой c полусгоном нар.-нар. 3/4\" VT Base, шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с полусгоном и наружной резьбой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_base/kran_sharovoj_valtec_base_s_polusgonom_i_narujnoj_rezboj_vt226n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.227.NRW.05": [
+      {
+        "original_name": "VT.227 Кран шар. BASE с полусгоном 3/4\" вн.-нар. с доп. упл. (белая рукоятка), шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с самоуплотняющимся полусгоном и белой рукояткой «бабочка» 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=85",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      },
+      {
+        "original_name": "VT.227 Кран шар. BASE с полусгоном 3/4\" вн.-нар. с доп. упл. (белая рукоятка), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с самоуплотняющимся полусгоном и белой рукояткой «бабочка» 3/4\"",
+        "manufacturer_url": "https://valtec.ru/document/Catalog_VALTEC.pdf#page=85",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference"
+      }
+    ],
+    "VT.227.NW.05": [
+      {
+        "original_name": "VT.227 Кран шаровый со сг. вн.-нар.  3/4\" VT Base(белая ручка) Кончились, шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой VALTEC BASE с полусгоном и белой ручкой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_base/kran_sharovoj_valtec_base_s_polusgonom_vt227nw.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "VT.227 Кран шаровый со сг. вн.-нар.  3/4\" VT Base(белая ручка) Кончились, шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой VALTEC BASE с полусгоном и белой ручкой 3/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_dlya_vody_base/kran_sharovoj_valtec_base_s_polusgonom_vt227nw.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.266.NS.0404": [
+      {
+        "original_name": "Кран шар. BASE угловой с накидной гайкой 1/2\" вн.-вн. (короткий), шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой угловой с накидной гайкой и внутренней резьбой (короткий) 1/2\" х 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_specialnogo_naznacheniya/kran_sharovoj_uglovoj_s_nakidnoj_gajkoj_i_vnutrennej_rezboj_korotkij.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "Кран шар. BASE угловой с накидной гайкой 1/2\" вн.-вн. (короткий), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой угловой с накидной гайкой и внутренней резьбой (короткий) 1/2\" х 1/2\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_specialnogo_naznacheniya/kran_sharovoj_uglovoj_s_nakidnoj_gajkoj_i_vnutrennej_rezboj_korotkij.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VT.127.N.07": [
+      {
+        "original_name": "VT.127 Кран шаровой СТАНДАРТ ГОСТ, с полусгоном 1 1/4\", вн.-нар. (PN40), шт",
+        "original_brand": "Бренд не указан",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Шаровой кран «СТАНДАРТ» никелированный (ГОСТ) c полусгоном 1 1/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_serii_gost_standart/sharovoj_kran_valtec_standart_gost_c_nakidnoj_gajkoj_s_rezbovym_polusgonom_vt127n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "VT.127 Кран шаровой СТАНДАРТ ГОСТ, с полусгоном 1 1/4\", вн.-нар. (PN40), шт",
+        "original_brand": "VALTEC",
+        "category": "05. Водозапорная арматура",
+        "unit": "шт",
+        "official_name": "Шаровой кран «СТАНДАРТ» никелированный (ГОСТ) c полусгоном 1 1/4\"",
+        "manufacturer_url": "https://valtec.ru/catalog/truboprovodnaya_armatura/sharovye_krany_serii_gost_standart/sharovoj_kran_valtec_standart_gost_c_nakidnoj_gajkoj_s_rezbovym_polusgonom_vt127n.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "VTc.720.NE.0005": [
+      {
+        "original_name": "VT.720 Кран шаровой для коллектора (евроконус), шт",
+        "original_brand": "Бренд не указан",
+        "category": "07. Коллекторные системы",
+        "unit": "шт",
+        "brand": "VALTEC",
+        "official_name": "Кран шаровой коллекторный 3/4\", \"евроконус\"",
+        "manufacturer_url": "https://valtec.ru/catalog/kollektornye_sistemy/komplektuyuschie_dlya_kollektorov/kran_sharovoj_kollektornyj_vtc720ne.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      },
+      {
+        "original_name": "VT.720 Кран шаровой для коллектора (евроконус), шт",
+        "original_brand": "VALTEC",
+        "category": "07. Коллекторные системы",
+        "unit": "шт",
+        "official_name": "Кран шаровой коллекторный 3/4\", \"евроконус\"",
+        "manufacturer_url": "https://valtec.ru/catalog/kollektornye_sistemy/komplektuyuschie_dlya_kollektorov/kran_sharovoj_kollektornyj_vtc720ne.html",
+        "checked_on": "2026-12-20",
+        "match": "exact_sku_in_manufacturer_catalogue"
+      }
+    ],
+    "S.2245N.07": [
+      {
+        "original_name": "S.2245N Трехход.шар.кран с сервопр. 1 1/4\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой трехходовой L-образный с накидными гайками и штуцерами ENOLGAS SWIFT O MATIC QM 1 1/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm_1.pdf#page=11",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2245N"
+      },
+      {
+        "original_name": "S.2245N Трехход.шар.кран с сервопр. 1 1/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "official_name": "Кран шаровой трехходовой L-образный с накидными гайками и штуцерами ENOLGAS SWIFT O MATIC QM 1 1/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm_1.pdf#page=11",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2245N"
+      }
+    ],
+    "S.2245N.06": [
+      {
+        "original_name": "S.2245N Трехход.шар.кран с сервопр. 1\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой трехходовой L-образный с накидными гайками и штуцерами ENOLGAS SWIFT O MATIC QM 1\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm_1.pdf#page=11",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2245N"
+      },
+      {
+        "original_name": "S.2245N Трехход.шар.кран с сервопр. 1\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "official_name": "Кран шаровой трехходовой L-образный с накидными гайками и штуцерами ENOLGAS SWIFT O MATIC QM 1\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm_1.pdf#page=11",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2245N"
+      }
+    ],
+    "S.2245N.05": [
+      {
+        "original_name": "S.2245N Трехход.шар.кран с сервопр. 3/4\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой трехходовой L-образный с накидными гайками и штуцерами ENOLGAS SWIFT O MATIC QM 3/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm_1.pdf#page=11",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2245N"
+      },
+      {
+        "original_name": "S.2245N Трехход.шар.кран с сервопр. 3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "official_name": "Кран шаровой трехходовой L-образный с накидными гайками и штуцерами ENOLGAS SWIFT O MATIC QM 3/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm_1.pdf#page=11",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2245N"
+      }
+    ],
+    "S.2281N.07": [
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 1 1/4\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 1 1/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      },
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 1 1/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 1 1/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      }
+    ],
+    "S.2281N.06": [
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 1\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 1\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      },
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 1\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 1\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      }
+    ],
+    "S.2281N.04": [
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 1/2\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 1/2\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      },
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 1/2\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 1/2\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      }
+    ],
+    "S.2281N.05": [
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 3/4\", шт",
+        "original_brand": "Бренд не указан",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 3/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      },
+      {
+        "original_name": "S.2281N Двухход.шар.кран с сервопр. 3/4\", шт",
+        "original_brand": "ENOLGAS",
+        "category": "20. Автоматика, Воздухоотводчики и КИП",
+        "unit": "шт",
+        "official_name": "Кран шаровой полнопроходной ВР/ВР ENOLGAS SWIFT O MATIC QM 3/4\", никелированный, с электроприводом 230 В",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/download/45/enolgas-valvole-motorizzate-motorised-valves-swift-o-matic-qm.pdf#page=10",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S2281N"
+      }
+    ],
+    "S.271.08": [
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/2'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N38"
+      },
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/2'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N38"
+      }
+    ],
+    "S.271.07": [
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/4'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N37"
+      },
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1 1/4'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1 1/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N37"
+      }
+    ],
+    "S.271.06": [
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N36"
+      },
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N36"
+      }
+    ],
+    "S.271.04": [
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N34"
+      },
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N34"
+      }
+    ],
+    "S.271.09": [
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 2'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N39"
+      },
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 2'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N39"
+      }
+    ],
+    "S.271.05": [
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N35"
+      },
+      {
+        "original_name": "S.271  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0271N35"
+      }
+    ],
+    "S.272.06": [
+      {
+        "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0272N36"
+      },
+      {
+        "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0272N36"
+      }
+    ],
+    "S.272.04": [
+      {
+        "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1/2'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0272N34"
+      },
+      {
+        "original_name": "S.272  Кран шар. газ. ''ENOLGAS'' вн.-нар. 1/2'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, НР/ВР 1/2\", стальная рычажная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0272N34"
+      }
+    ],
+    "S.277.04": [
+      {
+        "original_name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", Т-образная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0277N34"
+      },
+      {
+        "original_name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 1/2'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 1/2\", Т-образная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0277N34"
+      }
+    ],
+    "S.277.05": [
+      {
+        "original_name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
+        "original_brand": "Бренд не указан",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "brand": "ENOLGAS",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", Т-образная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0277N35"
+      },
+      {
+        "original_name": "S.277  Кран шар. газ. ''ENOLGAS''  вн.-вн. 3/4'', шт",
+        "original_brand": "ENOLGAS",
+        "category": "25. Газовая арматура",
+        "unit": "шт",
+        "official_name": "Кран шаровой газовый полнопроходной ENOLGAS OMEGA, ВР/ВР 3/4\", Т-образная рукоятка, никелированный",
+        "manufacturer_url": "https://www.enolgas.com/sites/default/files/Link/CATALISTINO_18_Luglio_2024.pdf#page=17",
+        "checked_on": "2026-12-20",
+        "match": "manufacturer_series_and_size_cross_reference",
+        "manufacturer_sku": "S0277N35"
+      }
     ]
   }
 }
