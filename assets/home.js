@@ -4,6 +4,26 @@
  const advice=picker.querySelector('.advice');
  const email=picker.querySelector('#askManager');
  const tasks={
+  filter:{
+   name:'Фильтр для воды',
+   question:'Где нужна очистка воды?',
+   choices:[
+    ['Под мойкой для питьевой воды',{q:'фильтр под мойку'},'Измерьте свободное место под мойкой. Для обратного осмоса проверьте давление воды и возможность подключения к сливу. Уточните состав воды.','Системы под мойку'],
+    ['На входе в квартиру',{q:'фильтр грубой очистки'},'Для защиты от песка и ржавчины уточните размер резьбы, направление потока и температуру воды. Такая очистка сама по себе не делает воду питьевой.','Фильтры грубой очистки']
+   ],
+   unknown:'Уточните, что нужно убрать из воды и откуда она поступает. Для скважины полезно приложить к письму результаты анализа воды.',
+   group:'water-treatment',label:'Перейти к водоочистке'
+  },
+  washer:{
+   name:'Подключение стиральной машины',
+   question:'Что нужно подключить?',
+   choices:[
+    ['Подачу воды',{q:'кран для стиральной машины'},'Проверьте, есть ли отдельный вывод для машины. Сравните резьбу вывода и заливного шланга. Для подключения через тройник понадобится свободное место.','Краны для подключения'],
+    ['Слив воды',{q:'сифон для стиральной машины'},'Проверьте, есть ли у сифона штуцер для сливного шланга. Уточните диаметр отвода и допустимую высоту слива по инструкции машины.','Сифоны для слива']
+   ],
+   unknown:'Сфотографируйте выводы воды и канализации, а также концы шлангов. Приложите фотографии к письму и укажите модель машины.',
+   group:'',params:{q:'кран для стиральной машины'},label:'Посмотреть краны'
+  },
   '04':{
    name:'Замена радиатора',
    question:'Где трубы соединяются с батареей?',
@@ -50,7 +70,8 @@
  function showAnswer(task,choice){
   const [answer,filters,text]=choice;
   advice.hidden=false;
-  const url=new URL('/catalog/'+task.group+'/',location.origin);
+  const group=task===tasks.filter&&filters?'':task.group;
+  const url=new URL(group?'/catalog/'+group+'/':'/catalog/',location.origin);
   url.search=new URLSearchParams({...task.params,...filters});
   url.hash='matches';
   const heading=document.createElement('strong');
@@ -59,10 +80,17 @@
   note.textContent=text;
   const link=document.createElement('a');
   link.className='btn';link.href=url.href;
-  link.textContent=task.label+' →';
+  link.textContent=(choice[3]||task.label)+' →';
   const hint=document.createElement('small');
   hint.textContent=filters?'Это предварительная подборка. Менеджер проверит совместимость, цену и наличие.':'Можно начать со всех вариантов или обратиться к менеджеру.';
   advice.replaceChildren(heading,note,link,hint);
+  if(task===tasks.washer&&!filters){
+   const drain=link.cloneNode();
+   url.search=new URLSearchParams(task.choices[1][1]);
+   drain.href=url.href;
+   drain.textContent='Посмотреть сифоны →';
+   link.after(drain);
+  }
   const message='Здравствуйте! Нужна помощь с подбором.\n'+task.name+'. '+task.question+' '+answer+'.\n\nПодробности: ';
   email.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent(task.name)+'&body='+encodeURIComponent(message);
  }
@@ -84,7 +112,7 @@
   email.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent(task.name);
   const nav=picker.querySelector('nav');
   nav.replaceChildren();
-  if(window.tdTaskLinks){
+  if(window.tdTaskLinks&&['04','03','19'].includes(code)){
    const links=window.tdTaskLinks(code);
    nav.append('Комплектующие',...Array.from(links.children).slice(1));
   }

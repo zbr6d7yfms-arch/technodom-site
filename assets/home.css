@@ -103,3 +103,41 @@ body:has(#taskPicker[open]){overflow:hidden}
 .buyer-paths a{display:grid;gap:8px;align-content:start;border:1px solid #dfe7f3;background:#fff;border-radius:14px;padding:20px;line-height:1.45;transition:border-color .15s}
 .buyer-paths a:hover{border-color:#1266c5}.buyer-paths strong{font-size:20px;color:#10233e}.buyer-paths span{color:#435875}.buyer-paths b{color:#0758a7;font-size:14px}
 @media(max-width:740px){.hero-system{display:none}.mp-ready .hero>.wrap,.hero>.wrap{padding:18px 0}.hero p{margin:12px 0 15px}.buyer-paths{grid-template-columns:1fr;gap:10px;padding:16px 0}.buyer-paths a{padding:16px}.buyer-paths strong{font-size:18px}}
+
+/* Task shortcuts stay separate from the product category grid. */
+.start-here{display:grid;grid-template-columns:minmax(0,2fr) minmax(315px,1fr);gap:28px}
+.start-here h2{font-size:24px;margin:0 0 15px;line-height:1.2}
+#tasks .task-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;grid-auto-rows:1fr}
+.start-here .task-grid a{font-size:15px;padding:12px;min-height:70px;gap:10px}
+.start-here svg{width:30px;height:30px}
+.trade-start nav{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#cfdef0;border:1px solid #cfdef0;border-radius:14px;overflow:hidden}
+.trade-start a{display:flex;align-items:center;justify-content:space-between;gap:4px;min-height:49px;padding:9px 12px;font-size:14px;font-weight:600;background:#f1f7ff;color:#114b86}
+.trade-start a:first-child{grid-column:1/-1;background:#103d6b;color:white}
+.trade-start a::after{content:'→'}
+.trade-start a:hover,.trade-start a:focus-visible{background:#0758ad;color:white}
+.start-here a:focus-visible{outline:3px solid #e79220;outline-offset:-4px}
+#taskPicker nav:empty{display:none}
+#taskPicker .answers input{flex:none}
+#taskPicker .answers label:focus-within{outline:2px solid #0758ad}
+#taskPicker .advice[hidden]{display:none}
+#taskPicker .advice a{white-space:normal;text-align:center}
+.stats .stat{color:#506375}
+@media(max-width:1090px){
+ .start-here{grid-template-columns:1fr;gap:20px}
+ .trade-start nav{grid-template-columns:2fr repeat(4,1fr)}
+ .trade-start a:first-child{grid-column:auto}
+}
+@media(max-width:800px){
+ .trade-start nav{grid-template-columns:1fr 1fr}
+ .trade-start a:first-child{grid-column:1/-1}
+ #tasks .task-grid{grid-template-columns:1fr 1fr;gap:8px;grid-auto-rows:auto}
+ .start-here .task-grid a{font-size:14px;min-height:60px;padding:10px 8px;gap:7px}
+ .start-here .task-grid a::after{display:none}
+ .start-here svg{width:24px;height:24px}
+ .start-here h2{font-size:21px;margin-bottom:12px}
+}
+@media(max-width:380px){
+ .start-here .task-grid a,.trade-start a{font-size:13px;padding:8px 6px;gap:4px}
+ .start-here svg{width:20px}
+}
+#taskPicker .advice a+a{display:flex;width:fit-content;margin-top:8px}
