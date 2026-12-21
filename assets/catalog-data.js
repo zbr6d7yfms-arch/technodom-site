@@ -291,6 +291,7 @@ function applyReviewed(products,data){
   return result;
  });
 }
+const verifiedPhotos=fetch('/assets/verified-detail-photos.json?v=1').then(r=>r.ok?r.json():{}).catch(()=>({}));
 const replacements=fetch('/assets/card-photos.json?v=20261221-photo1',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const notes=fetch('/assets/card-guides.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
 window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2',{cache:'no-cache'}).then(async response=>{
@@ -385,6 +386,15 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   return updated;
  });
  products=products.filter(publicProduct).map(reviewVariants);
+ const verified=await verifiedPhotos;
+ products=products.map(p=>{
+  const match=verified[p.sku];
+  // Require the reviewed image too, so a later manual replacement wins.
+  if(!Array.isArray(match)||match[0]!==p.brand||match[1]!==p.image||!/^[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(match[2]))return p;
+  return {...p,image:'/assets/catalog-cache/'+match[2],image_fallback:p.image,
+   image_source_url:match[3],image_scope:'series',
+   image_caption:'Фото серии. Размер и исполнение уточняйте по артикулу '+p.sku+'.'};
+ });
  const cache=await fetch('/assets/catalog-photo-cache.json?v=20261221-photo1',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
  products=products.map(p=>{
   const hit=cache[p.image];
