@@ -45,6 +45,25 @@ async function applyVerifiedOffers(products){
     {offerAvailability:stock>0?'available':'out',offerStock:stock,offerDate:data.date}:{})};
  });
 }
+// Dated public stock labels for the allowlisted partner-catalogue pilot.
+let partnerStock;
+async function applyPartnerStock(products){
+ if(typeof document.createElement!=='function'||!products.length)return products;
+ const data=await (partnerStock??=fetch('/assets/catalog-partner-stock.json',{cache:'no-cache'})
+  .then(r=>r.ok?r.json():null).catch(()=>null));
+ if(!data?.entries)return products;
+ const now=Date.now();
+ return products.map(p=>{
+  const cat=p.catalog_category||p.category;
+  if(!Object.hasOwn(data.entries,p.sku))return p;
+  const entry=data.entries[p.sku]?.find(e=>e.name===p.name&&e.category===cat&&e.unit===p.unit);
+  if(!entry)return p;
+  const seen=Date.parse(entry.checked_at);
+  const recent=Number.isFinite(seen)&&seen<=now+300000&&now-seen<7200000;
+  if(!recent||entry.label!=='many')return {...p,offerAvailability:null,offerStock:null,offerDate:null,partnerStockAt:null};
+  return {...p,offerAvailability:'many',offerStock:null,offerDate:null,partnerStockAt:entry.checked_at};
+ });
+}
 window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0);
 function originalData(){
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
@@ -221,7 +240,7 @@ return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([pa
 
 return window.TD_PRODUCTS_PROMISE;
 }
-if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer).then(applyVerifiedOffers);return}
+if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock);return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
 // The notes apply only to the exact SKU, name, brand and unit they were written for.
 // Attach reviewed content only to the original variant. Never change cart keys or SEO routes.
@@ -355,7 +374,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
    ? {...p,official_name:entry[1],official_name_source:entry[2],...(p.guide?{guide:{...p.guide,title:entry[1]}}:{})}:p;
  });
-}).then(applySewerOffer).then(applyVerifiedOffers);
+}).then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock);
 })();
 window.tdPick=(host,p,url)=>{
  const key=JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
@@ -441,6 +460,7 @@ window.tdPick=(host,p,url)=>{
  const balances=new Map();
  function stockInfo(p,n=1){
   const qty=balances.get(key(p));
+  if(!demo&&p.offerAvailability==='many')return ['ok','В наличии: много'];
   if(!demo&&p.offerAvailability==='available')return ['ok','В наличии: '+price.format(p.offerStock)+' '+p.unit];
   if(!demo&&p.offerAvailability==='out')return ['out','Нет в наличии'];
   if(qty==null)return ['unknown','Наличие уточняется'];
