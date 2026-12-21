@@ -27,6 +27,24 @@ async function applySewerOffer(products){
     {offerAvailability:availability,offerStock:stock,offerDate:snapshot.date}:{})};
  });
 }
+// Verified selling prices and numeric quantities from the main warehouse only.
+let verifiedOffers;
+async function applyVerifiedOffers(products){
+ if(typeof document.createElement!=='function'||!products.length)return products;
+ const data=await (verifiedOffers??=fetch('/assets/catalog-offers-20261221.json',{cache:'no-cache'})
+  .then(r=>r.ok?r.json():null).catch(()=>null));
+ if(!data?.items)return products;
+ return products.map(p=>{
+  const cat=(p.catalog_category||p.category||'').slice(0,2);
+  if(!Object.hasOwn(data.items,p.sku))return p;
+  const entry=data.items[p.sku]?.find(e=>e[0]===p.name&&e[1]===cat&&e[2]===p.unit);
+  if(!entry)return p;
+  const [,,,cents,stock]=entry;
+  return {...p,...(Number.isSafeInteger(cents)&&cents>0?{price:cents/100}:{}),
+   ...(Number.isFinite(stock)&&stock>=0?
+    {offerAvailability:stock>0?'available':'out',offerStock:stock,offerDate:data.date}:{})};
+ });
+}
 window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0);
 function originalData(){
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
@@ -203,7 +221,7 @@ return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([pa
 
 return window.TD_PRODUCTS_PROMISE;
 }
-if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer);return}
+if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer).then(applyVerifiedOffers);return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
 // The notes apply only to the exact SKU, name, brand and unit they were written for.
 // Attach reviewed content only to the original variant. Never change cart keys or SEO routes.
@@ -337,7 +355,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
    ? {...p,official_name:entry[1],official_name_source:entry[2],...(p.guide?{guide:{...p.guide,title:entry[1]}}:{})}:p;
  });
-}).then(applySewerOffer);
+}).then(applySewerOffer).then(applyVerifiedOffers);
 })();
 window.tdPick=(host,p,url)=>{
  const key=JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
