@@ -227,6 +227,16 @@ function specifications(p){
  if(!list.children.length)return null;
  const section=el('section','detail-section');
  section.append(el('h2','','Характеристики'),list);
+ const terms=[
+  [/(?:^|[^a-z])DN(?![a-z])|условный проход|номинальный диаметр/i,'DN — условный размер прохода. Для подбора трубы проверьте наружный диаметр и толщину стенки.'],
+  [/(?:^|[^a-z])PN(?![a-z])|номинальное давление/i,'PN — класс номинального давления. Допустимое рабочее давление при нужной температуре проверьте по паспорту.'],
+  [/резьб|(?:^|[^а-я])(?:ВР|НР)(?![а-я])/i,'ВР — внутренняя резьба, НР — наружная. Для соединения сверьте размер, стандарт резьбы и способ уплотнения.'],
+  [/межосев/i,'Межосевое расстояние измеряют между центрами подключений. Для установки отдельно проверьте полную высоту изделия.']
+ ];
+ const help=el('details','related-accessories');
+ help.append(el('summary','','Как читать характеристики'));
+ for(const [pattern,text] of terms)if(pattern.test(list.textContent+' '+p.name))help.append(el('p','selection-note',text));
+ if(help.children.length>1)section.append(help);
  return section;
 }
 function guidance(p){
@@ -363,7 +373,27 @@ function buy(p,data){
  area.append(delivery);
  if(selected.length){
   const optional=el('details','related-accessories');
-  optional.append(el('summary','','Дополнить комплект фитингами'),extras);area.append(optional);
+  optional.append(el('summary','','Подобрать фитинги по диаметру ('+selected.length+')'),extras);
+  const copyList=button('Скопировать список для Excel','copy-sku');
+  const result=el('div','selection-note');result.setAttribute('role','status');
+  copyList.onclick=async()=>{
+   const entries=order();
+   for(const [,input] of entries)if(!input.reportValidity())return;
+   const rows=entries.map(([item,input])=>[item.sku,input.value].join('\t')).join('\n');
+   try{
+    await navigator.clipboard.writeText(rows);
+    result.textContent='Скопировано позиций — '+entries.length+'. Вставьте в Excel или заказ по списку.';
+   }catch{
+    const field=el('textarea');field.readOnly=true;field.value=rows;
+    field.setAttribute('aria-label','Артикулы и количество для копирования');
+    result.replaceChildren(field);field.select();
+   }
+  };
+  optional.append(copyList,result);
+  optional.addEventListener('input',()=>result.replaceChildren());
+  qty.addEventListener('input',()=>result.replaceChildren());
+  step.addEventListener('click',()=>result.replaceChildren());
+  area.append(optional);
  }
  update();
  window.addEventListener('td-update',update);

@@ -557,7 +557,18 @@ window.tdPick=(host,p,url)=>{
    :(p.image_caption||'Фото серии производителя. Исполнение может отличаться.');
   img.alt=(p.official_name||p.guide?.title||p.name);
   img.loading=detail?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+  // Keep thumbnails in lists. Only change the size segment of the same manufacturer's file.
+  const sources=[];
+  if(detail&&p.image.startsWith('https://valtec.ru/image/goods/400x400/')){
+   sources.push(p.image.replace('/400x400/','/1000x1000/'));
+  }
+  if(detail&&p.image.startsWith('https://www.mvi-rus.ru/upload/resize_cache/iblock/')&&p.image.includes('/220_200_1/')){
+   sources.push(p.image.replace('/220_200_1/','/1200_1200_140cd750bba9870f18aada2478b24840a/'));
+   sources.push(p.image.replace('/resize_cache/','/').replace('/220_200_1/','/'));
+  }
+  sources.push(p.image);
   img.onerror=()=>{
+   if(sources.length){img.src=sources.shift();return}
    const previous=p.image_fallback;
    if(previous&&previous!==p.image&&(/^(https?:\/\/|\/assets\/)/.test(previous))){
     if(!caption&&previous.startsWith('/assets/')&&!p.image.startsWith('/assets/catalog-cache/')){
@@ -576,7 +587,7 @@ window.tdPick=(host,p,url)=>{
    host.append(open);
   }else host.append(img);
   if(caption)host.append(element('small','product-photo-caption',detail?caption:'Фото серии'));
-  img.src=p.image;
+  img.src=sources.shift();
  }
  window.tdGoods={key,element,titles,facts,money,cost,read,adjust,quantity,stockBadge,balances,ready,photo,demo};
 })();
