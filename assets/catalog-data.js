@@ -9,7 +9,7 @@ const requestedSku=document.querySelector('[data-product]')?.dataset.sku||params
 const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
-// Public, dated offer snapshot. No purchase prices, other warehouses or internal counts.
+// Public, dated offer snapshot. Only selling prices and available public stock from the main warehouse.
 const sewerCategory='03. Канализационные трубы и фитинги';
 let sewerOffer;
 async function applySewerOffer(products){
@@ -21,9 +21,10 @@ async function applySewerOffer(products){
   if((p.catalog_category||p.category)!==sewerCategory||!Object.hasOwn(snapshot.items,p.sku))return p;
   const entry=snapshot.items[p.sku]?.find(e=>e[0]===p.name&&e[1]===p.unit);
   if(!entry)return p;
-  const [,,cents,availability]=entry;
+  const [,,cents,availability,stock]=entry;
   return {...p,...(Number.isSafeInteger(cents)&&cents>0?{price:cents/100}:{}),
-   ...(['available','order'].includes(availability)?{offerAvailability:availability,offerDate:snapshot.date}:{})};
+   ...(Number.isFinite(stock)&&stock>=0&&availability===(stock>0?'available':'out')?
+    {offerAvailability:availability,offerStock:stock,offerDate:snapshot.date}:{})};
  });
 }
 window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0);
@@ -395,8 +396,8 @@ window.tdPick=(host,p,url)=>{
  const balances=new Map();
  function stockInfo(p,n=1){
   const qty=balances.get(key(p));
-  if(!demo&&p.offerAvailability==='available')return ['ok','В наличии'];
-  if(!demo&&p.offerAvailability==='order')return ['out','Под заказ'];
+  if(!demo&&p.offerAvailability==='available')return ['ok','В наличии: '+price.format(p.offerStock)+' '+p.unit];
+  if(!demo&&p.offerAvailability==='out')return ['out','Нет в наличии'];
   if(qty==null)return ['unknown','Наличие уточняется'];
   if(!qty)return ['out','Нет в наличии · демо'];
   return [qty>=n?'ok':'short',(qty>=n?'На складе ':'Доступно только ')+qty+' '+p.unit+' · демо'];
