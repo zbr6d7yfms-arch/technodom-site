@@ -282,6 +282,25 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   if(!entry)return p;
   const updated={...p};
   if(entry.brand)updated.brand=entry.brand;
+  // Keep the source category as the stable URL, favorites and cart identity.
+  if(entry.verified_specs && entry.manufacturer_sku===p.sku){
+   updated.catalog_category=p.catalog_category||p.category;
+   updated.category=entry.display_category;
+   updated.description=entry.description;
+   updated.technical_specs={...entry.verified_specs};
+   for(const key of ['compatible_pipe','fitting_type','nominal_diameter_dn']){
+    if(p.technical_specs?.[key])updated.technical_specs[key]=p.technical_specs[key];
+   }
+   updated.official_name_source=entry.manufacturer_url;
+   updated.name_verification=entry.match;
+   const size=entry.verified_specs.dimensions_from_name;
+   const filters=[...(p.filters||[])];
+   if(entry.verified_specs.material)filters[0]=entry.verified_specs.material;
+   const threads=size.match(/(?:\d+\s+)?\d+\/\d+["″]|\d+["″]/g);
+   if(threads)filters[3]=[...new Set(threads)];
+   updated.filters=filters;
+   updated.verifiedFilters=true;
+  }
   if(entry.official_name){
    updated.official_name=entry.official_name;
    if(p.guide)updated.guide={...p.guide,title:entry.official_name};

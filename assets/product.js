@@ -441,7 +441,10 @@ Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v
   error.append(link('Выбрать в каталоге →','/catalog/?q='+encodeURIComponent(sku)));
   box.replaceChildren(error);return;
  }
- const p=searchModule.enrichAttributes({...matches[0], filters:data?.facts?.[matches[0].sku]||matches[0].filters||[]});
+ const item=matches[0];
+ const filters=Object.assign([],data?.facts?.[item.sku]||item.filters||[]);
+ if(item.verifiedFilters) item.filters.forEach((value,i)=>{if(value!=null)filters[i]=value});
+ const p=searchModule.enrichAttributes({...item,filters});
  render(p,data);
 }).catch(error=>{
  console.error(error);

@@ -5,7 +5,7 @@ const identity=p=>JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
 function refresh(html,p,route,exists){
  const url='https://www.technodom.pro'+route;
  const label=clean(p.official_name||p.guide?.title||p.name);
- const category=clean(p.catalog_category||p.category).replace(/^\d+\.\s*/,'');
+ const category=clean(p.category||p.catalog_category).replace(/^\d+\.\s*/,'');
  const brand=p.brand&&p.brand!=='Бренд не указан'?clean(p.brand):'';
  const summary=clean(p.guide?.summary||p.description);
  const desc=short([label+'. Артикул '+p.sku+'.',summary||'Характеристики и заказ в TECHNODOM, Санкт-Петербург.'].join(' '),200);

@@ -185,6 +185,7 @@
      if(checked){
       if(checked.official_name)official_name=checked.official_name;
       if(checked.brand)brand=checked.brand;
+      if(checked.display_category)category=checked.display_category.slice(0,3);
       if(checked.image)image=checked.image;
      }
      return {sku,name,official_name,brand,category,price,unit,filters,url,image};
