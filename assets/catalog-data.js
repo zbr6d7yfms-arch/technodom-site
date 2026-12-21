@@ -291,7 +291,7 @@ function applyReviewed(products,data){
   return result;
  });
 }
-const replacements=fetch('/assets/card-photos.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+const replacements=fetch('/assets/card-photos.json?v=20261221-photo1',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const notes=fetch('/assets/card-guides.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
 window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2',{cache:'no-cache'}).then(async response=>{
  if(!response.ok)throw Error('Missing catalog index');
@@ -385,7 +385,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   return updated;
  });
  products=products.filter(publicProduct).map(reviewVariants);
- const cache=await fetch('/assets/catalog-photo-cache.json?v=20261220-ux3').then(r=>r.ok?r.json():{}).catch(()=>({}));
+ const cache=await fetch('/assets/catalog-photo-cache.json?v=20261221-photo1',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
  products=products.map(p=>{
   const hit=cache[p.image];
   if(!hit||!/^\/assets\/catalog-cache\/[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(hit.path)||!(hit.width>=180&&hit.height>=180))return p;
