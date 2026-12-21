@@ -283,6 +283,14 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   const updated={...p};
   if(entry.brand)updated.brand=entry.brand;
   // Keep the source category as the stable URL, favorites and cart identity.
+  if(entry.supplemental_specs && entry.manufacturer_sku===p.sku){
+   updated.catalog_category=p.catalog_category||p.category;
+   updated.category=entry.display_category;
+   if(entry.description)updated.description=entry.description;
+   updated.technical_specs={...p.technical_specs,...entry.supplemental_specs};
+   updated.official_name_source=entry.manufacturer_url;
+   updated.name_verification=entry.match;
+  }
   if(entry.verified_specs && entry.manufacturer_sku===p.sku){
    updated.catalog_category=p.catalog_category||p.category;
    updated.category=entry.display_category;
