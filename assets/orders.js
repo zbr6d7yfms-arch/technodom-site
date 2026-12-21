@@ -109,7 +109,7 @@
  const priceText=cents=>(cents/100).toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+' ₽';
  const limit=2147483647;
  const keyOf=p=>JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
- const label=p=>p.sku+' · '+(p.official_name||p.guide?.title||p.name)+' · '+(p.price>0?priceText(Math.round(p.price*100))+' / '+p.unit:'Цена по запросу');
+ const label=p=>(p.priceWarning?'Уточните цену · ':'')+p.sku+' · '+(p.official_name||p.guide?.title||p.name)+' · '+(p.price>0?priceText(Math.round(p.price*100))+' / '+p.unit:'Цена по запросу');
  function parse(line){
   // Separate fields before parsing so supplier codes containing spaces remain exact.
   const explicit=/[;\t]/.test(line);

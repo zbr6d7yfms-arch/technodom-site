@@ -163,7 +163,7 @@
   }
   async function suggest(stamp,term){
    try{
-    source??=Promise.all([import('/assets/find.mjs?v=20261220-ux1'),Promise.all([
+    source??=Promise.all([import('/assets/find.mjs?v=20261221-search2'),Promise.all([
      fetch('/assets/fast/hints.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
      fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
      fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),

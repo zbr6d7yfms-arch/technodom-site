@@ -355,7 +355,9 @@ function buy(p,data){
  };
  const top=el('div','price-stock');top.append(price,status);
  const actions=el('div','detail-actions');actions.append(count,totalBlock,add);
- area.append(top,actions,cartRow,message);
+ area.append(top);
+ if(p.priceWarning)area.append(el('p','selection-note',p.priceWarning));
+ area.append(actions,cartRow,message);
  const delivery=el('div','purchase-delivery');
  delivery.append(el('strong','','Получение заказа'),el('span','','Самовывоз со склада или доставка по Санкт-Петербургу и Ленинградской области.'),link('Условия получения →','/contacts/#pickup','pickup-link'));
  area.append(delivery);

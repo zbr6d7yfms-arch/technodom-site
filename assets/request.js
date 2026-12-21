@@ -213,7 +213,18 @@
   const main=create('div',null,'cart-product-name');
   const sku=create('small',(current?.brand&&current.brand!=='Бренд не указан'?current.brand+' · ':'')+'Арт. '+(p.sku||'—'));
   const name=create(url?'a':'strong',current?.name||p.name,'cart-name');if(url)name.href=url;
-  main.append(sku,name,create('span',demo?'Проверка…':'Наличие уточняется','availability'));
+  let availability=demo?'Проверка…':'Наличие уточняется';
+  if(!demo&&current){
+   const stock=current.offerStock;
+   if(current.offerAvailability==='many')availability='В наличии: много';
+   if(current.offerAvailability==='out')availability='Нет в наличии';
+   if(current.offerAvailability==='available'&&Number.isFinite(stock)&&stock>0){
+    availability='В наличии: '+stock+' '+current.unit;
+    if(p.quantity>stock)availability+=' · Срок поставки ещё '+(p.quantity-stock)+' '+current.unit+' уточнит менеджер';
+   }
+  }
+  main.append(sku,name,create('span',availability,'availability'));
+  if(current?.priceWarning)main.append(create('small',current.priceWarning));
   product.append(media,main);
   const controls=create('div',null,'quantity');
   const step=create('div',null,'cart-stepper');

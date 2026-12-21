@@ -149,6 +149,39 @@ function index(p){
  entry={name,pipe,radiator,valve,pump,ball,ends,text,code:skuKey(p.sku),f,size,panel,pumpModels:pumpModels(p),sys};
  indexed.set(p,entry);return entry;
 }
+// Household queries are suggestions, never automatic substitutions in orders.
+function intent(term){
+ const q=term.trim().toLowerCase().replaceAll('ё','е').replace(/\s+/g,' ');
+ if(/^насос(?:ы)? (?:для|на) дач[уи]$/.test(q))return 'pump';
+ if(/^фильтр(?:ы)? под (?:мойку|раковину)$/.test(q))return 'water';
+ if(/^(?:замена батареи|поменять батарею|радиаторы? для квартиры|батарея для квартиры)$/.test(q))return 'heat';
+ if(/^сифон(?:ы)? (?:для |под )?(?:раковины|раковину|умывальника)$/.test(q))return 'sink';
+ if(/^(?:кран|вентиль) (?:для |на )?стиральн(?:ой машины|ую машину)$/.test(q))return 'washer';
+ if(/^(?:течет|капает) кран$/.test(q))return 'leak';
+ if(/^кран шаровй$/.test(q))return 'typo';
+ if(/^тройник\s+20\s*[хx×]\s*20\s*[хx×]\s*20(?:\s*мм)?$/.test(q))return 'tee';
+ return '';
+}
+const help={
+ pump:['Откуда нужно подавать воду? Для выбора насоса уточните глубину, уровень воды и расстояние до дома.',[['Из скважины','/catalog/?q=насос+для+скважины'],['Поверхностные насосы','/catalog/?q=насос+поверхностный']]],
+ water:['Варианты для питьевой воды. Проверьте габариты под мойкой, давление и возможность подключения к сливу.',[['Водоочистка','/catalog/water-treatment/']]],
+ heat:['Для замены радиатора уточните тип подключения, межосевое расстояние и рабочее давление в доме.',[['Радиаторы и комплектующие','/catalog/04/']]],
+ washer:['Проверьте резьбу и место подключения. Для подключения через тройник и отдельный вывод нужны разные краны.',[['Подводка','/catalog/flexible-connectors/']]],
+ sink:['Сверьте диаметр выпуска раковины и входа в канализацию. Нужен ли отвод для стиральной машины?', [['Все сифоны','/catalog/?q=сифон']]],
+ leak:['Где появилась течь? Для подбора замены уточните тип крана и размер соединений. При активной протечке перекройте воду, если это безопасно.',[['Шаровые краны','/catalog/?q=кран+шаровой'],['Помощь с подбором','/contacts/']]],
+ typo:['Показаны результаты по запросу «кран шаровой».',[]],
+ tee:['Равнопроходные тройники 20 мм. Проверьте материал трубы и способ монтажа — пресс и аксиальные соединения требуют разного инструмента.',[['Другие тройники 20 мм','/catalog/?q=тройник+20']]]
+};
+export const shoppingHelp=term=>help[intent(term)];
+const household={
+ pump:/скважинный насос|насос (?:поверхностный|скважинный|колодезный)|насосная станция/,
+ water:/система обратного осмоса|система очистки питьевой воды/,
+ heat:/^радиатор (?:алюминиевый|биметалл|стальной|панельный)/,
+ washer:/(?:вентиль|кран).*(?:ст\.?\s*маш|стир\.?\s*маш|стиральн)/,
+ sink:/сифон.*(?:умывальник|раковин)/,
+ tee:/тройник (?:аксиальный )?(?:равносторонний|равнопроходной)(?: [а-яa-z-]+)? 20(?: мм|,|$)/
+};
+
 export function search(rows,term,{classify=()=>[],guided=false}={}){
  const raw=String(term||'').trim().toLowerCase();
  if(!raw)return rows.slice();
@@ -159,6 +192,9 @@ export function search(rows,term,{classify=()=>[],guided=false}={}){
   const exact=rows.filter(p=>skuKey(p.sku)===compact);
   if(exact.length)return exact;
  }
+ const task=intent(raw);
+ if(task==='typo')return search(rows,'кран шаровой',{classify,guided});
+ if(household[task])return rows.filter(p=>[p.official_name,p.name].some(n=>n&&household[task].test(n.toLowerCase().replaceAll('ё','е').replace(/\s+/g,' '))));
  // Resolve pair aliases before stemming "внутренняя" so ВН/ВН cannot become a mixed joint.
  let ends='';
  const valveIntent=/(?:^|\s)кран(?:ы)?(?:\s|$)/i.test(raw);

@@ -19,5 +19,11 @@ for(const [label,products] of [['catalog',catalog],['hints',hints]]){
  assert.deepEqual(q('PA16108G').map(p=>p.sku),['PA16108G'],label+': exact SKU');
  assert.equal(q('радиатор 22/500/1000').length,2,label+': radiator sizes');
  assert(q('труба 20х3,4 PN20').some(p=>p.sku==='PA10008'),label+': pipe dimensions');
+ for(const term of ['насос для дачи','фильтр под мойку','кран для стиральной машины','сифон для раковины','радиатор для квартиры']){
+  assert(q(term).length,label+': '+term);
+ }
+ assert.deepEqual(q('кран шаровй').map(p=>p.sku),q('кран шаровой').map(p=>p.sku));
+ assert.equal(q('VT.161.N.80').length,0);
+ assert.equal(q('VTm.281.PN.001615').length,2);
  console.log(label+': all checks passed');
 }

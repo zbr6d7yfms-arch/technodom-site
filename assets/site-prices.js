@@ -21,7 +21,7 @@
    const key=keyOf(p),sku=String(p.sku),sourceName=String(p.name),official=p.official_name||p.guide?.title||'',name=official||sourceName;
    const cost=Number.isFinite(p.price)&&p.price>0?Math.round(p.price*100):null;
    const url='/product/?sku='+encodeURIComponent(sku)+'&name='+encodeURIComponent(sourceName)+'&category='+encodeURIComponent(p.catalog_category||p.category);
-   const item={key,sku,name,category:p.category,unit:p.unit||'шт.',brand:p.brand,official,sourceName,cost,url,image:p.image||'',imageFallback:p.image_fallback||''};
+   const item={key,sku,name,offerStock:p.offerStock,offerAvailability:p.offerAvailability,priceWarning:p.priceWarning,category:p.category,unit:p.unit||'шт.',brand:p.brand,official,sourceName,cost,url,image:p.image||'',imageFallback:p.image_fallback||''};
    if(byKey.has(key)&&byKey.get(key).cost!==cost)item.cost=null;
    byKey.set(key,item);
    for(const alias of new Set([sourceName.trim(),name.trim()])){

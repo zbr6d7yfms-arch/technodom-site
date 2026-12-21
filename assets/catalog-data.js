@@ -64,6 +64,30 @@ async function applyPartnerStock(products){
   return {...p,offerAvailability:'many',offerStock:null,offerDate:null,partnerStockAt:entry.checked_at};
  });
 }
+// Limit display corrections to audited products. Source names remain cart and route keys.
+const reviewedThreads={
+ "GEBO":new Set(["01.260.28.07"]),
+ "AQUALINK":new Set(["02372", "04513", "04514", "3960", "02545", "03953", "02546", "04492", "04493", "01152"]),
+ "LD":new Set(["LD 47.112.1.32.M02", "LD.67.505.32", "LD 47.112.1.40.M02", "LD 47.121.1.32.M02", "LD.67.507.40х32", "LD 47.141.1.32.M02", "LD.67.504.32", "LD.67.514.32", "LD 47.122.1.32.M02", "LD 47.142.1.32.M02", "LD.67.504.40", "LD 47.122.1.40.M02", "LD 47.111.1.32.M02"]),
+ "VALTEC":new Set(["VTc.596.EMNX.0705", "VT.087.N.0745", "VT.214.N.07", "VT.214.N.08", "VT.161.N.07", "VT.161.N.08", "VT.227.N.07", "VT.215.N.07", "VT.215.N.08", "VT.0606.0.07", "VT.087.N.0845"]),
+ "MVI":new Set(["BV.912.08", "SE.560.07", "BV.911.07", "BV.911.08", "BV.830.07", "SE.755.07", "SE.755.08", "BL.210.07", "BL.220.07", "BL.210.08", "BL.220.08", "BV.920.07", "BV.920.08"]),
+ "AquaHit":new Set(["CV.720.07", "CV.720.08"]),
+ "PRO AQUA":new Set(["CVL-f32-f32x", "CVL-f40-f40x", "CVH-f40-f40x"])
+};
+function displayThreads(value){
+ if(Array.isArray(value))return value.map(displayThreads);
+ if(typeof value!=='string')return value;
+ return value.replace(/(?<![\d/])(11\/2|11\/4|21\/2)(?=["″])/g,m=>m[0]+' '+m.slice(1));
+}
+function reviewVariants(p){
+ if(p.brand==='VALTEC'&&['VT.1550.UCZ.220','VTm.281.PN.001615','VTc.594.EMNX.0705'].includes(p.sku))
+  p={...p,priceWarning:'У этого артикула несколько цен. Уточните предложение у менеджера.'};
+ if(!Object.hasOwn(reviewedThreads,p.brand)||!reviewedThreads[p.brand].has(p.sku))return p;
+ const specs={...p.technical_specs};
+ for(const k of ['connection_sizes','thread_sizes_from_name','dimensions_from_name'])
+  if(specs[k])specs[k]=displayThreads(specs[k]);
+ return {...p,official_name:displayThreads(p.official_name||p.name),description:displayThreads(p.description),technical_specs:specs};
+}
 window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0);
 function originalData(){
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
@@ -360,7 +384,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   }
   return updated;
  });
- products=products.filter(publicProduct);
+ products=products.filter(publicProduct).map(reviewVariants);
  const cache=await fetch('/assets/catalog-photo-cache.json?v=20261220-ux3').then(r=>r.ok?r.json():{}).catch(()=>({}));
  products=products.map(p=>{
   const hit=cache[p.image];
