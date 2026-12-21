@@ -514,6 +514,11 @@ window.tdPick=(host,p,url)=>{
   const area=element('div','td-photo-area');
   const large=img.cloneNode();
   large.loading='eager';
+  if(img.dataset.fullPhoto){
+   const preview=img.src;
+   large.onerror=()=>{large.onerror=null;large.src=preview};
+   large.src=img.dataset.fullPhoto;
+  }
   area.append(large);
   const zoom=element('button','','Увеличить ×2');zoom.type='button';
   zoom.setAttribute('aria-pressed','false');
@@ -569,6 +574,7 @@ window.tdPick=(host,p,url)=>{
   sources.push(p.image);
   img.onerror=()=>{
    if(sources.length){img.src=sources.shift();return}
+   delete img.dataset.fullPhoto;
    const previous=p.image_fallback;
    if(previous&&previous!==p.image&&(/^(https?:\/\/|\/assets\/)/.test(previous))){
     if(!caption&&previous.startsWith('/assets/')&&!p.image.startsWith('/assets/catalog-cache/')){
@@ -587,7 +593,23 @@ window.tdPick=(host,p,url)=>{
    host.append(open);
   }else host.append(img);
   if(caption)host.append(element('small','product-photo-caption',detail?caption:'Фото серии'));
-  img.src=sources.shift();
+  // Match a measured derivative exactly. Never infer a different product from its SKU.
+  if(detail&&/^https:\/\/(?:www\.fwater\.ru|rtp\.ru|indigorus\.ru|slt-aqua\.ru)\/upload\/resize_cache\/iblock\//.test(p.image)){
+   const start=()=>{img.src=sources.shift()};
+   const timer=setTimeout(start,1500);
+   fetch('/assets/detail-photo-sizes.json?v=1').then(r=>r.ok?r.json():{}).then(index=>{
+    if(img.hasAttribute('src'))return;
+    const size=index[p.image];
+    if(!size)return;
+    const [width,height,bytes]=size;
+    const full=p.image.replace('/resize_cache/','/').replace(/\/\d+_\d+_[^/]+\//,'/');
+    if(bytes>650000||Math.max(width,height)>2500)img.dataset.fullPhoto=full;
+    else sources.unshift(full);
+   }).catch(()=>{}).finally(()=>{
+    clearTimeout(timer);
+    if(!img.hasAttribute('src'))start();
+   });
+  }else img.src=sources.shift();
  }
  window.tdGoods={key,element,titles,facts,money,cost,read,adjust,quantity,stockBadge,balances,ready,photo,demo};
 })();
