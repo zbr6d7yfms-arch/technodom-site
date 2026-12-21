@@ -9,6 +9,23 @@ const requestedSku=document.querySelector('[data-product]')?.dataset.sku||params
 const root=document.querySelector('[data-catalog]');
 const group=root?.dataset.group||'all';
 const exactCategory=root?.dataset.category||'';
+// Public, dated offer snapshot. No purchase prices, other warehouses or internal counts.
+const sewerCategory='03. Канализационные трубы и фитинги';
+let sewerOffer;
+async function applySewerOffer(products){
+ if(typeof document.createElement!=='function'||!products.some(p=>(p.catalog_category||p.category)===sewerCategory))return products;
+ const snapshot=await (sewerOffer??=fetch('/assets/sewer-prices-stock.json',{cache:'no-cache'})
+  .then(r=>r.ok?r.json():null).catch(()=>null));
+ if(!snapshot?.items)return products;
+ return products.map(p=>{
+  if((p.catalog_category||p.category)!==sewerCategory||!Object.hasOwn(snapshot.items,p.sku))return p;
+  const entry=snapshot.items[p.sku]?.find(e=>e[0]===p.name&&e[1]===p.unit);
+  if(!entry)return p;
+  const [,,cents,availability]=entry;
+  return {...p,...(Number.isSafeInteger(cents)&&cents>0?{price:cents/100}:{}),
+   ...(['available','order'].includes(availability)?{offerAvailability:availability,offerDate:snapshot.date}:{})};
+ });
+}
 window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0);
 function originalData(){
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
@@ -185,7 +202,7 @@ return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([pa
 
 return window.TD_PRODUCTS_PROMISE;
 }
-if(!detailPage&&!root&&!document.getElementById?.('requestItems')){originalData();return}
+if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer);return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
 // The notes apply only to the exact SKU, name, brand and unit they were written for.
 // Attach reviewed content only to the original variant. Never change cart keys or SEO routes.
@@ -292,7 +309,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
    ? {...p,official_name:entry[1],official_name_source:entry[2],...(p.guide?{guide:{...p.guide,title:entry[1]}}:{})}:p;
  });
-});
+}).then(applySewerOffer);
 })();
 window.tdPick=(host,p,url)=>{
  const key=JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
@@ -378,12 +395,15 @@ window.tdPick=(host,p,url)=>{
  const balances=new Map();
  function stockInfo(p,n=1){
   const qty=balances.get(key(p));
+  if(!demo&&p.offerAvailability==='available')return ['ok','В наличии'];
+  if(!demo&&p.offerAvailability==='order')return ['out','Под заказ'];
   if(qty==null)return ['unknown','Наличие уточняется'];
   if(!qty)return ['out','Нет в наличии · демо'];
   return [qty>=n?'ok':'short',(qty>=n?'На складе ':'Доступно только ')+qty+' '+p.unit+' · демо'];
  }
  function stockBadge(p){
   const el=element('span','td-balance');
+  if(!demo&&p.offerDate)el.title='Данные склада на '+p.offerDate.split('-').reverse().join('.');
   el.update=(n=1)=>{
    const [state,text]=stockInfo(p,n);
    el.dataset.state=state;el.textContent=text;
