@@ -1,0 +1,41 @@
+name: Search hint prices
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/catalog-data.js'
+      - 'assets/catalog-offers*.json'
+      - 'assets/sewer-prices-stock.json'
+      - 'assets/fast/*.json'
+      - 'assets/seo-routes.js'
+      - 'scripts/sync-hint-prices.cjs'
+      - '.github/workflows/hint-prices.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: search-hint-prices
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Match every search hint with its catalog and product page
+        run: |
+          node scripts/sync-hint-prices.cjs --write
+          node scripts/sync-hint-prices.cjs
+      - name: Publish only corrected hints
+        run: |
+          git add assets/fast/hints.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync suggestion prices with published product offers"
+          git push origin HEAD:main
