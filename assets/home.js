@@ -3,7 +3,29 @@
  const answers=picker.querySelector('.answers');
  const advice=picker.querySelector('.advice');
  const email=picker.querySelector('#askManager');
+ const floor='Системы напольного отопления';
+ const collectors=['Коллектор в сборе',{type:'Коллекторы',kind:'В сборе'},'Посчитайте контуры и уточните диаметр трубы. Проверьте резьбу выходов, наличие расходомеров и состав комплекта.','Коллекторы в сборе','collectors'];
  const tasks={
+  floor:{
+   name:'Водяной тёплый пол',question:'Что нужно подобрать?',
+   choices:[
+    ['Трубу для контуров',{type:floor,kind:'Трубы для контуров'},'Сверьте размер трубы с проектом и соединителями. Проверьте кислородный барьер и длину бухты для укладки цельного контура.','Выбрать трубу'],
+    collectors,
+    ['Управление температурой',{type:floor,kind:'Управление температурой'},'Проверьте напряжение, тип термостата и совместимость привода с клапаном коллектора.','Посмотреть автоматику']
+   ],
+   unknown:'Подготовьте план комнат с размерами, укажите покрытие пола и источник тепла. Длину контуров и шаг укладки определяют по проекту.',
+   group:'heating',params:{type:floor},label:'Весь раздел тёплого пола'
+  },
+  kits:{
+   name:'Готовые комплекты',question:'Что вы хотите установить?',
+   choices:[
+    collectors,
+    ['Радиатор',{type:'Комплектующие радиаторов',kind:'Монтажные комплекты'},'Уточните резьбу коллектора радиатора, диаметр подключения и материал стены. Проверьте, есть ли в наборе кронштейны.','Комплекты для радиаторов','heating'],
+    ['Насосную станцию',{type:'Насосы и комплектующие',kind:'Насосные станции'},'Уточните глубину до воды при работающем насосе и нужное давление. Проверьте объём бака и наличие защиты от сухого хода.','Насосные станции','pumps']
+   ],
+   unknown:'Расскажите, какое оборудование нужно подключить, и приложите фото маркировки к письму. Менеджер уточнит, что входит в поставку.',
+   group:'collectors',label:'Коллекторы в сборе'
+  },
   filter:{
    name:'Фильтр для воды',
    question:'Где нужна очистка воды?',
@@ -70,7 +92,7 @@
  function showAnswer(task,choice){
   const [answer,filters,text]=choice;
   advice.hidden=false;
-  const group=task===tasks.filter&&filters?'':task.group;
+  const group=choice[4]||(task===tasks.filter&&filters?'':task.group);
   const url=new URL(group?'/catalog/'+group+'/':'/catalog/',location.origin);
   url.search=new URLSearchParams({...task.params,...filters});
   url.hash='matches';
@@ -84,6 +106,14 @@
   const hint=document.createElement('small');
   hint.textContent=filters?'Это предварительная подборка. Менеджер проверит совместимость, цену и наличие.':'Можно начать со всех вариантов или обратиться к менеджеру.';
   advice.replaceChildren(heading,note,link,hint);
+  if(task===tasks.kits&&!filters){
+   link.replaceWith(...task.choices.map(([,params,,title,section])=>{
+    const item=link.cloneNode();
+    item.href='/catalog/'+section+'/?'+new URLSearchParams(params)+'#matches';
+    item.textContent=title+' →';
+    return item;
+   }));
+  }
   if(task===tasks.washer&&!filters){
    const drain=link.cloneNode();
    url.search=new URLSearchParams(task.choices[1][1]);

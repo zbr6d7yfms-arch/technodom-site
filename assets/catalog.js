@@ -296,8 +296,15 @@ function classify(p){
   if(code==='03'&&group==='all'&&type==='Фитинги')detail='Канализация'
  }else if(code==='19'){
   type='Насосы и комплектующие';
-  detail=[['Циркуляционные',/цирк(?:уляц|[. ])/],['Скважинные',/скважинн/],['Дренажные',/дренаж/],['Насосные станции',/насосная станция/],['Поверхностные',/поверхностн/]].find(([,re])=>re.test(name))?.[0]||'Другие';
+  detail=[['Циркуляционные',/цирк(?:уляц|[. ])/],['Скважинные',/скважинн[а-я]* насос/],['Дренажные',/дренаж/],['Насосные станции',/насосная станция/],['Поверхностные',/поверхностн/]].find(([,re])=>re.test(name))?.[0]||'Другие';
  }else if(code==='04')type=/радиатор(?![а-я])/.test(name)?'Радиаторы':'Комплектующие радиаторов';
+ if(code==='16'){
+  if(/^(?:труба |pe-?rt |pe-?xa |универсальная труба )/.test(name))detail='Трубы для контуров';
+  else if(/терморегулятор|термостат|электротерм|сервопривод|электропривод/.test(name))detail='Управление температурой';
+  else detail='Другие комплектующие';
+ }
+ if(type==='Коллекторы')detail=/в сборе/.test(name)?'В сборе':'Другие коллекторы';
+ if(type==='Комплектующие радиаторов')detail=/комплект/.test(name)?'Монтажные комплекты':'Другие комплектующие';
  const path=[type,detail];types.set(p,path);return path;
 }
 const filters=document.createElement('section');
@@ -327,10 +334,19 @@ function showSummary(){
  title.textContent=[chosen[0],chosen[1],q.value.trim(),brand.value].filter(Boolean).join(' · ')||'Товары';
  // Use the same available values as the technical filter drawer.
  summary.querySelectorAll('label,.guided-note,.guided-actions').forEach(el=>el.remove());
- if(chosen[0]!=='Радиаторы')return;
- const names={feed:'Подключение',height:'Высота, мм',length:'Длина, мм',sections:'Число секций',panel:'Тип панели'};
+ const guides={
+  'Радиаторы':[{feed:'Подключение',height:'Высота, мм',length:'Длина, мм',sections:'Число секций',panel:'Тип панели'},'Для панельного радиатора укажите высоту и длину корпуса, для секционного — число секций.','Тип дома, площадь комнаты, межосевое расстояние и требуемая мощность'],
+  'Насосы и комплектующие':[{head:'Напор, м',flow:'Расход, л/мин',pump:'Исполнение'},'Фильтры показывают точные значения из каталога. Для выбора насоса проверьте по графику, какой расход он даёт при нужном напоре.','Условия работы, требуемый расход и напор'],
+  'Трубы':[{diameter:'Диаметр, мм',pn:'Класс PN',reinforcement:'Армирование'},'Сверьте маркировку трубы и назначение. Для горячей воды проверьте допустимое давление при рабочей температуре.','Назначение трубы, размеры и температура воды'],
+  'Системы напольного отопления':[{diameter:'Диаметр, мм',material:'Материал'},chosen[1]!=='Трубы для контуров'&&chosen[1]!=='Управление температурой'?'Выберите раздел по типу оборудования. Для расчёта потребуются план помещения, площадь обогрева и тип покрытия.':chosen[1]==='Управление температурой'?'Сверьте напряжение, тип управления и резьбу привода с паспортом оборудования.':'Проверьте толщину стенки, длину бухты и совместимость с коллектором. Уточните единицу продажи — метр или бухта.','Площадь, число контуров и модель коллектора'],
+  'Коллекторы':[{outlets:'Выходы',equipment:'Оснащение',inlet:'Вход'},'Сверьте число выходов с количеством контуров. Проверьте, входят ли в поставку расходомеры и соединители.','Количество контуров, диаметр и материал труб'],
+  'Комплектующие радиаторов':[{connection:'Соединение',thread:'Резьба'},'Уточните резьбу и состав набора. Кронштейны могут продаваться отдельно.','Модель радиатора, резьба подключения и материал стены']
+ };
+ if(!Object.hasOwn(guides,chosen[0]))return;
+ const [names,note,prompt]=guides[chosen[0]];
  const options=Object.keys(names);
- summary.append(element('p','guided-note','Для панельного радиатора укажите высоту и длину корпуса, для секционного — число секций. Если размер неизвестен, оставьте «Все варианты». В скобках указано число моделей.'));
+ const hasOptions=options.some(key=>controls[keys.indexOf(key)].options.length>1);
+ summary.append(element('p','guided-note',note+(hasOptions?' В скобках указано число позиций с этим параметром.':'')));
  for(const key of options){
   const control=controls[keys.indexOf(key)];
   if(control.parentElement.hidden||control.options.length<2)continue;
@@ -359,7 +375,7 @@ function showSummary(){
   actions.append(toggle);
  }
  if(controls.some((c,i)=>c.value&&keys[i]!=='feed')){
-  const clear=element('button','reset-results','Сбросить параметры, кроме подключения');
+  const clear=element('button','reset-results',chosen[0]==='Радиаторы'?'Сбросить параметры, кроме подключения':'Сбросить параметры');
   clear.type='button';clear.onclick=()=>{
    controls.forEach((c,i)=>{if(keys[i]!=='feed')c.value=''});
    apply();remember();summary.querySelector('select')?.focus({preventScroll:true});
@@ -368,7 +384,7 @@ function showSummary(){
  }
  const ask=element('a','',count?'Уточнить совместимость':'Уточнить срок и подобрать замену');
  const params=controls.flatMap((c,i)=>c.value?[labels[i]+' — '+c.value]:[]);
- ask.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent('Подбор радиатора')+'&body='+encodeURIComponent(['Здравствуйте! Помогите проверить совместимость радиатора и срок поставки.',brand.value,q.value,...params,'Тип дома и площадь комнаты …','Межосевое расстояние и требуемая мощность, если известны …'].filter(Boolean).join('\n'));
+ ask.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent('Подбор оборудования — '+title.textContent)+'&body='+encodeURIComponent(['Здравствуйте! Помогите проверить совместимость и срок поставки.',title.textContent,...params,prompt+' …'].join('\n'));
  actions.append(ask);
  summary.append(actions);
 }
@@ -463,7 +479,15 @@ sort.addEventListener('input',remember);
 Promise.all([window.TD_PRODUCTS_PROMISE, window.tdGoods.ready,engine]).then(([products,,searchModule])=>{
  find=searchModule.search;
  attributes=searchModule;
- all=products.map(searchModule.enrichAttributes);
+ all=products.map(searchModule.enrichAttributes).map(p=>{
+  if(!p.category.startsWith('16.')||classify(p)[1]!=='Трубы для контуров')return p;
+  const filters=[...(p.filters||[])];
+  const size=p.name.match(/(?:^|\s)(?:d|ø)?(12|14|16|17|18|20|25|26|32|40|50|63)\s*(?:[xх×*(]\s*\d|мм)/i);
+  if(size)filters[1]??=Number(size[1]);
+  if(/pe-?rt/i.test(p.name))filters[0]??='PE-RT';
+  else if(/pe-?x-?a/i.test(p.name))filters[0]??='PE-Xa';
+  return {...p,filters};
+ });
  inStock.hidden=!all.some(availableNow);
  stockOnly.checked=!inStock.hidden&&queryParams.get('stock')==='1';
  const subtype=root.dataset.subtype||'';
