@@ -142,7 +142,7 @@ const guided=new URLSearchParams(location.search).get('guide')==='1';
 if(!Array.from(sort.options).some(o=>o.value==='price-desc'))sort.add(new Option('По цене: сначала дороже','price-desc'));
  for(const o of sort.options){if(o.value==='price')o.textContent='По цене: сначала дешевле';if(o.value==='default')o.textContent='По соответствию / каталогу';}
 sort.add(new Option('Сначала в наличии','stock'));
-const engine=import('/assets/find.mjs?v=20261222-match');
+const engine=import('/assets/find.mjs?v=20261222-alt2');
 let find,attributes,available=[];
 const panel=document.createElement('details');
 panel.className='td-options';
@@ -451,12 +451,12 @@ function offerAlternatives(term,rows){
  if(!term||rows.length!==1||view||!attributes.skuKey(term))return;
  const source=rows[0];
  if(availableNow(source)||attributes.skuKey(term)!==attributes.skuKey(source.sku))return;
- const profile=attributes.fittingProfile(source);
+ const profile=attributes.alternativeProfile(source);
  if(!profile)return;
  // Keep substitutes separate from exact search results. Never change the cart.
- const candidates=all.filter(p=>p.sku!==source.sku&&availableNow(p)&&attributes.fittingProfile(p)===profile);
- const heading=element('h2','',candidates.length?'Похожие фитинги в наличии':'Уточнить замену');
- const info=element('p','','Арт. '+source.sku+' · '+profile+'. '+(candidates.length?'Совпадают тип и размер. Перед заменой проверьте серию, цвет, рабочее давление и допустимую температуру.':'По этим параметрам нет других фитингов с подтверждённым остатком.'));
+ const candidates=all.filter(p=>p.sku!==source.sku&&p.unit===source.unit&&p.category===source.category&&availableNow(p)&&attributes.alternativeProfile(p)===profile);
+ const heading=element('h2','',candidates.length?'Похожие товары в наличии':'Уточнить замену');
+ const info=element('p','','Арт. '+source.sku+' · '+profile+'. '+(candidates.length?'Перед заменой проверьте совместимость. '+attributes.alternativeAdvice(source):'По этим параметрам нет других товаров с подтверждённым остатком.'));
  alternatives.append(heading,info);
  for(const p of candidates){
   const row=element('a','replacement-item');

@@ -147,6 +147,51 @@ export function fittingProfile(p){
  const shape=plain?plain[1]:'угол '+(bend?bend[1]:rtp[2])+'°';
  return shape+' · ППР · '+diameter+' мм';
 }
+// Compare only the parameters shown to the buyer. Inputs have enriched filters.
+export function alternativeProfile(p){
+ const code=codeOf(p),f=p.filters||[],n=String(p.name||'').toLowerCase(),full=nameOf(p).toLowerCase();
+ if(/уцен|брак|кончились|снят с производства/.test(full))return '';
+ if(code==='01'){
+  if(p.unit!=='м')return fittingProfile(p);
+  const m=n.match(/^труба\s+.*?(\d{2,3})\s*[хx×]\s*(\d+(?:[.,]\d+)?)\s*мм/);
+  if(!m||f[0]!=='Полипропилен'||+m[1]!==+f[1]||!/^PN \d+$/.test(f[2]))return '';
+  const pn=n.match(/pn[ -]*(\d+)/);
+  if(!pn||f[2]!=='PN '+pn[1])return '';
+  const layer=f[7]||'';
+  if(!layer&&(!/^труба pn[- ]/.test(n)||/арм|стекл|алюм|fb|ppr-al/.test(full)))return '';
+  return ['труба ППР',m[1]+'×'+m[2].replace('.',',')+' мм',f[2],layer].filter(Boolean).join(' · ');
+ }
+ if(!/^шт\.?$/i.test(p.unit||''))return '';
+ if(code==='04'&&/^радиатор /.test(n)&&!/нижн|vdr|вертикал/.test(full)&&!f[12]?.startsWith('Ниж')){
+  const m=n.match(/(\d{3})\/(\d{2,3})\s+(\d+)\s*сек/);
+  const material=/бимет|bimet/.test(n)?'Биметалл':/алюм|alum/.test(n)?'Алюминий':'';
+  if(!m||!material||+m[3]!==+f[11]||(f[0]&&f[0]!==material))return '';
+  return ['радиатор',material,m[1]+'/'+m[2],m[3]+' секц.',f[12]].filter(Boolean).join(' · ');
+ }
+ if(code!=='05'&&code!=='06')return '';
+ const sizes=inches(full);
+ if(sizes.length!==1||f[3]&&[].concat(f[3]).join()!==sizes[0])return '';
+ if(code==='05'){
+  if(!isBallValve(p)||!f[16]||!f[17]||f[26]||f[18]&&f[18]!=='Прямой')return '';
+  if(/газ|датчик|полив|шланг|фильтр|угл|сгон|со сг|америк|гш|штуц|дренаж|слив|фланц|радиат|термо|тр[её]х|обратн|пресс|свар|полусг|накид|редуц|переход/.test(full))return '';
+  const pn=full.match(/(?:pn|ру)\s*[- ]?(\d+)/);
+  if(pn&&f[2]&&'PN '+pn[1]!==f[2])return '';
+  return ['шаровой кран',sizes[0],f[16],f[17],f[0],f[2]||(pn&&'PN '+pn[1])].filter(Boolean).join(' · ');
+ }
+ if(/перех|разъ|разь|сгон|удл|уплот|коллект|америк|датчик|[хx×]\s*\d|,уп,/.test(full))return '';
+ const m=n.match(/^(?:vt\.\d+\s+)?(муфта|тройник|ниппель)\s+(вн\.р\.|нар\.р\.|нн|латвр\/вр\/вр|латвр\/вр|латнр)\s*\d/);
+ if(!m)return '';
+ const end=/^(вн|латвр)/.test(m[2])?'ВР':'НР';
+ return [m[1],sizes[0],Array(m[1]==='тройник'?3:2).fill(end).join('/')].join(' · ');
+}
+
+export function alternativeAdvice(p){
+ return ({
+  '04':'Сверьте теплоотдачу, рабочее давление, подключение и габариты.',
+  '05':'Сверьте назначение, материал, давление, проход и монтажную длину.',
+  '06':'Сверьте стандарт резьбы, материал, покрытие и рабочее давление.'
+ })[codeOf(p)]||(p.unit==='м'?'Сверьте назначение, армирование, температуру и длину отрезка.':'Сверьте серию, цвет, рабочее давление и допустимую температуру.');
+}
 function index(p){
  let entry=indexed.get(p);if(entry)return entry;
  const name=normalize([p.name,p.official_name,p.guide?.title].filter(Boolean).join(' '));

@@ -1,7 +1,7 @@
 // Regression checks with both the complete catalogue and the header hint index.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { search, fittingProfile } from '../assets/find.mjs';
+import { search, fittingProfile, alternativeProfile } from '../assets/find.mjs';
 const json=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
 const {keys,rows}=json('assets/fast/list.json');
 const catalog=rows.map(row=>Object.fromEntries(keys.map((k,i)=>[k,row[i]])));
@@ -39,3 +39,19 @@ for(const [label,products] of [['catalog',catalog],['hints',hints]]){
  assert.equal(q('VTm.281.PN.001615').length,2);
  console.log(label+': all checks passed');
 }
+
+const similar=(category,name,filters=[],unit='шт')=>alternativeProfile({category,name,filters,unit});
+const valveFilters={3:['1/2"'],16:'ВР/ВР',17:'Рычаг'};
+assert.ok(similar('05','Кран шаровой 1/2"',valveFilters));
+for(const variant of ['газовый','угловой','с фильтром','для датчика','со сгоном','2']){
+ assert.equal(similar('05','Кран шаровой '+variant+' 1/2"',valveFilters),'');
+}
+assert.equal(similar('06','VT.130 Тройник вн.р. 1,1/2" никель'),'тройник · 1 1/2" · ВР/ВР/ВР');
+assert.equal(similar('06','VT.130 Тройник вн.р. 1/2"х1/2"х3/4"'),'');
+const radiator='Радиатор алюминиевый 500/80 10 секций';
+assert.ok(similar('04',radiator,{11:10}));
+assert.equal(similar('04',radiator+' VDR',{11:10}),'');
+assert.equal(similar('04',radiator,{11:8}),'');
+const pipeProfile=wall=>similar('01','Труба PN-20 20х'+wall+'мм',{0:'Полипропилен',1:20,2:'PN 20'},'м');
+assert.ok(pipeProfile('2,8'));
+assert.notEqual(pipeProfile('2,8'),pipeProfile('3,4'));
