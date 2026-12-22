@@ -36,13 +36,12 @@ async function applyVerifiedOffers(products){
  if(!data?.items)return products;
  return products.map(p=>{
   const cat=(p.catalog_category||p.category||'').slice(0,2);
-  if(!Object.hasOwn(data.items,p.sku))return p;
-  const entry=data.items[p.sku]?.find(e=>e[0]===p.name&&e[1]===cat&&e[2]===p.unit);
-  if(!entry)return p;
-  const [,,,cents,stock]=entry;
+  const entry=Object.hasOwn(data.items,p.sku)?data.items[p.sku]?.find(e=>e[0]===p.name&&e[1]===cat&&e[2]===p.unit):null;
+  const [,,,cents,stock]=entry||[];
   return {...p,...(Number.isSafeInteger(cents)&&cents>0?{price:cents/100}:{}),
    ...(Number.isFinite(stock)&&stock>=0?
-    {offerAvailability:stock>0?'available':'out',offerStock:stock,offerDate:data.date}:{})};
+    {offerAvailability:stock>0?'available':'out',offerStock:stock,offerDate:data.date,mainWarehouseSnapshot:data.stockSnapshot===true}:
+    data.stockSnapshot===true?{offerAvailability:null,offerStock:null,offerDate:null,mainWarehouseSnapshot:true}:{})};
  });
 }
 // Dated public stock labels for the allowlisted partner-catalogue pilot.
@@ -55,6 +54,7 @@ async function applyPartnerStock(products){
  const now=Date.now();
  return products.map(p=>{
   const cat=p.catalog_category||p.category;
+  if(p.mainWarehouseSnapshot===true)return p;
   if(!Object.hasOwn(data.entries,p.sku))return p;
   const entry=data.entries[p.sku]?.find(e=>e.name===p.name&&e.category===cat&&e.unit===p.unit);
   if(!entry)return p;
