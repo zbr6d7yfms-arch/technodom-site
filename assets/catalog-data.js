@@ -64,6 +64,18 @@ async function applyPartnerStock(products){
   return {...p,offerAvailability:'many',offerStock:null,offerDate:null,partnerStockAt:entry.checked_at};
  });
 }
+// Dates in warehouse exports are calendar dates in Moscow, not live quantities.
+// Keep today's and yesterday's snapshots; older or invalid dates are unconfirmed.
+function expireStockSnapshot(products){
+ const today=new Date(Date.now()+3*60*60*1000).toISOString().slice(0,10);
+ const cutoff=new Date(Date.parse(today+'T00:00:00Z')-86400000).toISOString().slice(0,10);
+ return products.map(p=>{
+  if(!['available','out'].includes(p.offerAvailability))return p;
+  const date=p.offerDate;
+  if(typeof date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(date)&&date>=cutoff&&date<=today&&Number.isFinite(Date.parse(date))&&new Date(Date.parse(date)).toISOString().slice(0,10)===date)return p;
+  return {...p,offerAvailability:null,offerStock:null,offerDate:null};
+ });
+}
 // Limit display corrections to audited products. Source names remain cart and route keys.
 const reviewedThreads={
  "GEBO":new Set(["01.260.28.07"]),
@@ -264,7 +276,7 @@ return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([pa
 
 return window.TD_PRODUCTS_PROMISE;
 }
-if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock);return}
+if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock).then(expireStockSnapshot);return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
 // The notes apply only to the exact SKU, name, brand and unit they were written for.
 // Attach reviewed content only to the original variant. Never change cart keys or SEO routes.
@@ -408,7 +420,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
   return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
    ? {...p,official_name:entry[1],official_name_source:entry[2],...(p.guide?{guide:{...p.guide,title:entry[1]}}:{})}:p;
  });
-}).then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock);
+}).then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock).then(expireStockSnapshot);
 })();
 window.tdPick=(host,p,url)=>{
  const key=JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);
