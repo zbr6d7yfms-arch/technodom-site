@@ -142,7 +142,7 @@ const guided=new URLSearchParams(location.search).get('guide')==='1';
 if(!Array.from(sort.options).some(o=>o.value==='price-desc'))sort.add(new Option('По цене: сначала дороже','price-desc'));
  for(const o of sort.options){if(o.value==='price')o.textContent='По цене: сначала дешевле';if(o.value==='default')o.textContent='По соответствию / каталогу';}
 sort.add(new Option('Сначала в наличии','stock'));
-const engine=import('/assets/find.mjs?v=20261221-search2');
+const engine=import('/assets/find.mjs?v=20261222-match');
 let find,attributes,available=[];
 const panel=document.createElement('details');
 panel.className='td-options';
@@ -296,7 +296,7 @@ function classify(p){
   if(code==='03'&&group==='all'&&type==='Фитинги')detail='Канализация'
  }else if(code==='19'){
   type='Насосы и комплектующие';
-  detail=[['Циркуляционные',/цирк(?:уляц|[. ])/],['Скважинные',/скважинн[а-я]* насос/],['Дренажные',/дренаж/],['Насосные станции',/насосная станция/],['Поверхностные',/поверхностн/]].find(([,re])=>re.test(name))?.[0]||'Другие';
+  detail=/^(поплавок|оголовок|скважинный адаптер)/.test(name)?'Комплектующие':[['Циркуляционные',/цирк(?:уляц|[. ])/],['Скважинные',/скважинн[а-я]* насос/],['Дренажные',/^(?!поплавок).*дренаж/],['Насосные станции',/насосная станция/],['Поверхностные',/поверхностн/]].find(([,re])=>re.test(name))?.[0]||'Другие';
  }else if(code==='04')type=/радиатор(?![а-я])/.test(name)?'Радиаторы':'Комплектующие радиаторов';
  if(code==='16'){
   if(/^(?:труба |pe-?rt |pe-?xa |универсальная труба )/.test(name))detail='Трубы для контуров';
@@ -441,6 +441,36 @@ brand.addEventListener('input',()=>{
  document.body.classList.toggle('mp-results',!!(brand.value||q.value||view));
  remember();
 });
+const alternatives=element('section');
+alternatives.id='alternatives';
+alternatives.hidden=true;
+grid.after(alternatives);
+function offerAlternatives(term,rows){
+ alternatives.replaceChildren();
+ alternatives.hidden=true;
+ if(!term||rows.length!==1||view||!attributes.skuKey(term))return;
+ const source=rows[0];
+ if(availableNow(source)||attributes.skuKey(term)!==attributes.skuKey(source.sku))return;
+ const profile=attributes.fittingProfile(source);
+ if(!profile)return;
+ // Keep substitutes separate from exact search results. Never change the cart.
+ const candidates=all.filter(p=>p.sku!==source.sku&&availableNow(p)&&attributes.fittingProfile(p)===profile);
+ const heading=element('h2','',candidates.length?'Похожие фитинги в наличии':'Уточнить замену');
+ const info=element('p','','Арт. '+source.sku+' · '+profile+'. '+(candidates.length?'Совпадают тип и размер. Перед заменой проверьте серию, цвет, рабочее давление и допустимую температуру.':'По этим параметрам нет других фитингов с подтверждённым остатком.'));
+ alternatives.append(heading,info);
+ for(const p of candidates){
+  const row=element('a','replacement-item');
+  row.href=productUrl(p);
+  const cost=window.tdGoods.cost(p);
+  row.append(element('strong','',title(p)),element('span','','Арт. '+p.sku),
+   stockBadge(p),element('b','',cost?window.tdGoods.money(cost)+' / '+p.unit:'Цена по запросу'));
+  alternatives.append(row);
+ }
+ const ask=element('a','more','Уточнить замену у менеджера →');
+ ask.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent('Замена '+source.sku)+'&body='+encodeURIComponent('Здравствуйте! Помогите подобрать замену для '+title(source)+' (арт. '+source.sku+'). '+(candidates.length?'Проверьте варианты '+candidates.map(p=>p.sku).join(', ')+'.':''));
+ alternatives.append(ask);
+ alternatives.hidden=false;
+}
 function apply(){
  if(!find)return;
  const term=q.value.trim();
@@ -458,6 +488,7 @@ function apply(){
   const direct=filtered.filter(p=>classify(p)[0]===type);
   if(direct.length)filtered=direct;
  }
+ offerAlternatives(term,filtered);
  if(stockOnly.checked)filtered=filtered.filter(availableNow);
  suggest(term.toLowerCase());
  filtered=refine(pick(filtered));showSummary();
@@ -530,6 +561,7 @@ function updateMini(){
 for(const event of ['td-update','storage','pageshow'])window.addEventListener(event,updateMini);
 updateMini();
 drawSelection();
+if(location.hash==='#alternatives'&&!alternatives.hidden)alternatives.scrollIntoView({behavior:'instant'});
 if(summary.id)summary.scrollIntoView({behavior:'instant'});
 if(location.hash==='#catalogSearch')q.scrollIntoView();if(location.hash==='#selection')selection.scrollIntoView();
 root.addEventListener('click',e=>{

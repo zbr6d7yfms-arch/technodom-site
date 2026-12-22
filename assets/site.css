@@ -500,3 +500,12 @@ html:has(.td-photo-dialog[open]){overflow:hidden}
 #matches .guided-actions strong{line-height:1.6}
 @media(max-width:600px){#matches select{min-width:0;max-width:59%}}
 @media(max-width:600px){#matches .guided-actions{display:grid;gap:0}#matches .guided-actions strong{font-size:13px}}
+
+#alternatives{scroll-margin-top:132px;margin:20px 0;padding:clamp(14px,2vw,24px);background:#edf5ff;border:1px solid #d3e4f6;border-radius:15px}
+#alternatives h2{font-size:21px;margin:0}
+#alternatives p{font-size:15px;line-height:1.5;color:#405875;margin:10px 0 16px}
+#alternatives .replacement-item{display:grid;grid-template-columns:minmax(0,2fr) 1fr 1fr auto;align-items:center;gap:12px;padding:14px 16px;border-radius:10px;background:white;color:#183757;margin-bottom:8px;font-size:14px;overflow-wrap:anywhere}
+#alternatives .replacement-item strong{color:#005ba8}
+#alternatives .replacement-item:hover strong{text-decoration:underline}
+#alternatives .more{display:inline-block;margin-top:10px;white-space:normal}
+@media(max-width:850px){#alternatives .replacement-item{grid-template-columns:1fr 1fr;gap:7px;padding:12px}#alternatives .replacement-item strong,#alternatives .replacement-item>span:first-of-type{grid-column:1/-1}}

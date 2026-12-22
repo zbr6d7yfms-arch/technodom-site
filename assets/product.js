@@ -402,7 +402,7 @@ function buy(p,data){
  window.addEventListener('pageshow',update);
  return area;
 }
-function render(p,data){
+function render(p,data,profile){
  const title=p.official_name||p.guide?.title||p.name;
  const meta=document.querySelector('meta[name=description]');if(meta){const text=publicText(p.guide?.summary||p.description);meta.content=(title+'. Артикул '+p.sku+'. '+(text||'Характеристики и заказ в TECHNODOM.')).slice(0,320)}
  document.title=title+' — TECHNODOM';
@@ -437,6 +437,13 @@ function render(p,data){
  const picker=sizePicker(p,data);
  if(picker)info.append(picker);
  info.append(buy(p,data));
+ if(!window.tdGoods.demo&&!['available','many'].includes(p.offerAvailability)){
+  const help=el('div','purchase-delivery');
+  const mail='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent('Подбор замены для '+p.sku)+'&body='+encodeURIComponent('Здравствуйте! Уточните срок поставки и возможную замену для '+title+' (арт. '+p.sku+').');
+  if(profile)help.append(link('Проверить похожие фитинги в наличии →','/catalog/?q='+encodeURIComponent(p.sku)+'#alternatives','pickup-link'));
+  help.append(link('Уточнить срок и замену у менеджера →',mail,'pickup-link'));
+  info.append(help);
+ }
  const hero=el('div','detail-hero');hero.append(top,left,info);
  const below=el('div','detail-columns');
  const primary=el('div'),secondary=el('div');
@@ -467,7 +474,7 @@ function render(p,data){
   localStorage.setItem('td-recent',JSON.stringify([{name:title,path},...history].slice(0,4)));
  }catch{}
 }
-Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v=20261220-ux1')]).then(([products,data,,searchModule])=>{
+Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v=20261222-match')]).then(([products,data,,searchModule])=>{
  const matches=products.filter(p=>String(p.sku||'')===sku&&(!name||[p.name,p.official_name,p.legacy_name].includes(name))&&(!category||[p.category,p.catalog_category].includes(category)));
  if(matches.length!==1){
   const error=el('div','empty',matches.length?'У этого артикула несколько вариантов. ':'Товар не найден. ');
@@ -478,7 +485,7 @@ Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v
  const filters=Object.assign([],data?.facts?.[item.sku]||item.filters||[]);
  if(item.verifiedFilters) item.filters.forEach((value,i)=>{if(value!=null)filters[i]=value});
  const p=searchModule.enrichAttributes({...item,filters});
- render(p,data);
+ render(p,data,searchModule.fittingProfile(p));
 }).catch(error=>{
  console.error(error);
  if(box.querySelector('.td-seo-preview')){const note=el('p','empty','Не удалось загрузить актуальные данные. Уточните цену и наличие у менеджера. ');note.append(link('Вернуться в каталог →','/catalog/'));box.append(note)}else box.innerHTML='<div class="empty">Не удалось загрузить данные товара. <a href="/catalog/">Вернуться в каталог →</a></div>';

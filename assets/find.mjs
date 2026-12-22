@@ -130,6 +130,23 @@ function normalize(value){
  .replace(/\s+/g,' ').trim();
 }
 const isInox=p=>codeOf(p)==='21'||(/^VALTEC$/i.test(p.brand)&&/^VTi\.(?:900\.304L?\.|(?:90[1-9]|93[1-3]|941|95[0-9]|961|971|980)\.I\.)/i.test(p.sku));
+// Only plain socket fittings with a single, explicit diameter. Mixed, threaded
+// and reducing connections must not inherit an equal-size alternative.
+export function fittingProfile(p){
+ if(codeOf(p)!=='01'||!/^шт\.?$/i.test(p.unit||''))return '';
+ const n=normText(p.name).replace(/\s+/g,' ').trim();
+ const plain=n.match(/^(муфта|тройник|заглушка)\s*(?:ppr\s*)?[?ø]?(\d{2,3})(?= |,|$)/);
+ const bend=n.match(/^угол(?:ок|ьник)? (45|90)(?: град\.?|°)\s*[?ø]?(\d{2,3})(?= |,|$)/);
+ const rtp=n.match(/^уголppr\s*(\d{2,3})[xх×](45|90)(?= |,|$)/);
+ const match=plain||bend||rtp;
+ if(!match)return '';
+ const suffix=n.slice(match[0].length).split(/[., ]+/).filter(Boolean);
+ if(!suffix.every(word=>['ppr','pro-aqua','slt','aqua','valtec','kalde','pn25бел','pn25сер','серый','белый','ртп','rtp','шт'].includes(word)))return '';
+ const diameter=rtp?rtp[1]:match[2];
+ if(!/^(16|20|25|32|40|50|63|75|90|110)$/.test(diameter))return '';
+ const shape=plain?plain[1]:'угол '+(bend?bend[1]:rtp[2])+'°';
+ return shape+' · ППР · '+diameter+' мм';
+}
 function index(p){
  let entry=indexed.get(p);if(entry)return entry;
  const name=normalize([p.name,p.official_name,p.guide?.title].filter(Boolean).join(' '));
@@ -205,12 +222,19 @@ export function search(rows,term,{classify=()=>[],guided=false}={}){
   }).replace(/(?:^|\s)(вв|нн|вн|нв)(?=$|\s)/gi,(_,pair)=>{ends=pair==='вв'?'ВР/ВР':pair==='нн'?'НР/НР':'ВР/НР';return ' '});
  }
  let query=normalize(input)
+ .replace(/(^| )насосы(?= |$)/g,'$1насос')
+ .replace(/(^| )(циркуляционн|скважинн|дренажн|поверхностн|погружн)ые(?= |$)/g,'$1$2ый')
+ .replace(/(^| )насосные станции(?= |$)/g,'$1насосная станция')
+ .replace(/(^| )муфты(?= |$)/g,'$1муфта').replace(/(^| )тройники(?= |$)/g,'$1тройник')
  .replace(/(^|\s)(?:батарея|батареи|батарею|радиаторы)(?:\s+отопления)?(?=$|\s)/g,'$1радиатор')
  .replace(/(^|\s)бойлеры?(?=$|\s)/g,'$1водонагревател')
  .replace(/скважин(?:ы|у|ный|ные|ного)?(?=$|\s)/g,'скважин')
  .replace(/(?:^|\s)водонагреватель(?=$|\s)/g,' водонагревател').trim();
  const inoxBrand=query.match(/^(?:(valtec|mvi) нержавеющая сталь|нержавеющая сталь (valtec|mvi))$/);
  if(inoxBrand){const brand=(inoxBrand[1]||inoxBrand[2]).toUpperCase();return rows.filter(p=>p.brand===brand&&isInox(p))}
+ if(/^(?:коллектор(?:ы|ная группа)? для теплого пола|коллектор теплого пола)$/.test(query)){
+  return rows.filter(p=>codeOf(p)==='07'&&/коллектор(?:ная группа|ный блок)|коллектор .*(?:расх|в сборе)/i.test(p.name));
+ }
  const isPipe=/(^| )труба( |$)/.test(query),isValve=/(^| )кран( |$)/.test(query),isPump=/(^| )насос( |$)/.test(query),isRadiator=/(^| )радиатор( |$)/.test(query),isHeater=/(^| )водонагревател(?:ь|и)?( |$)/.test(query);
  const wantBall=isValve&&/\bшаров\b|(?:^|\s)шаров(?=\s|$)/.test(query);
  let sections='',pumpModel='',heaterVolume='',floorSize='';
@@ -264,5 +288,11 @@ export function search(rows,term,{classify=()=>[],guided=false}={}){
   if(tests.every(test=>test(e.wide)))secondary.push(p);
  }
  if(prefix.length)return prefix;
- return primary.concat(other,secondary);
+ const result=primary.concat(other,secondary);
+ const simple=query.match(/^(муфта|тройник|заглушка) полипропилен (\d{2,3})(?: мм)?$/);
+ if(simple){
+  const target=simple[1]+' · ППР · '+simple[2]+' мм';
+  result.sort((a,b)=>Number(fittingProfile(b)===target)-Number(fittingProfile(a)===target));
+ }
+ return result;
 }
