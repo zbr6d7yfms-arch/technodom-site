@@ -495,7 +495,10 @@ window.tdPick=(host,p,url)=>{
  function stockInfo(p,n=1){
   const qty=balances.get(key(p));
   if(!demo&&p.offerAvailability==='many')return ['ok','В наличии: много'];
-  if(!demo&&p.offerAvailability==='available')return ['ok','В наличии: '+price.format(p.offerStock)+' '+p.unit];
+  if(!demo&&p.offerAvailability==='available'){
+   const amount=price.format(p.offerStock)+' '+p.unit;
+   return n>p.offerStock?['short','На складе '+amount+' · Не хватает '+price.format(n-p.offerStock)+' '+p.unit]:['ok','В наличии: '+amount];
+  }
   if(!demo&&p.offerAvailability==='out')return ['out','Нет в наличии'];
   if(qty==null)return ['unknown','Наличие уточняется'];
   if(!qty)return ['out','Нет в наличии · демо'];

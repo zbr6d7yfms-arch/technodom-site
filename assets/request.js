@@ -261,6 +261,29 @@
   reserve.textContent='Онлайн-оплата недоступна';
   get('stockSummary').textContent=message;
  }
+ const balanceNote=create('p');
+ balanceNote.hidden=true;
+ balanceNote.setAttribute('role','status');
+ items.before(balanceNote);
+ function summarizeStock(){
+  balanceNote.hidden=!cart.length||demo||!catalogIndex;
+  if(balanceNote.hidden)return;
+  let complete=0,short=0;
+  const dates=new Set();
+  for(const row of cart){
+   const item=catalogIndex.byKey.get(row.key);
+   if(item?.offerDate)dates.add(item.offerDate);
+   if(item?.offerAvailability==='available'&&Number.isFinite(item.offerStock)){
+    if(row.quantity<=item.offerStock)complete++;else short++;
+   }else if(item?.offerAvailability==='out')short++;
+  }
+  const unknown=cart.length-complete-short;
+  const parts=['Хватает на складе — '+complete+' из '+cart.length];
+  if(short)parts.push('не хватает — '+short);
+  if(unknown)parts.push('количество уточняется — '+unknown);
+  if(dates.size===1)parts.push('остатки на '+[...dates][0].split('-').reverse().join('.'));
+  balanceNote.textContent=parts.join(' · ')+'. '+(short||unknown?'Срок поставки уточнит менеджер.':'Наличие подтвердит менеджер при оформлении.');
+ }
  async function draw(){
   resetRecovery();
   get('tryFailure').hidden=!demo||!cart.length;
@@ -283,6 +306,7 @@
    if(stamp!==version)return;
    if(catalogIndex){if(!demo)syncNames();items.replaceChildren(...cart.map(row))}
   }
+  summarizeStock();
   const total=window.showEstimate(cart,describe());
   if(!cart.length||!demo)return;
   reserve.disabled=true;reserve.textContent='Проверяем остатки…';

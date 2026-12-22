@@ -158,7 +158,8 @@
   const summary=document.createElement('section');summary.className='bulk-summary';
   const notice=document.createElement('strong');
   const help=document.createElement('span');
-  summary.append(notice,help);review.append(summary);
+  const stockText=document.createElement('span');
+  summary.append(notice,stockText,help);review.append(summary);
   lines.forEach((text,i)=>{
    const record={text,p:null,qty:0};picks.push(record);
    const row=document.createElement('p');review.append(row);
@@ -209,7 +210,7 @@
    file.value='';
    area.value=unresolved.map(r=>r.text).join('\n');
    const message=document.createElement('p');message.className='bulk-added';message.setAttribute('role','status');
-   message.textContent='В корзину добавлено '+prepared.size+' поз. ('+accepted+' строк). '+(unresolved.length?'Осталось уточнить '+unresolved.length+' строк — они сохранены в поле выше.':'Все строки обработаны.');
+   message.textContent='В корзину добавлено '+prepared.size+' поз. ('+accepted+' строк). '+(unresolved.length?'Строк для уточнения — '+unresolved.length+'. Они сохранены в поле выше.':'Все строки обработаны.');
    const go=document.createElement('a');go.href='#requestCount';go.textContent='Перейти к корзине →';
    review.replaceChildren(message,go);
    if(unresolved.length){
@@ -221,7 +222,7 @@
    }
   });
   function refresh(cart=read('td-cart')){
-   add.disabled=true;
+   add.disabled=true;stockText.textContent='';
    const prepared=new Map(),unresolved=picks.filter(r=>!r.p);
    let accepted=0;
    for(const {p,qty} of picks){
@@ -235,7 +236,9 @@
     help.textContent='Выберите варианты или исправьте артикулы. Корзина не изменена.';
     return;
    }
-   let total=0,missing=0;
+   let total=0,missing=0,covered=0;
+   const shortages=[];
+   const dates=new Set();
    for(const [key,{p,qty}] of prepared){
     const n=qty+Number(cart.find(item=>item.key===key)?.quantity||0);
     if(!Number.isSafeInteger(n)||n>limit){
@@ -243,11 +246,23 @@
      help.textContent='С учётом повторов и корзины количество слишком велико.';
      return;
     }
+    if(p.offerDate)dates.add(p.offerDate);
+    if(['available','out'].includes(p.offerAvailability)&&Number.isFinite(p.offerStock)){
+     if(p.offerStock>=n)covered++;
+     else shortages.push(p.sku+' — '+(n-p.offerStock).toLocaleString('ru-RU')+' '+p.unit);
+    }
     if(p.price>0)total+=qty*Math.round(p.price*100);else missing++;
+   }
+   if(!document.body.hasAttribute('data-stock-demo')){
+    const date=dates.size===1?' на '+[...dates][0].split('-').reverse().join('.'):'';
+    const unknown=prepared.size-covered-shortages.length;
+    stockText.textContent='Остатки'+date+(cart.length?' с учётом корзины':'')+'. В полном объёме — '+covered+' из '+prepared.size+' поз.'+
+     (shortages.length?' Не хватает по артикулам '+shortages.slice(0,5).join(', ')+(shortages.length>5?' и ещё по '+(shortages.length-5):'')+'.':'')+
+     (unknown?' Количество уточняется по '+unknown+' поз.':'');
    }
    notice.textContent='Подтверждено '+accepted+' из '+lines.length+' строк · '+prepared.size+' поз. · '+(missing||!Number.isSafeInteger(total)?'Цена уточняется':priceText(total));
    help.textContent=(estimate?'Цены обновлены по каталогу. ':'')+(prepared.size<accepted?'Количество в повторяющихся строках сложено. ':'')+
-    (unresolved.length?'Осталось уточнить '+unresolved.length+' строк. В корзину попадут только подтверждённые позиции. ':'')+
+    (unresolved.length?'Строк для уточнения — '+unresolved.length+'. В корзину попадут только подтверждённые позиции. ':'')+
     (cart.length?'Добавим к текущей корзине. ':'')+'Сумма за товары без доставки.';
    add.textContent=unresolved.length?'Добавить только подтверждённые · '+prepared.size+' поз.':'Добавить в корзину · '+prepared.size+' поз.';
    add.disabled=false;

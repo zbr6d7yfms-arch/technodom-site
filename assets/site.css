@@ -494,3 +494,9 @@ html:has(.td-photo-dialog[open]){overflow:hidden}
 #productDetail .related-accessories .accessories legend{display:none}
 #productDetail .detail-actions button:focus-visible,#productDetail .detail-stepper input:focus-visible{outline:2px solid #1266c5;outline-offset:-2px}
 @media(max-width:700px){#productDetail .detail-hero{grid-template-columns:minmax(0,1fr);gap:10px;padding:13px}#productDetail .quick-specs div{padding:7px 9px}#productDetail .quick-specs dt{font-size:11px}#productDetail .quick-specs dd{font-size:14px}#productDetail .detail-purchase{padding:13px}#productDetail .detail-actions{gap:9px}#productDetail .line-total{font-size:18px}}
+#matches .guided-note{font-size:14px;line-height:1.5;color:#425970;margin:8px 0 0;max-width:78ch}
+#matches .guided-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;background:#edf5ff;border-radius:12px;padding:10px 14px;margin-top:14px;font-size:14px}
+#matches .guided-actions :is(button,a){margin:0;padding:10px 0;white-space:normal;text-align:left;line-height:1.4}
+#matches .guided-actions strong{line-height:1.6}
+@media(max-width:600px){#matches select{min-width:0;max-width:59%}}
+@media(max-width:600px){#matches .guided-actions{display:grid;gap:0}#matches .guided-actions strong{font-size:13px}}

@@ -130,7 +130,7 @@ function syncCards(){
 }
 window.addEventListener('td-update',syncCards);
 window.addEventListener('storage',syncCards);
-function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=shown;i<end;i++){grid.append(makeCard(filtered[i]))}shown=end;status.textContent='Найдено: '+filtered.length.toLocaleString('ru-RU')+' · Показано: '+shown.toLocaleString('ru-RU');more.hidden=shown>=filtered.length;if(!filtered.length){const e=document.createElement('div');e.className='empty';e.textContent=stockOnly.checked?'По этим параметрам нет товаров с подтверждённым тестовым остатком. ':'По вашему запросу ничего не найдено. ';
+function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=shown;i<end;i++){grid.append(makeCard(filtered[i]))}shown=end;status.textContent='Найдено: '+filtered.length.toLocaleString('ru-RU')+' · Показано: '+shown.toLocaleString('ru-RU');more.hidden=shown>=filtered.length;if(!filtered.length){const e=document.createElement('div');e.className='empty';e.textContent=stockOnly.checked?'По этим параметрам нет товаров с подтверждённым наличием. ':'По вашему запросу ничего не найдено. ';
  const reset=element('button','reset-results',stockOnly.checked?'Показать без ограничения по наличию':'Сбросить поиск и фильтры');
  reset.type='button';reset.onclick=()=>{
   if(stockOnly.checked){stockOnly.checked=false;stockOnly.onchange();return}
@@ -141,6 +141,7 @@ function render(){const end=Math.min(shown+pageSize,filtered.length);for(let i=s
 const guided=new URLSearchParams(location.search).get('guide')==='1';
 if(!Array.from(sort.options).some(o=>o.value==='price-desc'))sort.add(new Option('По цене: сначала дороже','price-desc'));
  for(const o of sort.options){if(o.value==='price')o.textContent='По цене: сначала дешевле';if(o.value==='default')o.textContent='По соответствию / каталогу';}
+sort.add(new Option('Сначала в наличии','stock'));
 const engine=import('/assets/find.mjs?v=20261221-search2');
 let find,attributes,available=[];
 const panel=document.createElement('details');
@@ -192,12 +193,14 @@ function refine(rows){
  const accepts=(p,skip)=>active.every(i=>i===skip||values(p,i).includes(controls[i].value));
  controls.forEach((c,i)=>{
   const choices=new Set();
-  for(const p of rows)if((p.filters?.[i]!=null||!p.filters)&&accepts(p,i))for(const value of values(p,i))choices.add(value);
+  const counts=new Map();
+  for(const p of rows)if((p.filters?.[i]!=null||!p.filters)&&accepts(p,i))for(const value of values(p,i)){choices.add(value);counts.set(value,(counts.get(value)||0)+1)}
   const current=c.value;
   if(current)choices.add(current);
   c.parentElement.hidden=!choices.size;
   c.length=1;
   for(const v of [...choices].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true})))c.add(new Option(v,v));
+  c.matchCounts=counts;
   c.value=current;
  });
  panel.hidden=!selected&&controls.every(c=>c.parentElement.hidden);
@@ -323,15 +326,19 @@ function showSummary(){
  const title=summary.querySelector('h2');
  title.textContent=[chosen[0],chosen[1],q.value.trim(),brand.value].filter(Boolean).join(' · ')||'Товары';
  // Use the same available values as the technical filter drawer.
- summary.querySelectorAll('label').forEach(el=>el.remove());
+ summary.querySelectorAll('label,.guided-note,.guided-actions').forEach(el=>el.remove());
  if(chosen[0]!=='Радиаторы')return;
- for(const key of ['height','length','sections']){
+ const names={feed:'Подключение',height:'Высота, мм',length:'Длина, мм',sections:'Число секций',panel:'Тип панели'};
+ const options=Object.keys(names);
+ summary.append(element('p','guided-note','Для панельного радиатора укажите высоту и длину корпуса, для секционного — число секций. Если размер неизвестен, оставьте «Все варианты». В скобках указано число моделей.'));
+ for(const key of options){
   const control=controls[keys.indexOf(key)];
   if(control.parentElement.hidden||control.options.length<2)continue;
   const label=document.createElement('label');
-  label.textContent={height:'Высота, мм',length:'Длина, мм',sections:'Число секций'}[key];
+  label.textContent=names[key];
   const field=control.cloneNode(true);
-  field.removeAttribute('aria-label');
+  field.setAttribute('aria-label',names[key]);
+  for(const o of field.options)if(o.value)o.textContent=o.value+' ('+(control.matchCounts.get(o.value)||0)+')';
   field.value=control.value;
   field.onchange=()=>{
    control.value=field.value;
@@ -341,11 +348,34 @@ function showSummary(){
   field.dataset.size=key;
   label.append(field);summary.append(label);
  }
+ const actions=element('div','guided-actions');
+ const count=filtered.filter(availableNow).length;
+ const result=element('strong','', 'По фильтрам — '+filtered.length+' · '+(count?'В наличии — '+count:'Наличие не подтверждено'));
+ result.setAttribute('role','status');actions.append(result);
+ if(stockOnly.checked||count>0&&count<filtered.length){
+  const toggle=element('button','reset-results',stockOnly.checked?'Все варианты по фильтрам':'Только в наличии');
+  toggle.type='button';
+  toggle.onclick=()=>{stockOnly.checked=!stockOnly.checked;stockOnly.onchange();summary.querySelector('select')?.focus({preventScroll:true})};
+  actions.append(toggle);
+ }
+ if(controls.some((c,i)=>c.value&&keys[i]!=='feed')){
+  const clear=element('button','reset-results','Сбросить параметры, кроме подключения');
+  clear.type='button';clear.onclick=()=>{
+   controls.forEach((c,i)=>{if(keys[i]!=='feed')c.value=''});
+   apply();remember();summary.querySelector('select')?.focus({preventScroll:true});
+  };
+  actions.append(clear);
+ }
+ const ask=element('a','',count?'Уточнить совместимость':'Уточнить срок и подобрать замену');
+ const params=controls.flatMap((c,i)=>c.value?[labels[i]+' — '+c.value]:[]);
+ ask.href='mailto:technodom.pro@bk.ru?subject='+encodeURIComponent('Подбор радиатора')+'&body='+encodeURIComponent(['Здравствуйте! Помогите проверить совместимость радиатора и срок поставки.',brand.value,q.value,...params,'Тип дома и площадь комнаты …','Межосевое расстояние и требуемая мощность, если известны …'].filter(Boolean).join('\n'));
+ actions.append(ask);
+ summary.append(actions);
 }
 function remember(){
  const u=new URL(location.href);
  if(stockOnly.checked)u.searchParams.set('stock','1');else u.searchParams.delete('stock');
- for(const [key,value] of Object.entries({type:chosen[0],kind:chosen[1],q:q.value.trim(),brand:brand.value,sort:sort.value==='default'?'':sort.value})){
+ for(const [key,value] of Object.entries({type:chosen[0],kind:chosen[1],q:q.value.trim(),brand:brand.value,sort:sort.value==='default'&&!summary.id?'':sort.value})){
   if(value)u.searchParams.set(key,value);else u.searchParams.delete(key);
  }
  controls.forEach((c,i)=>c.value?u.searchParams.set(keys[i],c.value):u.searchParams.delete(keys[i]));
@@ -415,6 +445,7 @@ function apply(){
  if(stockOnly.checked)filtered=filtered.filter(availableNow);
  suggest(term.toLowerCase());
  filtered=refine(pick(filtered));showSummary();
+ if(sort.value==='stock')filtered.sort((a,b)=>Number(availableNow(b))-Number(availableNow(a)));
  if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));
  if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));
  if(sort.value==='price-desc')filtered.sort((a,b)=>(Number(b.price)||0)-(Number(a.price)||0));
@@ -446,7 +477,8 @@ Promise.all([window.TD_PRODUCTS_PROMISE, window.tdGoods.ready,engine]).then(([pr
  brand.value=queryParams.get("brand");
  document.body.classList.add('mp-results');
 }
-if(['name','price','price-desc'].includes(queryParams.get('sort')))sort.value=queryParams.get('sort');
+if(['name','price','price-desc','stock','default'].includes(queryParams.get('sort')))sort.value=queryParams.get('sort');
+else if(summary.id&&!initialQuery)sort.value='stock';
 apply();
 controls.forEach((c,i)=>{const v=queryParams.get(keys[i]);if(v&&Array.from(c.options).some(o=>o.value===v))c.value=v});
 if(controls.some(c=>c.value))apply();
