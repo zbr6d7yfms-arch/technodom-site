@@ -509,3 +509,5 @@ html:has(.td-photo-dialog[open]){overflow:hidden}
 #alternatives .replacement-item:hover strong{text-decoration:underline}
 #alternatives .more{display:inline-block;margin-top:10px;white-space:normal}
 @media(max-width:850px){#alternatives .replacement-item{grid-template-columns:1fr 1fr;gap:7px;padding:12px}#alternatives .replacement-item strong,#alternatives .replacement-item>span:first-of-type{grid-column:1/-1}}
+.fit-diagram svg{display:block;width:100%;max-width:420px;margin:0 auto 14px;background:#f5f9fd;border-radius:12px;font:15px Arial,sans-serif;fill:#153c60}
+.fit-diagram{scroll-margin-top:110px}

@@ -554,6 +554,33 @@ window.tdPick=(host,p,url)=>{
   dialog.addEventListener('close',()=>dialog.remove(),{once:true});
   document.body.append(dialog);dialog.showModal();
  }
+ // Exact thumbnail → larger local copy and manufacturer source.
+ const detailCopies={
+  "/assets/valtec-series/VT.PICC.G_0.jpg": [
+    "/assets/catalog-verified/64e9363d7dc9a34fcb447a83.jpg",
+    "https://valtec.ru/image/goods/1000x1000/VT.PICC.G/VT.PICC.G_0.jpg"
+  ],
+  "/assets/valtec-series/VT.922993.SS_0.jpg": [
+    "/assets/catalog-verified/c624bcad7f630a002573d5df.jpg",
+    "https://valtec.ru/image/goods/1000x1000/VT.922993.SS/VT.922993.SS_0.jpg"
+  ],
+  "/assets/valtec-series/VT.922994.SS_0.jpg": [
+    "/assets/catalog-verified/c624bcad7f630a002573d5df.jpg",
+    "https://valtec.ru/image/goods/1000x1000/VT.922994.SS/VT.922994.SS_0.jpg"
+  ],
+  "/assets/catalog-verified/3a8a2193c5ff08bd2ac298c9.jpg": [
+    "/assets/catalog-verified/9bf65e82ebab4c4e993603ee.jpg",
+    "https://valtec.ru/image/goods/1000x1000/RKEYRUS/RKEYRUS_0.jpg"
+  ],
+  "/assets/catalog-verified/3731bd5ce8fb2285a225a83a.jpg": [
+    "/assets/catalog-verified/89f4a7ee3aeafec4cc3b9839.jpg",
+    "https://valtec.ru/image/goods/1000x1000/10000004/10000004_0.jpg"
+  ],
+  "/assets/catalog-verified/fa1097997e72696141e7947d.jpg": [
+    "/assets/catalog-verified/fa26cc9ba0b49d91a0b67e93.jpg",
+    "https://valtec.ru/image/goods/1000x1000/ST-R-8%20B/ST-R-8%20B_0.jpg"
+  ]
+};
  function photo(p,host,detail=false){
   function fallback(){
    const note=element('span','photo-fallback');
@@ -577,6 +604,7 @@ window.tdPick=(host,p,url)=>{
   img.loading=detail?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';
   // Keep thumbnails in lists. Only change the size segment of the same manufacturer's file.
   const sources=[];
+  if(detail&&Object.hasOwn(detailCopies,p.image))sources.push(detailCopies[p.image][0]);
   if(detail&&p.image.startsWith('https://valtec.ru/image/goods/400x400/')){
    sources.push(p.image.replace('/400x400/','/1000x1000/'));
   }

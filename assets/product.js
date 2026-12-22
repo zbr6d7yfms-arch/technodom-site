@@ -194,6 +194,69 @@ try{
 if(back)box.before(back.parentElement);
 // Public descriptions and characteristics retain their substantive content, not source links.
 const publicText=v=>String(v??'').replace(/https?:\/\/[^\s<>"']+/gi,'').trim();
+// Only use explicit outside diameter × wall markings confirmed by the diameter facet.
+function pipeDimensions(p){
+ if(!p.category.startsWith('01.')||p.filters[0]!=='Полипропилен')return;
+ const m=p.name.match(/^труба\s+.*?(\d{2,3})\s*[хx×]\s*(\d+(?:[.,]\d+)?)\s*мм/i);
+ if(!m||+m[1]!==+p.filters[1])return;
+ const wall=Number(m[2].replace(',','.'));
+ if(wall>0&&wall<+m[1]/3)return {diameter:+m[1],wall};
+}
+function cardFacts(p){
+ const rows=facts(p),pipe=pipeDimensions(p);
+ if(!pipe)return rows;
+ return [
+  {label:'Наружный диаметр',value:pipe.diameter+' мм'},
+  {label:'Толщина стенки',value:pipe.wall.toLocaleString('ru-RU')+' мм'},
+  ...rows.filter(f=>f.i!==1)
+ ];
+}
+function diagram(p,profile){
+ const pipe=pipeDimensions(p);
+ const valve=profile.startsWith('шаровой кран')&&/^(ВР|НР)\/(ВР|НР)$/.test(p.filters[16]);
+ if(!pipe&&!valve)return;
+ const block=el('section','detail-section fit-diagram');
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ svg.setAttribute('role','img');
+ const title=pipe?'Сечение трубы':'Подключение крана';
+ block.append(el('h2','',title),svg);
+ if(pipe){
+  const inner=52-104*pipe.wall/pipe.diameter;
+  const wall=pipe.wall.toLocaleString('ru-RU');
+  svg.setAttribute('viewBox','0 0 320 146');
+  svg.setAttribute('aria-label','Наружный диаметр '+pipe.diameter+' мм, стенка '+wall+' мм');
+  svg.innerHTML=`<g stroke="#196498" stroke-width="1.6">
+   <circle cx="72" cy="64" r="52" fill="#a7d9fb"/>
+   <circle cx="72" cy="64" r="${inner}" fill="white"/>
+   <path d="M20 64v68m104-68v68M20 126h104M151 35h14M124 126l27-27h14" fill="none" stroke-width="1"/>
+   <path d="M20 126l6-3v6zM124 126l-6-3v6z" fill="#196498"/>
+   <circle cx="${98+inner/2}" cy="64" r="3" fill="#005aba" stroke="white"/>
+   <path d="M${98+inner/2} 64L151 35" fill="none"/>
+   </g><text x="172" y="30">Стенка</text><text x="172" y="51" font-weight="700">${wall} мм</text>
+   <text x="172" y="94">Наружный Ø</text><text x="172" y="115" font-weight="700">${pipe.diameter} мм</text>`;
+  block.append(el('p','','Для подбора фитинга используйте наружный диаметр трубы. Сверьте материал и способ соединения.'));
+ }else{
+  const ends=p.filters[16].split('/'),size=profile.split(" · ")[1];
+  const name=end=>end==='ВР'?'Внутренняя':'Наружная';
+  svg.setAttribute('viewBox','0 0 320 108');
+  svg.setAttribute('aria-label',ends.map(end=>name(end)+' резьба '+size).join(', '));
+  const socket=end=>end==='ВР'
+   ?'<path d="M73 31h69v30H73v-8h30V39H73z"/><path d="M76 39l4 4 4-4 4 4 4-4 4 4 4-4M76 53l4-4 4 4 4-4 4 4 4-4 4 4"/>'
+   :'<path d="M73 36h35v-5h34v30h-34v-5H73z"/><path d="M78 36v20m6-20v20m6-20v20m6-20v20m6-20v20"/>';
+  svg.innerHTML=`<g stroke="#196498" stroke-width="2" fill="#c2e5fa">
+   ${socket(ends[0])}<g transform="translate(320 0) scale(-1 1)">${socket(ends[1])}</g>
+   <rect x="154" y="12" width="12" height="18"/><rect x="124" y="5" width="72" height="10" rx="4" fill="#196498"/>
+   <circle cx="160" cy="46" r="25"/><circle cx="160" cy="46" r="15" fill="white"/>
+   <path d="M145 46h30"/></g>`;
+  ends.forEach((end,i)=>{
+   const text=document.createElementNS(svg.namespaceURI,'text');
+   text.setAttribute('x',i?248:72);text.setAttribute('y',94);text.setAttribute('text-anchor','middle');
+   text.textContent=name(end)+' '+size;svg.append(text);
+  });
+  block.append(el('p','','К внутренней резьбе подходит наружная того же размера и стандарта, к наружной — внутренняя. Схема условная, направление потока не указано.'));
+ }
+ return block;
+}
 function specifications(p){
  const list=el('dl','detail-specs');
  const shown=new Set();
@@ -219,7 +282,7 @@ function specifications(p){
   const title=labels[code]||code.replaceAll('_',' ');
   row(title,valueText(value));
  }
- for(const f of curated?[]:facts(p)){
+ for(const f of curated?[]:cardFacts(p)){
   if((f.i===0&&specs.material)||(f.i===2&&(specs.pressure_class||specs.nominal_pressure))||
      (f.i===3&&specs.connection_sizes)||(f.i===16&&specs.thread_configuration))continue;
   row(f.label,f.value);
@@ -431,7 +494,7 @@ function render(p,data,profile){
  const top=el('div','detail-top');
  top.append(id,el('h1','',title));
  const quick=el('dl','quick-specs');
- for(const f of facts(p).slice(0,4)){const pair=el('div');pair.append(el('dt','',f.label),el('dd','',f.value));quick.append(pair)}
+ for(const f of cardFacts(p).slice(0,4)){const pair=el('div');pair.append(el('dt','',f.label),el('dd','',f.value));quick.append(pair)}
  if(quick.children.length){info.append(quick,link('Все характеристики ↓','#characteristics','details-jump'))}
  if(p.guide)info.append(el('p','item-purpose',publicText(p.guide.summary)));
  const picker=sizePicker(p,data);
@@ -447,6 +510,8 @@ function render(p,data,profile){
  const hero=el('div','detail-hero');hero.append(top,left,info);
  const below=el('div','detail-columns');
  const primary=el('div'),secondary=el('div');
+ const scheme=diagram(p,profile);
+ if(scheme){scheme.id="connection-scheme";primary.append(scheme);info.querySelector(".details-jump")?.before(link("Смотреть схему ↓","#connection-scheme","details-jump"))}
  const specs=specifications(p);
  if(specs){specs.id='characteristics';primary.append(specs)}
  const description=publicText(p.description);
