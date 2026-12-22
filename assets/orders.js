@@ -178,7 +178,7 @@
    const setProduct=p=>{
     record.p=p||null;
     row.className=p?'confirmed':'unconfirmed';
-    result.textContent=p?((p.official_name||p.name)+' · '+(p.price>0?qty+' '+p.unit+' × '+priceText(Math.round(p.price*100))+' = '+priceText(qty*Math.round(p.price*100)):'Цена по запросу')):'';
+    result.textContent=p?((p.official_name||p.guide?.title||p.name)+' · '+(p.price>0?qty+' '+p.unit+' × '+priceText(Math.round(p.price*100))+' = '+priceText(qty*Math.round(p.price*100)):'Цена по запросу')):'';
    };
    if(!exact||found.length>1){
     const select=document.createElement('select');
