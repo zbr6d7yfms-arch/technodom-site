@@ -1,0 +1,11 @@
+#quote{scroll-margin-top:130px;display:grid;grid-template-columns:1fr 1fr;gap:32px;background:#edf5ff;border:1px solid #d4e2f4;padding:clamp(16px,3vw,36px);border-radius:18px;margin-top:24px}
+#quote>div{min-width:0}
+#quote h2{font-size:clamp(22px,2.3vw,32px);margin:0;line-height:1.2;overflow-wrap:anywhere}
+#quote p{color:#385372;line-height:1.55}
+#quote p a,#quoteCopy{color:#0059ae;font-weight:600}
+#quote label{font-weight:700}
+#quoteText{display:block;box-sizing:border-box;width:100%;padding:14px;font:inherit;font-size:16px;line-height:1.45;color:#102d4b;background:white;border:1px solid #a3bbd4;border-radius:10px;resize:vertical;margin:10px 0}
+.quote-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px}
+#quoteCopy{border:0;background:none;font-size:15px;min-height:44px;cursor:pointer}
+#quoteStatus{display:block;color:#385372;margin-top:10px}
+@media(max-width:800px){#quote{grid-template-columns:1fr;gap:12px;scroll-margin-top:110px}}

@@ -143,3 +143,34 @@ body:has(#taskPicker[open]){overflow:hidden}
 #taskPicker .advice a+a{display:flex;width:fit-content;margin-top:8px}
 
 @media(min-width:801px){.start-here .task-grid a{font-size:14px;padding:10px 8px;gap:6px}.start-here .task-grid a::after{display:none}}
+
+.fulfil{scroll-margin-top:136px;padding:24px 0}
+.fulfil-heading,.fulfil-facts{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.fulfil-heading h2{font-size:24px;margin:0}
+.fulfil a{color:#055aa9;font-weight:600;font-size:15px}
+.fulfil a:hover{text-decoration:underline}
+.fulfil-grid{display:grid;grid-template-columns:1fr .9fr 1fr;gap:22px;background:#fff;border:1px solid #dbe5ef;border-radius:18px 18px 0 0;padding:24px;margin-top:16px}
+.fulfil-grid article,.fulfil-map{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.fulfil-grid article>a{margin-top:auto}
+.fulfil-grid h3{margin:0;font-size:20px}
+.fulfil-grid p,.fulfil-grid strong{font-size:15px;line-height:1.5;margin:0}
+.fulfil-grid p{color:#405775}
+.fulfil-grid p a{white-space:nowrap}
+.fulfil-map{justify-content:center;align-items:center}
+.fulfil-map img{display:block;width:100%;height:auto;border-radius:10px}
+.fulfil-facts{background:#e7f1fe;padding:18px 24px;border-radius:0 0 18px 18px;font-size:15px}
+.trade-project .btn{margin:4px 8px 4px 0;white-space:normal;text-align:center;max-width:100%}
+.trade-project .btn+p{margin-top:24px}
+@media(max-width:940px){
+ .fulfil-grid{grid-template-columns:1fr 1fr}
+ .fulfil-grid article:last-child{grid-column:1/-1;border-top:1px solid #dde6f2;padding-top:18px}
+}
+@media(max-width:650px){
+ .fulfil{scroll-margin-top:108px;padding:16px 0}
+ .fulfil-heading h2{font-size:20px}
+ .fulfil-grid{grid-template-columns:1fr;padding:16px;gap:18px}
+ .fulfil-grid article{gap:9px}
+ .fulfil-map img{max-width:340px}
+ .fulfil-facts{padding:16px;font-size:14px}
+ .trade-project .btn{width:100%;margin:5px 0}
+}
