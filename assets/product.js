@@ -330,15 +330,16 @@ function buy(p,data){
  }
  const add=button('В корзину','btn purchase-add');
  const message=el('p','add-message');message.setAttribute('role','status');
- const go=link('Перейти в корзину →','/request/','view-order');
+ const go=link('Открыть корзину','/request/','view-order');
+ const checkout=link('К оформлению →','/request/#checkout','view-order');
  const included=el('span','in-cart');
- const cartRow=el('div','cart-state');cartRow.append(included,go);
+ const cartRow=el('div','cart-state');cartRow.append(included,go,checkout);
  const order=()=>[[p,qty],...selected.filter(x=>x.check.checked).map(x=>[x.part,x.amount])];
  function update(){
   const cart=read();
   const old=Number(cart.find(x=>x.key===key(p))?.quantity||0);
   included.textContent=old?'В корзине '+old+' '+p.unit:'';
-  cartRow.hidden=!cart.length;
+  cartRow.hidden=!cart.length;checkout.hidden=!old;
   const entries=order();
   const valid=entries.every(([item,input])=>input.checkValidity());
   const sum=entries.reduce((s,[item,input])=>s+cost(item)*input.valueAsNumber,0);

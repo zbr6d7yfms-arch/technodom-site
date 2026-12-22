@@ -212,7 +212,10 @@
    const message=document.createElement('p');message.className='bulk-added';message.setAttribute('role','status');
    message.textContent='В корзину добавлено '+prepared.size+' поз. ('+accepted+' строк). '+(unresolved.length?'Строк для уточнения — '+unresolved.length+'. Они сохранены в поле выше.':'Все строки обработаны.');
    const go=document.createElement('a');go.href='#requestCount';go.textContent='Перейти к корзине →';
-   review.replaceChildren(message,go);
+   const next=document.createElement('a');
+   next.href='#checkout';next.textContent='К оформлению →';next.className='btn';
+   const links=document.createElement('div');links.className='bulk-next';links.append(next,go);
+   review.replaceChildren(message,links);
    if(unresolved.length){
     const download=button('Скачать нераспознанные строки',()=>{
      const blob=new Blob(['\uFEFF',unresolved.map(r=>r.text).join('\n')],{type:'text/plain;charset=utf-8'});

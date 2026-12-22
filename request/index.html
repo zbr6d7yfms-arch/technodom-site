@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Отправить заявку на поставку инженерной сантехники TECHNODOM."><link rel="stylesheet" href="/assets/site.css?v=20261220-ux2"><link rel="stylesheet" href="/assets/cart.css?v=20261220-ux2"><title>Корзина — TECHNODOM</title><meta name="robots" content="noindex,follow"></head><body><div class="utility"><div class="wrap"><span>Комплексные поставки инженерной сантехники</span><span>Санкт-Петербург · Для профессионалов и частных клиентов</span><a href="mailto:technodom.pro@bk.ru">technodom.pro@bk.ru</a></div></div><header class="site-header"><div class="wrap head-main"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png" alt="TECHNODOM"></a><div class="head-contact"><b>+7 (911) 151-74-74</b><small>Связаться с нами</small></div><a class="head-request" href="/catalog/">Продолжить подбор</a><button class="menu-btn" type="button" aria-expanded="false">☰</button></div><nav class="main-nav"><div class="wrap"><a href="/">Главная</a><a class="active" href="/catalog/">Каталог</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения для объектов</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></div></nav></header><main><div class="wrap"><div class="crumb"><a href="/">Главная</a> / Корзина</div><div class="page-intro"><div class="eyebrow">Технодом · Опт и розница</div><h1>Ваша корзина</h1><p>Проверьте товары и количество. Выберите самовывоз или доставку и отправьте заявку менеджеру.</p></div><section class="demo-info" hidden id="demoInfo">
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Отправить заявку на поставку инженерной сантехники TECHNODOM."><link rel="stylesheet" href="/assets/site.css?v=20261220-ux2"><link rel="stylesheet" href="/assets/cart.css?v=20261222-cart"><title>Корзина — TECHNODOM</title><meta name="robots" content="noindex,follow"></head><body><div class="utility"><div class="wrap"><span>Комплексные поставки инженерной сантехники</span><span>Санкт-Петербург · Для профессионалов и частных клиентов</span><a href="mailto:technodom.pro@bk.ru">technodom.pro@bk.ru</a></div></div><header class="site-header"><div class="wrap head-main"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png" alt="TECHNODOM"></a><div class="head-contact"><b>+7 (911) 151-74-74</b><small>Связаться с нами</small></div><a class="head-request" href="/catalog/">Продолжить подбор</a><button class="menu-btn" type="button" aria-expanded="false">☰</button></div><nav class="main-nav"><div class="wrap"><a href="/">Главная</a><a class="active" href="/catalog/">Каталог</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения для объектов</a><a href="/library/">Техническая информация</a><a href="/about/">О компании</a><a href="/contacts/">Контакты</a></div></nav></header><main><div class="wrap"><div class="crumb"><a href="/">Главная</a> / Корзина</div><div class="page-intro"><div class="eyebrow">Технодом · Опт и розница</div><h1>Ваша корзина</h1><p>Проверьте товары и количество. Выберите самовывоз или доставку и отправьте заявку менеджеру.</p></div><section class="demo-info" hidden id="demoInfo">
 <strong>Тестовая версия · Остатки условные</strong>
 <span>Платежи и отправка заявок отключены. Для проверки можно взять две позиции из каталога.</span>
 <button type="button" id="sampleCart">Проверить на примере</button>
@@ -45,9 +45,9 @@
  </div>
  <aside class="cart-sidebar" aria-label="Стоимость и оформление">
   <section id="estimate" aria-live="polite" hidden></section>
-  <section id="checkout" hidden>
-  <h2>Оформление заявки</h2>
-  <div id="ways" hidden>
+  <section id="checkout" tabindex="-1" hidden>
+  <div class="checkout-heading"><h2>Оформление</h2><a href="#requestCount">Состав заказа ↑</a></div>
+  <div id="ways" role="radiogroup" aria-label="Тип заявки" hidden>
    <label><input type="radio" name="way" value="site" checked> Розничный заказ</label>
    <label><input type="radio" name="way" value="trade"> Оптовый расчёт / КП</label>
   </div>
@@ -58,8 +58,8 @@
     <label><input type="radio" name="receive" value="delivery"> Доставка</label>
    </div>
    <div id="pickupNote">
-    <a href="/contacts/#pickup-route" target="_blank" rel="noopener">Санкт-Петербург, ул. Якорная, 14А · Схема проезда →</a>
-    <small>Перед поездкой уточните готовность заказа и время выдачи по телефону <a href="tel:+79111517474">+7 (911) 151-74-74</a>.</small>
+    <a href="/contacts/#pickup-route" target="_blank" rel="noopener">СПб, Якорная, 14А · Схема проезда →</a>
+    <small>Уточните готовность и время выдачи по телефону <a href="tel:+79111517474">+7 (911) 151-74-74</a>.</small>
    </div>
    <div id="shippingFields" hidden>
     <label>Куда доставить?
@@ -78,10 +78,13 @@
   </div>
   <form id="requestForm" hidden>
    <p id="formHelp">Менеджер проверит наличие и рассчитает стоимость. Для оптовой цены отметьте это в комментарии.</p>
-   <label>Имя или компания<input name="name" autocomplete="name" required></label>
-   <label>Телефон<input name="phone" autocomplete="tel" required type="tel"></label>
-   <label>Электронная почта · по желанию<input name="email" autocomplete="email" type="email"></label>
+   <div class="contact-pair"><label>Имя или компания<input name="name" autocomplete="name" required></label>
+   <label>Телефон<input name="phone" autocomplete="tel" required type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__"></label></div>
+   <details id="orderExtras"><summary>Почта и комментарий · по желанию</summary>
+   <label>Электронная почта<input name="email" autocomplete="email" type="email"></label>
    <label>Комментарий<textarea name="comment" rows="2" placeholder="Объект, сроки и пожелания"></textarea></label>
+   </details>
+   <div id="checkoutRecap"><span></span><strong></strong><small></small></div>
    <button class="btn" type="submit">Отправить заявку</button>
   </form>
  </section>
@@ -124,4 +127,4 @@
  <button class="btn" type="button" id="finishPayment">Завершить тест</button>
  <button class="text-action" type="button" id="cancelPayment">Вернуться в корзину</button>
 </dialog>
-</div></main><footer><div class="wrap"><div class="copyright">© 2026 TECHNODOM</div></div></footer><script src="/assets/orders.js?v=20261220-ux2"></script><script src="/assets/site-prices.js?v=20261220-ux2"></script><script src="/assets/estimate.js?v=20261220-ux2"></script><script src="/assets/request.js?v=20261220-ux2"></script><script src="/assets/site.js?v=20261220-ux3"></script></body></html>
+</div></main><footer><div class="wrap"><div class="copyright">© 2026 TECHNODOM</div></div></footer><script src="/assets/orders.js?v=20261222-cart"></script><script src="/assets/site-prices.js?v=20261220-ux2"></script><script src="/assets/estimate.js?v=20261220-ux2"></script><script src="/assets/request.js?v=20261222-cart"></script><script src="/assets/site.js?v=20261220-ux3"></script></body></html>

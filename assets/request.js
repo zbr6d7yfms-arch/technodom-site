@@ -10,7 +10,22 @@
  let checkoutVisible=false;
  const syncBar=()=>{mobileBar.hidden=!cart.length||checkoutVisible||sending};
  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{checkoutVisible=entry.isIntersecting;syncBar()},{threshold:.03}).observe(get('checkout'));
- window.tdUpdateCartTotal=(sum,missing,valid=true)=>{mobileBar.querySelector('small').textContent=missing?'По известным ценам':'За товары';mobileBar.querySelector('strong').textContent=valid&&Number.isSafeInteger(sum)?money(sum):'Сумма уточняется';syncBar()};
+ const recap=get('checkoutRecap'),extras=get('orderExtras');
+ function showRecap(){
+  const label=mode==='trade'?'По ценам сайта':mobileBar.querySelector('small').textContent;
+  recap.querySelector('span').textContent=label+' · '+cart.length+' поз.';
+  recap.querySelector('strong').textContent=mobileBar.querySelector('strong').textContent;
+  recap.querySelector('small').textContent=[
+   mobileBar.querySelector('small').textContent==='По известным ценам'?'Часть цен уточняется.':'',
+   method()==='pickup'?'Самовывоз на Якорной, 14А.':'Доставка оплачивается отдельно.',
+   mode==='trade'?'Оптовую сумму рассчитает менеджер.':''
+  ].filter(Boolean).join(' ');
+ }
+ window.tdUpdateCartTotal=(sum,missing,valid=true)=>{
+  mobileBar.querySelector('small').textContent=missing?'По известным ценам':'За товары';
+  mobileBar.querySelector('strong').textContent=valid&&Number.isSafeInteger(sum)?money(sum):'Сумма уточняется';
+  showRecap();syncBar();
+ };
  const create=(tag,text,cls)=>{
   const el=document.createElement(tag);
   if(text)el.textContent=text;
@@ -175,6 +190,9 @@
  function switchWay(next){
   resetRecovery();
   mode=next;
+  extras.hidden=!live;
+  if(mode==='trade')extras.open=true;
+  showRecap();
   const online=demo&&mode==='site';
   pay.hidden=!online;
   form.hidden=online;
@@ -186,7 +204,7 @@
   }else if(!demo){
    get('formHelp').textContent=mode==='trade'
     ?'Менеджер проверит наличие и подготовит оптовое предложение по всему списку.'
-    :'Онлайн-оплата пока не подключена. Менеджер подтвердит наличие, сумму и способ оплаты.';
+    :'Менеджер подтвердит наличие и сумму. Без онлайн-оплаты.';
    form.querySelector('button').textContent=mode==='trade'?'Запросить оптовый расчёт':'Отправить заявку';
   }else{
    get('formHelp').textContent=mode==='trade'
@@ -308,7 +326,7 @@
   }
   summarizeStock();
   const total=window.showEstimate(cart,describe());
-  if(!cart.length||!demo)return;
+  if(!cart.length||!demo)return total;
   reserve.disabled=true;reserve.textContent='Проверяем остатки…';
   get('stockSummary').textContent='';
   try{
@@ -402,7 +420,19 @@
    installer.scrollIntoView({block:'center'});
   }
  };
+ const phone=form.elements.namedItem('phone');
+ const customer=form.elements.namedItem('name');
+ function validateContacts(){
+  const digits=phone.value.replace(/[^0-9]/g,'');
+  phone.setCustomValidity(phone.value&&(!/^\+?[0-9() .-]+$/.test(phone.value.trim())||digits.length<10||digits.length>15)?'Проверьте телефон. Введите от 10 до 15 цифр с кодом города или оператора.':'');
+  customer.setCustomValidity(customer.value&&!customer.value.trim()?'Укажите имя или название компании.':'');
+ }
+ if(live){
+  form.addEventListener('input',validateContacts);
+  form.addEventListener('invalid',event=>{if(extras.contains(event.target))extras.open=true},true);
+ }
  form.onsubmit=async e=>{
+  if(live){validateContacts();if(!form.reportValidity()){e.preventDefault();return}}
   e.preventDefault();
   if(sending||!cart.length||!checkAddress())return;
   if(!demo&&!live){recover(true);return}
@@ -434,7 +464,7 @@
   try{
    const response=await fetch('https://technodom-order-form.r6v5v62m2h.workers.dev/',{
     method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,referrerPolicy:'no-referrer',
-    body:JSON.stringify({name:f.get('name'),phone:f.get('phone'),email:f.get('email'),comment:[trade?'Запрос оптового расчёта.':'',describe(true),f.get('comment')].filter(Boolean).join('\n'),
+    body:JSON.stringify({name:f.get('name').trim(),phone:f.get('phone').trim(),email:f.get('email'),comment:[trade?'Запрос оптового расчёта.':'',describe(true),f.get('comment')].filter(Boolean).join('\n'),
      items:cart.map(x=>({sku:x.sku,name:x.name,unit:x.unit,quantity:x.quantity,category:x.retail?'Подбор по заявке':x.category}))})
    });
    const data=await response.json().catch(()=>({}));
@@ -464,5 +494,10 @@
   if(e.key==='td-cart'){if(modal.open)modal.close();hideUndo();cart=read();draw()}
  });
  window.addEventListener('td-cart-import',()=>{hideUndo();cart=read();draw()});
- switchWay('site');draw();
+ switchWay('site');
+ draw().then(()=>{
+  if(location.hash==='#checkout'&&cart.length&&!document.activeElement.closest('#checkout input,#checkout textarea,#checkout select,#checkout button')){
+   get('checkout').scrollIntoView({block:'start',behavior:'instant'});
+  }
+ });
 })();
