@@ -19,7 +19,7 @@
 <rect width="900" height="653" rx="24" fill="#f3f7fc"/>
 <text x="30" y="38" class="tag" fill="#9b361e">ТЕХНОДОМ  /  САМОВЫВОЗ</text>
 <text x="28" y="81" class="title">Как проехать на склад</text>
-<text x="30" y="108" class="detail">Санкт-Петербург, Якорная улица, 14А · территория «ТЕКС-НЕВА»</text>
+<text x="30" y="108" class="detail">Санкт-Петербург, Якорная улица, 14А</text>
 <g clip-path="url(#frame)">
  <rect x="28" y="126" width="844" height="411" fill="#f8fafc"/>
  <path d="M64 173h200v80H117v160H63z M301 194h127v93H301z M657 142h74v285h-74z" fill="#e1eddc"/>
