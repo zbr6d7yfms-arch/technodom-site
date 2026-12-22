@@ -5,7 +5,7 @@
   if(window.TD_PRODUCTS_PROMISE)return window.TD_PRODUCTS_PROMISE;
   return loadCatalogue??=new Promise((resolve,reject)=>{
    const script=document.createElement('script');
-   script.src='/assets/catalog-data.js?v=20261220-ux2';
+   script.src='/assets/catalog-data.js?v=20261223-stock-freshness';
    script.onload=()=>window.TD_PRODUCTS_PROMISE?window.TD_PRODUCTS_PROMISE.then(resolve,reject):reject(Error('catalog'));
    script.onerror=()=>reject(Error('catalog'));
    document.head.append(script);
@@ -29,15 +29,15 @@
     legacy.set(id,legacy.has(id)&&legacy.get(id)!==item.cost?null:item.cost);
    }
   }
-  // Old saved retail requests remain readable; never replace the live catalogue price with an old selection price.
+  // Keep old saved requests readable, but never quote a historical price for a product absent from the current public catalogue.
   try{
    const extra=await fetch('/assets/selection.json?v=2');
-   if(extra.ok)for(const [sku,name,cost,unit,brand,category,alias] of await extra.json()){
+   if(extra.ok)for(const [sku,name,_oldCost,unit,brand,category,alias] of await extra.json()){
     if(retiredSku.has(String(sku))||[brand,name].some(x=>retired.test(String(x||''))))continue;
     const key=JSON.stringify([sku,name,category]);
-    if(!byKey.has(key))byKey.set(key,{key,sku,name,cost,unit,brand,category,alias,official:''});
+    if(!byKey.has(key))byKey.set(key,{key,sku,name,cost:null,unit,brand,category,alias,official:''});
     const id=JSON.stringify([String(sku).trim(),String(name).trim()]);
-    if(!legacy.has(id))legacy.set(id,cost);
+    if(!legacy.has(id))legacy.set(id,null);
    }
   }catch{}
   return {byKey,legacy,products:rows};
