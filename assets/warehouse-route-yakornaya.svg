@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="653" viewBox="0 0 900 653" role="img" aria-labelledby="title description">
 <title id="title">Схема проезда на склад ТЕХНОДОМ, Якорная улица, 14А</title>
-<desc id="description">Въезжайте с Якорной улицы и двигайтесь прямо. Склад находится слева от проезда. Чтобы попасть в офис номер 4, проедьте дальше и поверните налево.</desc>
+<desc id="description">Въезжайте с Якорной улицы и двигайтесь прямо. Склад находится слева от проезда. Чтобы попасть в офис номер 4, пройдите пешком от склада дальше и поверните налево.</desc>
 <defs>
  <clipPath id="frame"><rect x="28" y="126" width="844" height="411" rx="18"/></clipPath>
  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 0 L12 6 L1 12 Z" fill="#ca3b1a"/></marker>
@@ -60,7 +60,7 @@
 </g>
 <rect x="28" y="126" width="844" height="411" rx="18" fill="none" stroke="#d7e1eb" stroke-width="2"/>
 <path class="route" d="M33 563H60"/><text x="73" y="569" class="detail">К складу</text>
-<path class="route" d="M223 563H252" stroke-dasharray="6 8"/><text x="264" y="569" class="detail">Дальше к офису № 4</text>
+<path class="route" d="M223 563H252" stroke-dasharray="6 8"/><text x="264" y="569" class="detail">Пешком к офису № 4</text>
 <text x="872" y="569" text-anchor="end" class="detail">Схема не в масштабе</text>
 <rect x="28" y="590" width="844" height="43" rx="10" fill="#162841"/>
 <text x="45" y="617" style="fill:#fff;font-size:17px;font-weight:bold">Перед выездом уточните готовность заказа: +7 (911) 151-74-74</text>
