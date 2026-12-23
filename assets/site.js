@@ -16,7 +16,7 @@
  const actions=links.map(([k,label,url])=>'<a href="'+url+'">'+icon(k)+label+'<small data-count="'+k+'"></small></a>').join('');
  const catalog='<button type="button" class="mp-open" aria-haspopup="dialog">'+icon('menu')+'Каталог</button>';
  header.classList.add('mp');
- header.innerHTML=`<div class="wrap mp-row"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png" alt="TECHNODOM — главная"></a>${catalog}
+ header.innerHTML=`<div class="wrap mp-row"><a href="/"><img class="logo" src="/assets/brand/technodom-logo.png?v=20261223-transparent" alt="TECHNODOM — главная"></a>${catalog}
  <form action="/catalog/" role="search"><input aria-label="Поиск по каталогу" type="search" name="q" required placeholder="Товар, бренд или артикул"><button aria-label="Найти">${icon('search')}</button></form>
  <nav class="mp-actions">${actions}</nav></div>
  <nav class="wrap mp-bar"><a href="/request/#bulk">Заказ по списку</a><a href="/request/#projects">Мои объекты</a><a href="/request/#installer">Монтажникам</a><a href="/brands/">Бренды</a><a href="/solutions/">Решения</a><a href="/contacts/">Контакты</a><a href="tel:+79111517474">+7 (911) 151-74-74</a></nav>
