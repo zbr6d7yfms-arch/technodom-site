@@ -199,7 +199,7 @@ function refine(rows){
   if(current)choices.add(current);
   c.parentElement.hidden=!choices.size;
   c.length=1;
-  for(const v of [...choices].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true})))c.add(new Option(v,v));
+  for(const v of [...choices].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true})))c.add(new Option(v+' ('+(counts.get(v)||0)+')',v));
   c.matchCounts=counts;
   c.value=current;
  });
@@ -437,8 +437,8 @@ if(landing)history.replaceState(history.state,'',location.pathname+location.sear
 let typed=false;
 q.addEventListener('input',()=>{typed=true;landing=false;chosen=['',''];controls.forEach(c=>c.value='');remember()});
 brand.addEventListener('input',()=>{
- chosen=['',''];controls.forEach(c=>c.value='');
- document.body.classList.toggle('mp-results',!!(brand.value||q.value||view));
+ controls.forEach(c=>c.value='');
+ document.body.classList.toggle('mp-results',!!(brand.value||q.value||view||chosen.some(Boolean)));
  remember();
 });
 const alternatives=element('section');
@@ -474,8 +474,7 @@ function offerAlternatives(term,rows){
 function apply(){
  if(!find)return;
  const term=q.value.trim();
- const rows=brand.value?available.filter(p=>p.brand===brand.value):available;
- filtered=find(rows,term,{classify,guided:guided&&term===initialQuery});
+ filtered=find(available,term,{classify,guided:guided&&term===initialQuery});
  const brandCartridges=/^(?:картридж(?:и|ей)?\s+(?:гидротек|аквабрайт)|(?:гидротек|аквабрайт)\s+картридж(?:и|ей)?)(?:\s|$)/iu.test(term);
  if(brandCartridges||(collection==='water-treatment'&&/^картридж(?:и|ей)?(?:\s|$)/iu.test(term))){
    filtered=filtered.filter(p=>treatmentType(p)==='Картриджи');
@@ -491,7 +490,20 @@ function apply(){
  offerAlternatives(term,filtered);
  if(stockOnly.checked)filtered=filtered.filter(availableNow);
  suggest(term.toLowerCase());
- filtered=refine(pick(filtered));showSummary();
+ const categoryRows=pick(filtered);
+ const currentBrand=brand.value;
+ const counts=new Map();
+ for(const p of categoryRows){
+  if(!p.brand||p.brand==='Бренд не указан')continue;
+  if(!controls.every((c,i)=>!c.value||values(p,i).includes(c.value)))continue;
+  counts.set(p.brand,(counts.get(p.brand)||0)+1);
+ }
+ brand.length=1;
+ for(const [name,count] of [...counts].sort((a,b)=>a[0].localeCompare(b[0],'ru')))brand.add(new Option(name+' ('+count+')',name));
+ brand.value=counts.has(currentBrand)?currentBrand:'';
+ brand.disabled=!counts.size;
+ filtered=refine(brand.value?categoryRows.filter(p=>p.brand===brand.value):categoryRows);
+ showSummary();
  if(sort.value==='stock')filtered.sort((a,b)=>Number(availableNow(b))-Number(availableNow(a)));
  if(sort.value==='name')filtered.sort((a,b)=>title(a).localeCompare(title(b),'ru'));
  if(sort.value==='price')filtered.sort((a,b)=>(Number(a.price)||Infinity)-(Number(b.price)||Infinity));
