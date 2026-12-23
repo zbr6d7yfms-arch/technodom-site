@@ -1,6 +1,6 @@
 /* A removable seasonal layer. The logo, links and layout stay intact. */
 .mp-row .td-frost-logo{display:block;position:relative;flex-shrink:0;isolation:isolate}
-.td-frost-logo>.td-cap{position:absolute;display:block;width:29%;height:auto;max-width:none;top:-46%;left:-6.6%;transform-origin:61% 71%;filter:drop-shadow(0 1px 1px #163a622b);pointer-events:none;user-select:none;z-index:1}
+.td-frost-logo>.td-cap{position:absolute;display:block;width:24.5%;height:auto;max-width:none;top:max(-20%,-10px);left:-2.6%;transform-origin:61% 71%;filter:drop-shadow(0 1px 1px #163a622b);pointer-events:none;user-select:none;z-index:1}
 @media(max-width:600px){.mp .mp-row:has(.td-frost-logo){padding-top:15px}}
 .hero>.td-flurry{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;user-select:none;
  background:radial-gradient(ellipse at 75% 106%,#95c9ff57,transparent 58%),linear-gradient(109deg,#f6faff55,#8dc3fc30)}
