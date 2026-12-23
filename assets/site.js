@@ -251,7 +251,7 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
  const hero=document.querySelector('main .hero');
  if(!logo||logo.closest('.td-frost-logo'))return;
  const css=document.createElement('link');
- css.rel='stylesheet';css.href='/assets/frost.css?v=1';
+ css.rel='stylesheet';css.href='/assets/frost.css?v=2';
  css.onload=()=>{
   const cap=document.createElement('img');
   cap.className='td-cap';cap.alt='';cap.draggable=false;
