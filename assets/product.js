@@ -465,6 +465,24 @@ function buy(p,data){
  window.addEventListener('pageshow',update);
  return area;
 }
+// Add only the actual storefront offer after the matching product and current public data load.
+function refreshOfferSchema(p){
+ const node=document.getElementById('td-seo-data');if(!node)return;
+ try{
+  const data=JSON.parse(node.textContent);
+  const schema=data['@graph']?.find(x=>x['@type']==='Product');
+  if(!schema||String(schema.sku)!==String(p.sku))return;
+  delete schema.offers;
+  const amount=cost(p);
+  if(!window.tdGoods.demo&&!p.priceWarning&&Number.isSafeInteger(amount)&&amount>0){
+   const offer={'@type':'Offer',price:(amount/100).toFixed(2),priceCurrency:'RUB',url:schema.url};
+   if(['available','many'].includes(p.offerAvailability))offer.availability='https://schema.org/InStock';
+   else if(p.offerAvailability==='out')offer.availability='https://schema.org/OutOfStock';
+   schema.offers=offer;
+  }
+  node.textContent=JSON.stringify(data).replace(/</g,'\\u003c');
+ }catch(error){console.warn('Product offer metadata unavailable',error)}
+}
 function render(p,data,profile){
  const title=p.official_name||p.guide?.title||p.name;
  const meta=document.querySelector('meta[name=description]');if(meta){const text=publicText(p.guide?.summary||p.description);meta.content=(title+'. Артикул '+p.sku+'. '+(text||'Характеристики и заказ в TECHNODOM.')).slice(0,320)}
@@ -533,6 +551,7 @@ function render(p,data,profile){
  // Source fields are retained for internal verification, not displayed to shoppers.
  below.append(primary,secondary);
  box.replaceChildren(hero,below);
+ refreshOfferSchema(p);
  const path=location.pathname+location.search;
  try{
   const history=JSON.parse(localStorage.getItem('td-recent')||'[]').filter(x=>x.path!==path);
