@@ -323,7 +323,7 @@ window.addEventListener('pageshow',()=>document.querySelectorAll('.step').forEac
  sheet.rel='stylesheet';sheet.href='/assets/metrika.css?v=12';
  const script=document.createElement('script');
  script.dataset.counter='115157489';
- script.src='/assets/measure.js?v=12';
+ script.src='/assets/measure.js?v=13';
  document.head.append(sheet,script);
 })();
 

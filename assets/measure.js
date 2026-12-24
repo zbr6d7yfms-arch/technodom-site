@@ -90,8 +90,9 @@
  const id=Number(document.currentScript?.dataset.counter);
  if(!start||!Number.isSafeInteger(id)||id<1||window.top!==window||
     location.origin!=='https://www.technodom.pro'||document.body.matches('[data-owner-preview],[data-stock-demo]'))return;
- const key='td-analytics-v2-'+id;
- const stored=()=>{try{return localStorage.getItem(key)}catch{return 'deny'}};
+ const key='td-analytics-v3-'+id;
+ // Respect an earlier refusal; request consent again before tracking the new phone-click event.
+ const stored=()=>{try{return localStorage.getItem(key)??(localStorage.getItem('td-analytics-v2-'+id)==='deny'?'deny':null)}catch{return 'deny'}};
  const allowed=()=>stored()==='allow'&&navigator.doNotTrack!=='1'&&navigator.globalPrivacyControl!==true;
  const labels={catalog:'Каталог',product:'Карточка',bulk:'Список'};
  const vocabulary=new Set(('кран краны шаровой шаровый шаровые труба трубы трубка ппр полипропилен полипропиленовая пнд '+
@@ -122,11 +123,14 @@
  function connect(){
   const controller=new AbortController();
   const valid=()=>!controller.signal.aborted&&allowed();
-  let skus,send,queue=[];
+  let skus,send,sendGoal,queue=[];
+  const goalIds=new Set(['td_phone_click','td_cart_add','td_order_confirmed']);
   function drain(){
-   if(!valid()||!send)return;
+   if(!valid()||!send||!sendGoal)return;
    for(const event of queue.splice(0)){
-    if(event.type==='order'){
+    if(event.type==='goal'){
+     if(goalIds.has(event.id))sendGoal(event.id);
+    }else if(event.type==='order'){
      send(event.outcome,event.mode,event.method);
     }else if(!skus){
      queue.push(event);
@@ -148,7 +152,7 @@
   }
   function push(event){
    if(!valid())return;
-   if(queue.length===32&&event.type==='order')queue.shift();
+   if(queue.length===32&&(event.type==='order'||event.type==='goal'))queue.shift();
    if(queue.length<32)queue.push(event);
    drain();
   }
@@ -159,12 +163,17 @@
    const ways={pickup:'Самовывоз',city:'Доставка по СПб',region:'Доставка по области'};
    if(!Object.hasOwn(results,outcome)||!Object.hasOwn(prices,mode)||!Object.hasOwn(ways,method))return;
    push({type:'order',outcome:results[outcome],mode:prices[mode],method:ways[method]});
+   if(outcome==='confirmed')push({type:'goal',id:'td_order_confirmed'});
   }
   const stop=start({search:push,order,added(keys,source){
    if(!Object.hasOwn(labels,source))return;
    const codes=Array.from(keys,k=>String(JSON.parse(k)[0]).toLowerCase());
-   if(codes.length)push({type:'add',source,codes});
+   if(codes.length){push({type:'add',source,codes});push({type:'goal',id:'td_cart_add'});}
   }});
+  // A phone link click is intent only, never a completed phone call.
+  document.addEventListener('click',event=>{
+   if(event.isTrusted&&event.target?.closest?.('a[href^="tel:"]'))push({type:'goal',id:'td_phone_click'});
+  },{signal:controller.signal});
   // Only public catalog codes are accepted. Nothing from the order form or
   // a manually uploaded list is forwarded to the tag.
   fetch('/assets/td-stats/skus.json',{signal:controller.signal,referrerPolicy:'no-referrer'})
@@ -194,6 +203,7 @@
     send=(event,source,value)=>{
      if(valid())try{w.ym(id,'params',{'Технодом':{[event]:{[source]:value}}})}catch{}
     };
+    sendGoal=goal=>{if(valid()&&goalIds.has(goal))try{w.ym(id,'reachGoal',goal)}catch{}};
     drain();
    };
    w.ym(id,'init',{ssr:true,defer:true,clickmap:false,trackLinks:false,trackHash:false,disableYtm:true,
@@ -211,9 +221,9 @@
  notice.id='td-consent';
  notice.setAttribute('aria-label','Статистика сайта');
  notice.innerHTML='<div class="wrap"><div><strong>Помочь улучшить магазин?</strong>'+
-  '<p>С вашего разрешения Яндекс Метрика использует cookie для статистики посещений, поиска товаров, корзины и отправки заявок. Отказ не влияет на работу магазина.</p>'+
+  '<p>С вашего разрешения Яндекс Метрика использует cookie для статистики посещений, поиска товаров, корзины, кликов по телефону и отправки заявок. Отказ не влияет на работу магазина.</p>'+
   '<details><summary>Какие данные передаются</summary>'+
-  '<p>Метрика может получать IP-адрес, идентификаторы cookie, сведения о браузере и устройстве. Мы передаём раздел сайта, результат поиска, знакомые каталогу артикулы и товарные термины, добавления в корзину и статус заявки.</p>'+
+  '<p>Метрика может получать IP-адрес, идентификаторы cookie, сведения о браузере и устройстве. Мы передаём раздел сайта, результат поиска, знакомые каталогу артикулы и товарные термины, добавления в корзину, клики по телефонным ссылкам и статус заявки.</p>'+
   '<p>Мы не включаем в события поля контактной формы, адрес доставки, комментарий или содержимое загруженного файла. Запись сеансов отключена.</p>'+
   '<p>Выбор хранится в этом браузере. Изменить его можно через «Настройки статистики» внизу страницы. '+
   '<a href="https://yandex.ru/legal/confidential/" rel="noopener noreferrer" target="_blank">Политика Яндекса</a></p></details></div>'+
