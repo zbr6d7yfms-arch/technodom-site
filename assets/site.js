@@ -167,8 +167,12 @@
      fetch('/assets/fast/hints.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
      fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
      fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/official-product-verification-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
-    ]).then(([rows,reviewed,kalde,verification])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
+     fetch('/assets/official-product-verification-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
+     fetch('/assets/catalog-offers-20261221.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
+    ]).then(([rows,reviewed,kalde,verification,offers])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
+     const offerEntries=Array.isArray(offers?.items?.[sku])?offers.items[sku].filter(e=>e[0]===name&&e[1]===String(category).slice(0,2)&&e[2]===unit):[];
+     if(offerEntries.length>1&&offerEntries.some(e=>e[3]!==offerEntries[0][3]||e[4]!==offerEntries[0][4]))price=null;
+     else if(Number.isSafeInteger(offerEntries[0]?.[3])&&offerEntries[0][3]>0)price=offerEntries[0][3]/100;
      const entries=reviewed?.items&&Object.hasOwn(reviewed.items,sku)?reviewed.items[sku]:null;
      const variants=Array.isArray(entries)?entries.filter(v=>v[0]===name&&v[1]?.startsWith(category)&&v[2]===brand&&v[3]===unit):[];
      if(variants.length===1){
@@ -188,6 +192,9 @@
       if(checked.display_category)category=checked.display_category.slice(0,3);
       if(checked.image)image=checked.image;
      }
+     // Mirror the known unresolved commercial checks in catalog-data.js.
+     if(brand==='VALTEC'&&['VT.1550.UCZ.220','VTm.281.PN.001615','VTc.594.EMNX.0705'].includes(sku))price=null;
+     if(brand==='BAXI'&&sku==='7813724'&&/\b1\.31F\b/i.test(name))price=null;
      return {sku,name,official_name,brand,category,price,unit,filters,url,image};
     }))]);
     const [{search},items]=await source;

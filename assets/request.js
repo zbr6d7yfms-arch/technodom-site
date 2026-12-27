@@ -464,7 +464,8 @@
   try{
    const response=await fetch('https://technodom-order-form.r6v5v62m2h.workers.dev/',{
     method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,referrerPolicy:'no-referrer',
-    body:JSON.stringify({name:f.get('name').trim(),phone:f.get('phone').trim(),email:f.get('email'),comment:[trade?'Запрос оптового расчёта.':'',describe(true),f.get('comment')].filter(Boolean).join('\n'),
+    body:JSON.stringify({name:f.get('name').trim(),phone:f.get('phone').trim(),email:f.get('email'),comment:[trade?'Запрос оптового расчёта.':'',describe(true),f.get('comment'),
+     ...cart.map(x=>{const current=catalogIndex?.byKey?.get(x.key);return current?.priceWarning?'Проверить '+x.sku+' ('+x.name+'): '+current.priceWarning:''})].filter(Boolean).join('\n'),
      items:cart.map(x=>({sku:x.sku,name:x.name,unit:x.unit,quantity:x.quantity,category:x.retail?'Подбор по заявке':x.category}))})
    });
    const data=await response.json().catch(()=>({}));

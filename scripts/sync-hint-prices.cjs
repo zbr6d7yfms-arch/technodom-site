@@ -52,7 +52,7 @@ async function load(detail){
    assert.equal(entry.price,card.price,'Catalog/card price mismatch: '+url);
   }
   if(price===card.price)continue;
-  assert.ok(Number.isFinite(card.price)&&card.price>0,'Invalid replacement: '+url);
+  assert.ok((Number.isFinite(card.price)&&card.price>0)||(card.price===null&&card.priceWarning),'Invalid replacement: '+url);
   row[5]=card.price;
   changes++;
  }

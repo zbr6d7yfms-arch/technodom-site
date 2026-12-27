@@ -36,8 +36,12 @@ async function applyVerifiedOffers(products){
  if(!data?.items)return products;
  return products.map(p=>{
   const cat=(p.catalog_category||p.category||'').slice(0,2);
-  const entry=Object.hasOwn(data.items,p.sku)?data.items[p.sku]?.find(e=>e[0]===p.name&&e[1]===cat&&e[2]===p.unit):null;
-  const [,,,cents,stock]=entry||[];
+  const entries=Object.hasOwn(data.items,p.sku)&&Array.isArray(data.items[p.sku])
+   ?data.items[p.sku].filter(e=>e[0]===p.name&&e[1]===cat&&e[2]===p.unit):[];
+  // A duplicated commercial record may never silently supply the first price or stock.
+  if(entries.length>1&&entries.some(e=>e[3]!==entries[0][3]||e[4]!==entries[0][4]))
+   return {...p,price:null,offerAvailability:null,offerStock:null,offerDate:null,mainWarehouseSnapshot:true,priceWarning:'Цена и остаток уточняются: конфликт данных поставщика.'};
+  const [,,,cents,stock]=entries[0]||[];
   return {...p,...(Number.isSafeInteger(cents)&&cents>0?{price:cents/100}:{}),
    ...(Number.isFinite(stock)&&stock>=0?
     {offerAvailability:stock>0?'available':'out',offerStock:stock,offerDate:data.date,mainWarehouseSnapshot:data.stockSnapshot===true}:
@@ -100,6 +104,20 @@ function reviewVariants(p){
   if(specs[k])specs[k]=displayThreads(specs[k]);
  return {...p,official_name:displayThreads(p.official_name||p.name),description:displayThreads(p.description),technical_specs:specs};
 }
+// Keep source identifiers and routes intact while preventing unverified prices from becoming a quote.
+function guardCommercialData(products){
+ return products.map(p=>{
+  const disputed=p.brand==='VALTEC'&&['VT.1550.UCZ.220','VTm.281.PN.001615','VTc.594.EMNX.0705'].includes(p.sku);
+  const wrongBaxi=p.brand==='BAXI'&&p.sku==='7813724'&&/\b1\.31F\b/i.test(p.name);
+  if(wrongBaxi)return {...p,price:null,offerAvailability:null,offerStock:null,offerDate:null,
+   manufacturer_url:'https://service.baxi.ru/info/index?ProductSearch%5Bseries%5D=ECO+LIFE',
+   priceWarning:'Артикул производителя ECO Life 1.31F — 7814108. Код 7813724 относится к ECO Life 31F. Уточните модель и цену у менеджера.'};
+  if(disputed)return {...p,price:null,priceWarning:'У этого артикула несколько цен. Уточните предложение у менеджера.'};
+  return p;
+ });
+}
+const resolvePublicOffers=products=>applySewerOffer(products).then(applyVerifiedOffers).then(applyPartnerStock).then(expireStockSnapshot).then(guardCommercialData);
+window.tdResolveOffers=resolvePublicOffers;
 window.tdBucket=sku=>Array.from(sku).reduce((n,c)=>(31*n+c.codePointAt(0))%128,0);
 function originalData(){
 const officialPromise=fetch('/mvi-stainless-official.json',{cache:'force-cache'}).then(r=>r.ok?r.json():({})).catch(()=>({}));
@@ -276,7 +294,7 @@ return Promise.all([fetchPatches(names),officialPromise,photoPromise]).then(([pa
 
 return window.TD_PRODUCTS_PROMISE;
 }
-if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock).then(expireStockSnapshot);return}
+if(!detailPage&&!root&&!document.getElementById?.('requestItems')){window.TD_PRODUCTS_PROMISE=originalData().then(resolvePublicOffers);return}
 const file=detailPage?window.tdBucket(requestedSku):'list';
 // The notes apply only to the exact SKU, name, brand and unit they were written for.
 // Attach reviewed content only to the original variant. Never change cart keys or SEO routes.
@@ -306,6 +324,10 @@ function applyReviewed(products,data){
 const verifiedPhotos=fetch('/assets/verified-detail-photos.json?v=2').then(r=>r.ok?r.json():{}).catch(()=>({}));
 const replacements=fetch('/assets/card-photos.json?v=20261221-photo1',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const notes=fetch('/assets/card-guides.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+const photoAdditions=fetch('/assets/catalog-photo-additions-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+const officialVerification=fetch('/assets/official-product-verification-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const photoCache=fetch('/assets/catalog-photo-cache.json?v=20261221-photo1',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+const kaldeNames=detailPage?null:fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2',{cache:'no-cache'}).then(async response=>{
  if(!response.ok)throw Error('Missing catalog index');
  const data=await response.json();
@@ -313,7 +335,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
  return data.rows.map(row=>Object.fromEntries(data.keys.map((key,i)=>[key,row[i]])));
 }).catch(()=>originalData()).then(async products=>{
  products=products.filter(publicProduct);
- const extra=await fetch('/assets/catalog-photo-additions-v1.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+ const extra=await photoAdditions;
  const [guides,photos]=await Promise.all([notes,replacements]);
  // INOX-PRESS: exact catalog articles; diameters and threaded endings checked against the manufacturer passport.
  const inox={"VTI.905.I.108042":["108",null,null,null],"VTI.905.I.108054":["108",null,null,null],"VTI.905.I.004215":["42",null,null,null],"VTI.905.I.004218":["42",null,null,null],"VTI.905.I.005415":["54",null,null,null],"VTI.905.I.005418":["54",null,null,null],"VTI.905.I.005422":["54",null,null,null],"VTI.905.I.007622":["76,1",null,null,null],"VTI.905.I.007628":["76,1",null,null,null],"VTI.905.I.007635":["76,1",null,null,null],"VTI.905.I.007642":["76,1",null,null,null],"VTI.905.I.008922":["88,9",null,null,null],"VTI.905.I.008928":["88,9",null,null,null],"VTI.905.I.008935":["88,9",null,null,null],"VTI.905.I.008942":["88,9",null,null,"Вставка переходная VALTEC из нержавеющей стали 88,9 × 42 мм"],"VTI.903.I.108076":["108",null,null,null],"VTI.903.I.002818":["28",null,null,null],"VTI.903.I.003515":["35",null,null,null],"VTI.903.I.003522":["35",null,null,null],"VTI.903.I.004228":["42",null,null,null],"VTI.903.I.005435":["54",null,null,null],"VTI.903.I.007635":["76,1",null,null,null],"VTI.903.I.007642":["76,1",null,null,null],"VTI.903.I.007654":["76,1",null,null,null],"VTI.903.I.008954":["88,9",null,null,null],"VTI.903.I.008976":["88,9",null,null,null],"VTI.903.I.108089":["108",null,null,null],"VTI.957.I.001804":["18","1/2″","Наружная",null],"VTI.957.I.001805":["18","3/4″","Наружная",null],"VTI.957.I.002204":["22","1/2″","Наружная",null],"VTI.957.I.002205":["22","3/4″","Наружная",null],"VTI.957.I.002805":["28","3/4″","Наружная",null],"VTI.957.I.003506":["35","1″","Наружная",null],"VTI.956.I.001504":["15","1/2″","Внутренняя",null],"VTI.956.I.001804":["18","1/2″","Внутренняя",null],"VTI.956.I.001805":["18","3/4″","Внутренняя",null],"VTI.956.I.002204":["22","1/2″","Внутренняя",null],"VTI.956.I.002205":["22","3/4″","Внутренняя",null],"VTI.956.I.002805":["28","3/4″","Внутренняя",null],"VTI.956.I.003506":["35","1″","Внутренняя",null],"VTI.956.I.004208":["42","1 1/2″","Внутренняя",null],"VTI.957.I.001504":["15","1/2″","Наружная",null],"VTI.957.I.003507":["35","1 1/4″","Наружная",null],"VTI.957.I.004208":["42","1 1/2″","Наружная",null],"VTI.902.I.001505":["15","3/4″","Внутренняя",null],"VTI.931.I.10822108":["108",null,null,null],"VTI.931.I.10828108":["108",null,null,null],"VTI.931.I.10835108":["108",null,null,null],"VTI.931.I.10842108":["108",null,null,null],"VTI.931.I.10854108":["108",null,null,null],"VTI.931.I.10876108":["108",null,null,null],"VTI.931.I.10889108":["108",null,null,null],"VTI.931.I.421542":["42",null,null,null],"VTI.931.I.421842":["42",null,null,null],"VTI.931.I.762276":["76,1",null,null,null],"VTI.931.I.894289":["88,9",null,null,null],"VTI.931.I.541554":["54",null,null,null],"VTI.931.I.541854":["54",null,null,null],"VTI.932.I.350535":["35","3/4″","Внутренняя",null],"VTI.932.I.540954":["54","2″","Внутренняя",null],"VTI.932.I.540554":["54","3/4″","Внутренняя",null],"VTI.932.I.10809108":["108","2″","Внутренняя",null],"VTI.932.I.10805108":["108","3/4″","Внутренняя",null],"VTI.932.I.890689":["88,9","1″","Внутренняя",null],"VTI.932.I.890989":["88,9","2″","Внутренняя",null],"VTI.932.I.890589":["88,9","3/4″","Внутренняя",null],"VTI.931.I.422842":["42",null,null,null],"VTI.931.I.762876":["76,1",null,null,null],"VTI.931.I.764276":["76,1",null,null,null],"VTI.931.I.892289":["88,9",null,null,null],"VTI.931.I.892889":["88,9",null,null,null],"VTI.931.I.893589":["88,9",null,null,null],"VTI.900.304.1510.02":["15",null,null,null],"VTI.900.304.1810.02":["18",null,null,null],"VTI.900.304.2212.02":["22",null,null,null],"VTI.900.304.2812.02":["28",null,null,null],"VTI.900.304.3515.02":["35",null,null,null],"VTI.900.304.1208":["12",null,null,null],"VTI.900.304L.1510R":["15",null,null,null],"VTI.900.304.1810":["18",null,null,null],"VTI.900.304L.1810R":["18",null,null,null],"VTI.900.304.3515":["35",null,null,null],"VTI.900.304L.3515R":["35",null,null,null],"VTI.900.304.4215":["42",null,null,null],"VTI.900.304.5415":["54",null,null,null],"VTI.900.304.1810.X":["18",null,null,null],"VTI.900.304.8920":["88,9",null,null,null],"VTI.900.304.10820":["108",null,null,null],"VTI.900.304.7620":["76,1",null,null,null],"VTI.954.I.001804":["18","1/2″",null,null],"VTI.905.I.001815":["18",null,null,null],"VTI.905.I.002215":["22",null,null,null],"VTI.905.I.002218":["22",null,null,null],"VTI.905.I.002815":["28",null,null,null],"VTI.905.I.002818":["28",null,null,null],"VTI.905.I.002822":["28",null,null,null],"VTI.905.I.003515":["35",null,null,null],"VTI.905.I.003518":["35",null,null,null],"VTI.905.I.003522":["35",null,null,null],"VTI.905.I.003528":["35",null,null,null],"VTI.905.I.004222":["42",null,null,null],"VTI.905.I.004228":["42",null,null,null],"VTI.905.I.004235":["42",null,null,null],"VTI.905.I.005428":["54",null,null,null],"VTI.905.I.005435":["54",null,null,null],"VTI.905.I.005442":["54",null,null,null],"VTI.905.I.007654":["76,1",null,null,null],"VTI.905.I.008954":["88,9",null,null,null],"VTI.905.I.008976":["88,9",null,null,null],"VTI.905.I.108076":["108",null,null,null],"VTI.905.I.108089":["108",null,null,null],"VTI.907.I.001504":["15","1/2″","Внутренняя",null],"VTI.907.I.001804":["18","1/2″","Внутренняя",null],"VTI.907.I.002206":["22","1″","Внутренняя",null],"VTI.907.I.002204":["22","1/2″","Внутренняя",null],"VTI.907.I.002205":["22","3/4″","Внутренняя",null],"VTI.907.I.002806":["28","1″","Внутренняя",null],"VTI.907.I.002805":["28","3/4″","Внутренняя",null],"VTI.907.I.003507":["35","1 1/4″","Внутренняя",null],"VTI.907.I.004208":["42","1 1/2″","Внутренняя",null],"VTI.906.I.001504":["15","1/2″","Наружная",null],"VTI.906.I.001505":["15","3/4″","Наружная",null],"VTI.906.I.001804":["18","1/2″","Наружная",null],"VTI.906.I.001805":["18","3/4″","Наружная",null],"VTI.906.I.002206":["22","1″","Наружная",null],"VTI.906.I.002204":["22","1/2″","Наружная",null],"VTI.906.I.002205":["22","3/4″","Наружная",null],"VTI.906.I.002806":["28","1″","Наружная",null],"VTI.906.I.002805":["28",null,null,null],"VTI.906.I.003507":["35","1 1/4″","Наружная",null],"VTI.906.I.004208":["42","1 1/2″","Наружная",null],"VTI.906.I.005409":["54","2″","Наружная",null],"VTI.909.I.151622":["15",null,null,null],"VTI.909.I.283244":["28",null,null,null],"VTI.961.I.000015":["15",null,null,null],"VTI.961.I.000018":["18",null,null,null],"VTI.961.I.000022":["22",null,null,null],"VTI.961.I.000028":["28",null,null,null],"VTI.961.I.000035":["35",null,null,null],"VTI.961.I.000042":["42",null,null,null],"VTI.961.I.000054":["54",null,null,null],"VTI.961.I.000076":["76,1",null,null,null],"VTI.961.I.000089":["88,9",null,null,null],"VTI.941.I.001818":["18",null,null,null],"VTI.941.I.002222":["22",null,null,null],"VTI.941.I.002828":["28",null,null,null],"VTI.904.I.001515":["15",null,null,null],"VTI.904.I.001818":["18",null,null,null],"VTI.904.I.002828":["28",null,null,null],"VTI.904.I.003535":["35",null,null,null],"VTI.904.I.004242":["42",null,null,null],"VTI.904.I.005454":["54",null,null,null],"VTI.903.I.001815":["18",null,null,null],"VTI.903.I.001818":["18",null,null,null],"VTI.903.I.002218":["22",null,null,null],"VTI.903.I.003518":["35",null,null,null],"VTI.903.I.004222":["42",null,null,null],"VTI.903.I.004235":["42",null,null,null],"VTI.903.I.004242":["42",null,null,null],"VTI.903.I.005428":["54",null,null,null],"VTI.903.I.005442":["54",null,null,null],"VTI.903.I.005454":["54",null,null,null],"VTI.903.I.007676":["76,1",null,null,null],"VTI.903.I.008989":["88,9",null,null,null],"VTI.903.I.108108":["108",null,null,null],"VTI.971.I.001818":["18",null,null,null],"VTI.971.I.002828":["28",null,null,null],"VTI.957.I.005409":["54","2″","Наружная",null],"VTI.956.I.001505":["15","3/4″","Внутренняя",null],"VTI.956.I.005409":["54","2″","Внутренняя",null],"VTI.957.I.001505":["15","3/4″","Наружная",null],"VTI.955.I.151515":["15",null,null,null],"VTI.955.I.152222":["22",null,null,null],"VTI.955.I.152828":["28",null,null,null],"VTI.955.I.301515":["15",null,null,null],"VTI.955.I.302222":["22",null,null,null],"VTI.955.I.302828":["28",null,null,null],"VTI.955.I.451515":["15",null,null,null],"VTI.955.I.451818":["18",null,null,null],"VTI.955.I.452222":["22",null,null,null],"VTI.955.I.452828":["28",null,null,null],"VTI.902.I.001804":["18","1/2″","Внутренняя",null],"VTI.902.I.001805":["18","3/4″","Внутренняя",null],"VTI.902.I.003506":["35","1″","Внутренняя",null],"VTI.902.I.004208":["42","1 1/2″","Внутренняя",null],"VTI.901.I.001804":["18","1/2″","Наружная",null],"VTI.901.I.001805":["18","3/4″","Наружная",null],"VTI.901.I.002206":["22","1″","Наружная",null],"VTI.901.I.003506":["35","1″","Наружная",null],"VTI.901.I.004208":["42","1 1/2″","Наружная",null],"VTI.901.I.005409":["54","2″","Наружная",null],"VTI.908.I.001804":["18","1/2″",null,null],"VTI.908.I.001805":["18","3/4″",null,null],"VTI.908.I.004208":["42","1 1/2″",null,null],"VTI.908.I.005409":["54","2″",null,null],"VTI.980.I.076065":["76,1",null,null,null],"VTI.980.I.089080":["88,9",null,null,null],"VTI.980.I.042040":["42",null,null,null],"VTI.980.I.054050":["54",null,null,null],"VTI.980.I.108100":["108",null,null,null],"VTI.931.I.895489":["88,9",null,null,null],"VTI.931.I.897689":["88,9",null,null,null],"VTI.931.I.763576":["76,1",null,null,null],"VTI.931.I.108108108":["108",null,null,null],"VTI.931.I.181818":["18",null,null,null],"VTI.931.I.181518":["18",null,null,null],"VTI.931.I.221822":["22",null,null,null],"VTI.931.I.282222":["28",null,null,null],"VTI.931.I.282822":["28",null,null,null],"VTI.931.I.353535":["35",null,null,null],"VTI.931.I.424242":["42",null,null,null],"VTI.931.I.422242":["42",null,null,null],"VTI.931.I.423542":["42",null,null,null],"VTI.931.I.545454":["54",null,null,null],"VTI.931.I.542254":["54",null,null,null],"VTI.931.I.542854":["54",null,null,null],"VTI.931.I.543554":["54",null,null,null],"VTI.931.I.544254":["54",null,null,null],"VTI.931.I.767676":["76,1",null,null,null],"VTI.931.I.898989":["88,9",null,null,null],"VTI.932.I.180418":["18","1/2″","Внутренняя",null],"VTI.932.I.350435":["35","1/2″","Внутренняя",null],"VTI.932.I.540754":["54","1 1/4″","Внутренняя",null],"VTI.932.I.540654":["54","1″","Внутренняя",null],"VTI.932.I.540454":["54","1/2″","Внутренняя",null],"VTI.932.I.760676":["76,1","1″","Внутренняя",null],"VTI.932.I.760976":["76,1","2″","Внутренняя",null],"VTI.932.I.760576":["76,1","3/4″","Внутренняя",null],"VTI.933.I.180418":["18","1/2″","Наружная",null],"VTI.933.I.180518":["18","3/4″","Наружная",null],"VTI.933.I.420742":["42","1 1/4″","Наружная",null],"VTI.933.I.420642":["42","1″","Наружная",null],"VTI.931.I.281828":["28",null,null,null],"VTI.931.I.351835":["35",null,null,null],"VTI.959.I.001818":["18",null,null,null],"VTI.959.I.003535":["35",null,null,null],"VTI.959.I.004242":["42",null,null,null],"VTI.959.I.005454":["54",null,null,null],"VTI.959.I.007676":["76,1",null,null,null],"VTI.959.I.008989":["88,9",null,null,null],"VTI.958.I.001818":["18",null,null,null],"VTI.958.I.003535":["35",null,null,null],"VTI.958.I.004242":["42",null,null,null],"VTI.958.I.005454":["54",null,null,null],"VTI.958.I.007676":["76,1",null,null,null],"VTI.958.I.008989":["88,9",null,null,null],"VTI.959.I.108108":["108",null,null,null],"VTI.951.I.108108":["108",null,null,null],"VTI.951.I.001515":["15",null,null,null],"VTI.951.I.001818":["18",null,null,null],"VTI.951.I.003535":["35",null,null,null],"VTI.951.I.004242":["42",null,null,null],"VTI.951.I.005454":["54",null,null,null],"VTI.951.I.007676":["76,1",null,null,null],"VTI.951.I.008989":["88,9",null,null,null],"VTI.950.I.001818":["18",null,null,null],"VTI.950.I.003535":["35",null,null,null],"VTI.950.I.004242":["42",null,null,null],"VTI.950.I.005454":["54",null,null,null],"VTI.950.I.007676":["76,1",null,null,null],"VTI.950.I.008989":["88,9",null,null,null],"VTI.952.I.001804":["18","1/2″","Внутренняя",null],"VTI.952.I.001805":["18","3/4″","Внутренняя",null],"VTI.952.I.002806":["28","1″","Внутренняя",null],"VTI.953.I.001804":["18","1/2″","Наружная",null],"VTI.953.I.001805":["18","3/4″","Наружная",null]};
@@ -349,7 +371,7 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
  });
  products=applyReviewed(products,await reviewedContent);
  // Official manufacturer verification: original SKU and commercial data remain unchanged.
- const verification=await fetch('/assets/official-product-verification-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+ const verification=await officialVerification;
  if(verification?.items)products=products.map(p=>{
   const variants=Object.hasOwn(verification.items,p.sku)?verification.items[p.sku]:null;
   const entry=Array.isArray(variants)?variants.find(v=>v.original_name===p.name&&v.original_brand===p.brand&&v.category===(p.catalog_category||p.category)&&v.unit===p.unit):null;
@@ -407,20 +429,20 @@ window.TD_PRODUCTS_PROMISE=fetch('/assets/fast/'+file+'.json?v=20261220-names-2'
    image_source_url:match[3],image_scope:'series',
    image_caption:'Фото серии. Размер и исполнение уточняйте по артикулу '+p.sku+'.'};
  });
- const cache=await fetch('/assets/catalog-photo-cache.json?v=20261221-photo1',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+ const cache=await photoCache;
  products=products.map(p=>{
   const hit=cache[p.image];
   if(!hit||!/^\/assets\/catalog-cache\/[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(hit.path)||!(hit.width>=180&&hit.height>=180))return p;
   return {...p,image_fallback:p.image_fallback||p.image,image:hit.path};
  });
  if(!products.some(p=>p.brand==='KALDE'))return products;
- const names=await fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+ const names=await (kaldeNames??fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})));
  return products.map(p=>{
   const entry=Object.hasOwn(names,p.sku)?names[p.sku]:null;
   return p.brand==='KALDE'&&Array.isArray(entry)&&entry[0]===p.name
    ? {...p,official_name:entry[1],official_name_source:entry[2],...(p.guide?{guide:{...p.guide,title:entry[1]}}:{})}:p;
  });
-}).then(applySewerOffer).then(applyVerifiedOffers).then(applyPartnerStock).then(expireStockSnapshot);
+}).then(resolvePublicOffers);
 })();
 window.tdPick=(host,p,url)=>{
  const key=JSON.stringify([p.sku,p.name,p.catalog_category||p.category]);

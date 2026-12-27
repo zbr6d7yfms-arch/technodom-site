@@ -558,7 +558,7 @@ function render(p,data,profile){
   localStorage.setItem('td-recent',JSON.stringify([{name:title,path},...history].slice(0,4)));
  }catch{}
 }
-Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v=20261222-alt2')]).then(([products,data,,searchModule])=>{
+Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v=20261222-alt2')]).then(async ([products,data,,searchModule])=>{
  const matches=products.filter(p=>String(p.sku||'')===sku&&(!name||[p.name,p.official_name,p.legacy_name].includes(name))&&(!category||[p.category,p.catalog_category].includes(category)));
  if(matches.length!==1){
   const error=el('div','empty',matches.length?'У этого артикула несколько вариантов. ':'Товар не найден. ');
@@ -566,6 +566,15 @@ Promise.all([window.TD_PRODUCTS_PROMISE,choices,ready,import('/assets/find.mjs?v
   box.replaceChildren(error);return;
  }
  const item=matches[0];
+ // SKU-only facts and accessory sets are not safe for multiple source variants.
+ const repeated=products.filter(p=>String(p.sku||'')===sku).length>1;
+ if(repeated)data=null;
+ if(data?.parts&&window.tdResolveOffers){
+  // The compact accessory index contains historical prices; use the same current offers as the cart.
+  const entries=Object.entries(data.parts);
+  const updated=await window.tdResolveOffers(entries.map(([,part])=>part));
+  data={...data,parts:Object.fromEntries(entries.map(([id],i)=>[id,updated[i]]))};
+ }
  const filters=Object.assign([],data?.facts?.[item.sku]||item.filters||[]);
  if(item.verifiedFilters) item.filters.forEach((value,i)=>{if(value!=null)filters[i]=value});
  const p=searchModule.enrichAttributes({...item,filters});
