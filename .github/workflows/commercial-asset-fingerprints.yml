@@ -1,0 +1,44 @@
+name: Commercial asset fingerprints
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/catalog-data.js'
+      - 'assets/catalog.js'
+      - 'assets/product.js'
+      - 'assets/request.js'
+      - 'assets/site.js'
+      - 'scripts/sync-commercial-assets.cjs'
+      - '.github/workflows/commercial-asset-fingerprints.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: commercial-asset-fingerprints
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate commercial data before changing script references
+        run: node scripts/test-commercial-integrity.cjs
+      - name: Update script URLs using content fingerprints
+        run: |
+          node scripts/sync-commercial-assets.cjs --write
+          node scripts/sync-commercial-assets.cjs
+      - name: Commit only updated public HTML
+        run: |
+          git add -- '*.html'
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public commercial asset fingerprints"
+          git push origin HEAD:main
