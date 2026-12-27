@@ -1,4 +1,4 @@
-name: Search hint prices
+name: Search index integrity
 on:
   push:
     branches: [main]
@@ -6,6 +6,13 @@ on:
       - 'assets/catalog-data.js'
       - 'assets/catalog-offers*.json'
       - 'assets/sewer-prices-stock.json'
+      - 'assets/catalog-reviewed-v1.json'
+      - 'assets/verified-detail-photos.json'
+      - 'assets/card-photos.json'
+      - 'assets/card-guides.json'
+      - 'assets/catalog-photo-additions-v1.json'
+      - 'assets/catalog-photo-cache.json'
+      - 'assets/kalde-names-v1.json'
       - 'assets/fast/*.json'
       - 'assets/seo-routes.js'
       - 'scripts/sync-hint-prices.cjs'
@@ -14,7 +21,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: search-hint-prices
+  group: catalog-generated-content
   cancel-in-progress: false
 jobs:
   reconcile:
@@ -33,9 +40,9 @@ jobs:
           node scripts/sync-hint-prices.cjs
       - name: Publish only corrected hints
         run: |
-          git add assets/fast/hints.json
+          git add assets/fast/hints.json assets/fast/hints-v2.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Sync suggestion prices with published product offers"
+          git commit -m "Sync search indexes with published catalog"
           git push origin HEAD:main
