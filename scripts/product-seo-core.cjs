@@ -25,7 +25,7 @@ function refresh(html,p,route,exists){
  if(out.includes('<!--td-preview-start-->'))out=out.replace(/<!--td-preview-start-->[\s\S]*?<!--td-preview-end-->/,before);
  else if(out.includes('<div class="empty">Загружаем карточку товара…</div>'))out=out.replace('<div class="empty">Загружаем карточку товара…</div>',before);
  else throw Error('Unexpected product template: '+route);
- out=out.replace(/(\/assets\/(?:catalog-data|product|site)\.js)(?:\?v=[^"]*)?"/g,'$1?v=20261220-ux3"');
+ // Preserve versioned script URLs. Asset fingerprints are managed separately.
  return out;
 }
 module.exports={refresh,identity,escape};
