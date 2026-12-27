@@ -30,6 +30,7 @@ async function load(sku='',day=snapshot.date,override={}){
  }
  for(const sku of [...guarded,'7813724','PA11008','VT.214.N.04']){
   const detail=(await load(sku)).rows.filter(p=>p.sku===sku);
+  assert.ok(detail.length,'Missing product detail '+sku);
   for(const p of detail){
    const list=by.get(key(p));assert.ok(list,'Missing listing '+sku);
    assert.equal(p.price,list.price);assert.equal(p.priceWarning,list.priceWarning);assert.equal(p.offerStock,list.offerStock);

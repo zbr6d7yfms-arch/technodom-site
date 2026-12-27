@@ -1,0 +1,44 @@
+name: Commercial integrity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/catalog-data.js'
+      - 'assets/catalog-offers*.json'
+      - 'assets/sewer-prices-stock.json'
+      - 'assets/fast/*.json'
+      - 'assets/product.js'
+      - 'assets/catalog.js'
+      - 'assets/site.js'
+      - 'assets/request.js'
+      - 'assets/seo-routes.js'
+      - 'scripts/test-commercial-integrity.cjs'
+      - '.github/workflows/commercial-integrity.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'assets/**'
+      - 'scripts/test-commercial-integrity.cjs'
+      - '.github/workflows/commercial-integrity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/catalog-data.js
+          node --check assets/catalog.js
+          node --check assets/product.js
+          node --check assets/site.js
+          node --check assets/request.js
+          node --check scripts/test-commercial-integrity.cjs
+      - name: Verify price and stock consistency
+        run: node scripts/test-commercial-integrity.cjs
