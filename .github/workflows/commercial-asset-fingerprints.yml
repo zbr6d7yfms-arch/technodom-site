@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: commercial-asset-fingerprints
+  group: catalog-generated-content
   cancel-in-progress: false
 jobs:
   publish:

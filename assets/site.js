@@ -148,11 +148,11 @@
     const pic=node('span','hint-preview');
     if(item.image?.startsWith('/assets/')){
      const img=node('img','');
-     img.alt='';img.onerror=()=>img.remove();img.src=item.image;
+     img.alt='';img.decoding='async';img.onerror=()=>img.remove();img.src=item.image;
      pic.append(img);
     }
     const detail=node('span','hint-product');
-    detail.append(node('span','hint-sku','Арт. '+item.sku),node('span','hint-text',item.official_name||item.name));
+    detail.append(node('span','hint-sku','Арт. '+item.sku+(item.imageScope==='series'?' · фото серии':'')),node('span','hint-text',item.official_name||item.name));
     const price=item.price>0?money.format(item.price)+' ₽':'По запросу';
     const value=node('span','hint-value',price);
     if(item.price>0)value.append(node('span','','за '+item.unit));
@@ -163,40 +163,15 @@
   }
   async function suggest(stamp,term){
    try{
-    source??=Promise.all([import('/assets/find.mjs?v=20261222-match'),Promise.all([
-     fetch('/assets/fast/hints.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}),
-     fetch('/assets/catalog-reviewed-v1.json').then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/kalde-names-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/official-product-verification-v1.json?v=20261220-names-2',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
-     fetch('/assets/catalog-offers-20261221.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
-    ]).then(([rows,reviewed,kalde,verification,offers])=>rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image])=>{
-     const offerEntries=Array.isArray(offers?.items?.[sku])?offers.items[sku].filter(e=>e[0]===name&&e[1]===String(category).slice(0,2)&&e[2]===unit):[];
-     if(offerEntries.length>1&&offerEntries.some(e=>e[3]!==offerEntries[0][3]||e[4]!==offerEntries[0][4]))price=null;
-     else if(Number.isSafeInteger(offerEntries[0]?.[3])&&offerEntries[0][3]>0)price=offerEntries[0][3]/100;
-     const entries=reviewed?.items&&Object.hasOwn(reviewed.items,sku)?reviewed.items[sku]:null;
-     const variants=Array.isArray(entries)?entries.filter(v=>v[0]===name&&v[1]?.startsWith(category)&&v[2]===brand&&v[3]===unit):[];
-     if(variants.length===1){
-      const [,,,,,photoId,title,correctedBrand]=variants[0];
-      if(title&&!official_name)official_name=title;
-      if(correctedBrand&&brand==='Бренд не указан')brand=correctedBrand;
-      const photo=Number.isInteger(photoId)&&reviewed.photos?.[photoId];
-      if(!image&&Array.isArray(photo))image=photo[0];
-     }
-     const verified=brand==='KALDE'&&kalde&&Object.hasOwn(kalde,sku)?kalde[sku]:null;
-     if(Array.isArray(verified)&&verified[0]===name)official_name=verified[1];
-     const officialVariants=verification?.items&&Object.hasOwn(verification.items,sku)?verification.items[sku]:null;
-     const checked=Array.isArray(officialVariants)?officialVariants.find(v=>v.original_name===name&&v.original_brand===brand&&v.category.startsWith(category)&&v.unit===unit):null;
-     if(checked){
-      if(checked.official_name)official_name=checked.official_name;
-      if(checked.brand)brand=checked.brand;
-      if(checked.display_category)category=checked.display_category.slice(0,3);
-      if(checked.image)image=checked.image;
-     }
-     // Mirror the known unresolved commercial checks in catalog-data.js.
-     if(brand==='VALTEC'&&['VT.1550.UCZ.220','VTm.281.PN.001615','VTc.594.EMNX.0705'].includes(sku))price=null;
-     if(brand==='BAXI'&&sku==='7813724'&&/\b1\.31F\b/i.test(name))price=null;
-     return {sku,name,official_name,brand,category,price,unit,filters,url,image};
-    }))]);
+    // Generated from the same merged catalog as the results page. It already contains
+    // verified titles, categories, local photos and reconciled public prices.
+    source??=Promise.all([import('/assets/find.mjs?v=20261222-match'),
+     fetch('/assets/fast/hints-v2.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()})
+      .then(rows=>{
+       if(!Array.isArray(rows)||!rows.length)throw Error('catalog');
+       return rows.map(([sku,name,official_name,brand,category,price,unit,filters,url,image,imageScope])=>({sku,name,official_name,brand,category,price,unit,filters,url,image,imageScope}));
+      })
+    ]);
     const [{search},items]=await source;
     if(stamp!==generation||document.activeElement!==input)return;
     const matches=search(items,term).slice(0,4);
