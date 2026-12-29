@@ -34,12 +34,13 @@ function render(){
   body.innerHTML='<div class="pbrand">'+e(p.brand||'Бренд не указан')+'</div><div class="sku">Артикул: '+e(p.sku||'—')+'</div><h4><a href="'+e(href)+'">'+e(p.official_name||p.name||'Товар')+'</a></h4><div class="desc">'+e(String(p.description||'').slice(0,150))+'</div>';
   const foot=document.createElement('div');foot.className='pfoot';
   const cents=window.tdGoods?.cost?window.tdGoods.cost(p):Math.round(Number(p.price||0)*100);
-  const price=cents>0?(window.tdGoods?.money?window.tdGoods.money(cents):((cents/100).toLocaleString('ru-RU')+' ₽'))+' / '+e(p.unit||'ед.'):'Цена по запросу';
-  foot.innerHTML='<div>'+price+'</div>';
+  const price=cents>0?(window.tdGoods?.money?window.tdGoods.money(cents):((cents/100).toLocaleString('ru-RU')+' ₽'))+' / '+e(p.unit||'ед.'):'Цена по запросу'; const productKey=JSON.stringify([p.sku||'',p.name||'',p.catalog_category||p.category||'']);
+  foot.innerHTML='<div>'+price+'</div><button type="button" class="add-to-list" data-product-key="'+e(productKey)+'" style="margin-top:9px;padding:8px 12px;border:0;background:#c6a36a;color:#10243a;font-weight:bold;cursor:pointer">В заявку +</button>';
   if(window.tdGoods?.stockBadge){const stock=window.tdGoods.stockBadge(p);stock.style.display='block';stock.style.fontWeight='normal';stock.style.marginTop='5px';foot.append(stock)}
   if(p.priceWarning){const warning=document.createElement('small');warning.textContent=p.priceWarning;warning.style.display='block';warning.style.color='#9a5a21';foot.append(warning)}
   card.append(media,body,foot);return card.outerHTML;
  }).join('')||'<div>По заданным параметрам товаров нет.</div>';
+ $('#products').querySelectorAll('.add-to-list').forEach(button=>button.onclick=()=>{const key=button.dataset.productKey;const product=all.find(x=>JSON.stringify([x.sku||'',x.name||'',x.catalog_category||x.category||''])===key);if(!product||!window.tdGoods?.adjust){button.textContent='Недоступно в preview';return}const ok=window.tdGoods.adjust([[product,1]],'premium-preview');button.textContent=ok?'Добавлено ✓':'Не удалось добавить';button.disabled=!!ok});
  $('#more').hidden=limit>=rows.length;
  $('#more').textContent='Показать ещё · '+Math.min(48,rows.length-limit)+' товаров';
 }
@@ -64,16 +65,16 @@ async function loadPublishedProducts(){
  }
 }
 loadPublishedProducts().then(result=>{
- all=all.filter(p=>p.published!==false&&!/мирпласт|meer\\s?plast|кросс|\\bkross\\b/i.test([p.brand,p.name,p.official_name].join(' ')));
+ all=all.filter(p=>p.published!==false&&!/мирпласт|meer\s?plast|кросс|\bkross\b/i.test([p.brand,p.name,p.official_name].join(' ')));
  const cats=[...new Set(all.map(catName).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true}));
- $('#cat').innerHTML='<option value="">Все категории ('+all.length.toLocaleString('ru-RU')+')</option>'+cats.map(c=>'<option value="'+e(c)+'">'+e(c.replace(/^\\d+\\.\\s*/,''))+'</option>').join('');
+ $('#cat').innerHTML='<option value="">Все категории ('+all.length.toLocaleString('ru-RU')+')</option>'+cats.map(c=>'<option value="'+e(c)+'">'+e(c.replace(/^\d+\.\s*/,''))+'</option>').join('');
  const brands=new Map;all.forEach(p=>{if(p.brand&&p.brand!=='Бренд не указан')brands.set(p.brand,(brands.get(p.brand)||0)+1)});
  const first=['PRO AQUA','VALTEC','РТП','MVI','KALDE','ROMMER','SLT AQUA','LD','GEBO'];
  const names=[...first.filter(x=>brands.has(x)),...([...brands.keys()].filter(x=>!first.includes(x)).sort((a,b)=>a.localeCompare(b,'ru')))];
  $('#brandsList').innerHTML=names.slice(0,36).map(b=>'<a class="brand" href="#catalog" data-b="'+e(b)+'">'+e(b)+'<small style="display:block;color:#8b98a5;font-weight:400;font-size:10px">'+brands.get(b).toLocaleString('ru-RU')+' товаров</small></a>').join('');
  $('#brandsList').querySelectorAll('[data-b]').forEach(a=>a.onclick=()=>{$('#cat').value='';$('#q').value='';render();$('#brandFilters').querySelectorAll('input').forEach(x=>x.checked=x.value===a.dataset.b);render()});
  const topcats=[...cats].sort((a,b)=>all.filter(p=>catName(p)===b).length-all.filter(p=>catName(p)===a).length).slice(0,8);
- $('#cats').innerHTML=topcats.map(c=>'<a class="cat" href="#catalog" data-c="'+e(c)+'"><b>'+e(c.replace(/^\\d+\\.\\s*/,''))+'</b><small>'+all.filter(p=>catName(p)===c).length.toLocaleString('ru-RU')+' товаров</small></a>').join('');
+ $('#cats').innerHTML=topcats.map(c=>'<a class="cat" href="#catalog" data-c="'+e(c)+'"><b>'+e(c.replace(/^\d+\.\s*/,''))+'</b><small>'+all.filter(p=>catName(p)===c).length.toLocaleString('ru-RU')+' товаров</small></a>').join('');
  $('#cats').querySelectorAll('[data-c]').forEach(a=>a.onclick=()=>{$('#cat').value=a.dataset.c;render()});
  render();
  const status=result.mode==='production'?'Каталог загружен через действующий загрузчик TECHNODOM: обогащения и правила актуальности коммерческих данных применены.':'Загружен базовый JSON. Цены и остатки не подтверждены; полный механизм сайта не доступен в этом preview.';
