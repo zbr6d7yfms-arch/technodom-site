@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const files=['catalog-data.js','catalog.js','product.js','request.js','site.js'];
 const versions=Object.fromEntries(files.map(f=>[f,crypto.createHash('sha256').update(fs.readFileSync(path.join('assets',f))).digest('hex').slice(0,12)]));
-const roots=['index.html','404.html','catalog','product','request','brands','about','contacts','library','solutions','podbor'];
+const roots=['index.html','404.html','catalog','product','request','brands','about','contacts','library','solutions','services','podbor'];
 const pending=[];
 let pages=0,refs=0;
 function visit(p){
